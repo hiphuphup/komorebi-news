@@ -1,5 +1,77 @@
 [
   {
+    "id": "bot-npr-refugeesthreat",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-19",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
+    "titleEn": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
+    "titleVi": "Rubio nói người tị nạn Somali là một 'mối đe dọa', tiến tới trục xuất hàng nghìn người",
+    "summaryVi": "Ngoại trưởng Marco Rubio đã ban hành lệnh coi nhóm người tị nạn Somali ở Mỹ là mối đe dọa chính sách đối ngoại. Động thái này nhằm mục đích trục xuất hơn 4.400 ...",
+    "paragraphs": [
+      {
+        "en": "Secretary of State Marco Rubio issued an order that labeled a cohort of Somali refugees in the U.S. as a foreign policy threat. The move targets more than 4,400 Somali nationals for deportation.",
+        "vi": "Ngoại trưởng Marco Rubio đã ban hành lệnh coi nhóm người tị nạn Somali ở Mỹ là mối đe dọa chính sách đối ngoại. Động thái này nhằm mục đích trục xuất hơn 4.400 công dân Somali."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-19",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
+    "titleEn": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
+    "titleVi": "Lực lượng Bangladesh giết 5 người và làm bị thương 61 người trong cuộc biểu tình ủng hộ Sheikh Hasina",
+    "summaryVi": "Lực lượng an ninh ở Bangladesh đụng độ với những người ủng hộ nhà lãnh đạo bị lật đổ Sheikh Hasina tại một cuộc biểu tình....",
+    "paragraphs": [
+      {
+        "en": "Security forces in Bangladesh clashed with supporters of ousted leader Sheikh Hasina at a protest.",
+        "vi": "Lực lượng an ninh ở Bangladesh đụng độ với những người ủng hộ nhà lãnh đạo bị lật đổ Sheikh Hasina tại một cuộc biểu tình."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-19",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
+    "titleEn": "Police fire tear gas as anti-government protests sweep France",
+    "titleVi": "Cảnh sát bắn hơi cay khi các cuộc biểu tình chống chính phủ càn quét Pháp",
+    "summaryVi": "Cảnh sát bắn hơi cay và bắt giữ hàng trăm người khi các cuộc biểu tình chống chính phủ lan rộng khắp nước Pháp....",
+    "paragraphs": [
+      {
+        "en": "Police fired tear gas and arrested hundreds as anti-government protests swept across France.",
+        "vi": "Cảnh sát bắn hơi cay và bắt giữ hàng trăm người khi các cuộc biểu tình chống chính phủ lan rộng khắp nước Pháp."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-bbc-Satcampaignrss",
     "source": "BBC News",
     "sourceKey": "bbc",
