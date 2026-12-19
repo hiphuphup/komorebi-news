@@ -1,1 +1,562 @@
-[]
+[
+  {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-19",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+    "titleVi": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+    "summaryVi": "* Home * News * Sport * Earth * Reel * Worklife * Travel * Culture * Future * Music * TV * Weather * Sounds...",
+    "paragraphs": [
+      {
+        "en": "* Home * News * Sport * Earth * Reel * Worklife * Travel * Culture * Future * Music * TV * Weather * Sounds",
+        "vi": "* Home * News * Sport * Earth * Reel * Worklife * Travel * Culture * Future * Music * TV * Weather * Sounds"
+      },
+      {
+        "en": "* Home * Climate * World * US & Canada * UK * Business * Tech * Science * Entertainment & Arts * Health",
+        "vi": "* Home * Climate * World * US & Canada * UK * Business * Tech * Science * Entertainment & Arts * Health"
+      },
+      {
+        "en": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+        "vi": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO"
+      },
+      {
+        "en": "Watch: Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+        "vi": "Watch: Emotional testimony and an apology: Inside Luigi Mangione’s sentencing"
+      },
+      {
+        "en": "By Madeline Halpert and Kayla Epstein,In New York City court and Grace Eliza Goodwin",
+        "vi": "By Madeline Halpert and Kayla Epstein,In New York City court and Grace Eliza Goodwin"
+      },
+      {
+        "en": "Luigi Mangione has been sentenced to more than 35 years in federal prison in the stalking and killing of UnitedHealthcare executive Brian Thompson.",
+        "vi": "Luigi Mangione has been sentenced to more than 35 years in federal prison in the stalking and killing of UnitedHealthcare executive Brian Thompson."
+      },
+      {
+        "en": "The sentence in New York ended an emotional day in court, where a judge heard moving testimony from Thompson's family on their heartbreak since his death and a detailed apology from Mangione himself.",
+        "vi": "The sentence in New York ended an emotional day in court, where a judge heard moving testimony from Thompson's family on their heartbreak since his death and a detailed apology from Mangione himself."
+      },
+      {
+        "en": "The 28-year-old had pleaded guilty in August to stalking charges in the 2024 killing, which became a flashpoint in the debate about rising healthcare costs in the US.",
+        "vi": "The 28-year-old had pleaded guilty in August to stalking charges in the 2024 killing, which became a flashpoint in the debate about rising healthcare costs in the US."
+      },
+      {
+        "en": "\"This case is a story of so much suffering\", said US District Judge Margaret Garnett as she handed down the sentence.",
+        "vi": "\"This case is a story of so much suffering\", said US District Judge Margaret Garnett as she handed down the sentence."
+      },
+      {
+        "en": "In addition to 35 years and five months in prison, Mangione will also receive five years of supervised release and required mental health treatment.",
+        "vi": "In addition to 35 years and five months in prison, Mangione will also receive five years of supervised release and required mental health treatment."
+      },
+      {
+        "en": "Government prosecutors, along with members of Thompson's family, had asked for Mangione to be sentenced to life in prison, while his attorneys sought a 25-year sentence.",
+        "vi": "Government prosecutors, along with members of Thompson's family, had asked for Mangione to be sentenced to life in prison, while his attorneys sought a 25-year sentence."
+      },
+      {
+        "en": "The federal sentence will be served concurrently with any other time he is sentenced to, as there is still a state trial pending against him for a number of charges, including murder.",
+        "vi": "The federal sentence will be served concurrently with any other time he is sentenced to, as there is still a state trial pending against him for a number of charges, including murder."
+      },
+      {
+        "en": "As the judge handed down her sentence, Mangione had little reaction. He looked ahead at the judge while she gave a 20-minute statement explaining her decision. After the sentence, he turned to his lawyers to discuss.",
+        "vi": "As the judge handed down her sentence, Mangione had little reaction. He looked ahead at the judge while she gave a 20-minute statement explaining her decision. After the sentence, he turned to his lawyers to discuss."
+      },
+      {
+        "en": "Thompson's family issued a statement saying they were \"deeply disappointed\" by the sentence but hoped the additional state charges would lead to a life sentence. Mangione is set to face a trial in February in that case.",
+        "vi": "Thompson's family issued a statement saying they were \"deeply disappointed\" by the sentence but hoped the additional state charges would lead to a life sentence. Mangione is set to face a trial in February in that case."
+      },
+      {
+        "en": "Prosecutors, meanwhile, said Mangione's sentence serves as a warning to others that \"no one can impose their beliefs through violence\".",
+        "vi": "Prosecutors, meanwhile, said Mangione's sentence serves as a warning to others that \"no one can impose their beliefs through violence\"."
+      },
+      {
+        "en": "\"Mangione believed that he could murder another human being, a beloved father and dear friend to many, to broadcast a political message,\" US Attorney Jamie McDonald said in a statement. \"Mangione thought he would get away with it. He was wrong.\"",
+        "vi": "\"Mangione believed that he could murder another human being, a beloved father and dear friend to many, to broadcast a political message,\" US Attorney Jamie McDonald said in a statement. \"Mangione thought he would get away with it. He was wrong.\""
+      },
+      {
+        "en": "Multiple members of Thompson's family told the court about the hole his death had left in their lives and pushed for a harsh sentence",
+        "vi": "Multiple members of Thompson's family told the court about the hole his death had left in their lives and pushed for a harsh sentence"
+      },
+      {
+        "en": "Judge Garnett described the case as a story of two people: one \"a brilliant young man\" who, after experiencing pain, \"inexplicably decides to commit an act of deep moral evil\".",
+        "vi": "Judge Garnett described the case as a story of two people: one \"a brilliant young man\" who, after experiencing pain, \"inexplicably decides to commit an act of deep moral evil\"."
+      },
+      {
+        "en": "Throughout the day, the judge had heard hours of statements and testimony from prosecutors, Mangione's attorneys, Thompson's loved ones, as well as from Mangione himself.",
+        "vi": "Throughout the day, the judge had heard hours of statements and testimony from prosecutors, Mangione's attorneys, Thompson's loved ones, as well as from Mangione himself."
+      },
+      {
+        "en": "In his speech to the court, Mangione both apologised to Thompson's family and insisted that the US healthcare system needed reform.",
+        "vi": "In his speech to the court, Mangione both apologised to Thompson's family and insisted that the US healthcare system needed reform."
+      },
+      {
+        "en": "\"The narrative that I can be a hero, and Brian Thompson the villain, is completely backwards,\" Mangione told the court.",
+        "vi": "\"The narrative that I can be a hero, and Brian Thompson the villain, is completely backwards,\" Mangione told the court."
+      },
+      {
+        "en": "It was the longest speech Mangione has made since he was arrested in 2024. Mangione had also written a letter ahead of Friday's sentencing in which he apologised to Thompson's family and condemned the praise he has received for the killing.",
+        "vi": "It was the longest speech Mangione has made since he was arrested in 2024. Mangione had also written a letter ahead of Friday's sentencing in which he apologised to Thompson's family and condemned the praise he has received for the killing."
+      },
+      {
+        "en": "* 'A narcissistic spoiled kid' - Brian Thompson's tearful family address Mangione in court",
+        "vi": "* 'A narcissistic spoiled kid' - Brian Thompson's tearful family address Mangione in court"
+      },
+      {
+        "en": "Before the sentence, prosecutor Dominic Gentile argued he should serve the rest of his life in prison, detailing the \"terroristic\" and ideological nature of Mangione's crimes in targeting the healthcare executive to send a message broadly.",
+        "vi": "Before the sentence, prosecutor Dominic Gentile argued he should serve the rest of his life in prison, detailing the \"terroristic\" and ideological nature of Mangione's crimes in targeting the healthcare executive to send a message broadly."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-19",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Ukraine strikes Russian bridge to Crimea, Russia says",
+    "titleVi": "Ukraine strikes Russian bridge to Crimea, Russia says",
+    "summaryVi": "* Home * News * Sport * Earth * Reel * Worklife * Travel * Culture * Future * Music * TV * Weather * Sounds...",
+    "paragraphs": [
+      {
+        "en": "* Home * News * Sport * Earth * Reel * Worklife * Travel * Culture * Future * Music * TV * Weather * Sounds",
+        "vi": "* Home * News * Sport * Earth * Reel * Worklife * Travel * Culture * Future * Music * TV * Weather * Sounds"
+      },
+      {
+        "en": "* Home * Climate * World * US & Canada * UK * Business * Tech * Science * Entertainment & Arts * Health",
+        "vi": "* Home * Climate * World * US & Canada * UK * Business * Tech * Science * Entertainment & Arts * Health"
+      },
+      {
+        "en": "Ukraine destroyed the road section of the Crimean Bridge in strikes carried out last month",
+        "vi": "Ukraine destroyed the road section of the Crimean Bridge in strikes carried out last month"
+      },
+      {
+        "en": "By Kieran Kelly,Jaroslav Lukiv and Paul Adams,diplomatic correspondent, Kyiv",
+        "vi": "By Kieran Kelly,Jaroslav Lukiv and Paul Adams,diplomatic correspondent, Kyiv"
+      },
+      {
+        "en": "Ukraine has attacked a key bridge connecting Russia to occupied Crimea, the Russian-installed head of the region has said.",
+        "vi": "Ukraine has attacked a key bridge connecting Russia to occupied Crimea, the Russian-installed head of the region has said."
+      },
+      {
+        "en": "Sergei Aksyonov said train services had been halted after the overnight strikes on the Crimean Bridge, though Russia's transport ministry said these had now resumed. It said the bridge had been attacked by \"enemy drones\".",
+        "vi": "Sergei Aksyonov said train services had been halted after the overnight strikes on the Crimean Bridge, though Russia's transport ministry said these had now resumed. It said the bridge had been attacked by \"enemy drones\"."
+      },
+      {
+        "en": "Russia's Deputy Prime Minister Marat Khusnullin said \"no critical damage was caused\". No injuries have been reported.",
+        "vi": "Russia's Deputy Prime Minister Marat Khusnullin said \"no critical damage was caused\". No injuries have been reported."
+      },
+      {
+        "en": "It comes a month after Ukraine destroyed a road section and one of the two arches of the 19km-long (12 miles) structure opened by President Vladimir Putin to great fanfare in 2018 - four years after Russia's annexation of the peninsula.",
+        "vi": "It comes a month after Ukraine destroyed a road section and one of the two arches of the 19km-long (12 miles) structure opened by President Vladimir Putin to great fanfare in 2018 - four years after Russia's annexation of the peninsula."
+      },
+      {
+        "en": "\"We conducted an inspection; yes, there are risks, but we think that the bridge will function,\" Khusnullin told Russia's state-run media.",
+        "vi": "\"We conducted an inspection; yes, there are risks, but we think that the bridge will function,\" Khusnullin told Russia's state-run media."
+      },
+      {
+        "en": "Putin's spokesman Dmitry Peskov earlier said repair works after the latest attack would be completed as soon as possible.",
+        "vi": "Putin's spokesman Dmitry Peskov earlier said repair works after the latest attack would be completed as soon as possible."
+      },
+      {
+        "en": "He said alternative routes for supplies, including fuel and essential goods, would be used.",
+        "vi": "He said alternative routes for supplies, including fuel and essential goods, would be used."
+      },
+      {
+        "en": "The Ukrainian authorities have not directly commented on the attack. This could indicate that this latest operation has not been as successful as they hoped.",
+        "vi": "The Ukrainian authorities have not directly commented on the attack. This could indicate that this latest operation has not been as successful as they hoped."
+      },
+      {
+        "en": "It will not stop them trying again, as demolishing the bridge remains a strategic objective for Kyiv.",
+        "vi": "It will not stop them trying again, as demolishing the bridge remains a strategic objective for Kyiv."
+      },
+      {
+        "en": "Cutting off Russian access to Crimea would represent a major victory and prove - to the Kremlin and the White House - that far from losing the war, Ukraine still has powerful cards to play.",
+        "vi": "Cutting off Russian access to Crimea would represent a major victory and prove - to the Kremlin and the White House - that far from losing the war, Ukraine still has powerful cards to play."
+      },
+      {
+        "en": "Since the previous attacks, Russia has increasingly used a land route to Crimea via partially occupied south-eastern Ukrainian regions of Donetsk and Zaporizhzhia - despite Ukrainian drone and missile attacks on Russian truck convoys.",
+        "vi": "Since the previous attacks, Russia has increasingly used a land route to Crimea via partially occupied south-eastern Ukrainian regions of Donetsk and Zaporizhzhia - despite Ukrainian drone and missile attacks on Russian truck convoys."
+      },
+      {
+        "en": "In recent months, Kyiv has repeatedly targeted the bridge, which has become a vital route for Russia to move troops, fuel and weapons between Crimea and southern Ukraine.",
+        "vi": "In recent months, Kyiv has repeatedly targeted the bridge, which has become a vital route for Russia to move troops, fuel and weapons between Crimea and southern Ukraine."
+      },
+      {
+        "en": "It has long been a target for Ukraine, with major attacks in 2022 and 2023 causing serious damage but leaving both the road and train spans of the bridge intact.",
+        "vi": "It has long been a target for Ukraine, with major attacks in 2022 and 2023 causing serious damage but leaving both the road and train spans of the bridge intact."
+      },
+      {
+        "en": "Last month's Ukrainian drone and missile attack took place over two days, with drones first striking the bridge at night on 16 November and culminating in the collapse of a major section of the road bridge on 17 November.",
+        "vi": "Last month's Ukrainian drone and missile attack took place over two days, with drones first striking the bridge at night on 16 November and culminating in the collapse of a major section of the road bridge on 17 November."
+      },
+      {
+        "en": "Putin immediately pledged to retaliate, while his spokesman Peskov said the bridge would be \"rebuilt, and it will be even better than before\".",
+        "vi": "Putin immediately pledged to retaliate, while his spokesman Peskov said the bridge would be \"rebuilt, and it will be even better than before\"."
+      },
+      {
+        "en": "Renewed targeting of the bridge comes a week before three brief ceasefires between Russia and Ukraine are due to come into effect over Christmas and New Year.",
+        "vi": "Renewed targeting of the bridge comes a week before three brief ceasefires between Russia and Ukraine are due to come into effect over Christmas and New Year."
+      },
+      {
+        "en": "In a separate development on Friday, an emergency power outage occurred across Crimea due to a \"technical failure in the main power grid outside our region\", Russia's state-run Tass news agency cited local energy company Krymenergo as saying.",
+        "vi": "In a separate development on Friday, an emergency power outage occurred across Crimea due to a \"technical failure in the main power grid outside our region\", Russia's state-run Tass news agency cited local energy company Krymenergo as saying."
+      },
+      {
+        "en": "Two Moscow-installed governors of the partially occupied Kherson and Zaporizhzhia regions of southern Ukraine also reported outages.",
+        "vi": "Two Moscow-installed governors of the partially occupied Kherson and Zaporizhzhia regions of southern Ukraine also reported outages."
+      },
+      {
+        "en": "It was not immediately clear how many people were being affected by the blackouts.",
+        "vi": "It was not immediately clear how many people were being affected by the blackouts."
+      },
+      {
+        "en": "Regional governor Mykhailo Semikin said on Telegram on Saturday Russian overnight strikes killed one person and injured at least three in Voznesenivskyi district of Zaporizhzhia.",
+        "vi": "Regional governor Mykhailo Semikin said on Telegram on Saturday Russian overnight strikes killed one person and injured at least three in Voznesenivskyi district of Zaporizhzhia."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-spropertykenya",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-19",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
+    "titleEn": "These widows lost nearly everything. They want to ensure that never happens to others",
+    "titleVi": "These widows lost nearly everything. They want to ensure that never happens to others",
+    "summaryVi": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the ...",
+    "paragraphs": [
+      {
+        "en": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
+        "vi": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-ybudgetscities",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "economy"
+    ],
+    "date": "2026-12-19",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
+    "titleEn": "High fuel costs are eating into city budgets, which has a domino effect",
+    "titleVi": "High fuel costs are eating into city budgets, which has a domino effect",
+    "summaryVi": "Gas prices are down, but cities are blowing through their fuel budgets. This is hurting their ability to fund other priorities....",
+    "paragraphs": [
+      {
+        "en": "Gas prices are down, but cities are blowing through their fuel budgets. This is hurting their ability to fund other priorities.",
+        "vi": "Gas prices are down, but cities are blowing through their fuel budgets. This is hurting their ability to fund other priorities."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-19",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
+    "titleEn": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+    "titleVi": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+    "summaryVi": "Russian strike kills a child in Ukraine’s Zaporizhzhia...",
+    "paragraphs": [
+      {
+        "en": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+        "vi": "Russian strike kills a child in Ukraine’s Zaporizhzhia"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-19",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
+    "titleEn": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
+    "titleVi": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
+    "summaryVi": "Nepal and Syria are demanding accountability from Israel over the killing of four Nepali peacekeepers this week....",
+    "paragraphs": [
+      {
+        "en": "Nepal and Syria are demanding accountability from Israel over the killing of four Nepali peacekeepers this week.",
+        "vi": "Nepal and Syria are demanding accountability from Israel over the killing of four Nepali peacekeepers this week."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-bbsleakdojhtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-19",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
+    "titleEn": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
+    "titleVi": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
+    "summaryVi": "Log in[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer...",
+    "paragraphs": [
+      {
+        "en": "Log in[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3FcampaignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F19%252Fus%252Fpolitics%252Fsupreme-court-memo-dobbs-leak-doj.html&asset=masthead)",
+        "vi": "Log in[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3FcampaignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F19%252Fus%252Fpolitics%252Fsupreme-court-memo-dobbs-leak-doj.html&asset=masthead)"
+      },
+      {
+        "en": "* U.S. * Politics * New York * California * Education * Health * Obituaries * Science * Climate * Weather * Sports * Business * Tech * The Upshot * The Magazine",
+        "vi": "* U.S. * Politics * New York * California * Education * Health * Obituaries * Science * Climate * Weather * Sports * Business * Tech * The Upshot * The Magazine"
+      },
+      {
+        "en": "* Donald Trump * Supreme Court * Congress * Immigration * Abortion * Latest Polls",
+        "vi": "* Donald Trump * Supreme Court * Congress * Immigration * Abortion * Latest Polls"
+      },
+      {
+        "en": "* The Morning Make sense of the day’s news and ideas. * The Evening Catch up on big news, and wind down to end your day.",
+        "vi": "* The Morning Make sense of the day’s news and ideas. * The Evening Catch up on big news, and wind down to end your day."
+      },
+      {
+        "en": "* World * Africa * Americas * Asia * Australia * Canada * Europe * Middle East * Science * Climate * Weather * Health * Obituaries",
+        "vi": "* World * Africa * Americas * Asia * Australia * Canada * Europe * Middle East * Science * Climate * Weather * Health * Obituaries"
+      },
+      {
+        "en": "* Middle East Crisis * Russia-Ukraine War * China International Relations * The Global Profile * Leer en Español",
+        "vi": "* Middle East Crisis * Russia-Ukraine War * China International Relations * The Global Profile * Leer en Español"
+      },
+      {
+        "en": "* The World A guide to understanding the news, made for readers around the globe.",
+        "vi": "* The World A guide to understanding the news, made for readers around the globe."
+      },
+      {
+        "en": "* Your Places: Global Update The latest news for any part of the world you select. * Canada Letter Backstories and analysis from our Canadian correspondents.",
+        "vi": "* Your Places: Global Update The latest news for any part of the world you select. * Canada Letter Backstories and analysis from our Canadian correspondents."
+      },
+      {
+        "en": "* Business * Tech * Economy * Media * Finance and Markets * DealBook * Personal Tech * Energy Transition * Your Money",
+        "vi": "* Business * Tech * Economy * Media * Finance and Markets * DealBook * Personal Tech * Energy Transition * Your Money"
+      },
+      {
+        "en": "* DealBook The most crucial business and policy news you need to know. * On Tech Our best tech reporting from the week.",
+        "vi": "* DealBook The most crucial business and policy news you need to know. * On Tech Our best tech reporting from the week."
+      },
+      {
+        "en": "* Hard Fork Our tech journalists help you make sense of the rapidly changing tech world.",
+        "vi": "* Hard Fork Our tech journalists help you make sense of the rapidly changing tech world."
+      },
+      {
+        "en": "* Today's Arts * Book Review * Best Sellers * Dance * Movies * Music * Television * Theater * Pop Culture * T Magazine * Visual Arts",
+        "vi": "* Today's Arts * Book Review * Best Sellers * Dance * Movies * Music * Television * Theater * Pop Culture * T Magazine * Visual Arts"
+      },
+      {
+        "en": "* 100 Best Movies of the 21st Century * Critic’s Picks * What to Read * What to Watch * What to Listen To * 5 Minutes to Make You Love Music",
+        "vi": "* 100 Best Movies of the 21st Century * Critic’s Picks * What to Read * What to Watch * What to Listen To * 5 Minutes to Make You Love Music"
+      },
+      {
+        "en": "* Books Reviews, news and features to help you find your next read. * Watching Streaming TV and movie recommendations.",
+        "vi": "* Books Reviews, news and features to help you find your next read. * Watching Streaming TV and movie recommendations."
+      },
+      {
+        "en": "* Book Review The podcast that takes you inside the literary world. * Popcast Pop music news, new songs and albums, and artists of note.",
+        "vi": "* Book Review The podcast that takes you inside the literary world. * Popcast Pop music news, new songs and albums, and artists of note."
+      },
+      {
+        "en": "* All Lifestyle * Well * Travel * Style * Real Estate * Food * Love * Your Money * Personal Tech * T Magazine",
+        "vi": "* All Lifestyle * Well * Travel * Style * Real Estate * Food * Love * Your Money * Personal Tech * T Magazine"
+      },
+      {
+        "en": "* 36 Hours * Ask Well * The Hunt * Modern Love * Where to Eat * Vows * Social Q’s * The Ethicist * Ask the Therapist",
+        "vi": "* 36 Hours * Ask Well * The Hunt * Modern Love * Where to Eat * Vows * Social Q’s * The Ethicist * Ask the Therapist"
+      },
+      {
+        "en": "* The Weekender Unwind with stories about culture and the way we live. * Well Essential news and guidance to live your healthiest life.",
+        "vi": "* The Weekender Unwind with stories about culture and the way we live. * Well Essential news and guidance to live your healthiest life."
+      },
+      {
+        "en": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens",
+        "vi": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens"
+      },
+      {
+        "en": "* Interesting Times Mapping the new world order through interviews and conversations. * The Opinions You've heard the news, here's what to make of it. * The Ezra Klein Show Discussions of ideas that matter, plus book recommendations.",
+        "vi": "* Interesting Times Mapping the new world order through interviews and conversations. * The Opinions You've heard the news, here's what to make of it. * The Ezra Klein Show Discussions of ideas that matter, plus book recommendations."
+      },
+      {
+        "en": "* Today's Videos * U.S. * Politics * Immigration * NY Region * Science * Business * Culture * Books * Wellness * World * Africa * Americas * Asia * South Asia * Donald Trump * Middle East Crisis * Russia-Ukraine Crisis * Visual Investigations * Opinion Video",
+        "vi": "* Today's Videos * U.S. * Politics * Immigration * NY Region * Science * Business * Culture * Books * Wellness * World * Africa * Americas * Asia * South Asia * Donald Trump * Middle East Crisis * Russia-Ukraine Crisis * Visual Investigations * Opinion Video"
+      },
+      {
+        "en": "* The Headlines * The Daily * Hard Fork * The Ezra Klein Show * The Opinions * Serial Productions * The Book Review Podcast * Modern Love * Popcast * Cannonball * The Interview * The Wirecutter Show * Pablo Torre Finds Out",
+        "vi": "* The Headlines * The Daily * Hard Fork * The Ezra Klein Show * The Opinions * Serial Productions * The Book Review Podcast * Modern Love * Popcast * Cannonball * The Interview * The Wirecutter Show * Pablo Torre Finds Out"
+      },
+      {
+        "en": "* The Interview Conversations with the world’s most fascinating people. * The Headlines Your morning listen. Top stories, in 10 minutes. * The Last 12 Weeks A five-part series … on a deadline.",
+        "vi": "* The Interview Conversations with the world’s most fascinating people. * The Headlines Your morning listen. Top stories, in 10 minutes. * The Last 12 Weeks A five-part series … on a deadline."
+      },
+      {
+        "en": "* Shows Your guide to the best New York Times shows this week. * Serial Be the first to know about our new shows.",
+        "vi": "* Shows Your guide to the best New York Times shows this week. * Serial Be the first to know about our new shows."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-umpblanchehtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-19",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/19/us/politics/justice-department-trump-blanche.html",
+    "titleEn": "At the Justice Dept., the Client Is Always Right. The Client Is Still Donald Trump.",
+    "titleVi": "At the Justice Dept., the Client Is Always Right. The Client Is Still Donald Trump.",
+    "summaryVi": "$1/week for your first yearLog in[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubs...",
+    "paragraphs": [
+      {
+        "en": "$1/week for your first yearLog in[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3FcampaignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F19%252Fus%252Fpolitics%252Fjustice-department-trump-blanche.html&asset=masthead)",
+        "vi": "$1/week for your first yearLog in[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3FcampaignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F19%252Fus%252Fpolitics%252Fjustice-department-trump-blanche.html&asset=masthead)"
+      },
+      {
+        "en": "* U.S. * Politics * New York * California * Education * Health * Obituaries * Science * Climate * Weather * Sports * Business * Tech * The Upshot * The Magazine",
+        "vi": "* U.S. * Politics * New York * California * Education * Health * Obituaries * Science * Climate * Weather * Sports * Business * Tech * The Upshot * The Magazine"
+      },
+      {
+        "en": "* Donald Trump * Supreme Court * Congress * Immigration * Abortion * Latest Polls",
+        "vi": "* Donald Trump * Supreme Court * Congress * Immigration * Abortion * Latest Polls"
+      },
+      {
+        "en": "* The Morning Make sense of the day’s news and ideas. * The Evening Catch up on big news, and wind down to end your day.",
+        "vi": "* The Morning Make sense of the day’s news and ideas. * The Evening Catch up on big news, and wind down to end your day."
+      },
+      {
+        "en": "* World * Africa * Americas * Asia * Australia * Canada * Europe * Middle East * Science * Climate * Weather * Health * Obituaries",
+        "vi": "* World * Africa * Americas * Asia * Australia * Canada * Europe * Middle East * Science * Climate * Weather * Health * Obituaries"
+      },
+      {
+        "en": "* Middle East Crisis * Russia-Ukraine War * China International Relations * The Global Profile * Leer en Español",
+        "vi": "* Middle East Crisis * Russia-Ukraine War * China International Relations * The Global Profile * Leer en Español"
+      },
+      {
+        "en": "* The World A guide to understanding the news, made for readers around the globe.",
+        "vi": "* The World A guide to understanding the news, made for readers around the globe."
+      },
+      {
+        "en": "* Your Places: Global Update The latest news for any part of the world you select. * Canada Letter Backstories and analysis from our Canadian correspondents.",
+        "vi": "* Your Places: Global Update The latest news for any part of the world you select. * Canada Letter Backstories and analysis from our Canadian correspondents."
+      },
+      {
+        "en": "* Business * Tech * Economy * Media * Finance and Markets * DealBook * Personal Tech * Energy Transition * Your Money",
+        "vi": "* Business * Tech * Economy * Media * Finance and Markets * DealBook * Personal Tech * Energy Transition * Your Money"
+      },
+      {
+        "en": "* DealBook The most crucial business and policy news you need to know. * On Tech Our best tech reporting from the week.",
+        "vi": "* DealBook The most crucial business and policy news you need to know. * On Tech Our best tech reporting from the week."
+      },
+      {
+        "en": "* Hard Fork Our tech journalists help you make sense of the rapidly changing tech world.",
+        "vi": "* Hard Fork Our tech journalists help you make sense of the rapidly changing tech world."
+      },
+      {
+        "en": "* Today's Arts * Book Review * Best Sellers * Dance * Movies * Music * Television * Theater * Pop Culture * T Magazine * Visual Arts",
+        "vi": "* Today's Arts * Book Review * Best Sellers * Dance * Movies * Music * Television * Theater * Pop Culture * T Magazine * Visual Arts"
+      },
+      {
+        "en": "* 100 Best Movies of the 21st Century * Critic’s Picks * What to Read * What to Watch * What to Listen To * 5 Minutes to Make You Love Music",
+        "vi": "* 100 Best Movies of the 21st Century * Critic’s Picks * What to Read * What to Watch * What to Listen To * 5 Minutes to Make You Love Music"
+      },
+      {
+        "en": "* Books Reviews, news and features to help you find your next read. * Watching Streaming TV and movie recommendations.",
+        "vi": "* Books Reviews, news and features to help you find your next read. * Watching Streaming TV and movie recommendations."
+      },
+      {
+        "en": "* Book Review The podcast that takes you inside the literary world. * Popcast Pop music news, new songs and albums, and artists of note.",
+        "vi": "* Book Review The podcast that takes you inside the literary world. * Popcast Pop music news, new songs and albums, and artists of note."
+      },
+      {
+        "en": "* All Lifestyle * Well * Travel * Style * Real Estate * Food * Love * Your Money * Personal Tech * T Magazine",
+        "vi": "* All Lifestyle * Well * Travel * Style * Real Estate * Food * Love * Your Money * Personal Tech * T Magazine"
+      },
+      {
+        "en": "* 36 Hours * Ask Well * The Hunt * Modern Love * Where to Eat * Vows * Social Q’s * The Ethicist * Ask the Therapist",
+        "vi": "* 36 Hours * Ask Well * The Hunt * Modern Love * Where to Eat * Vows * Social Q’s * The Ethicist * Ask the Therapist"
+      },
+      {
+        "en": "* The Weekender Unwind with stories about culture and the way we live. * Well Essential news and guidance to live your healthiest life.",
+        "vi": "* The Weekender Unwind with stories about culture and the way we live. * Well Essential news and guidance to live your healthiest life."
+      },
+      {
+        "en": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens",
+        "vi": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens"
+      },
+      {
+        "en": "* Interesting Times Mapping the new world order through interviews and conversations. * The Opinions You've heard the news, here's what to make of it. * The Ezra Klein Show Discussions of ideas that matter, plus book recommendations.",
+        "vi": "* Interesting Times Mapping the new world order through interviews and conversations. * The Opinions You've heard the news, here's what to make of it. * The Ezra Klein Show Discussions of ideas that matter, plus book recommendations."
+      },
+      {
+        "en": "* Today's Videos * U.S. * Politics * Immigration * NY Region * Science * Business * Culture * Books * Wellness * World * Africa * Americas * Asia * South Asia * Donald Trump * Middle East Crisis * Russia-Ukraine Crisis * Visual Investigations * Opinion Video",
+        "vi": "* Today's Videos * U.S. * Politics * Immigration * NY Region * Science * Business * Culture * Books * Wellness * World * Africa * Americas * Asia * South Asia * Donald Trump * Middle East Crisis * Russia-Ukraine Crisis * Visual Investigations * Opinion Video"
+      },
+      {
+        "en": "* The Headlines * The Daily * Hard Fork * The Ezra Klein Show * The Opinions * Serial Productions * The Book Review Podcast * Modern Love * Popcast * Cannonball * The Interview * The Wirecutter Show * Pablo Torre Finds Out",
+        "vi": "* The Headlines * The Daily * Hard Fork * The Ezra Klein Show * The Opinions * Serial Productions * The Book Review Podcast * Modern Love * Popcast * Cannonball * The Interview * The Wirecutter Show * Pablo Torre Finds Out"
+      },
+      {
+        "en": "* The Interview Conversations with the world’s most fascinating people. * The Headlines Your morning listen. Top stories, in 10 minutes. * The Last 12 Weeks A five-part series … on a deadline.",
+        "vi": "* The Interview Conversations with the world’s most fascinating people. * The Headlines Your morning listen. Top stories, in 10 minutes. * The Last 12 Weeks A five-part series … on a deadline."
+      },
+      {
+        "en": "* Shows Your guide to the best New York Times shows this week. * Serial Be the first to know about our new shows.",
+        "vi": "* Shows Your guide to the best New York Times shows this week. * Serial Be the first to know about our new shows."
+      }
+    ],
+    "vocab": []
+  }
+]
