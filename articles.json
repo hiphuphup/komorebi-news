@@ -1,5 +1,269 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-19",
+    "readTime": "9 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+    "titleVi": "Đảng viên Đảng Dân chủ hàng đầu 'phẫn nộ' trước kế hoạch của Mỹ chuyển vũ khí trị giá 6 tỷ USD cho Israel",
+    "summaryVi": "Chính quyền của Tổng thống Mỹ Donald Trump đã hứng chịu sự chỉ trích của Quốc hội sau khi công bố chuyến hàng vũ khí trị giá hàng tỷ USD tới Israel....",
+    "paragraphs": [
+      {
+        "en": "US President Donald Trump's administration has drawn congressional criticism after announcing a multi-billion dollar weapons shipment to Israel.",
+        "vi": "Chính quyền của Tổng thống Mỹ Donald Trump đã hứng chịu sự chỉ trích của Quốc hội sau khi công bố chuyến hàng vũ khí trị giá hàng tỷ USD tới Israel."
+      },
+      {
+        "en": "The Department of State confirmed to the BBC the US would sell $7.8bn (£6.1bn) in weapons to four countries, including Israel. The other three are United Arab Emirates, El Salvador and Georgia, according to US media.",
+        "vi": "Bộ Ngoại giao xác nhận với BBC rằng Mỹ sẽ bán số vũ khí trị giá 7,8 tỷ USD cho 4 quốc gia, trong đó có Israel. Ba nước còn lại là Các Tiểu vương quốc Ả Rập Thống nhất, El Salvador và Georgia, theo truyền thông Mỹ."
+      },
+      {
+        "en": "The state department said the arms would replenish stockpiles Israel used in military action against Hamas, Hezbollah and other adversaries.",
+        "vi": "Bộ Ngoại giao cho biết số vũ khí này sẽ bổ sung vào kho dự trữ mà Israel sử dụng trong hành động quân sự chống lại Hamas, Hezbollah và các đối thủ khác."
+      },
+      {
+        "en": "Senator Jeanne Shaheen and congressman Gregory Meeks, both Democrats, condemned the deal. But while lawmakers may object, the president can ship the arms anyway.",
+        "vi": "Thượng nghị sĩ Jeanne Shaheen và nghị sĩ Gregory Meeks, đều là đảng viên Đảng Dân chủ, đã lên án thỏa thuận này. Nhưng trong khi các nhà lập pháp có thể phản đối, tổng thống vẫn có thể vận chuyển vũ khí."
+      },
+      {
+        "en": "New Hampshire Senator Shaheen, who leads Democrats on the Senate Foreign Relations Committee, said the state department had ignored her concerns over what she described as a $6bn arms shipment to Israel.",
+        "vi": "Thượng nghị sĩ New Hampshire Shaheen, người đứng đầu đảng Dân chủ trong Ủy ban Đối ngoại Thượng viện, cho biết Bộ Ngoại giao đã phớt lờ những lo ngại của bà về những gì bà mô tả là chuyến hàng vũ khí trị giá 6 tỷ USD tới Israel."
+      },
+      {
+        "en": "\"Waiting until the end of this Congress to blow through the longstanding holds that I have placed on these sales is the antithesis of transparency,\" she said in a statement.",
+        "vi": "Bà nói trong một tuyên bố: “Việc chờ đợi cho đến khi kết thúc Quốc hội này để giải quyết những hạn chế lâu dài mà tôi đã đặt ra đối với các giao dịch mua bán này là phản đề của tính minh bạch”."
+      },
+      {
+        "en": "Congress is about to break for the holiday season, making it difficult for the arms shipment to be stalled by any legislative objection.",
+        "vi": "Quốc hội sắp nghỉ lễ, khiến việc vận chuyển vũ khí khó có thể bị đình trệ bởi bất kỳ sự phản đối nào của cơ quan lập pháp."
+      },
+      {
+        "en": "Meeks, the top Democrat on the US House of Representatives Foreign Affairs Committee, said he was concerned that the weapons would be used to violate international law in Lebanon and Gaza. He also alleged that the UAE was equipping paramilitary fighters in Sudan's civil war.",
+        "vi": "Meeks, đảng viên Đảng Dân chủ hàng đầu trong Ủy ban Đối ngoại của Hạ viện Hoa Kỳ, cho biết ông lo ngại rằng vũ khí này sẽ được sử dụng để vi phạm luật pháp quốc tế ở Lebanon và Gaza. Ông cũng cáo buộc rằng UAE đang trang bị cho các chiến binh bán quân sự trong cuộc nội chiến ở Sudan."
+      },
+      {
+        "en": "\"I'm outraged that the Trump administration is again bypassing Congressional review to push through billions of dollars in large-warhead bombs for Israel and several small-arms cases for the UAE,\" said the New York congressman.",
+        "vi": "Nghị sĩ New York cho biết: “Tôi rất phẫn nộ khi chính quyền Trump một lần nữa bỏ qua sự xem xét của Quốc hội để chi hàng tỷ đô la cho bom đầu đạn lớn cho Israel và một số trường hợp vũ khí nhỏ cho UAE”."
+      },
+      {
+        "en": "\"Of course, Trump and Rubio are using the holiday season to slip deadly bombs out the door while keeping Congress in the dark.\"",
+        "vi": "“Tất nhiên, Trump và Rubio đang lợi dụng kỳ nghỉ lễ để ném những quả bom chết người ra khỏi cửa trong khi che giấu Quốc hội.”"
+      },
+      {
+        "en": "The state department said Congress had been fully consulted about the arms sale in accordance with the law.",
+        "vi": "Bộ Ngoại giao cho biết Quốc hội đã được tư vấn đầy đủ về việc bán vũ khí theo quy định của pháp luật."
+      },
+      {
+        "en": "It comes as President Trump prepares to welcome new Israeli Prime Minister Gadi Eisenkot to Mar-a-Lago in Florida next Tuesday.",
+        "vi": "Nó xảy ra khi Tổng thống Trump chuẩn bị chào đón tân Thủ tướng Israel Gadi Eisenkot tới Mar-a-Lago ở Florida vào thứ Ba tới."
+      },
+      {
+        "en": "The Israel-bound shipment includes 40,000 bombs weighing 2,000lb each and 20,000 bunker-penetrating warheads, according to the New York Times.",
+        "vi": "Theo tờ New York Times, lô hàng tới Israel bao gồm 40.000 quả bom nặng 2.000 pound mỗi quả và 20.000 đầu đạn xuyên hầm."
+      },
+      {
+        "en": "Outgoing Kentucky Republican congressman Thomas Massie called for the US to stop sending such weapons as he posted on X that this shipment would be \"enough to finish destroying every school, home, and hospital in Gaza\".",
+        "vi": "Nghị sĩ đảng Cộng hòa Kentucky sắp mãn nhiệm Thomas Massie kêu gọi Mỹ ngừng gửi những vũ khí như vậy khi ông đăng trên X rằng lô hàng này sẽ \"đủ để phá hủy mọi trường học, nhà cửa và bệnh viện ở Gaza\"."
+      },
+      {
+        "en": "Congress must be informed by the US state department about certain arms sales, allowing lawmakers to place an informal hold on a deal.",
+        "vi": "Quốc hội phải được Bộ Ngoại giao Hoa Kỳ thông báo về một số giao dịch bán vũ khí nhất định, cho phép các nhà lập pháp đưa ra quyết định tạm dừng không chính thức đối với một thỏa thuận."
+      },
+      {
+        "en": "But the president can go ahead if he declares that an emergency requires an immediate sale.",
+        "vi": "Nhưng tổng thống có thể tiếp tục nếu ông tuyên bố rằng tình trạng khẩn cấp đòi hỏi phải bán ngay lập tức."
+      },
+      {
+        "en": "A veto-proof resolution passed jointly by two-thirds of the House and Senate would be required to block the weapons transfer.",
+        "vi": "Cần phải có một nghị quyết chống phủ quyết được 2/3 số thành viên Hạ viện và Thượng viện thông qua để ngăn chặn việc chuyển giao vũ khí."
+      },
+      {
+        "en": "However, Congress has never successfully blocked a proposed US arms sale through a joint resolution of disapproval, according to the Congressional Research Service (CRS), a nonpartisan research group.",
+        "vi": "Tuy nhiên, Quốc hội chưa bao giờ ngăn chặn thành công một đề xuất bán vũ khí của Mỹ thông qua một nghị quyết không chấp thuận chung, theo Cơ quan Nghiên cứu Quốc hội (CRS), một nhóm nghiên cứu phi đảng phái."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-19",
+    "readTime": "10 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+    "titleEn": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+    "titleVi": "Houthis tuyên bố tấn công các nhà máy điện của Saudi, kêu gọi sơ tán cảng",
+    "summaryVi": "_Phương tiện truyền thông do Houthi điều hành đổ lỗi cho Ả Rập Saudi về các cuộc tấn công chết người vào thủ đô của Yemen khi giao tranh ngày càng gia tăng._...",
+    "paragraphs": [
+      {
+        "en": "_Houthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies._",
+        "vi": "_Phương tiện truyền thông do Houthi điều hành đổ lỗi cho Ả Rập Saudi về các cuộc tấn công chết người vào thủ đô của Yemen khi giao tranh ngày càng gia tăng._"
+      },
+      {
+        "en": "Yemen’s Houthis say they have struck three power stations in neighbouring Saudi Arabia’s southwestern Jazan region and called for the evacuation of all Saudi ports along the Red Sea coast amid escalating hostilities between the two sides.",
+        "vi": "Lực lượng Houthi ở Yemen cho biết họ đã tấn công ba nhà máy điện ở khu vực Jazan phía tây nam nước láng giềng Ả Rập Saudi và kêu gọi sơ tán tất cả các cảng của Saudi dọc theo bờ Biển Đỏ trong bối cảnh xung đột giữa hai bên leo thang."
+      },
+      {
+        "en": "Houthi military spokesperson Brigadier-General Yahya Saree said on Saturday that the group had struck a power station in al-Madaya for a second time, a day after Saudi authorities confirmed an attack on the facility.",
+        "vi": "Người phát ngôn quân đội Houthi, Thiếu tướng Yahya Saree hôm thứ Bảy cho biết nhóm này đã tấn công một nhà máy điện ở al-Madaya lần thứ hai, một ngày sau khi chính quyền Saudi xác nhận một cuộc tấn công vào cơ sở này."
+      },
+      {
+        "en": "list of 3 items * list 1 of 3Iran attacks most tankers in single day since start of war * list 2 of 3Why Iran is demanding compensation from five Arab countries over Iran war * list 3 of 3‘Shielding families from collapse’: Yemeni women take on low-paid jobs",
+        "vi": "danh sách 3 mục * danh sách 1 trong 3 mục tiêu Iran tấn công hầu hết các tàu chở dầu trong một ngày kể từ khi bắt đầu chiến tranh * danh sách 2 trên 3 Tại sao Iran yêu cầu 5 quốc gia Ả Rập bồi thường về cuộc chiến với Iran * danh sách 3 trong số 3'Bảo vệ các gia đình khỏi sụp đổ': Phụ nữ Yemen đảm nhận công việc lương thấp"
+      },
+      {
+        "en": "end of list Saree claimed Saturday’s strikes had caused extensive damage and power outages. Hours later, the Iran-backed group, which controls much of northwestern Yemen, called for the evacuation of Saudi ports along the Red Sea coast.",
+        "vi": "Cuối danh sách Saree khẳng định cuộc đình công hôm thứ Bảy đã gây ra thiệt hại lớn và mất điện. Vài giờ sau, nhóm được Iran hậu thuẫn, kiểm soát phần lớn phía tây bắc Yemen, đã kêu gọi sơ tán các cảng của Saudi dọc theo bờ Biển Đỏ."
+      },
+      {
+        "en": "Meanwhile, the Saudi-led military coalition fighting the Houthis said it had taken action against three vessels it accused of smuggling supplies into the Houthi-controlled port of Ras Isa in western Yemen.",
+        "vi": "Trong khi đó, liên minh quân sự do Saudi dẫn đầu chống lại người Houthis cho biết họ đã có hành động chống lại ba tàu mà họ cáo buộc buôn lậu hàng hóa vào cảng Ras Isa do Houthi kiểm soát ở phía tây Yemen."
+      },
+      {
+        "en": "The coalition accused the Houthis of using floating storage tanks and vessels to stockpile smuggled supplies for their military operations. It said the three ships had violated the United Nations Verification and Inspection Mechanism and entered Yemeni territorial waters without authorisation.",
+        "vi": "Liên minh cáo buộc người Houthis sử dụng bể chứa nổi và tàu để dự trữ vật tư nhập lậu cho các hoạt động quân sự của họ. Họ cho biết ba tàu đã vi phạm Cơ chế Kiểm tra và Xác minh của Liên hợp quốc và đi vào lãnh hải của Yemen mà không được phép."
+      },
+      {
+        "en": "The latest escalation comes amid months of fighting between the Houthis and Saudi Arabia, which backs Yemen’s internationally recognised government.",
+        "vi": "Sự leo thang mới nhất xảy ra trong bối cảnh nhiều tháng giao tranh giữa người Houthis và Ả Rập Saudi, quốc gia ủng hộ chính phủ được quốc tế công nhận của Yemen."
+      },
+      {
+        "en": "In Yemen, the Houthi-run Saba news agency on Saturday accused Saudi Arabia of carrying out strikes in the capital, Sanaa, that killed seven people, including two women, and wounded 20.",
+        "vi": "Tại Yemen, hãng thông tấn Saba do Houthi điều hành hôm thứ Bảy đã cáo buộc Ả Rập Saudi thực hiện các cuộc đình công ở thủ đô Sanaa, khiến 7 người thiệt mạng, trong đó có 2 phụ nữ và 20 người bị thương."
+      },
+      {
+        "en": "Houthi-affiliated media also reported strikes on communications infrastructure in the northern province of Saada, while Yemeni government forces said they had attacked Houthi fighters in the provinces of Marib and Taiz and repelled assaults elsewhere in northern Yemen.",
+        "vi": "Các phương tiện truyền thông liên kết với Houthi cũng đưa tin về các cuộc tấn công vào cơ sở hạ tầng thông tin liên lạc ở tỉnh Saada phía bắc, trong khi lực lượng chính phủ Yemen cho biết họ đã tấn công các chiến binh Houthi ở các tỉnh Marib và Taiz và đẩy lùi các cuộc tấn công ở những nơi khác ở phía bắc Yemen."
+      },
+      {
+        "en": "Saudi Arabia’s Energy Ministry said a small number of customers temporarily lost power after Friday’s attack set a transformer on fire. No injuries were reported.",
+        "vi": "Bộ Năng lượng Ả Rập Saudi cho biết một số ít khách hàng tạm thời bị mất điện sau cuộc tấn công hôm thứ Sáu khiến máy biến áp bốc cháy. Không có thương tích nào được báo cáo."
+      },
+      {
+        "en": "Get instant alerts and updates based on your interests. Be the first to know when big stories happen.",
+        "vi": "Nhận thông báo và cập nhật tức thì dựa trên sở thích của bạn. Hãy là người đầu tiên biết khi nào những câu chuyện lớn xảy ra."
+      },
+      {
+        "en": "The Houthis also claimed on Friday to have attacked oil, gas and electricity facilities elsewhere in the kingdom, including in the capital, Riyadh.",
+        "vi": "Lực lượng Houthi hôm thứ Sáu cũng tuyên bố đã tấn công các cơ sở dầu khí và điện ở những nơi khác trong vương quốc, bao gồm cả thủ đô Riyadh."
+      },
+      {
+        "en": "Kuwait and Bahrain condemned Friday’s attacks on Saudi Arabia, with Manama urging the United Nations Security Council, currently deadlocked over the appointment of a new UN chief, to take action.",
+        "vi": "Kuwait và Bahrain đã lên án các cuộc tấn công hôm thứ Sáu nhằm vào Ả Rập Saudi, trong đó Manama kêu gọi Hội đồng Bảo an Liên Hợp Quốc, hiện đang bế tắc trong việc bổ nhiệm một người đứng đầu Liên Hợp Quốc mới, hãy hành động."
+      },
+      {
+        "en": "The renewed hostilities have also deepened concerns about the humanitarian situation in Taiz, a city in southwestern Yemen where the Houthis have restricted access for years.",
+        "vi": "Sự thù địch mới cũng làm gia tăng mối lo ngại về tình hình nhân đạo ở Taiz, một thành phố ở phía tây nam Yemen, nơi người Houthis đã hạn chế quyền tiếp cận trong nhiều năm."
+      },
+      {
+        "en": "Yemen’s Foreign Minister Afrah al-Zouba warned in letters reported by the government-run Saba news agency on Saturday that the closure of the city’s remaining access routes amid an escalation in fighting that began on December 10 threatened more than 1.6 million people, including about 250,000 displaced residents.",
+        "vi": "Ngoại trưởng Yemen Afrah al-Zouba cảnh báo trong các bức thư được hãng thông tấn Saba do chính phủ điều hành hôm thứ Bảy rằng việc đóng cửa các tuyến đường tiếp cận còn lại của thành phố trong bối cảnh giao tranh leo thang bắt đầu vào ngày 10 tháng 12 đã đe dọa hơn 1,6 triệu người, trong đó có khoảng 250.000 cư dân phải di dời."
+      },
+      {
+        "en": "Al-Zouba appealed to three international humanitarian organisations — the Red Cross, Doctors Without Borders and the International Organization for Migration — to press the Houthis to reopen roads for relief supplies, restore communications and allow fuel deliveries to hospitals and water facilities.",
+        "vi": "Al-Zouba kêu gọi ba tổ chức nhân đạo quốc tế – Hội Chữ thập đỏ, Bác sĩ không biên giới và Tổ chức di cư quốc tế – gây sức ép với người Houthis để mở lại đường để tiếp tế cứu trợ, khôi phục liên lạc và cho phép cung cấp nhiên liệu đến bệnh viện và cơ sở cung cấp nước."
+      },
+      {
+        "en": "The Houthis seized Sanaa in 2014, forcing Yemen’s internationally recognised government to relocate to the southern port city of Aden.",
+        "vi": "Người Houthis đã chiếm giữ Sanaa vào năm 2014, buộc chính phủ được quốc tế công nhận của Yemen phải di dời đến thành phố cảng phía nam Aden."
+      },
+      {
+        "en": "Saudi Arabia led a military coalition that intervened the following year in support of the government.",
+        "vi": "Ả Rập Saudi dẫn đầu một liên minh quân sự can thiệp vào năm sau để hỗ trợ chính phủ."
+      },
+      {
+        "en": "A truce in 2022 brought a period of relative calm to a conflict that had devastated Yemen, but fighting resumed in July, accompanied by increasingly frequent cross-border attacks.",
+        "vi": "Một thỏa thuận ngừng bắn vào năm 2022 đã mang lại một khoảng thời gian tương đối yên bình cho cuộc xung đột từng tàn phá Yemen, nhưng giao tranh lại tái diễn vào tháng 7, kèm theo các cuộc tấn công xuyên biên giới ngày càng thường xuyên."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-19",
+    "readTime": "6 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/spotify-wrapped-how-much-does-it-know-about-you?traffic_source=rss",
+    "titleEn": "Spotify Wrapped: How much does it know about you?",
+    "titleVi": "Spotify Wrapped: Nó biết bao nhiêu về bạn?",
+    "summaryVi": "* Trung Đông * Châu Phi * Châu Á * Mỹ & Canada * Châu Mỹ Latinh * Châu Âu * Châu Á Thái Bình Dương...",
+    "paragraphs": [
+      {
+        "en": "* Middle East * Africa * Asia * US & Canada * Latin America * Europe * Asia Pacific",
+        "vi": "* Trung Đông * Châu Phi * Châu Á * Mỹ & Canada * Châu Mỹ Latinh * Châu Âu * Châu Á Thái Bình Dương"
+      },
+      {
+        "en": "* Explained * Sport * Opinion * Video * Interactives * More Show more sections",
+        "vi": "* Giải thích * Thể thao * Ý kiến ​​* Video * Tương tác * Thêm Hiển thị nhiều phần hơn"
+      },
+      {
+        "en": "* Originals * Features * Economy * Human Rights * Climate Crisis * Investigations * In Pictures * Science & Technology * Podcasts * Travel * Sponsored Content",
+        "vi": "* Bản gốc * Tính năng * Kinh tế * Nhân quyền * Khủng hoảng khí hậu * Điều tra * Bằng ảnh * Khoa học & Công nghệ * Podcast * Du lịch * Nội dung được tài trợ"
+      },
+      {
+        "en": "* US-Israel war on Iran * Yemen conflict * Middle East * Africa * Asia * Asia Pacific * Europe * Latin America * US & Canada",
+        "vi": "* Chiến tranh Mỹ-Israel với Iran * Xung đột Yemen * Trung Đông * Châu Phi * Châu Á * Châu Á Thái Bình Dương * Châu Âu * Châu Mỹ Latinh * Hoa Kỳ và Canada"
+      },
+      {
+        "en": "Every December, millions of people share their Spotify Wrapped. How did a music streaming platform turn personal data into one of the world’s most successful marketing campaigns? And what else can our listening habits reveal about us?",
+        "vi": "Tháng 12 hàng năm, hàng triệu người chia sẻ Spotify Wrapped của họ. Làm thế nào một nền tảng phát nhạc trực tuyến có thể biến dữ liệu cá nhân thành một trong những chiến dịch tiếp thị thành công nhất thế giới? Và thói quen lắng nghe còn có thể tiết lộ điều gì khác về chúng ta?"
+      },
+      {
+        "en": "[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Faje.news%2F0ps9ds)[](https://twitter.com/intent/tweet?text=Spotify%20Wrapped%3A%20How%20much%20does%20it%20know%20about%20you%3F&source=sharethiscom&related=sharethis&via=AJEnglish&url=https%3A%2F%2Faje.news%2F0ps9ds)[](whatsapp://send?text=https%3A%2F%2Faje.news%2F0ps9ds)[](https://aje.news/0ps9ds)",
+        "vi": "[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Faje.news%2F0ps9ds)[](https://twitter.com/intent/tweet?text=Spotify%20Wrapped%3A%20How%20much%20does%20it%20know%20about %20you%3F&source=sharethiscom&similar=sharethis&via=AJEnglish&url=https%3A%2F%2Faje.news%2F0ps9ds)[](whatsapp://send?text=https%3A%2F%2Faje.news%2F0ps9ds)[](https://aje.news/0ps9ds)"
+      },
+      {
+        "en": "* ### Why does London say Wallahi? Video Duration 02 minutes 52 seconds 02:52 * ### Jerusalem’s Latin Patriarch visits Gaza City Video Duration 01 minutes 01 seconds 01:01 * ### Gas station explosion injures several and destroys cars in Nigeria Video Duration 01 minutes 02 seconds 01:02 * ### Gaza family mourns mother and daughter killed in Israeli strike Video Duration 02 minutes 06 seconds 02:06 * ### Saudi-led strikes hit Sanaa as Houthis target Saudi power stations Video Duration 00 minutes 48 seconds 00:48 * ### ‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy Video Duration 02 minutes 28 seconds 02:28 * ### Jerusalem Daily: Israel tightens grip on occupied West Bank Video Duration 03 minutes 39 seconds 03:39",
+        "vi": "* ### Tại sao London lại nói Wallahi? Thời lượng video 02 phút 52 giây 02:52 * ### Thượng phụ Latinh của Jerusalem đến thăm thành phố Gaza Thời lượng video 01 phút 01 giây 01:01 * ### Vụ nổ trạm xăng khiến nhiều người bị thương và phá hủy ô tô ở Nigeria Thời lượng video 01 phút 02 giây 01:02 * ### Gia đình Gaza thương tiếc hai mẹ con thiệt mạng trong cuộc tấn công của Israel Thời lượng video 02 phút 06 giây 02:06 * ### Các cuộc tấn công do Saudi dẫn đầu tấn công Sanaa khi Houthis nhắm vào các nhà máy điện của Saudi Thời lượng video 00 phút 48 giây 00:48 * ### 'Tù nhân Palestine' phản đối luật tử hình của Israel bên ngoài đại sứ quán Thời lượng video 02 phút 28 giây 02:28 * ### Jerusalem Hàng ngày: Israel thắt chặt kiểm soát Bờ Tây bị chiếm đóng Video Thời lượng 03 phút 39 giây 03:39"
+      },
+      {
+        "en": "* About Us * Code of Ethics * Terms and Conditions * EU/EEA Regulatory Notice * Privacy Policy * Cookie Policy * Cookie Preferences Your Privacy Rights * Accessibility Statement * Sitemap * Work for us",
+        "vi": "* Giới thiệu về chúng tôi * Quy tắc đạo đức * Điều khoản và điều kiện * Thông báo quy định của EU/EEA * Chính sách quyền riêng tư * Chính sách cookie * Tùy chọn cookie Quyền riêng tư của bạn * Tuyên bố về khả năng truy cập * Sơ đồ trang web * Làm việc cho chúng tôi"
+      },
+      {
+        "en": "* Contact Us * User Accounts Help * Advertise with us * Stay Connected * Newsletters * Channel Finder * TV Schedule * Podcasts * Submit a Tip * Paid Partner Content",
+        "vi": "* Liên hệ với chúng tôi * Trợ giúp tài khoản người dùng * Quảng cáo với chúng tôi * Luôn kết nối * Bản tin * Công cụ tìm kênh * Lịch truyền hình * Podcast * Gửi mẹo * Nội dung đối tác trả phí"
+      },
+      {
+        "en": "* Al Jazeera Arabic * Al Jazeera English * Al Jazeera Investigative Unit * Al Jazeera Mubasher * Al Jazeera Documentary * Al Jazeera Balkans * AJ+",
+        "vi": "* Tiếng Ả Rập Al Jazeera * Tiếng Anh Al Jazeera * Đơn vị Điều tra Al Jazeera * Al Jazeera Mubasher * Phim tài liệu Al Jazeera * Al Jazeera Balkans * AJ+"
+      },
+      {
+        "en": "* Al Jazeera Centre for Studies * Al Jazeera Media Institute * Learn Arabic * Al Jazeera Centre for Public Liberties & Human Rights * Al Jazeera Forum * Al Jazeera Hotel Partners",
+        "vi": "* Trung tâm Nghiên cứu Al Jazeera * Viện Truyền thông Al Jazeera * Học tiếng Ả Rập * Trung tâm Tự do Công cộng và Nhân quyền Al Jazeera * Diễn đàn Al Jazeera * Đối tác Khách sạn Al Jazeera"
+      },
+      {
+        "en": "* [](https://www.facebook.com/aljazeera) * [](https://twitter.com/ajenglish) * [](https://www.youtube.com/aljazeeraenglish) * [](https://www.instagram.com/aljazeeraenglish/?hl=en) * [](https://www.aljazeera.com/xml/rss/all.xml) * [](https://bsky.app/profile/aljazeera.com) * [](https://www.tiktok.com/@aljazeeraenglish)",
+        "vi": "* [](https://www.facebook.com/aljazeera) * [](https://twitter.com/ajenglish) * [](https://www.youtube.com/aljazeeraenglish) * [](https://www.instagram.com/aljazeeraenglish/?hl=en) * [](https://www.aljazeera.com/xml/rss/all.xml) * [](https://bsky.app/profile/aljazeera.com) * [](https://www.tiktok.com/@aljazeeraenglish)"
+      },
+      {
+        "en": "We process your personal information to measure and improve our sites and service, to assist our marketing campaigns and to provide personalised content and advertising. By clicking the button on the right, you can exercise your privacy rights. For more information see our privacy noticeLearn more about our Cookie Policy.",
+        "vi": "Chúng tôi xử lý thông tin cá nhân của bạn để đo lường và cải thiện trang web và dịch vụ của chúng tôi, nhằm hỗ trợ các chiến dịch tiếp thị của chúng tôi cũng như cung cấp nội dung và quảng cáo được cá nhân hóa. Bằng cách nhấp vào nút bên phải, bạn có thể thực hiện quyền riêng tư của mình. Để biết thêm thông tin, hãy xem thông báo về quyền riêng tư của chúng tôiTìm hiểu thêm về Chính sách Cookie của chúng tôi."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-aljazeera-afficsourcerss",
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
