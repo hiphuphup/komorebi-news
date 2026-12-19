@@ -7,6 +7,150 @@
       "society"
     ],
     "date": "2026-12-19",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+    "titleVi": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+    "summaryVi": "Concern has been growing across Europe over Russian moves against countries backing Ukraine....",
+    "paragraphs": [
+      {
+        "en": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+        "vi": "Concern has been growing across Europe over Russian moves against countries backing Ukraine."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-19",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+    "titleVi": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+    "summaryVi": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences....",
+    "paragraphs": [
+      {
+        "en": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+        "vi": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-19",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+    "titleEn": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+    "titleVi": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+    "summaryVi": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory....",
+    "paragraphs": [
+      {
+        "en": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory.",
+        "vi": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "economy"
+    ],
+    "date": "2026-12-19",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
+    "titleEn": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
+    "titleVi": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
+    "summaryVi": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians....",
+    "paragraphs": [
+      {
+        "en": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.",
+        "vi": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-economist-dvladimirputin",
+    "source": "The Economist",
+    "sourceKey": "economist",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-19",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.economist.com/international/2026/12/15/the-big-mouths-of-donald-trump-and-vladimir-putin",
+    "titleEn": "The big mouths of Donald Trump and Vladimir Putin",
+    "titleVi": "The big mouths of Donald Trump and Vladimir Putin",
+    "summaryVi": "From world leaders to weekly columnists, everyone does better with a word limit...",
+    "paragraphs": [
+      {
+        "en": "From world leaders to weekly columnists, everyone does better with a word limit",
+        "vi": "From world leaders to weekly columnists, everyone does better with a word limit"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-economist-erthanexpected",
+    "source": "The Economist",
+    "sourceKey": "economist",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-19",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.economist.com/international/2026/12/15/our-country-of-the-year-is-always-one-that-did-better-than-expected",
+    "titleEn": "Our country of the year is always one that did better than expected",
+    "titleVi": "Our country of the year is always one that did better than expected",
+    "summaryVi": "We sometimes hope a bit too much...",
+    "paragraphs": [
+      {
+        "en": "We sometimes hope a bit too much",
+        "vi": "We sometimes hope a bit too much"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-19",
     "readTime": "12 phút đọc · Toàn văn",
     "featured": false,
     "isFullText": true,
