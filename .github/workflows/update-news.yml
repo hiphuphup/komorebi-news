@@ -1,0 +1,31 @@
+name: Auto Update & Translate Bilingual News 24/7
+
+on:
+  schedule:
+    - cron: '0 */2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-news:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Fetch full articles & translate to Vietnamese
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 scripts/update_news.py
+      - name: Commit & push updated articles.json
+        run: |
+          git config user.name "Komorebi News Bot"
+          git config user.email "bot@komorebi-press.local"
+          git add articles.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Auto update news ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git push
+          fi
