@@ -1,5 +1,311 @@
 [
   {
+    "id": "bot-npr-lcollegesports",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics",
+      "tech"
+    ],
+    "date": "2026-12-20",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
+    "titleEn": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+    "titleVi": "Quốc hội thông qua việc cải tổ sâu rộng các môn thể thao ở trường đại học, gửi nó cho Trump",
+    "summaryVi": "Đội an toàn Miami Zechariah Poyser (7) cản phá Texas Tech khi chạy ngược lại Cameron Dickey (8) trong nửa sau của trận đấu playoff bóng đá đại học NCAA ở Miami ...",
+    "paragraphs": [
+      {
+        "en": "Miami safety Zechariah Poyser (7) tackles Texas Tech running back Cameron Dickey (8) during the second half of an NCAA college football playoff game in Miami Gardens, Fla., Saturday, Dec. 19, 2026. Rebecca Blackwell/APhide caption",
+        "vi": "Đội an toàn Miami Zechariah Poyser (7) cản phá Texas Tech khi chạy ngược lại Cameron Dickey (8) trong nửa sau của trận đấu playoff bóng đá đại học NCAA ở Miami Gardens, Fla., Thứ Bảy, ngày 19 tháng 12 năm 2026. Rebecca Blackwell / APhide chú thích"
+      },
+      {
+        "en": "WASHINGTON — The Senate has approved a sweeping overhaul of college sports, dramatically reshaping the playing field by establishing national rules governing athlete compensation and transfers with a landmark intervention for an industry that has struggled to regulate itself.",
+        "vi": "WASHINGTON – Thượng viện đã thông qua một cuộc đại tu sâu rộng các môn thể thao đại học, định hình lại đáng kể sân chơi bằng cách thiết lập các quy tắc quốc gia quản lý việc bồi thường và chuyển nhượng cho vận động viên với một sự can thiệp mang tính bước ngoặt đối với một ngành đang gặp khó khăn trong việc tự điều chỉnh."
+      },
+      {
+        "en": "The vote tally, 71-27, early Sunday gives final approval to the package, sending it to President Donald Trump's desk. It caps a last-ditch scramble by lawmakers to push the legislation past critics and across the finish line before leaving Washington for the holidays.",
+        "vi": "Cuộc kiểm phiếu, 71-27, vào sáng sớm Chủ nhật đưa ra sự chấp thuận cuối cùng cho gói hàng, gửi nó đến bàn làm việc của Tổng thống Donald Trump. Nó giới hạn cuộc tranh giành cuối cùng của các nhà lập pháp nhằm đẩy dự luật vượt qua những người chỉ trích và vượt qua vạch đích trước khi rời Washington đi nghỉ lễ."
+      },
+      {
+        "en": "Sen. Ted Cruz, the Texas Republican who led the effort with Sen. Maria Cantwell, D-Wash., urged Senate passage. \"Thousands of student athletes are counting on us,\" Cruz said, as voting began during the rare post-midnight session.",
+        "vi": "Thượng nghị sĩ Ted Cruz, đảng viên Cộng hòa Texas, người dẫn đầu nỗ lực cùng với Thượng nghị sĩ Maria Cantwell, D-Wash., đã thúc giục Thượng viện thông qua. “Hàng nghìn vận động viên sinh viên đang trông cậy vào chúng tôi,” Cruz nói, khi cuộc bỏ phiếu bắt đầu trong phiên họp hiếm hoi sau nửa đêm."
+      },
+      {
+        "en": "\"This is going to be a huge victory for student athletes, a huge victory for our universities and a huge victory for fans,\" he said.",
+        "vi": "Ông nói: “Đây sẽ là một chiến thắng to lớn cho các vận động viên sinh viên, một chiến thắng to lớn cho các trường đại học của chúng ta và một chiến thắng to lớn cho người hâm mộ”."
+      },
+      {
+        "en": "Known as the Protect College Sports Act, the legislation is the culmination of a yearslong bipartisan effort that gained urgency after a landmark 2025 legal settlement allowed colleges to directly pay their athletes. It seeks to build on that settlement while reining in outside spending that has driven up the costs of assembling rosters. Trump has backed the effort.",
+        "vi": "Được biết đến với cái tên Đạo luật Bảo vệ Thể thao Đại học, đạo luật này là đỉnh cao của nỗ lực lưỡng đảng kéo dài nhiều năm đã trở nên cấp bách sau khi thỏa thuận pháp lý mang tính bước ngoặt vào năm 2025 cho phép các trường đại học trả tiền trực tiếp cho vận động viên của họ. Nó tìm cách xây dựng dựa trên sự giải quyết đó trong khi hạn chế chi tiêu bên ngoài đã làm tăng chi phí tập hợp danh sách. Trump đã ủng hộ nỗ lực này."
+      },
+      {
+        "en": "Sen. Eric Schmitt, R-Mo., said shortly after the vote that he had just gotten off the phone with Trump.",
+        "vi": "Thượng nghị sĩ Eric Schmitt, R-Mo., cho biết ngay sau cuộc bỏ phiếu rằng ông vừa nói chuyện với Trump."
+      },
+      {
+        "en": "\"He's excited,\" Schmitt said about the president. For a bill-signing ceremony, the senator said the hope is, \"Let's sign it at one of the playoff games.\"",
+        "vi": "“Ông ấy rất hào hứng,” Schmitt nói về tổng thống. Đối với buổi lễ ký dự luật, thượng nghị sĩ cho biết hy vọng là \"Hãy ký nó tại một trong những trận đấu playoff.\""
+      },
+      {
+        "en": "The package establishes national rules governing compensation for athletes and new restrictions on transfers. It caps the number of international athletes on a team's official roster at 20% and limits contract buyouts for coaches, both late changes made by the House that helped save the legislation from collapse. It also gives colleges and athletic associations greater legal protections to enforce their rules.",
+        "vi": "Gói này thiết lập các quy định quốc gia về bồi thường cho vận động viên và những hạn chế mới đối với việc chuyển nhượng. Nó giới hạn số lượng vận động viên quốc tế trong danh sách chính thức của một đội ở mức 20% và hạn chế việc mua lại hợp đồng cho huấn luyện viên, cả hai thay đổi muộn do Hạ viện thực hiện đã giúp cứu luật khỏi sụp đổ. Nó cũng mang lại cho các trường cao đẳng và hiệp hội thể thao sự bảo vệ pháp lý tốt hơn để thực thi các quy tắc của họ."
+      },
+      {
+        "en": "Supporters say the bill will bring stability to college sports. Critics argue that the legislation would come at the expense of athletes who have only recently gained the ability to profit from playing college sports. The legislation also leaves unresolved whether athletes should be classified as employees of their schools, one of the most contentious issues facing college sports.",
+        "vi": "Những người ủng hộ nói rằng dự luật sẽ mang lại sự ổn định cho thể thao đại học. Các nhà phê bình cho rằng luật này sẽ gây bất lợi cho các vận động viên, những người gần đây mới có được khả năng kiếm lợi từ việc chơi các môn thể thao ở trường đại học. Luật này cũng chưa giải quyết được liệu các vận động viên có nên được phân loại là nhân viên của trường học của họ hay không, một trong những vấn đề gây tranh cãi nhất mà thể thao đại học phải đối mặt."
+      },
+      {
+        "en": "Key lawmakers, including members of the Congressional Black Caucus and progressive leaders, were opposed.",
+        "vi": "Các nhà lập pháp chủ chốt, bao gồm các thành viên của Nhóm da đen trong Quốc hội và các nhà lãnh đạo cấp tiến, đã phản đối."
+      },
+      {
+        "en": "\"Look, I think there are a whole bunch of things that need to be changed, including what I think is artificially capping the ability of some athletes to be compensated for their talents,\" Sen. Chris Van Hollen, D-Md., said during a rare weekend session as lawmakers worked to finish votes on an array of priorities before the holidays.",
+        "vi": "“Hãy nhìn xem, tôi nghĩ có rất nhiều thứ cần phải thay đổi, bao gồm cả những gì tôi nghĩ đang hạn chế một cách giả tạo khả năng được đền bù cho tài năng của một số vận động viên,” Thượng nghị sĩ Chris Van Hollen, D-Md., cho biết trong một phiên họp cuối tuần hiếm hoi khi các nhà lập pháp làm việc để hoàn thành việc bỏ phiếu về một loạt ưu tiên trước kỳ nghỉ lễ."
+      },
+      {
+        "en": "The legislation appeared doomed last week when the House initially blocked it from advancing. But a flurry of last-minute negotiations revived the effort. The House passed a revised version Tuesday that included several significant additions that have drawn fresh criticism.",
+        "vi": "Đạo luật này dường như đã thất bại vào tuần trước khi Hạ viện ban đầu chặn nó tiến triển. Nhưng một loạt các cuộc đàm phán vào phút cuối đã làm sống lại nỗ lực này. Hạ viện đã thông qua phiên bản sửa đổi hôm thứ Ba, bao gồm một số bổ sung quan trọng, gây ra những chỉ trích mới."
+      },
+      {
+        "en": "Among the changes are provisions that would drastically reduce coaches' contract buyouts and restrict most team rosters in Division I, the top tier of NCAA sports, to no more than 20% international athletes beginning in 2029.",
+        "vi": "Trong số những thay đổi có các điều khoản sẽ giảm đáng kể việc mua lại hợp đồng của huấn luyện viên và hạn chế hầu hết danh sách các đội ở Division I, cấp cao nhất của các môn thể thao NCAA, không quá 20% vận động viên quốc tế bắt đầu từ năm 2029."
+      },
+      {
+        "en": "The Illinois bench celebrates a win over Penn State during an NCAA college basketball game Saturday, Dec. 12, 2026, in Champaign, Ill. Craig Pessman/APhide caption",
+        "vi": "Băng ghế dự bị của Illinois ăn mừng chiến thắng trước Penn State trong trận đấu bóng rổ của trường đại học NCAA vào Thứ Bảy, ngày 12 tháng 12 năm 2026, tại Champaign, Ill. Craig Pessman/APhide chú thích"
+      },
+      {
+        "en": "Cruz and Cantwell urged lawmakers not to squander what they have characterized as the \"last best chance\" to save college sports, arguing that some of the concerns could be addressed after the bill becomes law.",
+        "vi": "Cruz và Cantwell kêu gọi các nhà lập pháp đừng phung phí những gì họ coi là \"cơ hội tốt nhất cuối cùng\" để cứu các môn thể thao đại học, cho rằng một số lo ngại có thể được giải quyết sau khi dự luật trở thành luật."
+      },
+      {
+        "en": "Cruz has said he has been in contact with Trump, who supports the legislation and hopes to sign it during a College Football Playoff game.",
+        "vi": "Cruz cho biết ông đã liên hệ với Trump, người ủng hộ luật này và hy vọng sẽ ký nó trong trận đấu Vòng loại bóng đá đại học."
+      },
+      {
+        "en": "\"There should be no world where U.S. immigration policy should overlap with college athletics,\" Arizona basketball coach Tommy Lloyd said Thursday in a sharp rebuke of the last-minute additions.",
+        "vi": "Huấn luyện viên bóng rổ Tommy Lloyd của Arizona cho biết hôm thứ Năm trong một lời chỉ trích gay gắt về những bổ sung vào phút cuối: “Không nên có thế giới nào mà chính sách nhập cư của Hoa Kỳ trùng lặp với các môn thể thao đại học”."
+      },
+      {
+        "en": "The 2025 legal agreement known as the House settlement allows colleges to share up to roughly 22% of certain revenues with their athletes.",
+        "vi": "Thỏa thuận pháp lý năm 2025 được gọi là thỏa thuận của Hạ viện cho phép các trường cao đẳng chia sẻ tới khoảng 22% doanh thu nhất định với các vận động viên của họ."
+      },
+      {
+        "en": "The legislation would allow schools to spend an additional $27.5 million annually to retain athletes, with $5 million of that tied to compensation provided to athletes in non-revenue sports, including women's and Olympic sports.",
+        "vi": "Đạo luật này sẽ cho phép các trường chi thêm 27,5 triệu đô la hàng năm để giữ chân các vận động viên, trong đó 5 triệu đô la gắn liền với việc bồi thường cho các vận động viên trong các môn thể thao không có doanh thu, bao gồm cả các môn thể thao nữ và Olympic."
+      },
+      {
+        "en": "The bill would also rein in spending by boosters and collectives, which has helped drive up the costs of assembling football and basketball rosters.",
+        "vi": "Dự luật cũng sẽ hạn chế chi tiêu của những người ủng hộ và tập thể, điều này đã giúp tăng chi phí tập hợp các đội bóng đá và bóng rổ."
+      },
+      {
+        "en": "While the bill still allows for athletes to profit on their name, image and likeness, it requires the NIL deals to be legitimate commercial endorsements rather than pay-for-play arrangements.",
+        "vi": "Mặc dù dự luật vẫn cho phép các vận động viên thu lợi từ tên, hình ảnh và chân dung của họ, nhưng nó yêu cầu các thỏa thuận của NIL phải là sự chứng thực thương mại hợp pháp thay vì các thỏa thuận trả tiền để chơi."
+      },
+      {
+        "en": "Critics argue that the legislation would effectively cap athletes' earnings.",
+        "vi": "Các nhà phê bình cho rằng luật này sẽ giới hạn thu nhập của các vận động viên một cách hiệu quả."
+      },
+      {
+        "en": "\"This college sports bill puts a cap on the amount of revenue schools can share with athletes but includes no salary cap for coaches,\" Rep. Jim McGovern said on the House floor earlier this week.",
+        "vi": "“Dự luật thể thao đại học này đặt ra giới hạn về số tiền doanh thu mà các trường có thể chia sẻ với các vận động viên nhưng không bao gồm giới hạn lương cho huấn luyện viên,” Dân biểu Jim McGovern cho biết trên sàn Hạ viện vào đầu tuần này."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "economy",
+      "society"
+    ],
+    "date": "2026-12-20",
+    "readTime": "9 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/opinions/2026/12/20/british-universities-can-no-longer-take-international-students-for-granted?traffic_source=rss",
+    "titleEn": "British universities can no longer take international students for granted",
+    "titleVi": "Các trường đại học Anh không còn có thể coi sinh viên quốc tế là đương nhiên",
+    "summaryVi": "Trong nhiều thập kỷ, Vương quốc Anh là một trong những điểm đến hàng đầu của những người trẻ đầy tham vọng đang tìm kiếm nền giáo dục đẳng cấp thế giới. Bất chấ...",
+    "paragraphs": [
+      {
+        "en": "For decades, the United Kingdom was one of the top destinations for ambitious young people seeking a world-class education. Despite high tuition fees, travel and accommodation costs, wealthy and aspiring middle-class families would save hard to send their children to the UK, drawn by access to global networks, academic prestige and a gateway to a successful career in one of the world’s leading economies.",
+        "vi": "Trong nhiều thập kỷ, Vương quốc Anh là một trong những điểm đến hàng đầu của những người trẻ đầy tham vọng đang tìm kiếm nền giáo dục đẳng cấp thế giới. Bất chấp học phí cao, chi phí đi lại và ăn ở, các gia đình trung lưu giàu có và đầy tham vọng sẽ phải tiết kiệm rất nhiều để gửi con đến Vương quốc Anh, nhờ khả năng tiếp cận mạng lưới toàn cầu, uy tín học thuật và cửa ngõ dẫn đến sự nghiệp thành công tại một trong những nền kinh tế hàng đầu thế giới."
+      },
+      {
+        "en": "The introduction of the graduate visa in 2021, allowing international students to remain in the country for at least two years after graduation, further strengthened Britain’s appeal.",
+        "vi": "Việc áp dụng thị thực sau đại học vào năm 2021, cho phép sinh viên quốc tế ở lại nước này ít nhất hai năm sau khi tốt nghiệp, càng củng cố thêm sức hấp dẫn của Anh."
+      },
+      {
+        "en": "Yet the wheels seem to be coming off for the sector. Long-term international student arrivals from outside the European Union and associated European countries fell by about 33,000, or 12 percent, in the space of a year. This is consistent with the larger trend of immigration falling by 17 percent.",
+        "vi": "Tuy nhiên, các bánh xe dường như đang đi chệch hướng đối với lĩnh vực này. Số lượng sinh viên quốc tế dài hạn đến từ bên ngoài Liên minh châu Âu và các nước châu Âu liên quan đã giảm khoảng 33.000, tương đương 12%, trong vòng một năm. Điều này phù hợp với xu hướng nhập cư giảm 17%."
+      },
+      {
+        "en": "While reducing overall immigration has been a goal of successive British governments, a drop in international students specifically is bad news for universities’ finances. In the 2024/25 academic year, British institutions of higher education received an astounding 12.4 billion pounds ($15.8bn) from international students’ tuition payments, making up 23 percent of total income. Foreign student fees are a vital lifeline, particularly after years of frozen tuition fees for domestic students in England.",
+        "vi": "Trong khi việc giảm lượng nhập cư nói chung là mục tiêu của các chính phủ kế tiếp ở Anh, thì việc sụt giảm sinh viên quốc tế đặc biệt lại là tin xấu đối với tình hình tài chính của các trường đại học. Trong năm học 2024/25, các tổ chức giáo dục đại học của Anh đã nhận được khoản tiền đáng kinh ngạc là 12,4 tỷ bảng Anh (15,8 tỷ USD) từ học phí của sinh viên quốc tế, chiếm 23% tổng thu nhập. Học phí của sinh viên nước ngoài là cứu cánh quan trọng, đặc biệt sau nhiều năm học phí bị đóng băng đối với sinh viên trong nước ở Anh."
+      },
+      {
+        "en": "There are plenty of reasons why British higher education is losing its lustre globally: Growing international competition, AI-driven changes to employment prospects and questions about the attractiveness of the UK itself.",
+        "vi": "Có rất nhiều lý do khiến giáo dục đại học Anh đang mất đi sức hấp dẫn trên toàn cầu: Cạnh tranh quốc tế ngày càng gia tăng, những thay đổi do AI thúc đẩy đối với triển vọng việc làm và các câu hỏi về sức hấp dẫn của chính Vương quốc Anh."
+      },
+      {
+        "en": "Students now have far more options beyond the traditional destinations. Australia, for example, has seen overseas enrolments at its higher education institutions grow from approximately 522,000 in 2019 to 649,000 in 2025.",
+        "vi": "Sinh viên bây giờ có nhiều lựa chọn hơn ngoài các điểm đến truyền thống. Ví dụ, Australia đã chứng kiến ​​số lượng tuyển sinh nước ngoài tại các cơ sở giáo dục đại học tăng từ khoảng 522.000 vào năm 2019 lên 649.000 vào năm 2025."
+      },
+      {
+        "en": "China, historically a huge source of international students for Britain, now has nearly 49 million students enrolled in higher education. China’s domestic universities continue to rise in global rankings, offering an increasingly attractive alternative to studying overseas. The QS World University Rankings included 85 Chinese institutions among its 1,504 ranked universities, up 13 from last year.",
+        "vi": "Trung Quốc, trước đây là nguồn cung cấp sinh viên quốc tế khổng lồ cho Anh, hiện có gần 49 triệu sinh viên theo học giáo dục đại học. Các trường đại học trong nước của Trung Quốc tiếp tục thăng hạng trong bảng xếp hạng toàn cầu, mang đến một lựa chọn thay thế ngày càng hấp dẫn cho việc học tập ở nước ngoài. Bảng xếp hạng Đại học Thế giới QS bao gồm 85 trường của Trung Quốc trong số 1.504 trường đại học được xếp hạng, tăng 13 trường so với năm ngoái."
+      },
+      {
+        "en": "The Middle East is also undergoing a remarkable transformation, with heavy investment in higher education in Qatar, the UAE and Saudi Arabia.",
+        "vi": "Trung Đông cũng đang trải qua một sự chuyển đổi đáng chú ý, với sự đầu tư mạnh mẽ vào giáo dục đại học ở Qatar, Các Tiểu vương quốc Ả Rập Thống nhất và Ả Rập Saudi."
+      },
+      {
+        "en": "The attractiveness of British higher education cannot be separated from the attractiveness of Britain itself. Sluggish economic growth, higher employment costs following the rise in employers’ National Insurance contributions and rising youth unemployment have created a challenging environment for young people entering the workforce. Some measures of UK graduate job vacancies suggest a decline by almost 50 percent, as companies scale back recruitment for entry-level roles either due to AI use or business stagnation.",
+        "vi": "Sức hấp dẫn của giáo dục đại học Anh không thể tách rời khỏi sức hấp dẫn của chính nước Anh. Tăng trưởng kinh tế chậm chạp, chi phí việc làm cao hơn sau sự gia tăng đóng góp cho Bảo hiểm Quốc gia của người sử dụng lao động và tỷ lệ thất nghiệp gia tăng ở thanh niên đã tạo ra một môi trường đầy thách thức cho những người trẻ tuổi gia nhập lực lượng lao động. Một số thước đo về vị trí tuyển dụng sau đại học ở Vương quốc Anh cho thấy mức giảm gần 50%, do các công ty giảm quy mô tuyển dụng cho các vị trí cấp thấp do sử dụng AI hoặc kinh doanh trì trệ."
+      },
+      {
+        "en": "For international students, headwinds from the immigration debate, alongside riots by the far right in 2024, may have undermined Britain’s appeal as a study destination.Worryingly, a 2025 survey of nearly 5,000 international students by Russell Group Students’ Unions found that 32 percent had experienced racism and 30 percent xenophobia. Encouragingly, however, the same survey found that 94 percent felt safe and welcome on their university campuses.",
+        "vi": "Đối với sinh viên quốc tế, những trở ngại từ cuộc tranh luận về nhập cư, cùng với các cuộc bạo loạn cực hữu vào năm 2024, có thể đã làm suy yếu sức hấp dẫn của nước Anh như một điểm đến học tập. Điều đáng lo ngại là một cuộc khảo sát năm 2025 với gần 5.000 sinh viên quốc tế của Hội sinh viên nhóm Russell cho thấy 32% đã từng trải qua nạn phân biệt chủng tộc và 30% là bài ngoại. Tuy nhiên, điều đáng khích lệ là cuộc khảo sát tương tự cho thấy 94% cảm thấy an toàn và được chào đón trong khuôn viên trường đại học của họ."
+      },
+      {
+        "en": "Get instant alerts and updates based on your interests. Be the first to know when big stories happen.",
+        "vi": "Nhận thông báo và cập nhật tức thì dựa trên sở thích của bạn. Hãy là người đầu tiên biết khi nào những câu chuyện lớn xảy ra."
+      },
+      {
+        "en": "For UK universities, the options are looking increasingly limited. They already face a difficult domestic market, with only modest tuition fee increases allowed in England and growing criticism of high student loan interest rates, alongside heightened competition from attractive educational alternatives such as apprenticeships. The EU is also pressing the UK to lower tuition fees for EU students, which universities warn could cost the sector more than half a billion pounds.",
+        "vi": "Đối với các trường đại học Vương quốc Anh, các lựa chọn ngày càng bị hạn chế. Họ đã phải đối mặt với một thị trường nội địa khó khăn, với mức tăng học phí khiêm tốn được phép ở Anh và ngày càng bị chỉ trích về lãi suất cho vay sinh viên cao, bên cạnh sự cạnh tranh ngày càng cao từ các lựa chọn giáo dục hấp dẫn khác như học nghề. EU cũng đang ép Anh giảm học phí cho sinh viên EU, điều mà các trường đại học cảnh báo có thể khiến ngành này thiệt hại hơn nửa tỷ bảng Anh."
+      },
+      {
+        "en": "Against this backdrop, UK universities are starting to cut costs aggressively, with mass redundancies announced across many universities. While many newer universities appear particularly vulnerable, with arts and modern languages programmes under pressure, even prestigious institutions have not been spared, including Durham University, which has announced plans to reduce staff costs, and Cambridge University, which is pursuing a two-year, 5 percent savings programme.",
+        "vi": "Trong bối cảnh đó, các trường đại học Vương quốc Anh đang bắt đầu cắt giảm chi phí một cách mạnh mẽ, với tình trạng dư thừa hàng loạt được công bố ở nhiều trường đại học. Trong khi nhiều trường đại học mới hơn tỏ ra đặc biệt dễ bị tổn thương, với các chương trình nghệ thuật và ngôn ngữ hiện đại đang chịu áp lực, ngay cả những trường danh tiếng cũng không tránh khỏi, bao gồm Đại học Durham, nơi đã công bố kế hoạch giảm chi phí nhân viên, và Đại học Cambridge, đang theo đuổi chương trình tiết kiệm 5% trong hai năm."
+      },
+      {
+        "en": "We are also likely to see more mergers and institutional consolidation, such as the planned merger of Cranfield University and King’s College London despite their campuses being about 80km (50 miles) apart, and the new “super university” London and South East University Group (LASE), comprising 50,000 students drawn from the University of Greenwich and University of Kent, presumably to reduce back-office costs.",
+        "vi": "Chúng ta cũng có thể sẽ thấy nhiều vụ sáp nhập và hợp nhất thể chế hơn, chẳng hạn như kế hoạch sáp nhập Đại học Cranfield và King's College London mặc dù các cơ sở của họ cách nhau khoảng 80 km (50 dặm), và \"siêu đại học\" mới London và Nhóm Đại học Đông Nam (LASE), bao gồm 50.000 sinh viên được tuyển chọn từ Đại học Greenwich và Đại học Kent, có lẽ là để giảm chi phí hỗ trợ văn phòng."
+      },
+      {
+        "en": "Universities are increasingly having to be creative to stand out, with even the traditional three- or four-year degree programme being reconsidered. This includes offering more flexible subject choices, cost-effective accelerated two-year degrees and more modular, virtual or part-time programmes, with opportunities to transfer credits between universities.",
+        "vi": "Các trường đại học ngày càng phải sáng tạo để nổi bật, ngay cả chương trình cấp bằng ba hoặc bốn năm truyền thống cũng đang được xem xét lại. Điều này bao gồm việc cung cấp các lựa chọn môn học linh hoạt hơn, cấp bằng hai năm cấp tốc hiệu quả về mặt chi phí và nhiều chương trình mô-đun, ảo hoặc bán thời gian hơn, với cơ hội chuyển đổi tín chỉ giữa các trường đại học."
+      },
+      {
+        "en": "Others have sought to boost their global presence with international hubs, with at least 18 British institutions offering joint degrees, overseas collaborations, exchange programmes and research collaborations abroad in strategically placed sites, often in Asia or the Middle East.",
+        "vi": "Những trường khác đã tìm cách tăng cường sự hiện diện toàn cầu của họ thông qua các trung tâm quốc tế, với ít nhất 18 tổ chức của Anh cung cấp bằng cấp chung, hợp tác ở nước ngoài, chương trình trao đổi và hợp tác nghiên cứu ở nước ngoài tại các địa điểm có vị trí chiến lược, thường là ở Châu Á hoặc Trung Đông."
+      },
+      {
+        "en": "Britain still has extraordinary universities, world-leading research capabilities and exceptional academic and student talent, underpinned by an educational heritage that few can match.",
+        "vi": "Nước Anh vẫn có những trường đại học xuất sắc, khả năng nghiên cứu hàng đầu thế giới cũng như tài năng học thuật và sinh viên xuất sắc, được củng cố bởi một di sản giáo dục mà ít ai có thể sánh được."
+      },
+      {
+        "en": "But it will take much more than heritage to maintain the flow of international students and prevent further financial distress across the university sector. British universities must demonstrate clearer value for money, for example by giving students the skills and networks to secure stronger employment prospects, or even to start their own businesses. More broadly, UK policymakers need to focus on becoming a destination for economic growth and investment, where talented people can thrive. The era in which British universities could comfortably rely on international student fees to sustain their existing operating models is over.",
+        "vi": "Nhưng sẽ cần nhiều thứ hơn là di sản để duy trì dòng sinh viên quốc tế và ngăn chặn tình trạng khó khăn tài chính hơn nữa trong khu vực trường đại học. Các trường đại học Anh phải chứng minh giá trị đồng tiền rõ ràng hơn, chẳng hạn bằng cách trang bị cho sinh viên những kỹ năng và mạng lưới để đảm bảo triển vọng việc làm tốt hơn hoặc thậm chí thành lập doanh nghiệp riêng của họ. Nhìn rộng hơn, các nhà hoạch định chính sách của Vương quốc Anh cần tập trung vào việc trở thành điểm đến cho tăng trưởng kinh tế và đầu tư, nơi những người tài năng có thể phát triển. Thời đại mà các trường đại học Anh có thể thoải mái dựa vào học phí của sinh viên quốc tế để duy trì mô hình hoạt động hiện tại đã qua."
+      },
+      {
+        "en": "_The views expressed in this article are the author’s own and do not necessarily reflect Al Jazeera’s editorial stance._",
+        "vi": "_Các quan điểm thể hiện trong bài viết này là của riêng tác giả và không nhất thiết phản ánh quan điểm biên tập của Al Jazeera._"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-20",
+    "readTime": "9 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/sports/2026/12/20/travis-head-record-15-million-deal-pakistan-super-league-psl-multan-sultans?traffic_source=rss",
+    "titleEn": "Travis Head offered record $15m deal by PSL’s Multan Sultans – reports",
+    "titleVi": "Travis Head đề nghị hợp đồng kỷ lục 15 triệu đô la với Multan Sultans của PSL – báo cáo",
+    "summaryVi": "_Nếu Head đồng ý với lời đề nghị được báo cáo, nó sẽ trở thành thương vụ lớn nhất trong lịch sử nhượng quyền thương mại cricket toàn cầu._...",
+    "paragraphs": [
+      {
+        "en": "_Should Head agree to the reported offer, it would go down as the biggest deal in global franchise cricket history._",
+        "vi": "_Nếu Head đồng ý với lời đề nghị được báo cáo, nó sẽ trở thành thương vụ lớn nhất trong lịch sử nhượng quyền thương mại cricket toàn cầu._"
+      },
+      {
+        "en": "Travis Head ‌has been offered a three-year contract worth 23.2 million Australian dollars ($15m) by ⁠the Pakistan Super League (PSL) ⁠franchise Multan Sultans from 2028, in what would be the richest deal in franchise cricket history, Australian media reported on Sunday.",
+        "vi": "Truyền thông Australia đưa tin hôm Chủ nhật rằng Travis Head ‌đã được ⁠the Pakistan Super League (PSL) ⁠nhượng quyền thương mại Multan Sultans đề nghị một hợp đồng ba năm trị giá 23,2 triệu đô la Úc (15 triệu USD) từ năm 2028, đây sẽ là thương vụ giàu nhất trong lịch sử nhượng quyền thương mại cricket."
+      },
+      {
+        "en": "The ⁠proposal, worth about 7.7 million Australian dollars ($5m) per season, has been submitted to Head’s management, but the 32-year-old has yet to make a decision, according to several ⁠Australian media reports.",
+        "vi": "Theo một số phương tiện truyền thông Úc, lời đề nghị trị giá khoảng 7,7 triệu đô la Úc (5 triệu USD) mỗi mùa đã được đệ trình lên ban quản lý của Head, nhưng cầu thủ 32 tuổi này vẫn chưa đưa ra quyết định."
+      },
+      {
+        "en": "list of 3 items * list 1 of 3Jansen’s IPL exit left Punjab Kings ‘in the lurch’, says coach Ponting * list 2 of 3Why are cricketers leaving IPL for PSL, and why is the move controversial? * list 3 of 3Australia’s Marsh quits IPL citing family reasons, opts for PSL instead",
+        "vi": "danh sách 3 mục * danh sách 1 trong số 3Jansen rời IPL khiến Punjab Kings ‘trong tình trạng chao đảo’, huấn luyện viên Ponting nói * danh sách 2 trên 3Tại sao các vận động viên cricket lại rời IPL để đến PSL, và tại sao động thái này lại gây tranh cãi? * danh sách 3 trong số 3 Marsh của Úc bỏ IPL vì lý do gia đình, thay vào đó chọn PSL"
+      },
+      {
+        "en": "end of list The Reuters news agency said it has contacted Head’s management for comment.",
+        "vi": "cuối danh sách Hãng tin Reuters cho biết họ đã liên hệ với ban quản lý của Head để lấy ý kiến."
+      },
+      {
+        "en": "The Sultans, coached by former Australia captain Tim Paine, are seeking to sign the explosive left-hander, who has been a key player for Sunrisers Hyderabad in the Indian Premier League (IPL).",
+        "vi": "The Sultans, được huấn luyện bởi cựu đội trưởng Australia Tim Paine, đang tìm cách ký hợp đồng với cầu thủ thuận tay trái bùng nổ, người từng là cầu thủ chủ chốt của Sunrisers Hyderabad ở Giải Ngoại hạng Ấn Độ (IPL)."
+      },
+      {
+        "en": "“The money that’s been thrown around in the last couple of months has been mind-blowing and staggering… It’s a very good competition,” Paine told SEN Cricket.",
+        "vi": "Paine nói với SEN Cricket: “Số tiền được ném vào trong vài tháng qua thật đáng kinh ngạc và đáng kinh ngạc… Đó là một cuộc cạnh tranh rất tốt”."
+      },
+      {
+        "en": "“I was blown away with the depth of talent. I’ve chatted to [Travis] Head really briefly… Even I didn’t think what has happened in the last 24 hours or the size of the deal would come.”",
+        "vi": "\"Tôi thực sự choáng ngợp trước tài năng sâu sắc. Tôi đã trò chuyện với [Travis] Head rất ngắn gọn... Thậm chí tôi còn không nghĩ điều gì đã xảy ra trong 24 giờ qua hoặc quy mô của thương vụ sẽ đến.\""
+      },
+      {
+        "en": "Head opted out ‌of the 2027 IPL season to manage his workload and focus on Australia’s international commitments, including a Test tour of India, the Ashes in England and the 50-over World Cup.",
+        "vi": "Head đã chọn không tham gia mùa giải IPL 2027 để quản lý khối lượng công việc của mình và tập trung vào các cam kết quốc tế của Úc, bao gồm chuyến tham quan thử nghiệm đến Ấn Độ, Ashes ở Anh và World Cup hơn 50 người."
+      },
+      {
+        "en": "The reported offer comes amid growing competition between the IPL and PSL for leading international players, with Australia’s white-ball captain Mitchell Marsh recently quitting the IPL in favour of Pakistan’s shorter Twenty20 ⁠competition, citing a desire to spend more time with ⁠his family.",
+        "vi": "Lời đề nghị được đưa ra trong bối cảnh sự cạnh tranh ngày càng tăng giữa IPL và PSL dành cho các cầu thủ quốc tế hàng đầu, với việc đội trưởng bóng trắng Mitchell Marsh của Úc gần đây đã từ bỏ IPL để chuyển sang thi đấu Twenty20 ⁠ ngắn hơn của Pakistan, với lý do muốn dành nhiều thời gian hơn cho gia đình anh ấy."
+      },
+      {
+        "en": "Marsh signed a three-year deal with Hyderabad Kingsmen worth $13 million Australian dollars ($8.4m), making him the highest-paid player in PSL history, Pakistani newspaper Dawn reported.",
+        "vi": "Marsh đã ký hợp đồng 3 năm với Hyderabad Kingsmen trị giá 13 triệu đô la Úc (8,4 triệu USD), khiến anh trở thành cầu thủ được trả lương cao nhất trong lịch sử PSL, tờ Dawn của Pakistan đưa tin."
+      },
+      {
+        "en": "Get instant alerts and updates based on your interests. Be the first to know when big stories happen.",
+        "vi": "Nhận thông báo và cập nhật tức thì dựa trên sở thích của bạn. Hãy là người đầu tiên biết khi nào những câu chuyện lớn xảy ra."
+      },
+      {
+        "en": "The huge proposal for Head, should it go through, would surpass Marsh’s record PSL deal.",
+        "vi": "Đề xuất khổng lồ dành cho Head, nếu được thông qua, sẽ vượt qua thỏa thuận PSL kỷ lục của Marsh."
+      },
+      {
+        "en": "Head, who ⁠struck his fifth century in five Tests at Adelaide Oval on Saturday, has ruled out franchise cricket next year ⁠but remains open to exploring opportunities in 2028.",
+        "vi": "Head, người đã vượt qua thế kỷ thứ năm của mình trong năm Bài kiểm tra tại Adelaide Oval vào thứ Bảy, đã loại trừ việc nhượng quyền thương mại môn cricket vào năm tới ⁠nhưng vẫn để ngỏ khả năng khám phá các cơ hội vào năm 2028."
+      },
+      {
+        "en": "“My ⁠stance isn’t going to change over the next 12 months,” Head told reporters on Saturday. “I’ve made decisions for the best interests of my international career and my family situation.",
+        "vi": "“Lập trường của tôi sẽ không thay đổi trong 12 tháng tới,” Head nói với các phóng viên vào thứ Bảy. “Tôi đã đưa ra quyết định vì lợi ích tốt nhất cho sự nghiệp quốc tế của mình và hoàn cảnh gia đình tôi."
+      },
+      {
+        "en": "“In terms of franchise ‌cricket, that won’t be the case next year, but moving forward from that – whether it be PSL, the Hundred, and I’m keen on the Big Bash ‌as ‌well.",
+        "vi": "“Về mặt nhượng quyền thương mại cricket, điều đó sẽ không xảy ra vào năm tới, nhưng hãy tiến lên từ đó – cho dù đó là PSL, Hundred, và tôi cũng quan tâm đến Big Bash."
+      },
+      {
+        "en": "“It’s just going to be working out a ‘days per year’ and what I think I can handle and what I think is going to keep putting myself in the best position to play international cricket and have a great work-life balance with my family.",
+        "vi": "“Sẽ chỉ là tính ra 'ngày mỗi năm' và những gì tôi nghĩ mình có thể xử lý cũng như những gì tôi nghĩ sẽ giúp tôi luôn đặt mình vào vị trí tốt nhất để chơi cricket quốc tế và có được sự cân bằng tuyệt vời giữa công việc và cuộc sống với gia đình."
+      },
+      {
+        "en": "“My kids are important to me, my wife’s important to me, playing for Australia is important to me,” Head added.",
+        "vi": "Head nói thêm: “Các con tôi rất quan trọng đối với tôi, vợ tôi quan trọng đối với tôi, việc chơi cho Australia cũng quan trọng đối với tôi”."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-rotesteisenkot",
     "source": "NPR News",
     "sourceKey": "npr",
