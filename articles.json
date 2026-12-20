@@ -1,5 +1,78 @@
 [
   {
+    "id": "bot-npr-betspolymarket",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "economy"
+    ],
+    "date": "2026-12-20",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
+    "titleEn": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+    "titleVi": "Một binh sĩ Mỹ bị kết tội gian lận trong vụ cá cược đột kích của Maduro. Đây là những điều cần biết",
+    "summaryVi": "Gannon Van Dyke phải đối mặt với án tù liên bang lên tới 20 năm vì một tội lừa đảo qua đường dây điện sau khi sử dụng thông tin mật để kiếm lợi từ việc đặt cược...",
+    "paragraphs": [
+      {
+        "en": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform.",
+        "vi": "Gannon Van Dyke phải đối mặt với án tù liên bang lên tới 20 năm vì một tội lừa đảo qua đường dây điện sau khi sử dụng thông tin mật để kiếm lợi từ việc đặt cược trên nền tảng thị trường dự đoán."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics",
+      "society"
+    ],
+    "date": "2026-12-20",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
+    "titleEn": "Thousands join Israel’s biggest protest yet against new government",
+    "titleVi": "Hàng ngàn người tham gia cuộc biểu tình lớn nhất của Israel chống lại chính phủ mới",
+    "summaryVi": "Cảnh sát cho biết 29 sĩ quan bị thương và hơn 20 người bị bắt khi người biểu tình đốt lửa và chặn đường cao tốc....",
+    "paragraphs": [
+      {
+        "en": "Police say 29 officers injured and more than 20 people arrested as demonstrators light bonfires and block a highway.",
+        "vi": "Cảnh sát cho biết 29 sĩ quan bị thương và hơn 20 người bị bắt khi người biểu tình đốt lửa và chặn đường cao tốc."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-20",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
+    "titleEn": "13 year old Iranian girl invades pitch to hug favourite player",
+    "titleVi": "Bé gái 13 tuổi người Iran xông vào sân ôm cầu thủ yêu thích",
+    "summaryVi": "Đám đông đã cổ vũ một cô bé Iran 13 tuổi chạy vào sân bóng để ôm cầu thủ yêu thích của mình....",
+    "paragraphs": [
+      {
+        "en": "Crowds have cheered a 13-year-old Iranian girl who ran onto a football pitch to hug her favourite player.",
+        "vi": "Đám đông đã cổ vũ một cô bé Iran 13 tuổi chạy vào sân bóng để ôm cầu thủ yêu thích của mình."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-travelforecast",
     "source": "NPR News",
     "sourceKey": "npr",
