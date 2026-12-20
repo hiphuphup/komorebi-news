@@ -1,5 +1,469 @@
 [
   {
+    "id": "bot-npr-andits1000gift",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-20",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+    "titleEn": "What to know about Trump Accounts — and its $1,000 gift",
+    "titleVi": "Những điều cần biết về Tài khoản Trump - và món quà trị giá 1.000 USD của nó",
+    "summaryVi": "Savannah Taylor ngồi gần phòng chơi của con gái mình vào ngày 18 tháng 12. Cô sẽ không yêu cầu Tài khoản Trump do lo ngại về dữ liệu riêng tư của con gái mình v...",
+    "paragraphs": [
+      {
+        "en": "Savannah Taylor sits near her daughter's playroom on Dec. 18. She won't claim a Trump Account due to her concerns about her daughter's private data and her opposition to the president's policies. Savannah Taylorhide caption",
+        "vi": "Savannah Taylor ngồi gần phòng chơi của con gái mình vào ngày 18 tháng 12. Cô sẽ không yêu cầu Tài khoản Trump do lo ngại về dữ liệu riêng tư của con gái mình và sự phản đối của cô đối với các chính sách của tổng thống. Chú thích của Savannah Taylorhide"
+      },
+      {
+        "en": "\"If she's happy, she's very happy,\" Taylor says. \"If she's very upset, she's very upset.\"",
+        "vi": "Taylor nói: “Nếu cô ấy hạnh phúc, cô ấy sẽ rất hạnh phúc. \"Nếu cô ấy rất khó chịu, cô ấy sẽ rất khó chịu.\""
+      },
+      {
+        "en": "Now the U.S. government is offering something that proponents hope will give babies like Taylor's a head start when they become adults: A free $1,000 invested in the stock market for every child born in 2025 through 2028.",
+        "vi": "Giờ đây, chính phủ Hoa Kỳ đang đưa ra một điều mà những người ủng hộ hy vọng sẽ mang lại cho những đứa trẻ như Taylor một khởi đầu thuận lợi khi chúng trưởng thành: Một khoản đầu tư miễn phí 1.000 USD vào thị trường chứng khoán cho mỗi trẻ em sinh từ năm 2025 đến năm 2028."
+      },
+      {
+        "en": "Born out of last year's One Big Beautiful Bill Act, Trump Accounts officially launched over the summer as a way to give kids financial assistance as they start adulthood. All kids with a social security number born in the qualifying years automatically get enrolled, about 1.7 million kids based on figures provided by the U.S. Treasury.",
+        "vi": "Ra đời từ Đạo luật One Big Beautiful Bill năm ngoái, Trump Accounts chính thức ra mắt vào mùa hè như một cách hỗ trợ tài chính cho trẻ em khi chúng bắt đầu trưởng thành. Tất cả trẻ em có số an sinh xã hội sinh ra trong những năm đủ điều kiện sẽ tự động được đăng ký, khoảng 1,7 triệu trẻ em dựa trên số liệu do Kho bạc Hoa Kỳ cung cấp."
+      },
+      {
+        "en": "Yet some parents are rejecting the accounts, concerned about their kids' privacy and a general distrust of the Trump brand.",
+        "vi": "Tuy nhiên, một số bậc cha mẹ đang từ chối các tài khoản này vì lo ngại về quyền riêng tư của con họ và sự mất lòng tin chung đối với thương hiệu Trump."
+      },
+      {
+        "en": "That includes Taylor, who says she is not interested in signing up because of the name associated with the accounts.",
+        "vi": "Điều đó bao gồm Taylor, người nói rằng cô ấy không quan tâm đến việc đăng ký vì tên được liên kết với các tài khoản."
+      },
+      {
+        "en": "\"I don't really care about it being his name on it. More so the shady business practices that have surrounded him,\" she says. \"It's just off putting to put my baby's information in his hands and be like, 'yep, this is gonna go great.'\"",
+        "vi": "Cô nói: “Tôi thực sự không quan tâm đến việc tên anh ấy được ghi trên đó. Hơn nữa, những hoạt động kinh doanh mờ ám đã vây quanh anh ấy”. \"Chỉ là đưa thông tin của con tôi vào tay anh ấy và nói, 'vâng, mọi chuyện sẽ diễn ra tuyệt vời.'\""
+      },
+      {
+        "en": "This has led financial advisors and researchers to explain what Trump accounts are in an attempt to convince parents to take free money from the government.",
+        "vi": "Điều này đã khiến các cố vấn và nhà nghiên cứu tài chính phải giải thích tài khoản của Trump là gì nhằm thuyết phục các bậc cha mẹ nhận tiền miễn phí từ chính phủ."
+      },
+      {
+        "en": "Here's what you need to know about Trump Accounts before deciding if you should claim your own kid's account.",
+        "vi": "Đây là những điều bạn cần biết về Tài khoản Trump trước khi quyết định xem bạn có nên yêu cầu tài khoản của con mình hay không."
+      },
+      {
+        "en": "An attendee holds a Trump Accounts sign during a \"Trump Accounts Tour\" event in Westlake Village, California, on May 29, 2026. Patrick T. Fallon/AFPhide caption",
+        "vi": "Một người tham dự cầm biển hiệu Trump Accounts trong sự kiện \"Trump Accounts Tour\" ở Westlake Village, California, vào ngày 29 tháng 5 năm 2026. Chú thích của Patrick T. Fallon/AFPhide"
+      },
+      {
+        "en": "They invest money in index funds that broadly follow the stock market. As the market grows, so does the investment.",
+        "vi": "Họ đầu tư tiền vào các quỹ chỉ số theo dõi thị trường chứng khoán một cách rộng rãi. Khi thị trường phát triển thì đầu tư cũng tăng theo."
+      },
+      {
+        "en": "When the recipient of a Trump Account turns 18, they can roll over their investments into a traditional retirement account. They can also withdraw funds and spend them, but only on certain things like the downpayment of a house or education expenses. The new adult can also just take the cash out, but that incurs a tax penalty.",
+        "vi": "Khi người nhận Tài khoản Trump đủ 18 tuổi, họ có thể chuyển khoản đầu tư của mình vào tài khoản hưu trí truyền thống. Họ cũng có thể rút tiền và chi tiêu, nhưng chỉ vào những khoản nhất định như trả trước tiền mua nhà hoặc chi phí giáo dục. Người lớn mới cũng có thể rút tiền mặt nhưng điều đó sẽ bị phạt thuế."
+      },
+      {
+        "en": "What makes Trump Accounts unique is that not only can families contribute, but also employers and philanthropists can add additional amounts — including to children too old to qualify for the $1,000.",
+        "vi": "Điều làm cho Tài khoản Trump trở nên độc đáo là không chỉ các gia đình có thể đóng góp mà cả người sử dụng lao động và các nhà từ thiện cũng có thể bổ sung số tiền bổ sung - bao gồm cả trẻ em quá lớn để đủ điều kiện nhận 1.000 USD."
+      },
+      {
+        "en": "Besides the name, not much. Trump's main contribution to the accounts was authorizing them when he signed the One Big Beautiful Bill Act into law last year.",
+        "vi": "Ngoài cái tên ra thì không có gì nhiều. Đóng góp chính của Trump cho các tài khoản là ủy quyền cho chúng khi ông ký Đạo luật One Big Beautiful Bill thành luật vào năm ngoái."
+      },
+      {
+        "en": "In fact, politicians across the aisle have been trying to pass a version of Trump Accounts since the 1990s, according to Ray Boshara, senior policy advisor at the Aspen Institute. Often they've gone by the name of \"baby bonds\" and were meant to address income inequality.",
+        "vi": "Trên thực tế, các chính trị gia ở bên kia lối đi đã cố gắng thông qua một phiên bản Tài khoản Trump từ những năm 1990, theo Ray Boshara, cố vấn chính sách cấp cao tại Viện Aspen. Thông thường, chúng được gọi là \"trái phiếu trẻ em\" và nhằm giải quyết tình trạng bất bình đẳng về thu nhập."
+      },
+      {
+        "en": "\"It's got a very, very strong bipartisan history,\" Boshara says. \"And I think that persists to this day.\"",
+        "vi": "Boshara nói: “Nó có một lịch sử lưỡng đảng rất, rất mạnh mẽ. \"Và tôi nghĩ điều đó vẫn tồn tại cho đến ngày nay.\""
+      },
+      {
+        "en": "The Trump Administration has emphasized the accounts as a way of not only giving future young adults a financial boost, but also to give kids a stake in the U.S. economy.",
+        "vi": "Chính quyền Trump đã nhấn mạnh các tài khoản này là một cách không chỉ giúp tăng cường tài chính cho những người trẻ tuổi trong tương lai mà còn mang lại cho trẻ em một phần trong nền kinh tế Hoa Kỳ."
+      },
+      {
+        "en": "\"We're not talking about life-changing amounts, but what we are talking about is changing a mindset for a child and a family,'\" says Steve Taylor, director and senior fellow for economic mobility at the philanthropic organization Stand Together Trust, which is backed by Charles Koch. \"You are investors in America's economy,\"",
+        "vi": "Steve Taylor, giám đốc và thành viên cao cấp về di chuyển kinh tế tại tổ chức từ thiện Stand Together Trust, được hỗ trợ bởi Charles Koch, cho biết: “Chúng tôi không nói về số lượng thay đổi cuộc sống, mà những gì chúng tôi đang nói đến là thay đổi suy nghĩ của một đứa trẻ và một gia đình”. \"Các bạn là nhà đầu tư vào nền kinh tế Mỹ\""
+      },
+      {
+        "en": "US businesswoman Susan Dell and Dell Technologies founder Michael Dell attend the 2026 Baby2Baby Gala Presented by Paul Mitchell at Pacific Design Center in West Hollywood, California on November 14, 2026. (Photo by Unique NICOLE / AFP via Getty Images) Unique Nicole/AFPhide caption",
+        "vi": "Nữ doanh nhân Hoa Kỳ Susan Dell và người sáng lập Dell Technologies, Michael Dell tham dự Gala Baby2Baby năm 2026 do Paul Mitchell trình bày tại Trung tâm Thiết kế Thái Bình Dương ở Tây Hollywood, California vào ngày 14 tháng 11 năm 2026. (Ảnh của Unique NICOLE / AFP qua Getty Images) Chú thích độc đáo của Nicole / AFPhide"
+      },
+      {
+        "en": "The federal $1,000 investment goes to every American born between 2025 through 2028. It will depend on the stock market's performance but by the time a kid reaches 18 that could grow to more than $4,000, according to Morningstar.",
+        "vi": "Theo Morningstar, khoản đầu tư 1.000 USD của liên bang sẽ dành cho mỗi người Mỹ sinh từ năm 2025 đến năm 2028. Nó sẽ phụ thuộc vào diễn biến của thị trường chứng khoán nhưng khi một đứa trẻ đủ 18 tuổi, số tiền này có thể tăng lên hơn 4.000 USD."
+      },
+      {
+        "en": "For kids too old to receive that deposit, there are still other pots of money that could go into their Trump Account.",
+        "vi": "Đối với những đứa trẻ quá lớn để nhận được khoản tiền gửi đó, vẫn còn những khoản tiền khác có thể chuyển vào Tài khoản Trump của chúng."
+      },
+      {
+        "en": "Every active account will get two SpaceX stock – one from the company, one from CEO Elon Musk. Some employers are also contributing to the accounts for their employees' kids.",
+        "vi": "Mỗi tài khoản đang hoạt động sẽ nhận được hai cổ phiếu SpaceX – một từ công ty, một từ CEO Elon Musk. Một số người sử dụng lao động cũng đang đóng góp vào tài khoản cho con cái của nhân viên của họ."
+      },
+      {
+        "en": "The largest private donation came from Michael and Susan Dell of Dell computer fame. They added $250 dollars to the account of about 25 million children. Specifically, the children must have been born between 2016 and the end of 2024. They also need to live in a zip code where the median household income is $150,000 or less.",
+        "vi": "Khoản quyên góp tư nhân lớn nhất đến từ Michael và Susan Dell của hãng máy tính Dell nổi tiếng. Họ đã thêm 250 đô la vào tài khoản của khoảng 25 triệu trẻ em. Cụ thể, những đứa trẻ phải được sinh ra trong khoảng thời gian từ năm 2016 đến cuối năm 2024. Chúng cũng cần phải sống ở một vùng có thu nhập trung bình của hộ gia đình là 150.000 USD trở xuống."
+      },
+      {
+        "en": "The money was deposited into accounts in October, but even if you did not register for an account before then, the investment could still be waiting for your kid. The U.S. Treasury automatically made accounts for about 70 million children. Parents can download the Trump Account app to sign up and claim the accounts.",
+        "vi": "Tiền đã được gửi vào tài khoản vào tháng 10, nhưng ngay cả khi bạn không đăng ký tài khoản trước đó, khoản đầu tư vẫn có thể chờ đợi con bạn. Kho bạc Hoa Kỳ tự động lập tài khoản cho khoảng 70 triệu trẻ em. Phụ huynh có thể tải xuống ứng dụng Trump Account để đăng ký và yêu cầu tài khoản."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-emberscongress",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-20",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+    "titleEn": "4 million Americans have no vote in Congress. Who represents them?",
+    "titleVi": "4 triệu người Mỹ không có phiếu bầu trong Quốc hội. Ai đại diện cho họ?",
+    "summaryVi": "Đại biểu đắc cử Janelle K. Sarauw của Quần đảo Virgin thuộc Hoa Kỳ (từ trái sang), Ủy viên thường trú Pablo José Hernández của Puerto Rico, Đại biểu đắc cử Robe...",
+    "paragraphs": [
+      {
+        "en": "Delegate-elect Janelle K. Sarauw of the U.S. Virgin Islands (from left), Resident Commissioner Pablo José Hernández of Puerto Rico, Delegate-elect Robert White of the District of Columbia and Delegate-elect Alicia Limtiaco of Guam are seen at NPR's headquarters in Washington, D.C., on Nov. 18. Elizabeth Gillis/NPRhide caption",
+        "vi": "Đại biểu đắc cử Janelle K. Sarauw của Quần đảo Virgin thuộc Hoa Kỳ (từ trái sang), Ủy viên thường trú Pablo José Hernández của Puerto Rico, Đại biểu đắc cử Robert White của Quận Columbia và Đại biểu đắc cử Alicia Limtiaco của Guam được nhìn thấy tại trụ sở chính của NPR ở Washington, D.C., vào ngày 18 tháng 11. Chú thích Elizabeth Gillis / NPRhide"
+      },
+      {
+        "en": "The residents of Guam, American Samoa, the Northern Mariana Islands, the U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the American economy, serve in its military and travel under U.S. passports. But these Americans lack one key power that the overwhelming majority of U.S. citizens enjoy: a voting member of Congress.",
+        "vi": "Cư dân của Guam, Samoa thuộc Mỹ, Quần đảo Bắc Mariana, Quần đảo Virgin thuộc Hoa Kỳ, Puerto Rico và Washington, D.C., đóng góp cho nền kinh tế Hoa Kỳ, phục vụ trong quân đội và đi lại bằng hộ chiếu Hoa Kỳ. Nhưng những người Mỹ này thiếu một quyền lực quan trọng mà đại đa số công dân Hoa Kỳ được hưởng: một thành viên có quyền bỏ phiếu của Quốc hội."
+      },
+      {
+        "en": "The District of Columbia and the five overseas territories are instead represented by nonvoting members of the House of Representatives. They have no representation in the Senate.",
+        "vi": "Thay vào đó, Quận Columbia và năm vùng lãnh thổ hải ngoại được đại diện bởi các thành viên không có quyền bỏ phiếu của Hạ viện. Họ không có đại diện tại Thượng viện."
+      },
+      {
+        "en": "This means that the roughly 4 million Americans who live and work in these parts of the United States are \"structurally disenfranchised under the U.S. system,\" according to Elliot Mamet, a Princeton University political scientist who studies nonvoting members of Congress.",
+        "vi": "Điều này có nghĩa là khoảng 4 triệu người Mỹ sống và làm việc ở những vùng này của Hoa Kỳ bị “tước quyền bầu cử một cách có cấu trúc theo hệ thống của Hoa Kỳ”, theo Elliot Mamet, một nhà khoa học chính trị của Đại học Princeton, người nghiên cứu về các thành viên Quốc hội không có quyền bỏ phiếu."
+      },
+      {
+        "en": "In November, five of the six nonvoting members who will represent these Americans in the new Congress joined NPR for a roundtable conversation about how they plan to advocate for their constituents without a vote on the final passage of legislation.",
+        "vi": "Vào tháng 11, năm trong số sáu thành viên không bỏ phiếu sẽ đại diện cho những người Mỹ này trong Quốc hội mới đã tham gia NPR để tham gia một cuộc trò chuyện bàn tròn về cách họ dự định vận động cho các cử tri của mình mà không cần bỏ phiếu về việc thông qua luật cuối cùng."
+      },
+      {
+        "en": "The first step in that work, according to Delegate Kimberlyn King-Hinds of the Northern Mariana Islands: \"Don't be shy.\"",
+        "vi": "Bước đầu tiên trong công việc đó, theo Đại biểu Kimberlyn King-Hinds của Quần đảo Bắc Mariana: “Đừng ngại ngùng”."
+      },
+      {
+        "en": "\"Don't be shy to talk about your issues and be patient, because getting anything done in Congress is like watching molasses roll down a hill on a cold winter's day,\" said King-Hinds. \"For folks like us who don't have a vote, at least a final vote on the floor, it's a little bit more challenging, especially when our issues are so nuanced and specific to our region.\"",
+        "vi": "King-Hinds nói: “Đừng ngại nói về các vấn đề của bạn và hãy kiên nhẫn, bởi vì hoàn thành bất cứ việc gì tại Quốc hội cũng giống như nhìn mật đường lăn xuống đồi vào một ngày mùa đông lạnh giá”. “Đối với những người không có phiếu bầu như chúng tôi, ít nhất là cuộc bỏ phiếu cuối cùng tại phiên họp, điều đó sẽ khó khăn hơn một chút, đặc biệt khi các vấn đề của chúng tôi mang nhiều sắc thái và cụ thể đối với khu vực của chúng tôi.”"
+      },
+      {
+        "en": "The six communities face friction with Congress, to varying degrees, over issues like local control of policy and disparate access to federal benefit programs including food aid and Medicare, as well as complex taxation and trade rules.",
+        "vi": "Sáu cộng đồng phải đối mặt với xích mích với Quốc hội, ở các mức độ khác nhau, về các vấn đề như kiểm soát chính sách của địa phương và khả năng tiếp cận các chương trình phúc lợi liên bang khác nhau bao gồm viện trợ lương thực và Medicare, cũng như các quy tắc thương mại và thuế phức tạp."
+      },
+      {
+        "en": "Janelle K. Sarauw, the delegate-elect for the U.S. Virgin Islands, highlighted how even though her territory's tax code was established by Congress, it doesn't enjoy the same protection from customs duties afforded to states. \"We pay an exorbitant amount of money in customs fees, and we contribute to a lot of federal programs,\" she said.",
+        "vi": "Janelle K. Sarauw, đại biểu đắc cử của Quần đảo Virgin thuộc Hoa Kỳ, nhấn mạnh rằng mặc dù mã số thuế trên lãnh thổ của bà đã được Quốc hội thiết lập nhưng nó không được hưởng sự bảo vệ tương tự khỏi thuế hải quan dành cho các tiểu bang. Bà nói: “Chúng tôi phải trả một số tiền cắt cổ phí hải quan và chúng tôi đóng góp cho rất nhiều chương trình liên bang”."
+      },
+      {
+        "en": "The members said those sorts of local nuances are generally little understood by their fellow lawmakers, something that nonvoting members must figure out how to navigate.",
+        "vi": "Các thành viên cho biết những sắc thái địa phương đó thường ít được các nhà lập pháp đồng nghiệp của họ hiểu rõ, điều mà các thành viên không bỏ phiếu phải tìm cách giải quyết."
+      },
+      {
+        "en": "\"Be simple and straightforward. Don't tell every member of Congress the history of your commonwealth, territory or district. They're too busy with their own priorities,\" said Pablo José Hernández of Puerto Rico, whose formal title is resident commissioner. \"Just tell them what you need, why you need it and why it's an easy fix to a problem that you have, and they'll be more receptive.\"",
+        "vi": "Pablo José Hernández của Puerto Rico, người có chức danh chính thức là ủy viên thường trú, cho biết: “Hãy đơn giản và thẳng thắn. Đừng kể cho mọi thành viên Quốc hội về lịch sử của khối thịnh vượng chung, lãnh thổ hoặc quận của bạn. Họ quá bận rộn với những ưu tiên của riêng họ”. \"Chỉ cần nói với họ những gì bạn cần, tại sao bạn cần nó và tại sao đó là cách khắc phục dễ dàng cho một vấn đề mà bạn gặp phải, và họ sẽ dễ tiếp thu hơn.\""
+      },
+      {
+        "en": "Even without a vote on the final passage of legislation, nonvoting members do have some parliamentary powers to shape legislation. Hernández noted that he and the other members can cast votes in committees, where draft legislation is shaped, as well as vote on caucus rules and in party leadership elections.",
+        "vi": "Ngay cả khi không có cuộc bỏ phiếu về việc thông qua luật cuối cùng, các thành viên không có quyền bỏ phiếu vẫn có một số quyền hạn của nghị viện để hình thành luật. Hernández lưu ý rằng ông và các thành viên khác có thể bỏ phiếu trong các ủy ban, nơi dự thảo luật được hình thành, cũng như bỏ phiếu về các quy tắc họp kín và trong các cuộc bầu cử lãnh đạo đảng."
+      },
+      {
+        "en": "Mamet, the political scientist, said that members also make their presence felt by introducing a lot of legislation each session of Congress. \"They participate in congressional delegations. They field staff,\" he said.",
+        "vi": "Mamet, nhà khoa học chính trị, nói rằng các thành viên cũng thể hiện sự hiện diện của mình bằng cách đưa ra nhiều đạo luật trong mỗi kỳ họp Quốc hội. Ông nói: “Họ tham gia vào các phái đoàn quốc hội. Họ là nhân viên hiện trường”."
+      },
+      {
+        "en": "\"But on the moment of final passage, which determines whether a piece of legislation passes the House to become law, they cannot vote,\" Mamet said. \"They sit there as their colleagues insert their electronic voting card and vote. So they have a number of tools at their disposal, but they really are second-class members of Congress.\"",
+        "vi": "Mamet nói: “Nhưng vào thời điểm thông qua cuối cùng, xác định liệu một bộ luật có được Hạ viện thông qua để trở thành luật hay không, họ không thể bỏ phiếu”. \"Họ ngồi đó trong khi các đồng nghiệp của họ nhét thẻ bầu cử điện tử và bỏ phiếu. Vì vậy, họ có sẵn một số công cụ, nhưng họ thực sự là thành viên hạng hai của Quốc hội.\""
+      },
+      {
+        "en": "Like all members of Congress, they also help their constituents navigate government services and overcome bureaucratic roadblocks. In fact, nonvoting members may need to deal with a higher volume of requests, as they are the only option available for constituent services.",
+        "vi": "Giống như tất cả các thành viên Quốc hội, họ cũng giúp cử tri của mình điều hướng các dịch vụ của chính phủ và vượt qua những rào cản quan liêu. Trên thực tế, các thành viên không bỏ phiếu có thể cần phải giải quyết khối lượng yêu cầu cao hơn vì đây là lựa chọn duy nhất có sẵn cho các dịch vụ cấu thành."
+      },
+      {
+        "en": "\"If you think of residents living in Wyoming or New Jersey, those individuals can go to their member of Congress or to the offices of their United States senators for constituent service requests,\" Mamet said. \"In D.C. and the five overseas territories, individuals have to go to their nonvoting member.\"",
+        "vi": "Mamet nói: “Nếu bạn nghĩ đến những cư dân sống ở Wyoming hoặc New Jersey, những cá nhân đó có thể đến gặp thành viên Quốc hội của họ hoặc đến văn phòng của các thượng nghị sĩ Hoa Kỳ của họ để yêu cầu dịch vụ cử tri”. “Ở D.C. và năm lãnh thổ hải ngoại, các cá nhân phải đến gặp thành viên không có quyền bỏ phiếu của họ.”"
+      },
+      {
+        "en": "Their constituents also have a lot to deal with that they have little to no power to address effectively — and that creates an equity problem, according to Sarauw of the U.S. Virgin Islands.",
+        "vi": "Theo Sarauw của Quần đảo Virgin thuộc Hoa Kỳ, các cử tri của họ cũng có rất nhiều việc phải giải quyết mà họ có rất ít hoặc không có quyền giải quyết một cách hiệu quả - và điều đó tạo ra vấn đề về công bằng."
+      },
+      {
+        "en": "Congress is \"passing laws binding on every single American jurisdiction, to include those in the American empire outside of the 50 states,\" she said. \"We do need equal representation in Congress. That's one of the goals of, I think, all of us here.\"",
+        "vi": "Bà nói, Quốc hội đang \"thông qua các luật ràng buộc đối với mọi khu vực tài phán của Mỹ, bao gồm cả những khu vực thuộc đế quốc Mỹ bên ngoài 50 tiểu bang\". \"Chúng tôi thực sự cần sự đại diện bình đẳng trong Quốc hội. Tôi nghĩ đó là một trong những mục tiêu của tất cả chúng tôi ở đây.\""
+      },
+      {
+        "en": "For Washington, D.C., Delegate-elect Robert White, equal representation means statehood specifically.",
+        "vi": "Đối với Washington, D.C., Đại biểu đắc cử Robert White, đại diện bình đẳng có nghĩa cụ thể là trở thành tiểu bang."
+      },
+      {
+        "en": "\"The District of Columbia is now — in the United States, the world's pioneering democracy — we are now the last residents of a capital city on the globe in a democracy that don't have full representation in their federal government,\" White said. \"We pay all federal taxes. We fight and die in every single war. Both of my grandfathers are combat veterans, one buried in Arlington. It is an affront to democracy.\"",
+        "vi": "White nói: “Quận Columbia hiện nay - ở Hoa Kỳ, nền dân chủ tiên phong trên thế giới - chúng tôi hiện là cư dân cuối cùng của một thành phố thủ đô trên toàn cầu trong một nền dân chủ không có đại diện đầy đủ trong chính phủ liên bang của họ”. \"Chúng tôi đóng tất cả các loại thuế liên bang. Chúng tôi chiến đấu và chết trong mọi cuộc chiến. Cả hai ông nội của tôi đều là cựu chiến binh, một người được chôn cất ở Arlington. Đó là một sự xúc phạm đến nền dân chủ.\""
+      },
+      {
+        "en": "Robert White, the delegate-elect for the District of Columbia, is seen at NPR's headquarters on Nov. 18. White says that for Washington, D.C., equal representation means statehood specifically. Elizabeth Gillis/NPRhide caption",
+        "vi": "Robert White, đại biểu đắc cử của Quận Columbia, được nhìn thấy tại trụ sở của NPR vào ngày 18 tháng 11. White nói rằng đối với Washington, D.C., đại diện bình đẳng có nghĩa cụ thể là trở thành tiểu bang. Chú thích của Elizabeth Gillis/NPRhide"
+      },
+      {
+        "en": "Not everyone in each of these communities wants statehood — but that doesn't mean they don't want to have the same rights and privileges that other Americans enjoy.",
+        "vi": "Không phải tất cả mọi người trong mỗi cộng đồng này đều muốn trở thành tiểu bang - nhưng điều đó không có nghĩa là họ không muốn có những quyền và đặc quyền giống như những người Mỹ khác được hưởng."
+      },
+      {
+        "en": "\"We all have very different histories as to how we were acquired by the United States,\" noted Sarauw.",
+        "vi": "Sarauw lưu ý: “Tất cả chúng ta đều có lịch sử rất khác nhau về cách chúng ta được Hoa Kỳ mua lại”."
+      },
+      {
+        "en": "\"In Puerto Rico, where we are way more divided on the status question, there is a consensus that it is unfair that the federal government can approve and apply laws without a meaningful participation mechanism,\" Hernández said.",
+        "vi": "Hernández nói: “Ở Puerto Rico, nơi chúng tôi bị chia rẽ nhiều hơn về vấn đề địa vị, có sự đồng thuận rằng thật không công bằng khi chính phủ liên bang có thể phê duyệt và áp dụng luật mà không có cơ chế tham gia có ý nghĩa”."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-20",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss",
+    "titleEn": "War and poverty put pregnant women’s lives at risk in Yemen",
+    "titleVi": "Chiến tranh và nghèo đói khiến cuộc sống của phụ nữ mang thai ở Yemen gặp nguy hiểm",
+    "summaryVi": "Sanaa, Yemen – Vào tháng 10, sau hai tháng mang thai, Iman, 22 tuổi, bắt đầu bị đau bụng, buồn nôn và chán ăn....",
+    "paragraphs": [
+      {
+        "en": "Sanaa, Yemen –In October, two months into her pregnancy, Iman, 22, began experiencing abdominal pain, nausea and loss of appetite.",
+        "vi": "Sanaa, Yemen – Vào tháng 10, sau hai tháng mang thai, Iman, 22 tuổi, bắt đầu bị đau bụng, buồn nôn và chán ăn."
+      },
+      {
+        "en": "She initially believed that these were normal pregnancy-related issues, but her condition gradually worsened. At the start of the fourth month of her pregnancy, she suddenly experienced heavy vaginal bleeding while at home.",
+        "vi": "Ban đầu cô tin rằng đây là những vấn đề bình thường liên quan đến thai kỳ nhưng tình trạng của cô dần trở nên tồi tệ hơn. Khi bắt đầu mang thai ở tháng thứ 4, cô đột nhiên bị chảy máu âm đạo nhiều khi đang ở nhà."
+      },
+      {
+        "en": "list of 4 items * list 1 of 4‘Shielding families from collapse’: Yemeni women take on low-paid jobs * list 2 of 4Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia * list 3 of 4Houthis claim strikes on Saudi power stations, urge port evacuations * list 4 of 4Why Iran is demanding compensation from five Arab countries over Iran war",
+        "vi": "danh sách 4 mục * danh sách 1 trong 4'Bảo vệ các gia đình khỏi sự sụp đổ': Phụ nữ Yemen đảm nhận công việc lương thấp * danh sách 2 trong số 4 lực lượng Yemen, cuộc đụng độ của người Houthis ở Taiz; tên lửa bị bắn rơi ở Ả Rập Saudi * danh sách 3 trong số 4Houthi tuyên bố tấn công vào các nhà máy điện của Ả Rập Saudi, kêu gọi sơ tán cảng * danh sách 4 trong số 4Tại sao Iran yêu cầu năm quốc gia Ả Rập bồi thường về cuộc chiến với Iran"
+      },
+      {
+        "en": "end of list Her sister-in-law wrapped her in a blanket and rushed her in a neighbour’s vehicle to the emergency department of a public hospital in Sanaa, where she was diagnosed with a molar pregnancy, an abnormal form of pregnancy that causes severe bleeding and prevents the fetus from fully developing.",
+        "vi": "Cuối danh sách Chị dâu của cô quấn cô trong chăn và chở cô lên xe hàng xóm đến khoa cấp cứu của một bệnh viện công ở Sanaa, nơi cô được chẩn đoán mang thai trứng, một dạng thai kỳ bất thường gây chảy máu nghiêm trọng và ngăn cản thai nhi phát triển đầy đủ."
+      },
+      {
+        "en": "“I had lost hope of recovering,” Iman said. “Today, I have a phobia of pregnancy.”",
+        "vi": "Iman nói: “Tôi đã mất hy vọng hồi phục. “Hôm nay, tôi sợ mang thai.”"
+      },
+      {
+        "en": "Iman could have sought medical care earlier and potentially reduced the risk of complications. However, the family’s financial circumstances made this difficult.",
+        "vi": "Iman lẽ ra có thể tìm kiếm sự chăm sóc y tế sớm hơn và có khả năng giảm nguy cơ biến chứng. Tuy nhiên, hoàn cảnh tài chính của gia đình khiến việc này trở nên khó khăn."
+      },
+      {
+        "en": "As Yemen’s long-running war pushes families into an increasingly desperate struggle for survival amid growing poverty and deteriorating health services, many women are unable to access prenatal care, putting their lives at further risk.",
+        "vi": "Khi cuộc chiến kéo dài ở Yemen đẩy các gia đình vào cuộc đấu tranh sinh tồn ngày càng tuyệt vọng trong bối cảnh nghèo đói ngày càng gia tăng và dịch vụ y tế ngày càng xuống cấp, nhiều phụ nữ không thể tiếp cận dịch vụ chăm sóc trước khi sinh, khiến cuộc sống của họ gặp nhiều nguy hiểm hơn."
+      },
+      {
+        "en": "According to the United Nations Population Fund (UNFPA), three women die every day from preventable pregnancy complications in Yemen, a war-ravaged country with one of the highest maternal mortality rates in the Arab world.",
+        "vi": "Theo Quỹ Dân số Liên Hợp Quốc (UNFPA), ba phụ nữ tử vong mỗi ngày do các biến chứng thai kỳ có thể phòng ngừa được ở Yemen, một quốc gia bị chiến tranh tàn phá với tỷ lệ tử vong bà mẹ cao nhất trong thế giới Ả Rập."
+      },
+      {
+        "en": "“A pregnant woman could feel severe pain and her family could see her anguish. However, the family still hopes the pain will decrease and disappear without medication or examination,” said Amal, a gynaecologist in Sanaa. “Unfortunately, this allows more serious threats to develop.”",
+        "vi": "Amal, bác sĩ phụ khoa ở Sanaa, cho biết: \"Một phụ nữ mang thai có thể cảm thấy đau đớn dữ dội và gia đình cô ấy có thể nhìn thấy nỗi thống khổ của cô ấy. Tuy nhiên, gia đình vẫn hy vọng cơn đau sẽ giảm bớt và biến mất mà không cần dùng thuốc hay khám bệnh\". “Thật không may, điều này tạo điều kiện cho các mối đe dọa nghiêm trọng hơn phát triển.”"
+      },
+      {
+        "en": "The doctor said the obstacles preventing pregnant women from accessing medical care vary.",
+        "vi": "Bác sĩ cho biết những trở ngại ngăn cản phụ nữ mang thai tiếp cận dịch vụ chăm sóc y tế là khác nhau."
+      },
+      {
+        "en": "“Some families are destitute. For them, a medical checkup is a luxury. Moreover, the war has left many health centres dysfunctional, affecting women’s access to healthcare. The recent military escalation has further deepened the misery of pregnant women,” Amal said, referring to the war between Yemen’s government forces and the Houthi group.",
+        "vi": "\"Một số gia đình nghèo khổ. Đối với họ, khám sức khỏe là một điều xa xỉ. Hơn nữa, chiến tranh đã khiến nhiều trung tâm y tế ngừng hoạt động, ảnh hưởng đến khả năng tiếp cận dịch vụ chăm sóc sức khỏe của phụ nữ. Sự leo thang quân sự gần đây đã làm sâu sắc thêm nỗi khốn khổ của phụ nữ mang thai\", Amal nói, đề cập đến cuộc chiến giữa lực lượng chính phủ Yemen và nhóm Houthi."
+      },
+      {
+        "en": "Iman’s husband, Abdulla, spent all the money he had on medical examinations and medications. When doctors told him to buy a unit of blood for a transfusion for his wife, he was unable to afford it.",
+        "vi": "Chồng của Iman, Abdulla, đã tiêu hết số tiền có được vào việc khám bệnh và dùng thuốc. Khi các bác sĩ bảo anh mua một đơn vị máu để truyền cho vợ, anh không đủ khả năng chi trả."
+      },
+      {
+        "en": "Get instant alerts and updates based on your interests. Be the first to know when big stories happen.",
+        "vi": "Nhận thông báo và cập nhật tức thì dựa trên sở thích của bạn. Hãy là người đầu tiên biết khi nào những câu chuyện lớn xảy ra."
+      },
+      {
+        "en": "“I had to pay 10,000 Yemeni riyals [about $20], but I did not have the money at the time. I offered to put my national identification card as a guarantee that I would pay the money later,” Abdulla said.",
+        "vi": "\"Tôi phải trả 10.000 riyal Yemen [khoảng 20 USD], nhưng lúc đó tôi không có tiền. Tôi đề nghị đưa chứng minh thư nhân dân của mình để đảm bảo rằng tôi sẽ trả số tiền sau\", Abdulla nói."
+      },
+      {
+        "en": "The blood section manager accepted his proposal, and a unit of blood was given to Iman.",
+        "vi": "Người quản lý bộ phận máu đã chấp nhận lời đề nghị của anh ấy và một đơn vị máu đã được trao cho Iman."
+      },
+      {
+        "en": "Abdulla regrets not taking his wife to a health centre for medical examinations earlier. “I could have cut down on food expenses or borrowed money, and we could have avoided such shock and financial loss,” he said.",
+        "vi": "Abdulla hối hận vì đã không đưa vợ đến trung tâm y tế khám sớm hơn. Ông nói: “Tôi có thể cắt giảm chi phí thực phẩm hoặc vay tiền, và chúng tôi đã có thể tránh được cú sốc và tổn thất tài chính như vậy”."
+      },
+      {
+        "en": "Amal said there is a strong link between poverty and the severity of pregnancy complications.",
+        "vi": "Amal cho biết có mối liên hệ chặt chẽ giữa nghèo đói và mức độ nghiêm trọng của các biến chứng khi mang thai."
+      },
+      {
+        "en": "“A poor family may keep watching a pregnant woman until she bids life farewell while a small amount of money spent on healthcare at the right time could save her life,” Amal said.",
+        "vi": "Amal nói: “Một gia đình nghèo có thể phải trông chừng một phụ nữ mang thai cho đến khi cô ấy từ biệt cuộc đời trong khi một khoản tiền nhỏ chi cho việc chăm sóc sức khỏe đúng lúc có thể cứu được mạng sống của cô ấy”."
+      },
+      {
+        "en": "Um Basma, 39, gave birth to her seventh child eight months ago. At the time, she planned for it to be her last child, believing that having children while struggling to make ends meet is a “form of suffering, not a blessing”.",
+        "vi": "Um Basma, 39 tuổi, sinh đứa con thứ bảy cách đây 8 tháng. Vào thời điểm đó, cô dự định đây sẽ là đứa con cuối cùng của mình vì tin rằng việc có con trong khi phải vật lộn mưu sinh là “một dạng đau khổ chứ không phải một điều may mắn”."
+      },
+      {
+        "en": "But two weeks ago, she found out she was pregnant again. This, she said, left her “deeply frustrated”.",
+        "vi": "Nhưng cách đây hai tuần, cô phát hiện mình có thai lần nữa. Cô cho biết điều này khiến cô “thất vọng sâu sắc”."
+      },
+      {
+        "en": "“I tried to save some money to obtain a contraceptive method, particularly a contraceptive implant or intrauterine device. However, I could not save the required amount. This has forced me to start a new chapter of double responsibility: pregnancy and breastfeeding,” she said.",
+        "vi": "\"Tôi đã cố gắng tiết kiệm một số tiền để mua các biện pháp tránh thai, đặc biệt là que tránh thai hoặc dụng cụ tử cung. Tuy nhiên, tôi không thể tiết kiệm đủ số tiền cần thiết. Điều này buộc tôi phải bắt đầu một chương mới với trách nhiệm kép: mang thai và cho con bú\", cô nói."
+      },
+      {
+        "en": "She would need about 15,000 Yemeni riyals, about $30, to pay for contraception – money that neither she nor her husband, who is a daily wage earner with no stable income, can afford to pay.",
+        "vi": "Cô sẽ cần khoảng 15.000 riyal Yemen, khoảng 30 USD, để chi trả cho các biện pháp tránh thai - số tiền mà cả cô và chồng cô, một người làm công ăn lương hàng ngày không có thu nhập ổn định, đều không đủ khả năng chi trả."
+      },
+      {
+        "en": "“We spend whatever money we earn on daily living necessities. If we manage to save any money, we use it for the house rent, which is 25,000 Yemeni riyals [$50] a month,” Um Basma added.",
+        "vi": "\"Chúng tôi chi tiêu số tiền kiếm được cho những nhu cầu thiết yếu hàng ngày. Nếu tiết kiệm được chút tiền nào, chúng tôi sẽ dùng số tiền đó để trả tiền thuê nhà, tức là 25.000 riyal Yemen (50 USD) một tháng\", Um Basma nói thêm."
+      },
+      {
+        "en": "She said access to a maternal health centre offering free or at least affordable services would help protect her against unwanted pregnancies.",
+        "vi": "Cô cho biết việc tiếp cận một trung tâm chăm sóc sức khỏe bà mẹ cung cấp các dịch vụ miễn phí hoặc ít nhất là giá cả phải chăng sẽ giúp bảo vệ cô khỏi việc mang thai ngoài ý muốn."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-20",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/20/in-sheikh-jarrah-the-palestinians-uphill-battle-to-stay-is-never-over?traffic_source=rss",
+    "titleEn": "In Sheikh Jarrah, the Palestinians’ uphill battle to stay is never over",
+    "titleVi": "Ở Sheikh Jarrah, cuộc chiến khó khăn để ở lại của người Palestine chưa bao giờ kết thúc",
+    "summaryVi": "Sheikh Jarrah, chiếm đóng Đông Jerusalem - Yaaqoub Abu Arafeh, 64 tuổi, là người cuối cùng trong gia đình ông sống trong ngôi nhà duy nhất mà ông từng biết. Anh...",
+    "paragraphs": [
+      {
+        "en": "Sheikh Jarrah, occupied East Jerusalem – Yaaqoub Abu Arafeh, 64, is the last of his family living in the only home he’s ever known. He decided not to marry or have children. “I’ve been working with children since 1986,” reasoned Abu Arafeh, a leading Palestinian artist in Jerusalem whose puppeteering work has brought joy to children from Jenin to Gaza. “And I see how terrible life is for children in this country.”",
+        "vi": "Sheikh Jarrah, chiếm đóng Đông Jerusalem - Yaaqoub Abu Arafeh, 64 tuổi, là người cuối cùng trong gia đình ông sống trong ngôi nhà duy nhất mà ông từng biết. Anh quyết định không kết hôn và sinh con. Abu Arafeh, một nghệ sĩ Palestine hàng đầu ở Jerusalem, người có công việc múa rối đã mang lại niềm vui cho trẻ em từ Jenin đến Gaza, lý luận: “Tôi đã làm việc với trẻ em từ năm 1986. “Và tôi thấy cuộc sống của trẻ em ở đất nước này thật khủng khiếp biết bao.”"
+      },
+      {
+        "en": "Two doors down, about 10 metres (11 yards) away, seven Jewish families live in the building that once housed his lifelong neighbours in Sheikh Jarrah. Children of these families often taunt and curse at him, he said.",
+        "vi": "Cách đó hai cánh cửa, cách khoảng 10 mét (11 thước Anh), bảy gia đình Do Thái sống trong tòa nhà từng là nơi ở của những người hàng xóm lâu năm của ông ở Sheikh Jarrah. Ông cho biết, con cái của những gia đình này thường chế nhạo, chửi bới ông."
+      },
+      {
+        "en": "Since the early 1970s, Abu Arafeh and his neighbours have lived under the threat of eviction. But the days of the “Save Sheikh Jarrah” protests five years ago – when a grassroots movement helped stave off imminent eviction – feel long gone, with Israeli authorities now working on new settlement proposals in Sheikh Jarrah.",
+        "vi": "Kể từ đầu những năm 1970, Abu Arafeh và những người hàng xóm của ông đã phải sống trong tình trạng bị đe dọa trục xuất. Nhưng những ngày của cuộc biểu tình “Cứu Sheikh Jarrah” cách đây 5 năm – khi một phong trào quần chúng giúp ngăn chặn việc trục xuất sắp xảy ra – dường như đã qua lâu rồi, khi chính quyền Israel hiện đang nghiên cứu các đề xuất định cư mới ở Sheikh Jarrah."
+      },
+      {
+        "en": "“If it’s not raining … maybe after one hour, it becomes a storm,” said Abu Arafeh. “Our life in Sheikh Jarrah neighbourhood, it’s like that.”",
+        "vi": "Abu Arafeh cho biết: “Nếu trời không mưa… có thể sau một giờ, trời sẽ trở thành bão”. “Cuộc sống của chúng tôi ở khu phố Sheikh Jarrah là như vậy.”"
+      },
+      {
+        "en": "In May 2021, following periodic evictions of neighbours over the years, an Israeli court ordered six families, including Abu Arafeh, to leave their homes in Karm al-Jaouni, a section of Sheikh Jarrah, to make way for settlers. Demonstrators filled the streets, spanning Palestinian, Israeli and foreign supporters. Under immense international scrutiny, the Supreme Court postponed its ruling. The evictions have remained frozen since.",
+        "vi": "Vào tháng 5 năm 2021, sau các đợt trục xuất định kỳ của hàng xóm trong nhiều năm, một tòa án Israel đã ra lệnh cho sáu gia đình, trong đó có Abu Arafeh, rời khỏi nhà của họ ở Karm al-Jaouni, một khu vực của Sheikh Jarrah, để nhường chỗ cho những người định cư. Những người biểu tình tràn ngập đường phố, bao gồm những người ủng hộ Palestine, Israel và nước ngoài. Dưới sự giám sát chặt chẽ của quốc tế, Tòa án Tối cao đã hoãn phán quyết của mình. Việc trục xuất vẫn bị đóng băng kể từ đó."
+      },
+      {
+        "en": "During the demonstrations, Abu Arafeh said, he “always” stayed in his house “because every day we had groups of people come to support us”.",
+        "vi": "Trong các cuộc biểu tình, Abu Arafeh cho biết, anh “luôn” ở trong nhà “bởi vì mỗi ngày chúng tôi đều có những nhóm người đến ủng hộ chúng tôi”."
+      },
+      {
+        "en": "![Image 1: A street in Um Haroun, where residents face demolition and removal for purposes of ‘urban removal’ [Al Jazeera]](https://www.aljazeera.com/wp-content/uploads/2026/12/s3-1797751055.jpg?w=770&resize=770%2C513&quality=80)",
+        "vi": "![Hình ảnh 1: Một con phố ở Um Haroun, nơi cư dân phải đối mặt với việc phá dỡ và di dời vì mục đích 'di dời đô thị' [Al Jazeera]](https://www.aljazeera.com/wp-content/uploads/2026/12/s3-1797751055.jpg?w=770&resize=770%2C513&quality=80)"
+      },
+      {
+        "en": "A street in Um Haroun, where residents face demolition and removal for purposes of ‘urban removal’ [Al Jazeera]",
+        "vi": "Một con phố ở Um Haroun, nơi cư dân phải đối mặt với việc bị phá dỡ và di dời vì mục đích 'xóa bỏ đô thị' [Al Jazeera]"
+      },
+      {
+        "en": "But these days, his street is largely empty – bar the religious settlers mostly passing by in their cars or on bikes. On Jewish holidays, Palestinian residents are penned inside their homes as crowds of pilgrims fill the street with deafening music, sometimes banging on the walls of neighbours. Palestinians, meanwhile, face fines if they try setting up tables on the street themselves, Abu Arafeh lamented.",
+        "vi": "Nhưng ngày nay, đường phố của anh hầu như vắng tanh - ngoại trừ những người định cư tôn giáo chủ yếu đi ngang qua bằng ô tô hoặc xe đạp. Vào những ngày lễ của người Do Thái, cư dân Palestine bị nhốt trong nhà khi đám đông người hành hương tràn ngập đường phố với âm nhạc chói tai, đôi khi đập vào tường của hàng xóm. Trong khi đó, người Palestine sẽ phải đối mặt với án phạt nếu cố gắng tự bày bàn ăn trên đường phố, Abu Arafeh than thở."
+      },
+      {
+        "en": "It was different when Abu Arafeh grew up here. His family was among 28 families who were Nakba refugees that took houses in Karm al-Jaouni in 1956, under an agreement between Jordan and the United Nations agency for Palestinian refugees to relocate there.",
+        "vi": "Mọi chuyện thật khác khi Abu Arafeh lớn lên ở đây. Gia đình ông nằm trong số 28 gia đình là người tị nạn Nakba đến nhận nhà ở Karm al-Jaouni vào năm 1956, theo thỏa thuận giữa Jordan và cơ quan Liên hợp quốc dành cho người tị nạn Palestine chuyển đến đó."
+      },
+      {
+        "en": "“We were like one family,” he recalled. “If anybody cooked something, the smell went across the neighbourhood. And everyone ate together.”",
+        "vi": "“Chúng tôi giống như một gia đình,” anh nhớ lại. \"Nếu có ai nấu món gì đó, mùi sẽ bay khắp khu phố. Và mọi người cùng ăn.\""
+      },
+      {
+        "en": "The settlers’ lawsuits to take over the land began in 1972, when he was 10. He has spent his life since holding on to the only home he has lived in. “Most of the fathers and mothers, they died,” said Abu Arafeh. “And now, we carry all the problems for us.”",
+        "vi": "Abu Arafeh cho biết các vụ kiện để chiếm đất của những người định cư bắt đầu vào năm 1972, khi anh mới 10 tuổi. Anh đã dành cả cuộc đời mình kể từ khi nắm giữ ngôi nhà duy nhất mà anh từng sống. “Hầu hết cha mẹ đều đã chết,” Abu Arafeh nói. “Và bây giờ, chúng tôi gánh chịu mọi vấn đề cho mình.”"
+      },
+      {
+        "en": "Get instant alerts and updates based on your interests. Be the first to know when big stories happen.",
+        "vi": "Nhận thông báo và cập nhật tức thì dựa trên sở thích của bạn. Hãy là người đầu tiên biết khi nào những câu chuyện lớn xảy ra."
+      },
+      {
+        "en": "On Sunday, Jerusalem’s District Planning and Building Committee will decide whether to advance a settlement plan on 5.8 dunams (1.4 acres) at the former Shepherd Hotel in Sheikh Jarrah, according to Israeli rights group Ir Amim. It would be the first occupied East Jerusalem project of Amana, a West Bank settler organisation sanctioned by the United Kingdom and Canada.",
+        "vi": "Vào Chủ Nhật, Ủy ban Quy hoạch và Xây dựng Quận Jerusalem sẽ quyết định xem có nên xúc tiến kế hoạch định cư trên 5,8 dunam (1,4 mẫu Anh) tại khách sạn Shepherd cũ ở Sheikh Jarrah hay không, theo nhóm nhân quyền Israel Ir Amim. Đây sẽ là dự án Đông Jerusalem bị chiếm đóng đầu tiên của Amana, một tổ chức định cư ở Bờ Tây bị Vương quốc Anh và Canada trừng phạt."
+      },
+      {
+        "en": "The site belonged to the expelled Husseini family before Israel seized it under its Absentee Property Law and partially transferred it to a foreign company connected to Ateret Cohanim. The settler group built several dozen units next to the old hotel more than a decade ago, but they have stood empty since, for unknown reasons. The new plan would demolish them and build 122 settlement housing units on the land. How Amana came to lead the project, and whether the land changed hands, is unclear.",
+        "vi": "Địa điểm này thuộc về gia đình Husseini bị trục xuất trước khi Israel tịch thu nó theo Luật Tài sản Vắng mặt và chuyển giao một phần cho một công ty nước ngoài có liên hệ với Ateret Cohanim. Nhóm người định cư đã xây dựng vài chục căn hộ bên cạnh khách sạn cũ hơn một thập kỷ trước, nhưng chúng đã bỏ trống kể từ đó mà không rõ lý do. Kế hoạch mới sẽ phá bỏ chúng và xây dựng 122 đơn vị nhà ở định cư trên đất. Hiện vẫn chưa rõ Amana đến lãnh đạo dự án bằng cách nào và liệu mảnh đất có được đổi chủ hay không."
+      },
+      {
+        "en": "![Image 2: Settlers carrying rifles as they walk along the side of Sheikh Jarrah [Al Jazeera]](https://www.aljazeera.com/wp-content/uploads/2026/12/s9-1797751082.jpg?w=770&resize=770%2C513&quality=80)",
+        "vi": "![Hình ảnh 2: Những người định cư mang theo súng trường khi họ đi dọc theo sườn Sheikh Jarrah [Al Jazeera]](https://www.aljazeera.com/wp-content/uploads/2026/12/s9-1797751082.jpg?w=770&resize=770%2C513&quality=80)"
+      },
+      {
+        "en": "Settlers carrying rifles as they walk along the side of Sheikh Jarrah [Al Jazeera]",
+        "vi": "Những người định cư mang theo súng trường khi họ đi dọc theo sườn Sheikh Jarrah [Al Jazeera]"
+      },
+      {
+        "en": "It is one of five plans currently in the works for the neighbourhood, said Ir Amim’s Amy Cohen. These include about 1,500 units near police headquarters, and a proposed plan linking settlements in Wadi al-Joz to Sheikh Jarrah behind Karm al-Jaouni.",
+        "vi": "Amy Cohen của Ir Amim cho biết đây là một trong năm kế hoạch hiện đang được thực hiện cho khu vực lân cận. Chúng bao gồm khoảng 1.500 đơn vị gần trụ sở cảnh sát và một kế hoạch đề xuất nối các khu định cư ở Wadi al-Joz với Sheikh Jarrah phía sau Karm al-Jaouni."
+      },
+      {
+        "en": "Since the 2021 protests, the tactics used to remove Palestinians have changed, noted Cohen. Previously, courts moved slowly, and the campaign stalled evictions one case at a time. But Israeli authorities have increasingly focused on tools such as settlement of land title, which formally registers land ownership.",
+        "vi": "Cohen lưu ý kể từ cuộc biểu tình năm 2021, các chiến thuật dùng để loại bỏ người Palestine đã thay đổi. Trước đây, các tòa án hành động chậm chạp và chiến dịch tranh cử đã tạm dừng việc trục xuất từng trường hợp một. Nhưng chính quyền Israel ngày càng tập trung vào các công cụ như giải quyết quyền sở hữu đất đai, đăng ký chính thức quyền sở hữu đất đai."
+      },
+      {
+        "en": "The planning system, she said, builds “for some, and then you refuse to build for others, and then demolish for them”.",
+        "vi": "Bà nói, hệ thống quy hoạch xây dựng “cho một số người, và sau đó bạn từ chối xây dựng cho những người khác, rồi phá bỏ vì họ”."
+      },
+      {
+        "en": "So far, new Prime Minister Gadi Eisenkot’s government has not changed course, said Cohen. Along with advancing more than 3,000 West Bank settlement units already, in Jerusalem, the district committee is due to consider three plans totalling 1,222 units this week, including the Shepherd Hotel site.",
+        "vi": "Cohen cho biết cho đến nay, chính phủ mới của Thủ tướng Gadi Eisenkot vẫn không thay đổi đường hướng. Cùng với việc xúc tiến hơn 3.000 đơn vị định cư ở Bờ Tây, tại Jerusalem, ủy ban quận sẽ xem xét ba kế hoạch với tổng số 1.222 đơn vị trong tuần này, bao gồm cả địa điểm Khách sạn Shepherd."
+      },
+      {
+        "en": "“They have had now multiple opportunities to show that they are actually a government of change,” said Cohen, “but they only seem to be paying lip service rather than actually translating these words into action on the ground.”",
+        "vi": "Cohen nói: “Bây giờ họ đã có nhiều cơ hội để chứng tỏ rằng họ thực sự là một chính phủ của sự thay đổi, nhưng dường như họ chỉ nói suông chứ không thực sự biến những lời này thành hành động thực tế”."
+      },
+      {
+        "en": "Abu Arafeh is not surprised. “There is one kind of Israeli, like [former Israeli Prime Minister Benjamin] Netanyahu – he wants to [scr] us,” he says. “And there is another kind of Israeli – they [scr] us, but slowly.”",
+        "vi": "Abu Arafeh không ngạc nhiên. “Có một kiểu người Israel, giống như [cựu Thủ tướng Israel Benjamin] Netanyahu – ông ấy muốn [chăm sóc] chúng tôi,” ông nói. “Và có một loại người Israel khác – họ [chăm sóc] chúng tôi, nhưng chậm rãi.”"
+      },
+      {
+        "en": "Um Haroun, a part of Sheikh Jarrah west of Nablus Road, faces another tactic in the effort to reshape the neighbourhood: So-called “urban renewal”. On paper, it is intended to replace old, single-unit homes with denser apartment buildings to address housing shortages. The Jerusalem Development Authority’s plan, filed in late 2024, would replace roughly 40 homes in Um Haroun with 316 housing units, according to Ir Amim – essentially all of Um Haroun.",
+        "vi": "Um Haroun, một phần của Sheikh Jarrah phía tây Đường Nablus, phải đối mặt với một chiến thuật khác trong nỗ lực định hình lại khu vực lân cận: Cái gọi là “cải tạo đô thị”. Trên giấy tờ, nó nhằm mục đích thay thế những ngôi nhà đơn lẻ cũ bằng những tòa nhà chung cư dày đặc hơn để giải quyết tình trạng thiếu nhà ở. Theo Ir Amim – về cơ bản là toàn bộ Um Haroun, kế hoạch của Cơ quan Phát triển Jerusalem, được đệ trình vào cuối năm 2024, sẽ thay thế khoảng 40 ngôi nhà ở Um Haroun bằng 316 đơn vị nhà ở."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-lcollegesports",
     "source": "NPR News",
     "sourceKey": "npr",
