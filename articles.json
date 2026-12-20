@@ -1,5 +1,194 @@
 [
   {
+    "id": "bot-npr-travelforecast",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-20",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
+    "titleEn": "'Pack your patience,' DOT says, as storms threaten holiday travel",
+    "titleVi": "'Hãy kiên nhẫn', DOT nói, khi cơn bão đe dọa chuyến du lịch trong kỳ nghỉ",
+    "summaryVi": "Liên kết trợ năng * Chuyển đến nội dung chính * Phím tắt cho trình phát âm thanh...",
+    "paragraphs": [
+      {
+        "en": "Accessibility links * Skip to main content * Keyboard shortcuts for audio player",
+        "vi": "Liên kết trợ năng * Chuyển đến nội dung chính * Phím tắt cho trình phát âm thanh"
+      },
+      {
+        "en": "* Newsletters * Sign InPersonalize Your Experience * NPR Shop * Get NPR+ * Donate * Local Station * NPR Network",
+        "vi": "* Bản tin * Đăng nhậpCá nhân hóa trải nghiệm của bạn * Cửa hàng NPR * Nhận NPR+ * Quyên góp * Trạm địa phương * Mạng NPR"
+      },
+      {
+        "en": "Close Navigation Menu * Home * NewsExpand/collapse submenu for News * National * World * Politics * Business * Health * Science * Climate * Race",
+        "vi": "Đóng Menu điều hướng * Trang chủ * Tin tứcMở rộng/thu gọn menu con cho Tin tức * Quốc gia * Thế giới * Chính trị * Kinh doanh * Sức khỏe * Khoa học * Khí hậu * Chủng tộc"
+      },
+      {
+        "en": "* CultureExpand/collapse submenu for Culture * Books * Movies * Television * Pop Culture * Food * Art & Design * Performing Arts * Life Kit * Gaming",
+        "vi": "* Văn hóaMở rộng/thu gọn menu con cho Văn hóa * Sách * Phim * Truyền hình * Văn hóa đại chúng * Ẩm thực * Nghệ thuật & Thiết kế * Nghệ thuật biểu diễn * Bộ đồ dùng cuộc sống * Chơi game"
+      },
+      {
+        "en": "* MusicExpand/collapse submenu for Music * The Best Music of 2026 * Tiny Desk * All Songs Considered * Music Features * Live Sessions",
+        "vi": "* Âm nhạcMở rộng/thu gọn menu con cho Âm nhạc * Âm nhạc hay nhất năm 2026 * Bàn nhỏ * Tất cả các bài hát được xem xét * Tính năng âm nhạc * Phiên trực tiếp"
+      },
+      {
+        "en": "Daily * Morning Edition * Weekend Edition Saturday * Weekend Edition Sunday * All Things Considered * Up First * Here & Now * NPR Politics Podcast",
+        "vi": "Hàng ngày * Phiên bản buổi sáng * Phiên bản cuối tuần Thứ bảy * Phiên bản cuối tuần Chủ nhật * Tất cả những điều được xem xét * Lên đầu tiên * Tại đây & Bây giờ * Podcast Chính trị NPR"
+      },
+      {
+        "en": "Featured * Wait Wait...Don't Tell Me! * Fresh Air * Wild Card with Rachel Martin * It's Been a Minute * Machine Gods",
+        "vi": "Nổi bật * Đợi đã Đợi đã...Đừng nói với tôi! * Không khí trong lành * Wild Card với Rachel Martin * Đã một phút trôi qua * Thần máy"
+      },
+      {
+        "en": "* Search * Newsletters * NPR Shop * Get NPR+ * Sign InPersonalize Your Experience",
+        "vi": "* Tìm kiếm * Bản tin * Cửa hàng NPR * Nhận NPR+ * Đăng nhậpCá nhân hóa trải nghiệm của bạn"
+      },
+      {
+        "en": "* [](https://www.npr.org/music/) * The Best Music of 2026 * Tiny Desk * All Songs Considered * Music Features * Live Sessions",
+        "vi": "* [](https://www.npr.org/music/) * Âm nhạc hay nhất năm 2026 * Bàn nhỏ * Tất cả các bài hát được xem xét * Tính năng âm nhạc * Phiên trực tiếp"
+      },
+      {
+        "en": "Christmas week storms threaten travel for millionsSnow, wind and severe thunderstorms could snarl air and road traffic for millions in central and eastern U.S. starting Tuesday.",
+        "vi": "Bão trong tuần Giáng sinh đe dọa việc đi lại của hàng triệu ngườiTuyết, gió và giông bão dữ dội có thể gây cản trở giao thông đường bộ và đường hàng không cho hàng triệu người ở miền Trung và miền Đông Hoa Kỳ bắt đầu từ thứ Ba."
+      },
+      {
+        "en": "[](https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast)",
+        "vi": "[](https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast)"
+      },
+      {
+        "en": "Snow, wind and severe thunderstorms could slow travel for millions as part of a major storm system forecast to hit central and eastern regions of the U.S. early Christmas week.",
+        "vi": "Tuyết, gió và giông bão nghiêm trọng có thể làm chậm việc đi lại của hàng triệu người do một phần của hệ thống bão lớn được dự báo sẽ tấn công các khu vực miền Trung và miền Đông nước Mỹ vào đầu tuần lễ Giáng sinh."
+      },
+      {
+        "en": "On Tuesday, snow is expected in the Rocky Mountain area, moving into the Great Plains and Midwest by night, the National Weather Service said Saturday. Rainfall and \"possibly severe thunderstorms\" are expected across the south and central U.S. from Tuesday into Thursday. Stormy conditions may spread across the Southeast and up to the Eastern Seaboard through Thursday.",
+        "vi": "Cơ quan Thời tiết Quốc gia cho biết hôm thứ Ba rằng tuyết sẽ rơi ở khu vực Núi Rocky, di chuyển vào vùng Great Plains và Trung Tây vào ban đêm. Dự kiến ​​sẽ có lượng mưa và \"có thể có giông bão dữ dội\" trên khắp miền nam và miền trung Hoa Kỳ từ thứ Ba đến thứ Năm. Tình trạng giông bão có thể lan rộng khắp vùng Đông Nam Bộ và đến tận Bờ Đông cho đến hết thứ Năm."
+      },
+      {
+        "en": "Travel across the eastern half of the U.S. could become especially difficult starting Wednesday, according to NWS. Severe weather could cause significant delays for air travelers as rains spread across the East while heavy snow and strong winds pick up in the upper Midwest.",
+        "vi": "Theo NWS, việc đi lại khắp nửa phía đông của Hoa Kỳ có thể trở nên đặc biệt khó khăn bắt đầu từ thứ Tư. Thời tiết khắc nghiệt có thể gây ra sự chậm trễ đáng kể cho hành khách đi máy bay khi mưa lan khắp miền Đông trong khi tuyết dày và gió mạnh xuất hiện ở vùng thượng Trung Tây."
+      },
+      {
+        "en": "Air travel is expected to peak on Wednesday with nearly 50,000 flights, according to the Federal Aviation Administration, as part of a holiday travel period that Transportation Secretary Sean Duffy projected on Friday to be the \"highest that we've seen in 20 years.\" He said the Transportation Security Administration is expected to screen more than 18 million travelers and advised those traveling through Chicago's O'Hare International Airport to watch for updates from their airlines.",
+        "vi": "Theo Cục Hàng không Liên bang, du lịch hàng không dự kiến ​​​​sẽ đạt đỉnh vào thứ Tư với gần 50.000 chuyến bay, như một phần của kỳ nghỉ lễ mà Bộ trưởng Giao thông vận tải Sean Duffy dự kiến ​​vào thứ Sáu là “mức cao nhất mà chúng tôi từng thấy trong 20 năm”. Ông cho biết Cục An ninh Vận tải dự kiến ​​sẽ sàng lọc hơn 18 triệu khách du lịch và khuyên những người đi qua Sân bay Quốc tế O'Hare của Chicago nên theo dõi thông tin cập nhật từ các hãng hàng không của họ."
+      },
+      {
+        "en": "\"I do want to encourage people to pack their patience,\" Duffy advised travelers.",
+        "vi": "Duffy khuyên du khách: “Tôi muốn khuyến khích mọi người mang theo sự kiên nhẫn của mình”."
+      },
+      {
+        "en": "More than 121 million people are likely to travel at least 50 miles from home between Wednesday through January 3, according to the American Automobile Association. Roughly 90% of those travelers will be on the road.",
+        "vi": "Theo Hiệp hội ô tô Mỹ, hơn 121 triệu người có khả năng di chuyển ít nhất 50 dặm từ nhà từ thứ Tư đến ngày 3 tháng 1. Khoảng 90% số du khách đó sẽ đi trên đường."
+      },
+      {
+        "en": "Rain and wind may continue into Christmas Eve in the Midwest and Northeast, as a separate storm blows rain in from the Pacific to the Northwest and Northern California. Colder temperatures are expected across the country following the storms.",
+        "vi": "Mưa và gió có thể tiếp tục kéo dài đến đêm Giáng sinh ở vùng Trung Tây và Đông Bắc khi một cơn bão riêng mang mưa từ Thái Bình Dương đến Tây Bắc và Bắc California. Nhiệt độ lạnh hơn được dự báo trên khắp đất nước sau các cơn bão."
+      },
+      {
+        "en": "By Christmas Day, the eastern storm system is projected to pass with the possible exception of parts of New England.",
+        "vi": "Đến ngày Giáng sinh, hệ thống bão phía đông được dự đoán sẽ đi qua, ngoại trừ các khu vực ở New England."
+      },
+      {
+        "en": "NPR does not offer or accept money for coverage or interviews. Anyone who makes such an offer or request is not an NPR employee and does not represent NPR.",
+        "vi": "NPR không cung cấp hoặc nhận tiền cho việc đưa tin hoặc phỏng vấn. Bất kỳ ai đưa ra đề nghị hoặc yêu cầu như vậy đều không phải là nhân viên NPR và không đại diện cho NPR."
+      },
+      {
+        "en": "[](https://www.npr.org/2026/12/19/nx-s1-6081059/behind-the-register-former-retail-workers-miss-the-store-soundtrack \"Behind the register: Former retail workers miss the store soundtrack\")",
+        "vi": "[](https://www.npr.org/2026/12/19/nx-s1-6081059/behind-the-register-former-retail-workers-miss-the-store-soundtrack \"Phía sau quầy đăng ký: Cựu nhân viên bán lẻ nhớ nhạc nền của cửa hàng\")"
+      },
+      {
+        "en": "[](https://www.npr.org/2026/10/12/nx-s1-5998945/actor-selma-blair-removed-from-plane-by-police-after-altercation \"Actor Selma Blair removed from plane by police after altercation\")",
+        "vi": "[](https://www.npr.org/2026/10/12/nx-s1-5998945/actor-selma-blair-removed-from-plane-by-police-after-altercation \"Diễn viên Selma Blair bị cảnh sát đưa ra khỏi máy bay sau cuộc cãi vã\")"
+      },
+      {
+        "en": "[](https://www.npr.org/2026/10/06/nx-s1-5991669/failed-execution-christa-pike-tennessee-reporter-witness \"What happened during Christa Pike's failed execution\")",
+        "vi": "[](https://www.npr.org/2026/10/06/nx-s1-5991669/failed-execution-christa-pike-tennessee-reporter-witness \"Chuyện gì đã xảy ra trong vụ hành quyết thất bại của Christa Pike\")"
+      },
+      {
+        "en": "[](https://www.npr.org/2026/10/27/nx-s1-5993864/fake-music-scandals-21st-century \"From ghostwriters to false identities: Our favorite fake music scandals of the 21st century\")",
+        "vi": "[](https://www.npr.org/2026/10/27/nx-s1-5993864/fake-music-scandals-21st-century \"Từ người viết ma đến danh tính giả: Những vụ bê bối âm nhạc giả mạo yêu thích của chúng tôi trong thế kỷ 21\")"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-20",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
+    "titleEn": "Cuban president warns of ‘Hell on Earth’ if US invades",
+    "titleVi": "Chủ tịch Cuba cảnh báo 'địa ngục trần gian' nếu Mỹ xâm lược",
+    "summaryVi": "Chủ tịch Cuba Miguel Diaz-Canel cảnh báo rằng sẽ có 'Địa ngục trần gian' nếu có ai tấn công quốc đảo này....",
+    "paragraphs": [
+      {
+        "en": "Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation.",
+        "vi": "Chủ tịch Cuba Miguel Diaz-Canel cảnh báo rằng sẽ có 'Địa ngục trần gian' nếu có ai tấn công quốc đảo này."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-20",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
+    "titleEn": "Anti-govt protests erupt in Israel",
+    "titleVi": "Biểu tình chống chính phủ nổ ra ở Israel",
+    "summaryVi": "Cựu thủ tướng Israel Benjamin Netanyahu phát biểu trước hàng nghìn người biểu tình chống chính phủ ở Tel Aviv....",
+    "paragraphs": [
+      {
+        "en": "Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv.",
+        "vi": "Cựu thủ tướng Israel Benjamin Netanyahu phát biểu trước hàng nghìn người biểu tình chống chính phủ ở Tel Aviv."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-erruptionshtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "politics",
+      "society"
+    ],
+    "date": "2026-12-20",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
+    "titleEn": "JD Vance Is Jeered During Speech at Conservative Conference",
+    "titleVi": "JD Vance bị chế giễu trong bài phát biểu tại Hội nghị Bảo thủ",
+    "summaryVi": "Phó Tổng thống JD Vance đã phát biểu vào thứ Bảy tại cuộc họp mặt thường niên của Turning Point USA, nơi ông liên tục bị gián đoạn và phản ứng lại những người c...",
+    "paragraphs": [
+      {
+        "en": "Vice President JD Vance spoke on Saturday at Turning Point USA’s annual gathering, where he was met with repeated interruptions and hit back at his Republican critics.",
+        "vi": "Phó Tổng thống JD Vance đã phát biểu vào thứ Bảy tại cuộc họp mặt thường niên của Turning Point USA, nơi ông liên tục bị gián đoạn và phản ứng lại những người chỉ trích Đảng Cộng hòa của mình."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-refugeesthreat",
     "source": "NPR News",
     "sourceKey": "npr",
