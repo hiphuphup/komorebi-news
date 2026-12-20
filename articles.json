@@ -7,6 +7,103 @@
       "society"
     ],
     "date": "2026-12-20",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+    "titleVi": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+    "summaryVi": "Services across the bridge have been suspended as officials inspect the structure for damage....",
+    "paragraphs": [
+      {
+        "en": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+        "vi": "Services across the bridge have been suspended as officials inspect the structure for damage."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-f119thcongress",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "economy",
+      "politics"
+    ],
+    "date": "2026-12-20",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
+    "titleEn": "Senate burns the midnight oil in last gasp of 119th Congress",
+    "titleVi": "Senate burns the midnight oil in last gasp of 119th Congress",
+    "summaryVi": "The Senate wrapped up work for the year in the early hours of Sunday morning. They approved a federal overhaul for college sports but did not pass an annual def...",
+    "paragraphs": [
+      {
+        "en": "The Senate wrapped up work for the year in the early hours of Sunday morning. They approved a federal overhaul for college sports but did not pass an annual defense bill.",
+        "vi": "The Senate wrapped up work for the year in the early hours of Sunday morning. They approved a federal overhaul for college sports but did not pass an annual defense bill."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-20",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
+    "titleEn": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+    "titleVi": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+    "summaryVi": "Israeli tanks have advanced into the city of Deir el-Balah and targeted Palestinians....",
+    "paragraphs": [
+      {
+        "en": "Israeli tanks have advanced into the city of Deir el-Balah and targeted Palestinians.",
+        "vi": "Israeli tanks have advanced into the city of Deir el-Balah and targeted Palestinians."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-20",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
+    "titleEn": "Fourth baby dies from severe cold in Gaza",
+    "titleVi": "Fourth baby dies from severe cold in Gaza",
+    "summaryVi": "NGOs warn that Israel's obstruction of humanitarian aid into Gaza is putting children and families at risk....",
+    "paragraphs": [
+      {
+        "en": "NGOs warn that Israel's obstruction of humanitarian aid into Gaza is putting children and families at risk.",
+        "vi": "NGOs warn that Israel's obstruction of humanitarian aid into Gaza is putting children and families at risk."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-20",
     "readTime": "9 phút đọc · Toàn văn",
     "featured": false,
     "isFullText": true,
