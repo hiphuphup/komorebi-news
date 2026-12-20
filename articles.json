@@ -1,5 +1,193 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-20",
+    "readTime": "9 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+    "titleVi": "Hàng chục nghìn người ủng hộ Hezbollah tổ chức biểu tình rầm rộ ở trung tâm Beirut",
+    "summaryVi": "Những người ủng hộ Hezbollah tụ tập để xem bài phát biểu của thủ lĩnh nhóm, Naim Qassem...",
+    "paragraphs": [
+      {
+        "en": "Hezbollah supporters gather to watch a speech by the group's leader, Naim Qassem",
+        "vi": "Những người ủng hộ Hezbollah tụ tập để xem bài phát biểu của thủ lĩnh nhóm, Naim Qassem"
+      },
+      {
+        "en": "Tens of thousands of Hezbollah supporters have joined protests in central Beirut after government calls to disarm the militant group.",
+        "vi": "Hàng chục nghìn người ủng hộ Hezbollah đã tham gia các cuộc biểu tình ở trung tâm Beirut sau khi chính phủ kêu gọi giải giáp nhóm chiến binh này."
+      },
+      {
+        "en": "The crowds waved Hezbollah flags near government headquarters as the group's leader, Naim Qassem, addressed them and called for the expulsion of US Ambassador Michel Issa.",
+        "vi": "Đám đông vẫy cờ Hezbollah gần trụ sở chính phủ khi thủ lĩnh của nhóm, Naim Qassem, phát biểu và kêu gọi trục xuất Đại sứ Hoa Kỳ Michel Issa."
+      },
+      {
+        "en": "The protest is the largest show of force by Hezbollah in many years, and comes amid the worst confrontation between the group and the Lebanese state in almost two decades.",
+        "vi": "Cuộc biểu tình là cuộc phô trương vũ lực lớn nhất của Hezbollah trong nhiều năm và diễn ra trong bối cảnh cuộc đối đầu tồi tệ nhất giữa nhóm này và nhà nước Lebanon trong gần hai thập kỷ."
+      },
+      {
+        "en": "Lebanon's Prime Minister Nawaf Salam said last week that his government wanted dialogue, but would not reverse its decision to disarm the group.",
+        "vi": "Thủ tướng Lebanon Nawaf Salam tuần trước cho biết chính phủ của ông muốn đối thoại nhưng sẽ không đảo ngược quyết định giải giáp nhóm này."
+      },
+      {
+        "en": "In Beirut on Sunday, crowds chanted and carried pictures of Hezbollah's late leader Hassan Nasrallah.",
+        "vi": "Tại Beirut hôm Chủ nhật, đám đông đã hô vang và mang theo ảnh của cố lãnh đạo Hezbollah Hassan Nasrallah."
+      },
+      {
+        "en": "On a stage fitted with a large screen, the group's leader, Naim Qassem, called for the expulsion of the US ambassador, accusing him of wanting \"the [Lebanese] army to fight its own people\".",
+        "vi": "Trên sân khấu có màn hình lớn, trưởng nhóm, Naim Qassem, kêu gọi trục xuất đại sứ Mỹ, cáo buộc ông ta muốn \"quân đội [Lebanon] chiến đấu với chính người dân của mình\"."
+      },
+      {
+        "en": "He also told the crowd that \"there are no limits to this mobilisation\", adding that the group would take \"every measure necessary to protect Lebanon on all fronts\".",
+        "vi": "Ông cũng nói với đám đông rằng \"không có giới hạn nào đối với việc huy động này\", đồng thời nói thêm rằng nhóm sẽ thực hiện \"mọi biện pháp cần thiết để bảo vệ Lebanon trên mọi mặt trận\"."
+      },
+      {
+        "en": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+        "vi": "Hãng tin AFP đưa tin, dẫn một nguồn tin an ninh giấu tên, hơn 150.000 người ủng hộ Hezbollah đã tham gia cuộc biểu tình."
+      },
+      {
+        "en": "Some protesters burn sheets of paper depicting Lebanese President Joseph Aoun and Prime Minister Nawaf Salam",
+        "vi": "Một số người biểu tình đốt những tờ giấy in hình Tổng thống Lebanon Joseph Aoun và Thủ tướng Nawaf Salam"
+      },
+      {
+        "en": "For nearly three weeks, Hezbollah has organised protests in Beirut and other parts of the country, with supporters clashing with security forces in some places.",
+        "vi": "Trong gần ba tuần, Hezbollah đã tổ chức các cuộc biểu tình ở Beirut và các vùng khác trên đất nước, trong đó những người ủng hộ đã đụng độ với lực lượng an ninh ở một số nơi."
+      },
+      {
+        "en": "More than 150 security forces and soldiers have been wounded, according to the prime minister.",
+        "vi": "Thủ tướng cho biết hơn 150 lực lượng an ninh và binh sĩ đã bị thương."
+      },
+      {
+        "en": "Sunday's protest came after the government decided to refer the seizure of half a tonne of explosives to Lebanon's top exceptional criminal court, which handles national security crimes.",
+        "vi": "Cuộc biểu tình hôm Chủ nhật diễn ra sau khi chính phủ quyết định chuyển vụ tịch thu nửa tấn chất nổ lên tòa án hình sự đặc biệt hàng đầu của Lebanon, nơi xử lý các tội phạm an ninh quốc gia."
+      },
+      {
+        "en": "Hezbollah says the explosives were intended for the fight against Israel, whose forces occupy parts of southern Lebanon.",
+        "vi": "Hezbollah cho biết chất nổ được dùng để chiến đấu chống lại Israel, lực lượng của nước này đang chiếm đóng các khu vực phía nam Lebanon."
+      },
+      {
+        "en": "The disarmament of Hezbollah was included in the terms of a deal between Lebanon and Israel brokered by the US earlier this year.",
+        "vi": "Việc giải giáp Hezbollah đã được đưa vào các điều khoản của thỏa thuận giữa Lebanon và Israel do Mỹ làm trung gian hồi đầu năm nay."
+      },
+      {
+        "en": "Hezbollah accused the government of capitulating to US and Israeli demands.",
+        "vi": "Hezbollah cáo buộc chính phủ đã đầu hàng trước yêu cầu của Mỹ và Israel."
+      },
+      {
+        "en": "In response to the protests, Lebanon's prime minister said last week that the Lebanese government \"want no confrontation\" and that he was ready for \"any dialogue as part of our constitutional institutions\".",
+        "vi": "Đáp lại các cuộc biểu tình, thủ tướng Lebanon tuần trước nói rằng chính phủ Lebanon “không muốn đối đầu” và ông sẵn sàng cho “bất kỳ cuộc đối thoại nào như một phần của thể chế hiến pháp của chúng tôi”."
+      },
+      {
+        "en": "However, he also vowed that \"we won't back down from our decisions [of disarming Hezbollah], because they are essential to rebuilding the state\".",
+        "vi": "Tuy nhiên, ông cũng thề rằng \"chúng tôi sẽ không lùi bước trước các quyết định của mình [giải giáp Hezbollah], bởi vì chúng là điều cần thiết để xây dựng lại nhà nước\"."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-efireinukraine",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-20",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+    "titleEn": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+    "titleVi": "Đức Thánh Cha hoan nghênh các sáng kiến ​​Giáng sinh về việc thả tù nhân Cuba và lệnh ngừng bắn ở Ukraine",
+    "summaryVi": "Đức Leo đưa ra những nhận xét này vào lúc kết thúc buổi ban phép lành vào trưa Chúa nhật hàng tuần của ngài, lần cuối cùng trước khi ngài chủ trì lễ Giáng sinh ...",
+    "paragraphs": [
+      {
+        "en": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
+        "vi": "Đức Leo đưa ra những nhận xét này vào lúc kết thúc buổi ban phép lành vào trưa Chúa nhật hàng tuần của ngài, lần cuối cùng trước khi ngài chủ trì lễ Giáng sinh lễ hội của Vatican vào cuối tuần."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-ernmentprotest",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-20",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+    "titleEn": "Hezbollah supporters stream into Beirut for anti-government protest",
+    "titleVi": "Những người ủng hộ Hezbollah tràn vào Beirut để biểu tình chống chính phủ",
+    "summaryVi": "Hàng nghìn người ủng hộ nhóm chiến binh Lebanon Hezbollah hôm Chủ nhật đã tổ chức các cuộc biểu tình chống chính phủ lớn nhất trong nhiều tuần ở Beirut khi cuộc...",
+    "paragraphs": [
+      {
+        "en": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
+        "vi": "Hàng nghìn người ủng hộ nhóm chiến binh Lebanon Hezbollah hôm Chủ nhật đã tổ chức các cuộc biểu tình chống chính phủ lớn nhất trong nhiều tuần ở Beirut khi cuộc tranh giành quyền lực giữa hai bên ngày càng gia tăng."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-20",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/fire-kills-furniture-factory-workers-in-india?traffic_source=rss",
+    "titleEn": "Fire kills furniture factory workers in India",
+    "titleVi": "Hỏa hoạn giết chết công nhân nhà máy sản xuất đồ nội thất ở Ấn Độ",
+    "summaryVi": "Hỏa hoạn giết chết công nhân nhà máy sản xuất đồ nội thất ở Ấn Độ...",
+    "paragraphs": [
+      {
+        "en": "Fire kills furniture factory workers in India",
+        "vi": "Hỏa hoạn giết chết công nhân nhà máy sản xuất đồ nội thất ở Ấn Độ"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-20",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss",
+    "titleEn": "US border security chief vows to ramp up ICE arrests next year",
+    "titleVi": "Giám đốc an ninh biên giới Hoa Kỳ thề sẽ tăng cường bắt giữ ICE vào năm tới",
+    "summaryVi": "'Sa hoàng biên giới' Hoa Kỳ Tom Homan tuyên bố sẽ tăng cường trấn áp người nhập cư do ICE lãnh đạo trong năm mới....",
+    "paragraphs": [
+      {
+        "en": "US ‘border czar’ Tom Homan has vowed to intensify the ICE-led immigration crackdown in the new year.",
+        "vi": "'Sa hoàng biên giới' Hoa Kỳ Tom Homan tuyên bố sẽ tăng cường trấn áp người nhập cư do ICE lãnh đạo trong năm mới."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-aljazeera-afficsourcerss",
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
