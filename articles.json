@@ -1,5 +1,234 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-20",
+    "readTime": "10 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Police officers injured as Israel anti-government protests turn violent",
+    "titleVi": "Các sĩ quan cảnh sát bị thương khi các cuộc biểu tình chống chính phủ ở Israel trở nên bạo lực",
+    "summaryVi": "Hàng nghìn người biểu tình cánh hữu đã xuống đường ở Tel Aviv để phản đối tân Thủ tướng Israel Gadi Eisenkot....",
+    "paragraphs": [
+      {
+        "en": "Thousands of right-wing protesters have taken to the streets of Tel Aviv to oppose Israel's new Prime Minister Gadi Eisenkot.",
+        "vi": "Hàng nghìn người biểu tình cánh hữu đã xuống đường ở Tel Aviv để phản đối tân Thủ tướng Israel Gadi Eisenkot."
+      },
+      {
+        "en": "Police said 29 officers were injured after protesters threw stones, and set off fires and fireworks. Water cannon and tear gas were used to control crowds, some of whom were seen stamping on photos of the new leader. Twenty people were arrested, police said.",
+        "vi": "Cảnh sát cho biết 29 sĩ quan bị thương sau khi người biểu tình ném đá, đốt lửa và bắn pháo hoa. Súng nước và hơi cay được sử dụng để kiểm soát đám đông, một số người trong số họ đã dẫm lên ảnh của nhà lãnh đạo mới. Hai mươi người đã bị bắt, cảnh sát cho biết."
+      },
+      {
+        "en": "Benjamin Netanyahu - who was ousted after a Knesset vote last week - has called for protests until Eisenkot's coalition government - formed with the support of Arab parties - is brought down. Netanyahu said it should have a \"solid Jewish majority\".",
+        "vi": "Benjamin Netanyahu - người bị lật đổ sau cuộc bỏ phiếu của Knesset tuần trước - đã kêu gọi biểu tình cho đến khi chính phủ liên minh của Eisenkot - được thành lập với sự hỗ trợ của các đảng Ả Rập - bị lật đổ. Netanyahu cho biết cần phải có \"đa số người Do Thái vững chắc\"."
+      },
+      {
+        "en": "Netanyahu, who is Israel's longest-serving leader - on Saturday called it a \"fight\" for their home.",
+        "vi": "Netanyahu, nhà lãnh đạo tại vị lâu nhất của Israel - hôm thứ Bảy đã gọi đây là một \"cuộc chiến\" vì quê hương của họ."
+      },
+      {
+        "en": "\"We will fight in the Knesset, in the streets, and everywhere for our identity and our very existence,\" he said in a video address to crowds.",
+        "vi": "“Chúng tôi sẽ chiến đấu ở Knesset, trên đường phố và mọi nơi vì danh tính và sự tồn tại của chúng tôi,” ông nói trong một bài phát biểu qua video trước đám đông."
+      },
+      {
+        "en": "\"A government of leftists and terrorism supporters has taken power in Israel, and they are working to destroy Israel,\" he told the rally.",
+        "vi": "Ông nói trước cuộc biểu tình: “Một chính phủ cánh tả và ủng hộ khủng bố đã lên nắm quyền ở Israel và họ đang nỗ lực tiêu diệt Israel”."
+      },
+      {
+        "en": "Israel's new internal security minister Yair Golan accused Netanyahu of \"fanning hatred, violence and chaos\".",
+        "vi": "Bộ trưởng an ninh nội bộ mới của Israel Yair Golan cáo buộc ông Netanyahu \"kích động hận thù, bạo lực và hỗn loạn\"."
+      },
+      {
+        "en": "\"We will not let him drag Israel into a civil war just because he cannot accept defeat and the loss of power.\"",
+        "vi": "“Chúng tôi sẽ không để ông ấy lôi Israel vào một cuộc nội chiến chỉ vì ông ấy không thể chấp nhận thất bại và mất quyền lực”."
+      },
+      {
+        "en": "Netanyahu called Golan \"the fascist minister of domestic dictatorship\" and accused him of using \"unprecedented violence\" against right-wing protesters, Haaretz reported.",
+        "vi": "Haaretz đưa tin, ông Netanyahu gọi Golan là \"bộ trưởng phát xít của chế độ độc tài trong nước\" và cáo buộc ông ta sử dụng \"bạo lực chưa từng có\" chống lại những người biểu tình cánh hữu."
+      },
+      {
+        "en": "Earlier in the day, protesters trapped the speaker of the Knesset Matan Kahana inside a building for around four hours before he was extracted by police, according to local media.",
+        "vi": "Theo truyền thông địa phương, trước đó trong ngày, những người biểu tình đã nhốt diễn giả của Knesset Matan Kahana bên trong một tòa nhà khoảng 4 giờ trước khi ông này bị cảnh sát giải thoát."
+      },
+      {
+        "en": "Recent rallies have seen Israeli protesters repeatedly assault Arab citizens, who make up around a fifth of the country's population.",
+        "vi": "Các cuộc biểu tình gần đây đã chứng kiến ​​​​những người biểu tình ở Israel liên tục tấn công các công dân Ả Rập, những người chiếm khoảng 1/5 dân số đất nước."
+      },
+      {
+        "en": "Last week, protests turned violent as Arab motorists were pulled from vehicles to racist chants including: \"Death to Arabs.\"",
+        "vi": "Tuần trước, các cuộc biểu tình đã trở nên bạo lực khi những người lái xe ô tô Ả Rập bị kéo ra khỏi xe trước những khẩu hiệu phân biệt chủng tộc bao gồm: \"Cái chết dành cho người Ả Rập\"."
+      },
+      {
+        "en": "Local reports said a motorcyclist had suffered an accident as a result, a car with a woman inside had been smashed, while a bus driver had been assaulted and forced to abandon his vehicle.",
+        "vi": "Báo chí địa phương cho biết, một người đi xe máy đã gặp tai nạn, một chiếc ô tô chở một phụ nữ bên trong bị đập vỡ, trong khi tài xế xe buýt bị hành hung và buộc phải bỏ xe."
+      },
+      {
+        "en": "Eisenkot called on everyone to ease tensions, at the time saying such incidents crossed a \"red line\".",
+        "vi": "Eisenkot kêu gọi mọi người giảm bớt căng thẳng, đồng thời cho rằng những sự cố như vậy đã vượt qua \"ranh giới đỏ\"."
+      },
+      {
+        "en": "On Friday, he said: \"Attacking citizens, striking and injuring them, whether they are Jews or Arabs, is totally unacceptable and I condemn it.\"",
+        "vi": "Hôm thứ Sáu, ông nói: \"Tấn công công dân, tấn công và làm bị thương họ, cho dù họ là người Do Thái hay người Ả Rập, là hoàn toàn không thể chấp nhận được và tôi lên án điều đó.\""
+      },
+      {
+        "en": "He added that protests were a \"fundamental right\" of democracy, which he is in favour of.",
+        "vi": "Ông nói thêm rằng các cuộc biểu tình là một “quyền cơ bản” của nền dân chủ mà ông ủng hộ."
+      },
+      {
+        "en": "Similarly Golan said Israel allowed \"freedom of protest and freedom of expression\", but warned that there was a \"clear line between protest and lynching\".",
+        "vi": "Tương tự, Golan cho biết Israel cho phép \"tự do biểu tình và tự do ngôn luận\", nhưng cảnh báo rằng có \"ranh giới rõ ràng giữa biểu tình và hành hình\"."
+      },
+      {
+        "en": "\"What has been happening over the past week is a new and dangerous phenomenon. Lynchings of innocent Arab citizens are not protest.\"",
+        "vi": "\"Những gì đã xảy ra trong tuần qua là một hiện tượng mới và nguy hiểm. Việc hành hình những công dân Ả Rập vô tội không phải là sự phản đối.\""
+      },
+      {
+        "en": "Foreign Minister Yair Lapid said he was \"ashamed\" and accused the former prime minister and his allies of \"openly trying to set the country on fire\".",
+        "vi": "Ngoại trưởng Yair Lapid cho biết ông \"xấu hổ\" và cáo buộc cựu thủ tướng cùng các đồng minh của ông \"công khai cố gắng đốt cháy đất nước\"."
+      },
+      {
+        "en": "Netanyahu also condemned attacks against the Arab population, who often describe themselves as Palestinian citizens of Israel.",
+        "vi": "Ông Netanyahu cũng lên án các cuộc tấn công nhằm vào người dân Ả Rập, những người thường tự nhận mình là công dân Palestine của Israel."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-20",
+    "readTime": "7 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Serbia seeks international help to investigate factory explosion",
+    "titleVi": "Serbia tìm kiếm sự giúp đỡ quốc tế để điều tra vụ nổ nhà máy",
+    "summaryVi": "Serbia đang tìm kiếm sự hỗ trợ quốc tế trong cuộc điều tra về vụ nổ lớn tại một nhà máy gần Belgrade khiến 16 người thiệt mạng và hơn 1.700 người bị thương một ...",
+    "paragraphs": [
+      {
+        "en": "Serbia is seeking international assistance with an investigation into a massive explosion at a factory near Belgrade that killed 16 people and injured more than 1,700 a week ago.",
+        "vi": "Serbia đang tìm kiếm sự hỗ trợ quốc tế trong cuộc điều tra về vụ nổ lớn tại một nhà máy gần Belgrade khiến 16 người thiệt mạng và hơn 1.700 người bị thương một tuần trước."
+      },
+      {
+        "en": "Interim President Aleksandar Čupić, after a meeting of the country's top security body on Saturday, said Serbian prosecutors had entered the destroyed site for the first time on Thursday and were not ruling out any possible cause.",
+        "vi": "Tổng thống lâm thời Aleksandar Čupić, sau cuộc họp với cơ quan an ninh hàng đầu của đất nước hôm thứ Bảy, cho biết các công tố viên Serbia đã vào địa điểm bị phá hủy lần đầu tiên vào thứ Năm và không loại trừ bất kỳ nguyên nhân nào có thể xảy ra."
+      },
+      {
+        "en": "US intelligence believes Russia's military intelligence agency, known as the GRU, was responsible for the explosion, The New York Times reported on Saturday.",
+        "vi": "Tình báo Mỹ tin rằng cơ quan tình báo quân sự Nga, được gọi là GRU, chịu trách nhiệm về vụ nổ, tờ New York Times đưa tin hôm thứ Bảy."
+      },
+      {
+        "en": "A Russian spokeswoman said Moscow was outraged by suggestions of a \"Russian connection\" to the deadly blast.",
+        "vi": "Một phát ngôn viên của Nga cho biết Moscow phẫn nộ trước những gợi ý cho rằng \"có sự liên quan của Nga\" tới vụ nổ chết người."
+      },
+      {
+        "en": "The 12 December blast at the Prva Iskra factory devastated much of the small town of Barič, about 30km (20 miles) southwest of Belgrade, leaving 6,000 people displaced.",
+        "vi": "Vụ nổ ngày 12 tháng 12 tại nhà máy Prva Iskra đã tàn phá phần lớn thị trấn nhỏ Barič, cách Belgrade khoảng 30km về phía tây nam, khiến 6.000 người phải di dời."
+      },
+      {
+        "en": "Čupić said that ensuring \"citizens' trust in establishing the truth\" was a priority, on Saturday after a session of the National Security Council.",
+        "vi": "Čupić nói rằng việc đảm bảo \"niềm tin của công dân vào việc xác lập sự thật\" là ưu tiên hàng đầu, vào thứ Bảy sau phiên họp của Hội đồng An ninh Quốc gia."
+      },
+      {
+        "en": "\"A conclusion was reached that this investigation should be internationalised and that, at the request of the prosecutor's office, international expert assistance should be requested,\" he said.",
+        "vi": "Ông nói: “Chúng tôi đã đi đến kết luận rằng cuộc điều tra này cần được quốc tế hóa và theo yêu cầu của văn phòng công tố, cần có sự hỗ trợ của chuyên gia quốc tế”."
+      },
+      {
+        "en": "The fire at the factory was finally extinguished on Wednesday and rescue teams are continuing to search destroyed homes and the factory's wreckage, the interior ministry said on Friday.",
+        "vi": "Bộ Nội vụ cho biết hôm thứ Sáu rằng đám cháy tại nhà máy cuối cùng đã được dập tắt vào thứ Tư và các đội cứu hộ đang tiếp tục tìm kiếm những ngôi nhà bị phá hủy và đống đổ nát của nhà máy."
+      },
+      {
+        "en": "Some 48 people have been rescued from the rubble of the blast, the ministry confirmed.",
+        "vi": "Bộ này xác nhận khoảng 48 người đã được giải cứu khỏi đống đổ nát của vụ nổ."
+      },
+      {
+        "en": "The New York Times quoted unnamed US officials and an allied intelligence figure as saying that US intelligence believed Russia's military spy agency was behind the blasts.",
+        "vi": "Tờ New York Times dẫn lời các quan chức Mỹ giấu tên và một nhân vật tình báo đồng minh nói rằng tình báo Mỹ tin rằng cơ quan gián điệp quân sự Nga đứng đằng sau vụ nổ."
+      },
+      {
+        "en": "They also reported that Serbian factories have quietly been shipping weapons to European intermediaries for use in Ukraine's fight against Russia.",
+        "vi": "Họ cũng báo cáo rằng các nhà máy ở Serbia đã âm thầm vận chuyển vũ khí cho các trung gian châu Âu để sử dụng trong cuộc chiến của Ukraine chống lại Nga."
+      },
+      {
+        "en": "If the explosions are proven to have been an act of Russian sabotage, it would amount to an attack on one of Moscow's traditional European allies.",
+        "vi": "Nếu các vụ nổ được chứng minh là hành động phá hoại của Nga thì đó sẽ là một cuộc tấn công nhằm vào một trong những đồng minh châu Âu truyền thống của Moscow."
+      },
+      {
+        "en": "It comes as Serbia is undergoing a political transition following the defeat of former president Aleksandar Vucic's nationalist party by a student-led movement in an October snap parliamentary election.",
+        "vi": "Nó xảy ra khi Serbia đang trải qua quá trình chuyển đổi chính trị sau sự thất bại của đảng dân tộc chủ nghĩa của cựu tổng thống Aleksandar Vucic bởi một phong trào do sinh viên lãnh đạo trong cuộc bầu cử quốc hội nhanh chóng vào tháng 10."
+      },
+      {
+        "en": "Russian has denied any involvement - with Russian Foreign Ministry spokeswoman Maria Zakharova calling it \"entirely groundless speculations\".",
+        "vi": "Người Nga đã phủ nhận bất kỳ sự liên quan nào - và người phát ngôn Bộ Ngoại giao Nga Maria Zakharova gọi đó là \"những suy đoán hoàn toàn vô căn cứ\"."
+      },
+      {
+        "en": "\"We are outraged by the vile insinuations that there is supposedly a 'Russian connection' to the incident - allegedly because Moscow had previously expressed 'dissatisfaction' over the diversion of Serbian defence industry products to Ukraine via unscrupulous intermediaries,\" she said.",
+        "vi": "Bà nói: “Chúng tôi phẫn nộ trước những lời bóng gió xấu xa cho rằng có ‘mối liên hệ của Nga’ với vụ việc - được cho là vì Moscow trước đó đã bày tỏ ‘sự không hài lòng’ trước việc chuyển các sản phẩm công nghiệp quốc phòng của Serbia sang Ukraine thông qua các bên trung gian vô đạo đức”."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics",
+      "tech"
+    ],
+    "date": "2026-12-20",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+    "titleEn": "Australia’s Department of Home Affairs hit by cyberattack",
+    "titleVi": "Bộ Nội vụ Úc bị tấn công mạng",
+    "summaryVi": "Cơ quan chính phủ quyền lực nhất nước Úc đã bị tấn công mạng....",
+    "paragraphs": [
+      {
+        "en": "Australia’s most powerful government department has come under cyber attack.",
+        "vi": "Cơ quan chính phủ quyền lực nhất nước Úc đã bị tấn công mạng."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-20",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss",
+    "titleEn": "US Vice President JD Vance jeered at conservative convention",
+    "titleVi": "Phó Tổng thống Mỹ JD Vance chế nhạo hội nghị bảo thủ",
+    "summaryVi": "Khi Vance lên sân khấu tại sự kiện Bước ngoặt, các chàng trai trẻ trong đám đông hô vang 'Never Vance' và 'Kết thúc chiến tranh'....",
+    "paragraphs": [
+      {
+        "en": "When Vance takes the stage at the Turning Point event, young men in the crowd chant 'Never Vance' and 'End the war'.",
+        "vi": "Khi Vance lên sân khấu tại sự kiện Bước ngoặt, các chàng trai trẻ trong đám đông hô vang 'Never Vance' và 'Kết thúc chiến tranh'."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-betspolymarket",
     "source": "NPR News",
     "sourceKey": "npr",
