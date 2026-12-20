@@ -1,5 +1,169 @@
 [
   {
+    "id": "bot-npr-idetryingagain",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-20",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
+    "titleEn": "Trying to reach a goal? Make a breakthrough this year with our newsletter",
+    "titleVi": "Đang cố gắng để đạt được một mục tiêu? Tạo bước đột phá trong năm nay với bản tin của chúng tôi",
+    "summaryVi": "Liên kết trợ năng * Chuyển đến nội dung chính * Phím tắt cho trình phát âm thanh...",
+    "paragraphs": [
+      {
+        "en": "Accessibility links * Skip to main content * Keyboard shortcuts for audio player",
+        "vi": "Liên kết trợ năng * Chuyển đến nội dung chính * Phím tắt cho trình phát âm thanh"
+      },
+      {
+        "en": "* Newsletters * Sign InPersonalize Your Experience * NPR Shop * Get NPR+ * Donate * Local Station * NPR Network",
+        "vi": "* Bản tin * Đăng nhậpCá nhân hóa trải nghiệm của bạn * Cửa hàng NPR * Nhận NPR+ * Quyên góp * Trạm địa phương * Mạng NPR"
+      },
+      {
+        "en": "Close Navigation Menu * Home * NewsExpand/collapse submenu for News * National * World * Politics * Business * Health * Science * Climate * Race",
+        "vi": "Đóng Menu điều hướng * Trang chủ * Tin tứcMở rộng/thu gọn menu con cho Tin tức * Quốc gia * Thế giới * Chính trị * Kinh doanh * Sức khỏe * Khoa học * Khí hậu * Chủng tộc"
+      },
+      {
+        "en": "* CultureExpand/collapse submenu for Culture * Books * Movies * Television * Pop Culture * Food * Art & Design * Performing Arts * Life Kit * Gaming",
+        "vi": "* Văn hóaMở rộng/thu gọn menu con cho Văn hóa * Sách * Phim * Truyền hình * Văn hóa đại chúng * Ẩm thực * Nghệ thuật & Thiết kế * Nghệ thuật biểu diễn * Bộ đồ dùng cuộc sống * Chơi game"
+      },
+      {
+        "en": "* MusicExpand/collapse submenu for Music * The Best Music of 2026 * Tiny Desk * All Songs Considered * Music Features * Live Sessions",
+        "vi": "* Âm nhạcMở rộng/thu gọn menu con cho Âm nhạc * Âm nhạc hay nhất năm 2026 * Bàn nhỏ * Tất cả các bài hát được xem xét * Tính năng âm nhạc * Phiên trực tiếp"
+      },
+      {
+        "en": "Daily * Morning Edition * Weekend Edition Saturday * Weekend Edition Sunday * All Things Considered * Up First * Here & Now * NPR Politics Podcast",
+        "vi": "Hàng ngày * Phiên bản buổi sáng * Phiên bản cuối tuần Thứ bảy * Phiên bản cuối tuần Chủ nhật * Tất cả những điều được xem xét * Lên đầu tiên * Tại đây & Bây giờ * Podcast Chính trị NPR"
+      },
+      {
+        "en": "Featured * Wait Wait...Don't Tell Me! * Fresh Air * Wild Card with Rachel Martin * It's Been a Minute * Machine Gods",
+        "vi": "Nổi bật * Đợi đã Đợi đã...Đừng nói với tôi! * Không khí trong lành * Wild Card với Rachel Martin * Đã một phút trôi qua * Thần máy"
+      },
+      {
+        "en": "* Search * Newsletters * NPR Shop * Get NPR+ * Sign InPersonalize Your Experience",
+        "vi": "* Tìm kiếm * Bản tin * Cửa hàng NPR * Nhận NPR+ * Đăng nhậpCá nhân hóa trải nghiệm của bạn"
+      },
+      {
+        "en": "* [](https://www.npr.org/music/) * The Best Music of 2026 * Tiny Desk * All Songs Considered * Music Features * Live Sessions",
+        "vi": "* [](https://www.npr.org/music/) * Âm nhạc hay nhất năm 2026 * Bàn nhỏ * Tất cả các bài hát được xem xét * Tính năng âm nhạc * Phiên trực tiếp"
+      },
+      {
+        "en": "Struggling to restart an old habit? Sign up for Life Kit's Guide to Trying AgainInstead of picking a new resolution this new year, challenge yourself to retry a hobby you quit. Sign up for Life Kit's Guide to Trying Again for tips on how to turn your goal into a lasting habit.",
+        "vi": "Bạn đang đấu tranh để bắt đầu lại một thói quen cũ? Đăng ký Hướng dẫn thử lại của Life Kit Thay vì chọn một giải pháp mới trong năm mới này, hãy thử thách bản thân thử lại một sở thích mà bạn đã từ bỏ. Đăng ký Hướng dẫn thử lại của Life Kit để biết các mẹo về cách biến mục tiêu của bạn thành thói quen lâu dài."
+      },
+      {
+        "en": "* Health * Money * Parenting * Dear Life Kit * Life Skills * Podcast * Newsletter",
+        "vi": "* Sức khỏe * Tiền * Nuôi dạy con cái * Bộ dụng cụ cuộc sống thân yêu * Kỹ năng sống * Podcast * Bản tin"
+      },
+      {
+        "en": "[](https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again)",
+        "vi": "[](https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again)"
+      },
+      {
+        "en": "The new year is around the corner, and you might be thinking about a fresh resolution to try in the months ahead.",
+        "vi": "Năm mới đang đến gần và bạn có thể đang nghĩ đến một giải pháp mới để thử trong những tháng tới."
+      },
+      {
+        "en": "Instead of picking a brand-new goal, what if you challenged yourself to give a hobby you quit another shot? Maybe you want to pick up piano again. Or finally learn how to bake a perfect loaf of bread. Or get back to running.",
+        "vi": "Thay vì chọn một mục tiêu hoàn toàn mới, điều gì sẽ xảy ra nếu bạn thử thách bản thân thực hiện một sở thích và lại từ bỏ một mục tiêu khác? Có lẽ bạn muốn chọn piano một lần nữa. Hoặc cuối cùng là học cách nướng một ổ bánh mì hoàn hảo. Hoặc quay lại chạy."
+      },
+      {
+        "en": "That's the topic of Life Kit's Guide to Trying Again. In this one-month newsletter series, find out how to achieve a goal you really want but just can't seem to reach — all because fear, failure or perfection got in the way.",
+        "vi": "Đó là chủ đề của Hướng dẫn thử lại của Life Kit. Trong loạt bản tin kéo dài một tháng này, hãy tìm hiểu cách đạt được mục tiêu bạn thực sự muốn nhưng dường như không thể đạt được - tất cả chỉ vì nỗi sợ hãi, thất bại hoặc sự hoàn hảo cản trở bạn."
+      },
+      {
+        "en": "To sign up for this newsletter series, click here and enter your email address. Over the course of a month, you'll receive four emails designed to help you identify a hobby to retry, overcome roadblocks to success — and turn it into a lasting habit.",
+        "vi": "Để đăng ký nhận loạt bản tin này, hãy nhấp vào đây và nhập địa chỉ email của bạn. Trong suốt một tháng, bạn sẽ nhận được bốn email được thiết kế để giúp bạn xác định sở thích để thử lại, vượt qua những rào cản để thành công — và biến nó thành thói quen lâu dài."
+      },
+      {
+        "en": "For this series, we spoke to half a dozen experts in the fields of psychology and human behavior to help us understand what it takes to reach an unfulfilled goal.",
+        "vi": "Trong loạt bài này, chúng tôi đã nói chuyện với nửa tá chuyên gia trong lĩnh vực tâm lý học và hành vi con người để giúp chúng tôi hiểu những gì cần làm để đạt được mục tiêu chưa hoàn thành."
+      },
+      {
+        "en": "Life Kit host Marielle Segarra will guide you through your journey, sharing her own efforts of trying again along the way. Here's a sampling of what you'll get.",
+        "vi": "Người dẫn chương trình Life Kit Marielle Segarra sẽ hướng dẫn bạn trong suốt hành trình của mình, chia sẻ những nỗ lực của cô ấy trong việc thử lại trên đường đi. Đây là một mẫu của những gì bạn sẽ nhận được."
+      },
+      {
+        "en": "* What should I try again?Prompts and exercises to help you choose the right activity to reattempt, with purpose and intention. * How to overcome fear, failure and perfection.These emotions can get in the way of trying again.Get closer to success with techniques from cognitive behavioral therapy and loving-kindness meditation. * How to keep it up.Science-backed strategies on how to turn your hobby into a lasting habit, like creating a supportive environment and getting an accountability buddy.",
+        "vi": "* Tôi nên thử lại điều gì? Lời nhắc và bài tập giúp bạn chọn hoạt động phù hợp để thử lại, có mục đích và chủ ý. * Cách vượt qua nỗi sợ hãi, thất bại và sự hoàn hảo. Những cảm xúc này có thể cản trở việc thử lại. Tiến gần hơn đến thành công với các kỹ thuật từ liệu pháp hành vi nhận thức và thiền định về lòng nhân ái. * Làm thế nào để duy trì nó. Các chiến lược dựa trên cơ sở khoa học về cách biến sở thích của bạn thành thói quen lâu dài, chẳng hạn như tạo ra một môi trường hỗ trợ và có được một người bạn có trách nhiệm."
+      },
+      {
+        "en": "There are compelling reasons to return to a hobby you quit, says Amy Edmondson, a professor of leadership and management at Harvard Business School and the author of _Right Kind of Wrong: The Science of Failing Well_. Here are three:",
+        "vi": "Amy Edmondson, giáo sư về lãnh đạo và quản lý tại Trường Kinh doanh Harvard và là tác giả của cuốn sách _Right Kind of Wrong: The Science of Failing Well_, cho biết có nhiều lý do thuyết phục để quay lại sở thích mà bạn đã từ bỏ. Đây là ba:"
+      },
+      {
+        "en": "For one, your past failures hold lessons for success.From a logistical standpoint, \"you have a head start. You're not starting from scratch,\" she says. \"Having tried and failed gave you useful experience\" — and those lessons exist to be mined.",
+        "vi": "Thứ nhất, những thất bại trong quá khứ của bạn chứa đựng những bài học thành công. Từ quan điểm hậu cần, \"bạn có một khởi đầu thuận lợi. Bạn không bắt đầu lại từ đầu\", cô nói. “Việc đã thử và thất bại mang lại cho bạn những trải nghiệm hữu ích” - và những bài học đó tồn tại để được khai thác."
+      },
+      {
+        "en": "Your brain is primed to try harder the next time around.One study found that the negative emotions we feel about unfulfilled goals — like feelings of anxiety or incompetence — can lead to more effort and persistence in completing a task.",
+        "vi": "Bộ não của bạn được chuẩn bị sẵn sàng để cố gắng hơn nữa trong lần tiếp theo. Một nghiên cứu cho thấy những cảm xúc tiêu cực mà chúng ta cảm nhận về những mục tiêu chưa hoàn thành - như cảm giác lo lắng hoặc kém cỏi - có thể dẫn đến nhiều nỗ lực và kiên trì hơn trong việc hoàn thành một nhiệm vụ."
+      },
+      {
+        "en": "They \"drive the brain to be willing to spend more energy, or try harder, the second go round,\" says cognitive neuroscientist Chantel Prat, author of _The Neuroscience of You_.",
+        "vi": "Nhà khoa học thần kinh nhận thức Chantel Prat, tác giả cuốn _The Neuroscience of You_, cho biết: “Chúng thúc đẩy bộ não sẵn sàng tiêu tốn nhiều năng lượng hơn hoặc cố gắng nhiều hơn ở vòng thứ hai”."
+      },
+      {
+        "en": "It feels good to tie up loose ends. Having something in our lives that we've failed at gives us a nagging sense of incompletion, Edmondson says. \"It's that sense that I didn't really do what I had wanted to do.\" In turn, that unfinished business can negatively affect our self-concept, or the overall mental image of how we see ourselves.",
+        "vi": "Cảm giác thật tuyệt khi buộc được những đầu mối lỏng lẻo. Edmondson nói: Có điều gì đó trong cuộc sống mà chúng ta đã thất bại khiến chúng ta có cảm giác không hoàn thiện dai dẳng. “Có nghĩa là tôi đã không thực sự làm được điều mình muốn làm.” Đổi lại, công việc còn dang dở đó có thể ảnh hưởng tiêu cực đến nhận thức về bản thân của chúng ta hoặc hình ảnh tinh thần tổng thể về cách chúng ta nhìn nhận bản thân."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-20",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
+    "titleEn": "Chile suspends Anglo American copper mine after toxic river spill",
+    "titleVi": "Chile đình chỉ mỏ đồng Anglo American sau vụ tràn sông độc hại",
+    "summaryVi": "Chile đã ra lệnh cho mỏ đồng Los Bronces của Anglo American ngừng hoạt động sau khi mỏ này làm ô nhiễm sông Mapocho....",
+    "paragraphs": [
+      {
+        "en": "Chile ordered Anglo American's Los Bronces copper mine to suspend its operations after it polluted the Mapocho river.",
+        "vi": "Chile đã ra lệnh cho mỏ đồng Los Bronces của Anglo American ngừng hoạt động sau khi mỏ này làm ô nhiễm sông Mapocho."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-20",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
+    "titleEn": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
+    "titleVi": "Thỏa hiệp lưỡng đảng cho phép gia hạn quyền lực gián điệp của Hoa Kỳ, tiến tới bàn làm việc của Trump",
+    "summaryVi": "Thượng viện Hoa Kỳ chấp thuận gia hạn FISA, mở rộng quyền lực gián điệp trong bối cảnh tranh luận sôi nổi về các vấn đề riêng tư và an ninh quốc gia....",
+    "paragraphs": [
+      {
+        "en": "US Senate approves FISA renewal, extending spy powers amid heated debates over privacy and national security concerns.",
+        "vi": "Thượng viện Hoa Kỳ chấp thuận gia hạn FISA, mở rộng quyền lực gián điệp trong bối cảnh tranh luận sôi nổi về các vấn đề riêng tư và an ninh quốc gia."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-bbc-Satcampaignrss",
     "source": "BBC News",
     "sourceKey": "bbc",
