@@ -1,5 +1,54 @@
 [
   {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "economy",
+      "politics"
+    ],
+    "date": "2026-12-20",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+    "titleEn": "Who is Iran’s new oil minister, Hamid Bovard?",
+    "titleVi": "Bộ trưởng dầu mỏ mới của Iran, Hamid Bovard là ai?",
+    "summaryVi": "Quốc hội Iran phê chuẩn Hamid Bovard làm bộ trưởng dầu mỏ trong bối cảnh các lệnh trừng phạt và áp lực năng lượng của Mỹ gia tăng....",
+    "paragraphs": [
+      {
+        "en": "Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
+        "vi": "Quốc hội Iran phê chuẩn Hamid Bovard làm bộ trưởng dầu mỏ trong bối cảnh các lệnh trừng phạt và áp lực năng lượng của Mỹ gia tăng."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-20",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+    "titleEn": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+    "titleVi": "Thượng viện Hoa Kỳ không thông qua ngân sách chính sách quốc phòng có thể phá vỡ chuỗi 65 năm",
+    "summaryVi": "Các nhà lập pháp đã bác bỏ dự luật quốc phòng trị giá 1,15 nghìn tỷ USD, đánh dấu thất bại quốc hội lần thứ tư trong tháng này....",
+    "paragraphs": [
+      {
+        "en": "Lawmakers rejected the $1.15 trillion defence bill, marking its fourth congressional defeat this month.",
+        "vi": "Các nhà lập pháp đã bác bỏ dự luật quốc phòng trị giá 1,15 nghìn tỷ USD, đánh dấu thất bại quốc hội lần thứ tư trong tháng này."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-idetryingagain",
     "source": "NPR News",
     "sourceKey": "npr",
