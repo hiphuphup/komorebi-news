@@ -1,5 +1,77 @@
 [
   {
+    "id": "bot-npr-rotesteisenkot",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-20",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+    "titleEn": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+    "titleVi": "Hàng nghìn người tụ tập tham gia cuộc biểu tình lớn nhất Israel kể từ khi Thủ tướng Eisenkot nhậm chức",
+    "summaryVi": "Hàng nghìn người biểu tình chống chính phủ ở Israel đã chặn một đường cao tốc lớn và đốt lửa vào tối thứ Bảy trong cuộc biểu tình lớn nhất kể từ khi Thủ tướng G...",
+    "paragraphs": [
+      {
+        "en": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens.",
+        "vi": "Hàng nghìn người biểu tình chống chính phủ ở Israel đã chặn một đường cao tốc lớn và đốt lửa vào tối thứ Bảy trong cuộc biểu tình lớn nhất kể từ khi Thủ tướng Gadi Eisenkot nhậm chức vào đầu tháng này, trong khi chính quyền tăng cường cảnh báo chống bạo lực biểu tình nhắm vào công dân Ả Rập."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-20",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/sports/2026/12/20/virat-kohli-shubman-gill-india-sri-lanka-odi-series-win-cricket?traffic_source=rss",
+    "titleEn": "Virat Kohli, Shubman Gill tons guide India to ODI series win over Sri Lanka",
+    "titleVi": "Virat Kohli, Shubman Gill hướng dẫn Ấn Độ giành chiến thắng trong loạt trận ODI trước Sri Lanka",
+    "summaryVi": "Ấn Độ thua trận mở tỷ số trong loạt ba trận nhưng đã lội ngược dòng trong hai trận tiếp theo để giành chiến thắng đầy phong độ....",
+    "paragraphs": [
+      {
+        "en": "India lost the opener of the three-match series but bounced back in the next two to clinch victory in style.",
+        "vi": "Ấn Độ thua trận mở tỷ số trong loạt ba trận nhưng đã lội ngược dòng trong hai trận tiếp theo để giành chiến thắng đầy phong độ."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-20",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg?traffic_source=rss",
+    "titleEn": "‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg",
+    "titleVi": "'Chiến dịch Lame': Người Hồi giáo bị cảnh sát Ấn Độ nhắm vào bắn vào chân nghi phạm",
+    "summaryVi": "Cảnh sát trên khắp Uttar Pradesh bắn bị cáo trong \"những cuộc chạm trán nửa vời\" như một hình thức trừng phạt phi pháp....",
+    "paragraphs": [
+      {
+        "en": "Police across Uttar Pradesh shoot the accused in 'half encounters' as part of a pattern of extrajudicial punishment.",
+        "vi": "Cảnh sát trên khắp Uttar Pradesh bắn bị cáo trong \"những cuộc chạm trán nửa vời\" như một hình thức trừng phạt phi pháp."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-bbc-Satcampaignrss",
     "source": "BBC News",
     "sourceKey": "bbc",
