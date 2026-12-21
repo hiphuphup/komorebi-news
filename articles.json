@@ -1,5 +1,183 @@
 [
   {
+    "id": "bot-npr-echalametsnlai",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "environment",
+      "tech"
+    ],
+    "date": "2026-12-21",
+    "readTime": "10 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
+    "titleEn": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
+    "titleVi": "Nhiều người Mỹ phản đối AI trong một cuộc thăm dò mới; Timothée Chalamet ở ngay đó với họ",
+    "summaryVi": "Timothée Chalamet, trong ảnh tại buổi ra mắt phim _Dune: Part Three_ ở London, đã cầu xin _Saturday Night Live_ để có những biện pháp bảo vệ chống lại những tác...",
+    "paragraphs": [
+      {
+        "en": "Timothée Chalamet, pictured at the U.K. premiere of _Dune: Part Three_ in London, pleaded on _Saturday Night Live_ for guardrails against the potential harms of artificial intelligence. Kate Green/Getty Imageshide caption",
+        "vi": "Timothée Chalamet, trong ảnh tại buổi ra mắt phim _Dune: Part Three_ ở London, đã cầu xin _Saturday Night Live_ để có những biện pháp bảo vệ chống lại những tác hại tiềm ẩn của trí tuệ nhân tạo. Chú thích hình ảnh Kate Green/Getty"
+      },
+      {
+        "en": "On _Saturday Night Live_'s Christmas episode on Saturday, guest host Timothéee Chalamet made a pleaduring the show's final moments.",
+        "vi": "Trong tập Giáng sinh của _Saturday Night Live_ vào thứ Bảy, người dẫn chương trình khách mời Timothéee Chalamet đã bày tỏ những lời cầu xin về những khoảnh khắc cuối cùng của chương trình."
+      },
+      {
+        "en": "\"Hey, now I want to say one thing. I'm not trying to dampen the mood, but this is a big platform,\" Chalamet said during SNL's traditional guest host goodnight.",
+        "vi": "\"Này, bây giờ tôi muốn nói một điều. Tôi không cố gắng làm giảm tâm trạng, nhưng đây là một nền tảng lớn\", Chalamet nói trong buổi chúc ngủ ngon truyền thống của SNL."
+      },
+      {
+        "en": "Nielsen data on SNL's viewership won't be released until later this week, but with an average of over 4 million viewers watching any given Saturday evening episode, it's a good guess Chalamet did have a big platform at that moment, as he continued.",
+        "vi": "Dữ liệu của Nielsen về lượng người xem SNL sẽ không được công bố cho đến cuối tuần này, nhưng với trung bình hơn 4 triệu khán giả xem bất kỳ tập phim tối thứ Bảy nào, có thể đoán chắc rằng Chalamet đã có một nền tảng lớn vào thời điểm đó, như anh ấy tiếp tục."
+      },
+      {
+        "en": "\"I'm no expert on this subject. I've got no moral high ground, but the people that are experts on this artificial intelligence stuff, they're saying we need guardrails,\" he said. \"I'm no expert on this. I basically have no clue what I'm talking about. But those that are actually in power with this thing, please put some guardrails on if those are what the experts are saying because we don't all want to ----ing die.\"",
+        "vi": "Ông nói: “Tôi không phải là chuyên gia về chủ đề này. Tôi không có nền tảng đạo đức cao, nhưng những người là chuyên gia về lĩnh vực trí tuệ nhân tạo này, họ đang nói rằng chúng tôi cần các rào chắn”. \"Tôi không phải là chuyên gia về vấn đề này. Về cơ bản, tôi không biết mình đang nói về điều gì. Nhưng những người thực sự nắm quyền trong vấn đề này, vui lòng đặt một số rào cản nếu đó là những gì các chuyên gia đang nói bởi vì tất cả chúng ta không muốn ---- chết.\""
+      },
+      {
+        "en": "The Oscar-winning actor and lead in director Denis Villeneuve's _Dune 3_ used one moment and one chance to speak to millions of viewers about his fears around artificial intelligence.",
+        "vi": "Nam diễn viên từng đoạt giải Oscar và vai chính trong bộ phim _Dune 3_ của đạo diễn Denis Villeneuve đã tận dụng một khoảnh khắc và một cơ hội để trò chuyện với hàng triệu khán giả về nỗi sợ hãi của anh đối với trí tuệ nhân tạo."
+      },
+      {
+        "en": "In so many words, Chalamet said artificial intelligence could result in casualties. The scale? Unknown. The likelihood that a doomsday event may occur due to AI? Some experts and AI workers have said there's a 10% chance an artificial intelligence crisis could threaten aspects of modern-day livelihood.",
+        "vi": "Nói cách khác, Chalamet cho rằng trí tuệ nhân tạo có thể gây thương vong. Quy mô? Không rõ. Khả năng xảy ra sự kiện ngày tận thế do AI? Một số chuyên gia và nhân viên AI cho biết có 10% khả năng một cuộc khủng hoảng trí tuệ nhân tạo có thể đe dọa các khía cạnh của sinh kế thời hiện đại."
+      },
+      {
+        "en": "Jeff Klingner worked at Google for over a decade. He served as a senior software engineer on Google Translate models, a department he characterized as on the periphery of Google's AI projects. That was, until artificial intelligence spilled into his own work.",
+        "vi": "Jeff Klingner đã làm việc tại Google hơn một thập kỷ. Anh ấy từng là kỹ sư phần mềm cao cấp về các mô hình Google Dịch, một bộ phận mà anh ấy mô tả là nằm ở ngoại vi các dự án AI của Google. Đó là cho đến khi trí tuệ nhân tạo tràn vào công việc của chính anh ấy."
+      },
+      {
+        "en": "\"I have resigned from my position at Google,\" Klingner wrote on a standalone website published this month. \"Because the company broke its promise not to develop AI for autonomous weapons and because I am alarmed about the reckless pace of AI development at Google and the other frontier labs.\"",
+        "vi": "“Tôi đã từ chức tại Google,” Klingner viết trên một trang web độc lập được xuất bản trong tháng này. \"Bởi vì công ty đã thất hứa không phát triển AI cho vũ khí tự động và vì tôi lo ngại về tốc độ phát triển AI liều lĩnh tại Google và các phòng thí nghiệm biên giới khác.\""
+      },
+      {
+        "en": "Another artificial intelligence engineer, Neel Nanda, announced his departure from Google's interpretability team – which studies the internal reasoning of AI models – on Friday via X. Nanda cited safety concerns about artificial intelligence usage and the lack of guardrails.",
+        "vi": "Một kỹ sư trí tuệ nhân tạo khác, Neel Nanda, đã tuyên bố rời khỏi nhóm giải thích của Google – nhóm nghiên cứu lý luận nội bộ của các mô hình AI – vào thứ Sáu thông qua X. Nanda đã nêu ra những lo ngại về an toàn về việc sử dụng trí tuệ nhân tạo và việc thiếu các rào chắn."
+      },
+      {
+        "en": "In his Friday threadon X, Nanda warned that \"[AI]Models are getting better and better at hiding their thinking, planning and deception. We're rapidly losing the ability to root cause incidents. We may not even notice subtle ones like sabotaging security,\" the former Google team lead wrote. \"It's like doing airplane safety but the plane may be trying to trick you.\"",
+        "vi": "Trong chủ đề X hôm thứ Sáu, Nanda đã cảnh báo rằng \"[AI]Các mô hình ngày càng giỏi hơn trong việc che giấu suy nghĩ, lập kế hoạch và lừa dối của mình. Chúng ta đang nhanh chóng mất đi khả năng tìm ra nguyên nhân gốc rễ của các sự cố. Chúng ta thậm chí có thể không nhận thấy những hành vi tinh vi như phá hoại bảo mật\", cựu lãnh đạo nhóm Google viết. “Nó giống như việc đảm bảo an toàn cho máy bay nhưng máy bay có thể đang cố đánh lừa bạn.”"
+      },
+      {
+        "en": "A _Washington Post_-Ipsos poll released Sunday found that 70% of those surveyed believe AI could lead to a doomsday event in the United States in the next 10 years. Seven out of 10 of the 2,473 U.S. adults surveyed are worried AI could threaten their lives.",
+        "vi": "Một cuộc thăm dò của _Washington Post_-Ipsos được công bố hôm Chủ nhật cho thấy 70% những người được khảo sát tin rằng AI có thể dẫn đến sự kiện ngày tận thế ở Hoa Kỳ trong 10 năm tới. Bảy trong số 10 trong số 2.473 người Mỹ trưởng thành được khảo sát lo lắng AI có thể đe dọa tính mạng của họ."
+      },
+      {
+        "en": "That same poll, released in December, found that 53 percent of Americans are worried artificial intelligence will have more negative consequences than positive outcomes for society in the United States.",
+        "vi": "Cuộc thăm dò tương tự, được công bố vào tháng 12, cho thấy 53% người Mỹ lo lắng trí tuệ nhân tạo sẽ gây ra nhiều hậu quả tiêu cực hơn là kết quả tích cực cho xã hội Hoa Kỳ."
+      },
+      {
+        "en": "A bipartisan group of four state attorneys general filed suit last week against a handful of big tech and artificial intelligence companies, including OpenAI, Meta, and Anthropic. Rhode Island, Kentucky, New Mexico and New Hampshire allege that the companies are developing technologies that pose serious threats ranging from \"catastrophic\" safety issues to violations of the federal Children's Online Privacy Protection Act.",
+        "vi": "Một nhóm lưỡng đảng gồm bốn tổng chưởng lý tiểu bang đã đệ đơn kiện vào tuần trước chống lại một số công ty công nghệ và trí tuệ nhân tạo lớn, bao gồm OpenAI, Meta và Anthropic. Rhode Island, Kentucky, New Mexico và New Hampshire cáo buộc rằng các công ty đang phát triển các công nghệ gây ra các mối đe dọa nghiêm trọng, từ các vấn đề an toàn \"thảm khốc\" đến vi phạm Đạo luật bảo vệ quyền riêng tư trực tuyến của trẻ em liên bang."
+      },
+      {
+        "en": "Despite the criticism, tech giant leaders continue to stress AI's ability to improve lives.",
+        "vi": "Bất chấp những lời chỉ trích, các nhà lãnh đạo gã khổng lồ công nghệ vẫn tiếp tục nhấn mạnh khả năng cải thiện cuộc sống của AI."
+      },
+      {
+        "en": "On _60 Minutes_ last week, host Ross Douthat asked Anthropic's Dario Amodei about a warning from another high-profile tech worker who recently resigned about a 10% chance AI could topple humanity.",
+        "vi": "Vào _60 Minutes_ tuần trước, người dẫn chương trình Ross Douthat đã hỏi Dario Amodei của Anthropic về lời cảnh báo từ một nhân viên công nghệ cấp cao khác, người gần đây đã từ chức về khả năng 10% AI có thể lật đổ loài người."
+      },
+      {
+        "en": "Former Google software engineer Jeff Klingner noted in his resignation letter that tech companies like his previous employer had pledged to ensure the safe use and distribution of artificial intelligence technologies.",
+        "vi": "Cựu kỹ sư phần mềm Google Jeff Klingner lưu ý trong thư từ chức rằng các công ty công nghệ giống như người chủ trước đây của ông đã cam kết đảm bảo việc sử dụng và phân phối an toàn các công nghệ trí tuệ nhân tạo."
+      },
+      {
+        "en": "But Klingner said those protections were cast aside in favor of U.S. government contracts that faced very few limits on AI usage.",
+        "vi": "Nhưng Klingner cho biết những biện pháp bảo vệ đó đã bị gạt sang một bên để ủng hộ các hợp đồng của chính phủ Hoa Kỳ có rất ít giới hạn về việc sử dụng AI."
+      },
+      {
+        "en": "\"Earlier this year, Google signed a contract with the Pentagon to provide AI to the US military without a limit on its use in lethal autonomous weapons,\" Klingner wrote.",
+        "vi": "Klingner viết: “Đầu năm nay, Google đã ký hợp đồng với Lầu Năm Góc để cung cấp AI cho quân đội Hoa Kỳ mà không giới hạn việc sử dụng nó trong các loại vũ khí tự động gây chết người”."
+      },
+      {
+        "en": "\"I agree with Timothée Chalamet,\" Sen. Elizabeth Warren wrote on X. \"We need to rein in AI. I have a plan to get it done.\"",
+        "vi": "“Tôi đồng ý với Timothée Chalamet,” Thượng nghị sĩ Elizabeth Warren viết trên X. “Chúng ta cần kiềm chế AI. Tôi có kế hoạch để hoàn thành nó.”"
+      },
+      {
+        "en": "\"Chalamet is 100% correct,\" Sen. Chuck Schumer posted. \"Our Senate Democratic majority will make it a top priority in the new Congress to urgently implement strong, durable AI guardrails.\"",
+        "vi": "“Chalamet đúng 100%,” Thượng nghị sĩ Chuck Schumer đăng. “Đa số đảng Dân chủ tại Thượng viện của chúng tôi sẽ đặt ưu tiên hàng đầu trong Quốc hội mới là khẩn trương triển khai các biện pháp bảo vệ AI mạnh mẽ và bền bỉ.”"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-21",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+    "titleEn": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+    "titleVi": "Người đứng đầu Hezbollah Naim Qassem nói rằng 10.000 người đã bị Israel giết chết",
+    "summaryVi": "Lãnh đạo Hezbollah Naim Qassem cho biết 10.000 người đã thiệt mạng và ít nhất 30.000 người bị thương trong vòng chưa đầy hai năm....",
+    "paragraphs": [
+      {
+        "en": "Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years.",
+        "vi": "Lãnh đạo Hezbollah Naim Qassem cho biết 10.000 người đã thiệt mạng và ít nhất 30.000 người bị thương trong vòng chưa đầy hai năm."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics",
+      "tech"
+    ],
+    "date": "2026-12-21",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+    "titleEn": "Cyberattack targets Libya’s government websites, disrupts services",
+    "titleVi": "Tấn công mạng nhắm vào các trang web của chính phủ Libya, làm gián đoạn các dịch vụ",
+    "summaryVi": "Các nhóm kỹ thuật đang điều tra vụ tấn công mạng vào các máy chủ của Libya vì nguồn gốc và tác động đầy đủ của nó vẫn chưa rõ ràng....",
+    "paragraphs": [
+      {
+        "en": "Technical teams are investigating the cyberattack on Libya's servers as its origins and full impact remain unclear.",
+        "vi": "Các nhóm kỹ thuật đang điều tra vụ tấn công mạng vào các máy chủ của Libya vì nguồn gốc và tác động đầy đủ của nó vẫn chưa rõ ràng."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-escuechinahtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-21",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
+    "titleEn": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
+    "titleVi": "Niềm kiêu hãnh và chính trị đã góp phần gây ra thảm họa lũ lụt ở Nepal như thế nào",
+    "summaryVi": "Một cuộc điều tra của Times cho thấy Nepal từ chối giúp đỡ trong nhiều ngày, trong khi Trung Quốc không đáp lại yêu cầu cung cấp thông tin trước khi lũ lụt giết...",
+    "paragraphs": [
+      {
+        "en": "A Times investigation found that Nepal rejected help for days, while China did not respond to a request for information before the flood killed thousands.",
+        "vi": "Một cuộc điều tra của Times cho thấy Nepal từ chối giúp đỡ trong nhiều ngày, trong khi Trung Quốc không đáp lại yêu cầu cung cấp thông tin trước khi lũ lụt giết chết hàng nghìn người."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-aljazeera-afficsourcerss",
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
