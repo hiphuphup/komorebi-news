@@ -4,6 +4,54 @@
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
     "topics": [
+      "politics"
+    ],
+    "date": "2026-12-21",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
+    "titleEn": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
+    "titleVi": "Liên minh chính trị chủ chốt thu hút sự ủng hộ dành cho Thủ tướng Malaysia Anwar Ibrahim",
+    "summaryVi": "Lãnh đạo liên minh Barisan Nasional cho biết tất cả các bộ trưởng của liên minh này sẽ từ chức, một động thái có thể gây ra một cuộc bầu cử sớm....",
+    "paragraphs": [
+      {
+        "en": "The Barisan Nasional coalition's leader says all its ministers will resign, a move that may trigger an early election.",
+        "vi": "Lãnh đạo liên minh Barisan Nasional cho biết tất cả các bộ trưởng của liên minh này sẽ từ chức, một động thái có thể gây ra một cuộc bầu cử sớm."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-21",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss",
+    "titleEn": "Iraq, Kurdish authorities reach border deal amid tensions",
+    "titleVi": "Chính quyền Iraq, người Kurd đạt được thỏa thuận biên giới trong bối cảnh căng thẳng",
+    "summaryVi": "Chính quyền Iraq và người Kurd thành lập một bộ chỉ huy chung để phối hợp các hoạt động an ninh dọc biên giới quốc tế....",
+    "paragraphs": [
+      {
+        "en": "Iraqi, Kurdish authorities to establish a joint command to coordinate security operations along international borders.",
+        "vi": "Chính quyền Iraq và người Kurd thành lập một bộ chỉ huy chung để phối hợp các hoạt động an ninh dọc biên giới quốc tế."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
       "society"
     ],
     "date": "2026-12-21",
