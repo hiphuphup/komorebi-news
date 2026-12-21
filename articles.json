@@ -1,5 +1,102 @@
 [
   {
+    "id": "bot-npr-ilyseparations",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-21",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/21/nx-s1-6079965/visa-pause-trump-administration-family-separations",
+    "titleEn": "How Trump administration visa policy has led to a new wave of family separations",
+    "titleVi": "Chính sách thị thực của chính quyền Trump đã dẫn đến làn sóng ly tán gia đình mới như thế nào",
+    "summaryVi": "Theo ước tính của Viện Cato, có hơn 200.000 người nhập cư ở quê nhà đang chờ phê duyệt thị thực. Hầu hết đều có vợ/chồng hoặc con cái là công dân Hoa Kỳ....",
+    "paragraphs": [
+      {
+        "en": "There are more than 200,000 immigrants in their home countries awaiting their visa approval, according to an estimate by the Cato Institute. Most have either a U.S. citizen spouse or children.",
+        "vi": "Theo ước tính của Viện Cato, có hơn 200.000 người nhập cư ở quê nhà đang chờ phê duyệt thị thực. Hầu hết đều có vợ/chồng hoặc con cái là công dân Hoa Kỳ."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-atsrepublicans",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics",
+      "society"
+    ],
+    "date": "2026-12-21",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/21/nx-s1-6053024/election-results-lessons-democrats-republicans",
+    "titleEn": "'Monumental' midterm leaves lessons, questions heading into presidential election",
+    "titleVi": "Giữa kỳ 'hoành tráng' để lại bài học, câu hỏi hướng tới bầu cử tổng thống",
+    "summaryVi": "Hãy nhìn sâu hơn một chút vào kết quả cuộc bầu cử giữa kỳ năm 2026 và thậm chí còn có nhiều bài học hơn - và nhiều câu hỏi hơn - dành cho các đảng viên Đảng Dân...",
+    "paragraphs": [
+      {
+        "en": "Look a little deeper at the 2026 midterm election results and there are even more lessons — and questions — for Democrats and Republicans moving into the wide open 2028 presidential contest.",
+        "vi": "Hãy nhìn sâu hơn một chút vào kết quả cuộc bầu cử giữa kỳ năm 2026 và thậm chí còn có nhiều bài học hơn - và nhiều câu hỏi hơn - dành cho các đảng viên Đảng Dân chủ và Đảng Cộng hòa khi bước vào cuộc tranh cử tổng thống rộng mở vào năm 2028."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-21",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/21/thai-authorities-rescue-240-people-from-suspected-trafficking-network?traffic_source=rss",
+    "titleEn": "Thai authorities rescue 240 people, probe suspected trafficking network",
+    "titleVi": "Chính quyền Thái Lan giải cứu 240 người, điều tra mạng lưới buôn người",
+    "summaryVi": "Cảnh sát tìm thấy những người di cư, bao gồm cả người Bangladesh và các thành viên của cộng đồng Rohingya, bị giam giữ trong các trại giam trên đảo Thái Lan....",
+    "paragraphs": [
+      {
+        "en": "Police find migrants, including Bangladeshis and members of Rohingya community, held in detention camps on Thai islands.",
+        "vi": "Cảnh sát tìm thấy những người di cư, bao gồm cả người Bangladesh và các thành viên của cộng đồng Rohingya, bị giam giữ trong các trại giam trên đảo Thái Lan."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-21",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/sports/2026/12/21/new-zealand-australia-second-test-adelaide-fisher-ravindra-rae-cricket?traffic_source=rss",
+    "titleEn": "New Zealand end 15-year wait for Test win over Australia in dramatic style",
+    "titleVi": "New Zealand kết thúc 15 năm chờ đợi để giành chiến thắng thử nghiệm trước Australia đầy kịch tính",
+    "summaryVi": "New Zealand kết thúc 15 năm đau khổ xuyên Tasman để đánh bại ⁠một nước Úc đang bị chấn thương với 77 lượt chạy trong ⁠Bài kiểm tra gay cấn....",
+    "paragraphs": [
+      {
+        "en": "New Zealand end 15 years of trans-Tasman torment to beat ⁠an injury-hit Australia by 77 runs in ⁠a thrilling Test.",
+        "vi": "New Zealand kết thúc 15 năm đau khổ xuyên Tasman để đánh bại ⁠một nước Úc đang bị chấn thương với 77 lượt chạy trong ⁠Bài kiểm tra gay cấn."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-bbc-Satcampaignrss",
     "source": "BBC News",
     "sourceKey": "bbc",
