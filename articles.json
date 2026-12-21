@@ -1,5 +1,491 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-21",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+    "titleVi": "Người dân Ukraine ở 'thành phố khốn khổ' chứng kiến ​​cuộc sống bị đảo lộn bởi các cuộc đình công của Nga",
+    "summaryVi": "* Trang chủ * Tin tức * Thể thao * Trái đất * Câu chuyện * Cuộc sống công việc * Du lịch * Văn hóa * Tương lai * Âm nhạc * TV * Thời tiết * Âm thanh...",
+    "paragraphs": [
+      {
+        "en": "* Home * News * Sport * Earth * Reel * Worklife * Travel * Culture * Future * Music * TV * Weather * Sounds",
+        "vi": "* Trang chủ * Tin tức * Thể thao * Trái đất * Câu chuyện * Cuộc sống công việc * Du lịch * Văn hóa * Tương lai * Âm nhạc * TV * Thời tiết * Âm thanh"
+      },
+      {
+        "en": "* Home * Climate * World * US & Canada * UK * Business * Tech * Science * Entertainment & Arts * Health",
+        "vi": "* Trang chủ * Khí hậu * Thế giới * Hoa Kỳ & Canada * Vương quốc Anh * Kinh doanh * Công nghệ * Khoa học * Giải trí & Nghệ thuật * Sức khỏe"
+      },
+      {
+        "en": "Since the start of December, the southern Ukrainian city of Zaporizhzhia has been the focus of relentless Russian attacks, making life increasingly precarious for its population of a little over 600,000.",
+        "vi": "Kể từ đầu tháng 12, thành phố Zaporizhzhia phía nam Ukraine đã trở thành tâm điểm của các cuộc tấn công không ngừng nghỉ của Nga, khiến cuộc sống ngày càng trở nên bấp bênh đối với dân số hơn 600.000 người một chút."
+      },
+      {
+        "en": "\"The challenges the city is facing right now are extremely difficult,\" Zelensky said on Monday.",
+        "vi": "“Những thách thức mà thành phố đang phải đối mặt hiện nay là vô cùng khó khăn”, ông Zelensky nói hôm thứ Hai."
+      },
+      {
+        "en": "Zaporizhzhia's location puts it closer to the front line than any other major Ukrainian city. Russian forces are less than 20 miles (32km) to the south.",
+        "vi": "Vị trí của Zaporizhzhia khiến nó gần tiền tuyến hơn bất kỳ thành phố lớn nào khác của Ukraine. Lực lượng Nga cách đó chưa đầy 20 dặm (32km) về phía nam."
+      },
+      {
+        "en": "From the city's regional military administration came the latest grim statistics: six more people killed and 17 injured in the previous 24 hours.",
+        "vi": "Cơ quan quản lý quân sự khu vực của thành phố đưa ra số liệu thống kê nghiệt ngã mới nhất: có thêm 6 người thiệt mạng và 17 người bị thương trong 24 giờ trước đó."
+      },
+      {
+        "en": "According to city officials, 49 people have been killed and 373 injured in Zaporizhzhia since the start of the month as Russian forces target the city with drones, missiles and glide bombs.",
+        "vi": "Theo các quan chức thành phố, 49 người đã thiệt mạng và 373 người bị thương ở Zaporizhzhia kể từ đầu tháng khi lực lượng Nga tấn công vào thành phố bằng máy bay không người lái, tên lửa và bom lượn."
+      },
+      {
+        "en": "Like Kyiv, Zaporizhzhia straddles the wide Dnipro River. That is why Russia's focus on a number of key bridges presents a particular challenge: two other crossings are now out of action, and residents hoping to reach downtown Zaporizhzhia must now cross the city's last undamaged bridge, where traffic jams can last for hours.",
+        "vi": "Giống như Kyiv, Zaporizhzhia nằm dọc theo Sông Dnipro rộng lớn. Đó là lý do tại sao việc Nga tập trung vào một số cây cầu quan trọng đặt ra một thách thức đặc biệt: hai cây cầu giao cắt khác hiện không hoạt động và người dân hy vọng đến được trung tâm thành phố Zaporizhzhia giờ phải băng qua cây cầu cuối cùng không bị hư hại của thành phố, nơi tình trạng ùn tắc giao thông có thể kéo dài hàng giờ."
+      },
+      {
+        "en": "![Image 2: Satellite map of Zaporizhzhia in southern Ukraine, showing the Dnipro River winding through the city. The hydroelectric dam, Vantovyy bridge and an old church are marked, alongside the nearby settlements of Khortytsia and Kosmichnyi either side of the river. An inset map shows the location within Ukraine.",
+        "vi": "![Hình 2: Bản đồ vệ tinh của Zaporizhzhia ở miền nam Ukraine, cho thấy sông Dnipro uốn lượn qua thành phố. Đập thủy điện, cầu Vantovyy và một nhà thờ cổ được đánh dấu, cùng với các khu định cư gần đó là Khortytsia và Kosmichnyi ở hai bên bờ sông. Một bản đồ nhỏ hiển thị vị trí ở Ukraine."
+      },
+      {
+        "en": "](https://ichef.bbci.co.uk/ace/standard/1600/cpsprodpb/4f00/live/27993490-fd57-11f1-b462-6bbda1ac84cb.png)",
+        "vi": "](https://ichef.bbci.co.uk/ace/standard/1600/cpsprodpb/4f00/live/27993490-fd57-11f1-b462-6bbda1ac84cb.png)"
+      },
+      {
+        "en": "A classical dancer, Natalia Korobochka, was killed as she drove home on 16 December.",
+        "vi": "Một vũ công cổ điển, Natalia Korobochka, đã thiệt mạng khi lái xe về nhà vào ngày 16 tháng 12."
+      },
+      {
+        "en": "\"We were all in shock,\" says 37-year old Olha Donik, director and artistic director of the municipal theatre group Dim Aktora (House of the Actor).",
+        "vi": "Olha Donik, 37 tuổi, giám đốc và giám đốc nghệ thuật của nhóm kịch thành phố Dim Aktora (House of the Actor) cho biết: “Tất cả chúng tôi đều bị sốc”."
+      },
+      {
+        "en": "\"We still haven't come to terms with this grief. We're still mourning her.\"",
+        "vi": "\"Chúng tôi vẫn chưa chấp nhận được nỗi đau này. Chúng tôi vẫn đang thương tiếc cô ấy.\""
+      },
+      {
+        "en": "Residents have felt a sharp increase in the number of attacks in recent weeks.",
+        "vi": "Người dân cảm thấy số vụ tấn công tăng mạnh trong những tuần gần đây."
+      },
+      {
+        "en": "\"We have a lot of shelling every day,\" 38-year-old freelance translator Ganna Shkulipa says.",
+        "vi": "Ganna Shkulipa, dịch giả tự do 38 tuổi, nói: “Chúng tôi gặp rất nhiều cuộc pháo kích mỗi ngày."
+      },
+      {
+        "en": "With businesses closing or moving to remote working and some people leaving the city, every aspect of life in Zaporizhzhia has been affected.",
+        "vi": "Với việc các doanh nghiệp đóng cửa hoặc chuyển sang làm việc từ xa và một số người rời khỏi thành phố, mọi khía cạnh của cuộc sống ở Zaporizhzhia đều bị ảnh hưởng."
+      },
+      {
+        "en": "Like many residents, Olha has witnessed attacks while moving around the city, including a missile which struck a nearby bridge as she was crossing the river last week.",
+        "vi": "Giống như nhiều người dân, Olha đã chứng kiến ​​các cuộc tấn công khi di chuyển quanh thành phố, bao gồm cả một tên lửa bắn trúng cây cầu gần đó khi cô đang băng qua sông vào tuần trước."
+      },
+      {
+        "en": "\"It happened right in front of me,\" she says. \"This has a serious impact on people's emotional well-being.\"",
+        "vi": "“Nó xảy ra ngay trước mặt tôi,” cô nói. \"Điều này có tác động nghiêm trọng đến sức khỏe tinh thần của mọi người.\""
+      },
+      {
+        "en": "Residents reacted with shock last Friday when a Russian strike destroyed the city's Church of the Intercession of the Holy Mother of God, a modern reconstruction of a Cossack-style wooden church.",
+        "vi": "Người dân đã phản ứng bằng cú sốc vào thứ Sáu tuần trước khi một cuộc tấn công của Nga đã phá hủy Nhà thờ Cầu thay của Đức Thánh Mẫu Thiên Chúa của thành phố, một công trình tái thiết hiện đại của một nhà thờ bằng gỗ theo phong cách Cossack."
+      },
+      {
+        "en": "Three 18th Century Cossack-era ships were destroyed in a nearby museum, five days earlier.",
+        "vi": "Ba con tàu thời Cossack thế kỷ 18 đã bị phá hủy trong một bảo tàng gần đó, 5 ngày trước đó."
+      },
+      {
+        "en": "\"The Kremlin should spare the world its sermons about Christian values and its lectures on history,\" Ukraine's Foreign Minister Andrii Sybiha declared.",
+        "vi": "Ngoại trưởng Ukraine Andrii Sybiha tuyên bố: “Điện Kremlin nên miễn cho thế giới những bài giảng về các giá trị Kitô giáo và các bài giảng về lịch sử”."
+      },
+      {
+        "en": "\"These losses extend far beyond Ukraine. They diminish Europe's historical and cultural heritage.\"",
+        "vi": "\"Những mất mát này vượt xa Ukraine. Chúng làm suy giảm di sản lịch sử và văn hóa của châu Âu.\""
+      },
+      {
+        "en": "When a glide bomb damaged Olha's small theatre space on Khortytsia Island, in the middle of the city, staff moved swiftly to move the group's equipment to a new location in the city centre, just in time to stage the premiere of a new dance performance.",
+        "vi": "Khi một quả bom lượn làm hư hại không gian nhà hát nhỏ của Olha trên đảo Khortytsia, ngay giữa thành phố, các nhân viên đã nhanh chóng di chuyển thiết bị của nhóm đến một địa điểm mới ở trung tâm thành phố, đúng lúc để tổ chức buổi ra mắt buổi biểu diễn khiêu vũ mới."
+      },
+      {
+        "en": "Despite the difficulty, and danger, of moving around the city, Olha says the audience was larger than expected.",
+        "vi": "Bất chấp khó khăn và nguy hiểm khi di chuyển quanh thành phố, Olha cho biết lượng khán giả vẫn đông hơn dự kiến."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-ntrumpdojfiles",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-21",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files",
+    "titleEn": "The lawsuits are starting. When could we see more Epstein files?",
+    "titleVi": "Các vụ kiện đang bắt đầu. Khi nào chúng ta có thể xem thêm các tập tin Epstein?",
+    "summaryVi": "Du khách xem dòng thời gian của các sự kiện tại Phòng đọc Tưởng niệm Donald J. Trump và Jeffrey Epstein, một nơi tưởng nhớ những người sống sót và nạn nhân tron...",
+    "paragraphs": [
+      {
+        "en": "Visitors look at a timeline of events at the Donald J. Trump and Jeffrey Epstein Memorial Reading Room, a tribute to the survivors and victims of Epstein's crimes, where millions of pages of the Epstein files are displayed in New York City. Angela Weiss/AFPhide caption",
+        "vi": "Du khách xem dòng thời gian của các sự kiện tại Phòng đọc Tưởng niệm Donald J. Trump và Jeffrey Epstein, một nơi tưởng nhớ những người sống sót và nạn nhân trong tội ác của Epstein, nơi hàng triệu trang hồ sơ của Epstein được trưng bày ở Thành phố New York. Chú thích của Angela Weiss/AFPhide"
+      },
+      {
+        "en": "It has been less than a week since the Republican-led Congress voted in a rare act of defiance to override President Trump's veto on a second Jeffrey Epstein transparency bill. Since then, survivors, lawmakers and states have taken advantage of their new ability to sue the Justice Department for the release of more files related to the convicted sex offender.",
+        "vi": "Chưa đầy một tuần kể từ khi Quốc hội do Đảng Cộng hòa lãnh đạo bỏ phiếu trong một hành động thách thức hiếm hoi nhằm bác bỏ quyền phủ quyết của Tổng thống Trump đối với dự luật minh bạch thứ hai của Jeffrey Epstein. Kể từ đó, những người sống sót, các nhà lập pháp và các bang đã tận dụng khả năng mới của mình để kiện Bộ Tư pháp yêu cầu công bố thêm hồ sơ liên quan đến tội phạm tình dục bị kết án."
+      },
+      {
+        "en": "Just 48 hours after the law's passage, survivors of Epstein's abuse filed two lawsuits against the DOJ accusing the department of withholding documents related to the disgraced financier. Then, Oklahoma's attorney general did the same. All three suits named Attorney General Todd Blanche as a defendant.",
+        "vi": "Chỉ 48 giờ sau khi luật được thông qua, những người sống sót sau vụ lạm dụng của Epstein đã đệ đơn kiện DOJ cáo buộc bộ này giữ lại các tài liệu liên quan đến nhà tài chính bị thất sủng. Sau đó, tổng chưởng lý của Oklahoma cũng làm như vậy. Cả ba vụ kiện đều nêu tên Bộ trưởng Tư pháp Todd Blanche là bị cáo."
+      },
+      {
+        "en": "Blanche said he plans to challenge the law in court. Both he and the president call parts of it unconstitutional. The DOJ has repeatedly said it released nearly 3.5 million files to comply with the first Epstein Files Transparency Act.",
+        "vi": "Blanche cho biết ông có kế hoạch thách thức luật pháp tại tòa án. Cả ông và tổng thống đều gọi một số phần trong đó là vi hiến. DOJ đã nhiều lần cho biết họ đã phát hành gần 3,5 triệu tệp để tuân thủ Đạo luật minh bạch tệp Epstein đầu tiên."
+      },
+      {
+        "en": "The law aims to amend that first Epstein law, which required the release of millions of DOJ documents. Lawmakers and survivors of Epstein's abuse say there are millions of documents that have still not been made public, and within the documents that are released, sloppy redactions cover names of potential co-conspirators. Now, they have a pathway to sue the DOJ over these complaints.",
+        "vi": "Luật này nhằm mục đích sửa đổi luật Epstein đầu tiên, yêu cầu công bố hàng triệu tài liệu DOJ. Các nhà lập pháp và những người sống sót sau vụ lạm dụng của Epstein nói rằng có hàng triệu tài liệu vẫn chưa được công khai và trong các tài liệu được công bố, những nội dung trình bày cẩu thả bao gồm tên của những kẻ đồng mưu tiềm năng. Giờ đây, họ đã có cách để kiện DOJ về những khiếu nại này."
+      },
+      {
+        "en": "The law also allows members of Congress to request access to unredacted records and receive them within days. If members don't receive the documents, the DOJ must provide a written explanation, the law says.",
+        "vi": "Luật cũng cho phép các thành viên Quốc hội yêu cầu quyền truy cập vào các hồ sơ chưa được biên tập và nhận chúng trong vòng vài ngày. Luật quy định nếu các thành viên không nhận được tài liệu, DOJ phải đưa ra lời giải thích bằng văn bản."
+      },
+      {
+        "en": "The incoming chair of the House Oversight Committee, Rep. Robert Garcia, D-Calif., immediately exercised this authority. Garcia sent a letter to the DOJ the day the bill became law, requesting a number of files, including all those related to Epstein and President Trump.",
+        "vi": "Chủ tịch sắp tới của Ủy ban Giám sát Hạ viện, Dân biểu Robert Garcia, D-Calif., ngay lập tức thực thi quyền này. Garcia đã gửi thư cho DOJ vào ngày dự luật trở thành luật, yêu cầu một số hồ sơ, bao gồm tất cả những hồ sơ liên quan đến Epstein và Tổng thống Trump."
+      },
+      {
+        "en": "Rep. Robert Garcia, D-Calif., pictured in June, sent a letter to the DOJ the day the new Epstein bill became law requesting a number of files, including all those related to Epstein and President Trump. Tom Brenner/Getty Images North Americahide caption",
+        "vi": "Dân biểu Robert Garcia, D-Calif., Trong ảnh vào tháng 6, đã gửi một lá thư cho DOJ vào ngày dự luật Epstein mới trở thành luật yêu cầu một số hồ sơ, bao gồm tất cả những hồ sơ liên quan đến Epstein và Tổng thống Trump. Hình ảnh Tom Brenner/Getty Bắc Mỹẩn chú thích"
+      },
+      {
+        "en": "\"This is an open invitation, Mr. President,\" Garcia said on the steps of the Capitol on Thursday, just before both the House and Senate overwhelmingly voted to override Trump's veto. \"If you're watching right now, we would love to have you before the Oversight Committee so you can explain to the American public why you continue to disrespect survivors.\"",
+        "vi": "“Đây là một lời mời mở, thưa Tổng thống,” Garcia nói trên bậc thềm của Điện Capitol hôm thứ Năm, ngay trước khi cả Hạ viện và Thượng viện bỏ phiếu áp đảo để bác bỏ quyền phủ quyết của Trump. “Nếu bạn đang xem ngay bây giờ, chúng tôi muốn bạn có mặt trước Ủy ban Giám sát để bạn có thể giải thích cho công chúng Mỹ lý do tại sao bạn tiếp tục thiếu tôn trọng những người sống sót.”"
+      },
+      {
+        "en": "White House spokeswoman Lauren Bis said in a statement that the bill is unconstitutional and would weaken protections for survivors. Trump is now calling on Congress to pass an alternate bill called the Epstein Victims Bill of Rights.",
+        "vi": "Người phát ngôn Nhà Trắng Lauren Bis cho biết trong một tuyên bố rằng dự luật này vi hiến và sẽ làm suy yếu khả năng bảo vệ những người sống sót. Trump hiện đang kêu gọi Quốc hội thông qua một dự luật thay thế có tên là Dự luật về Quyền của Nạn nhân Epstein."
+      },
+      {
+        "en": "The president has maintained that his friendship with the disgraced financier ended long before his 2008 conviction for solicitation of prostitution with a minor.",
+        "vi": "Tổng thống khẳng định rằng tình bạn của ông với nhà tài chính bị thất sủng đã kết thúc từ lâu trước khi ông bị kết án năm 2008 về tội lôi kéo mại dâm với trẻ vị thành niên."
+      },
+      {
+        "en": "Epstein died in prison about a month after a 2019 arrest on sex-trafficking charges. His death was ruled a suicide.",
+        "vi": "Epstein chết trong tù khoảng một tháng sau khi bị bắt năm 2019 vì tội buôn bán tình dục. Cái chết của ông được cho là một vụ tự sát."
+      },
+      {
+        "en": "Still, more lawsuits are expected. California's attorney general sent a letter to the DOJ last Friday demanding access to more documents and threatening a lawsuit if the Justice Department does not comply.",
+        "vi": "Tuy nhiên, nhiều vụ kiện được mong đợi. Tổng chưởng lý California đã gửi thư cho DOJ vào thứ Sáu tuần trước yêu cầu quyền truy cập vào nhiều tài liệu hơn và đe dọa sẽ khởi kiện nếu Bộ Tư pháp không tuân thủ."
+      },
+      {
+        "en": "In New Mexico, where Epstein owned the Zorro Ranch property, state Attorney General Raúl Torrez had already filed a lawsuit, in August, against the DOJ, accusing it of blocking access to unredacted Epstein files.",
+        "vi": "Tại New Mexico, nơi Epstein sở hữu tài sản Zorro Ranch, Bộ trưởng Tư pháp bang Raúl Torrez vào tháng 8 đã đệ đơn kiện DOJ, cáo buộc Bộ này chặn quyền truy cập vào các tập tin Epstein chưa được xác minh."
+      },
+      {
+        "en": "Former federal prosecutors and legal experts tell NPR it could take time for more files to be released: It's now up to the courts to decide.",
+        "vi": "Các cựu công tố viên liên bang và chuyên gia pháp lý nói với NPR rằng có thể phải mất thời gian để công bố nhiều hồ sơ hơn: Giờ đây việc quyết định tùy thuộc vào tòa án."
+      },
+      {
+        "en": "\"We are still looking at months of litigation on some of these issues,\" said Jessica Roth, a professor at Cardozo School of Law, on Blanche's objections to the law. \"Potentially years, but it's not going to happen overnight.\"",
+        "vi": "Jessica Roth, giáo sư tại Trường Luật Cardozo, cho biết: “Chúng tôi vẫn đang xem xét các vụ kiện tụng kéo dài nhiều tháng về một số vấn đề này”. “Có thể là nhiều năm, nhưng nó sẽ không xảy ra chỉ sau một đêm.”"
+      },
+      {
+        "en": "The first Epstein Files Transparency Act specified that the release of documents should be public and published \"in a searchable and downloadable format.\" In response, the DOJ set up a public database called the \"Epstein Library.\"",
+        "vi": "Đạo luật minh bạch tệp Epstein đầu tiên quy định rằng việc phát hành tài liệu phải được công khai và xuất bản “ở định dạng có thể tìm kiếm và tải xuống”. Để đáp lại, DOJ đã thiết lập một cơ sở dữ liệu công cộng có tên là \"Thư viện Epstein\"."
+      },
+      {
+        "en": "This new law provides a mechanism to enforce the release of more files. The DOJ could at any point release the millions of documents that both lawmakers and survivors claim are still in its possession, but this law allows specific parties to sue the DOJ for that release.",
+        "vi": "Luật mới này cung cấp một cơ chế để thực thi việc phát hành nhiều tập tin hơn. DOJ bất cứ lúc nào cũng có thể công bố hàng triệu tài liệu mà cả nhà lập pháp và những người sống sót cho rằng vẫn thuộc quyền sở hữu của họ, nhưng luật này cho phép các bên cụ thể kiện DOJ về việc công bố đó."
+      },
+      {
+        "en": "\"It's not just a repeat of what was before,\" said Barbara McQuade, a professor at the University of Michigan Law School. \"I mean, they've already been ordered to produce all of [the documents related to Epstein].\"",
+        "vi": "Barbara McQuade, giáo sư tại Trường Luật Đại học Michigan, cho biết: “Đây không chỉ là sự lặp lại những gì trước đây”. “Ý tôi là, họ đã được lệnh xuất trình tất cả [các tài liệu liên quan đến Epstein].”"
+      },
+      {
+        "en": "Roth, also a former federal prosecutor, said she does not expect a massive public database immediately available with the passage of this law. Rather, further litigation will reveal whether more documents will be released directly to the public or just to the people who brought the suits, Roth and other legal experts said.",
+        "vi": "Roth, cũng là cựu công tố viên liên bang, cho biết bà không mong đợi một cơ sở dữ liệu công cộng khổng lồ sẽ có sẵn ngay sau khi luật này được thông qua. Thay vào đó, các vụ kiện tụng tiếp theo sẽ tiết lộ liệu nhiều tài liệu hơn sẽ được công bố trực tiếp ra công chúng hay chỉ cho những người đưa ra vụ kiện, Roth và các chuyên gia pháp lý khác cho biết."
+      },
+      {
+        "en": "\"The law reflects a complete lack of trust in the Department of Justice by Congress,\" Roth said.",
+        "vi": "Roth nói: “Luật phản ánh sự thiếu tin tưởng hoàn toàn của Quốc hội vào Bộ Tư pháp."
+      },
+      {
+        "en": "The law gives states a powerful tool to access unredacted documents for their own investigations. States can now pursue federal charges that the DOJ declined to prosecute or specific state charges.",
+        "vi": "Luật này cung cấp cho các tiểu bang một công cụ mạnh mẽ để truy cập các tài liệu chưa được biên tập lại cho các cuộc điều tra của riêng họ. Giờ đây, các tiểu bang có thể theo đuổi các cáo buộc liên bang mà DOJ đã từ chối truy tố hoặc các cáo buộc cụ thể của tiểu bang."
+      },
+      {
+        "en": "\"The real key here is that states are now going to have access to these documents and can pursue charges,\" McQuade, the University of Michigan professor, said. \"This removes [Trump's] DOJ as the gatekeeper.\"",
+        "vi": "McQuade, giáo sư Đại học Michigan, cho biết: “Chìa khóa thực sự ở đây là các bang giờ đây sẽ có quyền truy cập vào những tài liệu này và có thể theo đuổi các cáo buộc”. \"Điều này loại bỏ DOJ của [Trump] làm người gác cổng.\""
+      },
+      {
+        "en": "President Trump, in his veto message, pushed back on this section of the law, saying it \"seeks to override the basic structure that has made America the Greatest Nation in History\" and would undo the work of the Justice Department to protect survivors' identities.",
+        "vi": "Tổng thống Trump, trong thông điệp phủ quyết của mình, đã bác bỏ phần luật này, nói rằng nó \"tìm cách hủy bỏ cấu trúc cơ bản đã đưa nước Mỹ trở thành quốc gia vĩ đại nhất trong lịch sử\" và sẽ hủy bỏ công việc của Bộ Tư pháp trong việc bảo vệ danh tính của những người sống sót."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-21",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action?traffic_source=rss",
+    "titleEn": "US issues travel restrictions on four members of UK-based Palestine Action",
+    "titleVi": "Hoa Kỳ ban hành hạn chế đi lại đối với bốn thành viên của Tổ chức Hành động Palestine có trụ sở tại Anh",
+    "summaryVi": "Người đồng sáng lập cáo buộc chính phủ Hoa Kỳ tìm cách gây ảnh hưởng đến việc thu hút các thành viên của nhóm ủng hộ Palestine ở Vương quốc Anh....",
+    "paragraphs": [
+      {
+        "en": "Cofounder accuses US government of seeking to influence UK appeal of members of pro-Palestine group.",
+        "vi": "Người đồng sáng lập cáo buộc chính phủ Hoa Kỳ tìm cách gây ảnh hưởng đến việc thu hút các thành viên của nhóm ủng hộ Palestine ở Vương quốc Anh."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-21",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss",
+    "titleEn": "Survivors return to Sudan town amid allegations of RSF water poisoning",
+    "titleVi": "Những người sống sót trở về thị trấn Sudan trong bối cảnh bị cáo buộc ngộ độc nước RSF",
+    "summaryVi": "Các cuộc điều tra phát hiện ra bằng chứng về vụ ngộ độc nước có chủ ý liên quan đến cái chết ở al-Hilaliya của Sudan....",
+    "paragraphs": [
+      {
+        "en": "Investigations uncover evidence of deliberate water poisoning linked to deaths in Sudan’s al-Hilaliya.",
+        "vi": "Các cuộc điều tra phát hiện ra bằng chứng về vụ ngộ độc nước có chủ ý liên quan đến cái chết ở al-Hilaliya của Sudan."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-mpaccountshtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "economy",
+      "tech"
+    ],
+    "date": "2026-12-21",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html",
+    "titleEn": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
+    "titleVi": "Elon Musk và SpaceX quyên góp 20 tỷ USD cho tài khoản Trump dành cho trẻ em",
+    "summaryVi": "$1/tuần cho năm đầu tiên của bạnNhật ký trong[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytime...",
+    "paragraphs": [
+      {
+        "en": "$1/week for your first yearLog in[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3FcampaignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F21%252Fbusiness%252Felon-musk-spacex-trump-accounts.html&asset=masthead)",
+        "vi": "$1/tuần cho năm đầu tiên của bạnNhật ký trong[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3F chiến dịchId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F21%252Fbusiness%252Felon-musk-spacex-trump-accounts.html&asset=masthead)"
+      },
+      {
+        "en": "* U.S. * Politics * New York * California * Education * Health * Obituaries * Science * Climate * Weather * Sports * Business * Tech * The Upshot * The Magazine",
+        "vi": "* Hoa Kỳ * Chính trị * New York * California * Giáo dục * Y tế * Cáo phó * Khoa học * Khí hậu * Thời tiết * Thể thao * Kinh doanh * Công nghệ * Kết quả cuối cùng * Tạp chí"
+      },
+      {
+        "en": "* Donald Trump * Supreme Court * Congress * Immigration * Abortion * Latest Polls",
+        "vi": "* Donald Trump * Tòa án tối cao * Quốc hội * Nhập cư * Phá thai * Cuộc thăm dò mới nhất"
+      },
+      {
+        "en": "* The Morning Make sense of the day’s news and ideas. * The Evening Catch up on big news, and wind down to end your day.",
+        "vi": "* Buổi sáng Tìm hiểu tin tức và ý tưởng trong ngày. * Buổi tối Cập nhật những tin tức quan trọng và thư giãn để kết thúc một ngày của bạn."
+      },
+      {
+        "en": "* World * Africa * Americas * Asia * Australia * Canada * Europe * Middle East * Science * Climate * Weather * Health * Obituaries",
+        "vi": "* Thế giới * Châu Phi * Châu Mỹ * Châu Á * Úc * Canada * Châu Âu * Trung Đông * Khoa học * Khí hậu * Thời tiết * Sức khỏe * Cáo phó"
+      },
+      {
+        "en": "* Middle East Crisis * Russia-Ukraine War * China International Relations * The Global Profile * Leer en Español",
+        "vi": "* Khủng hoảng Trung Đông * Chiến tranh Nga-Ukraine * Quan hệ quốc tế Trung Quốc * Hồ sơ toàn cầu * Leer en Español"
+      },
+      {
+        "en": "* The World A guide to understanding the news, made for readers around the globe.",
+        "vi": "* Thế giới Hướng dẫn hiểu tin tức, dành cho độc giả trên toàn cầu."
+      },
+      {
+        "en": "* Your Places: Global Update The latest news for any part of the world you select. * Canada Letter Backstories and analysis from our Canadian correspondents.",
+        "vi": "* Địa điểm của bạn: Cập nhật toàn cầu Tin tức mới nhất về bất kỳ nơi nào trên thế giới mà bạn chọn. * Câu chuyện và phân tích về Thư Canada từ các phóng viên Canada của chúng tôi."
+      },
+      {
+        "en": "* Business * Tech * Economy * Media * Finance and Markets * DealBook * Personal Tech * Energy Transition * Your Money",
+        "vi": "* Kinh doanh * Công nghệ * Kinh tế * Truyền thông * Tài chính và Thị trường * Sổ giao dịch * Công nghệ cá nhân * Chuyển đổi năng lượng * Tiền của bạn"
+      },
+      {
+        "en": "* DealBook The most crucial business and policy news you need to know. * On Tech Our best tech reporting from the week.",
+        "vi": "* DealBook Những tin tức chính sách và kinh doanh quan trọng nhất mà bạn cần biết. * Về công nghệ Báo cáo công nghệ tốt nhất của chúng tôi trong tuần."
+      },
+      {
+        "en": "* Hard Fork Our tech journalists help you make sense of the rapidly changing tech world.",
+        "vi": "* Hard Fork Các nhà báo công nghệ của chúng tôi giúp bạn hiểu được thế giới công nghệ đang thay đổi nhanh chóng."
+      },
+      {
+        "en": "* Today's Arts * Book Review * Best Sellers * Dance * Movies * Music * Television * Theater * Pop Culture * T Magazine * Visual Arts",
+        "vi": "* Nghệ thuật ngày nay * Đánh giá sách * Sách bán chạy nhất * Khiêu vũ * Phim * Âm nhạc * Truyền hình * Sân khấu * Văn hóa đại chúng * Tạp chí T * Nghệ thuật tạo hình"
+      },
+      {
+        "en": "* 100 Best Movies of the 21st Century * Critic’s Picks * What to Read * What to Watch * What to Listen To * 5 Minutes to Make You Love Music",
+        "vi": "* 100 Phim Hay Nhất Thế Kỷ 21 * Lựa Chọn Của Nhà Phê Bình * Đọc Gì * Xem Gì * Nghe Gì * 5 Phút Khiến Bạn Yêu Âm Nhạc"
+      },
+      {
+        "en": "* Books Reviews, news and features to help you find your next read. * Watching Streaming TV and movie recommendations.",
+        "vi": "* Đánh giá sách, tin tức và tính năng để giúp bạn tìm lần đọc tiếp theo. * Xem khuyến nghị truyền hình trực tuyến và phim."
+      },
+      {
+        "en": "* Book Review The podcast that takes you inside the literary world. * Popcast Pop music news, new songs and albums, and artists of note.",
+        "vi": "* Đánh giá sách Podcast đưa bạn vào thế giới văn học. * Tin tức nhạc Popcast Popcast, các bài hát và album mới cũng như các nghệ sĩ nổi tiếng."
+      },
+      {
+        "en": "* All Lifestyle * Well * Travel * Style * Real Estate * Food * Love * Your Money * Personal Tech * T Magazine",
+        "vi": "* Tất cả phong cách sống * Vâng * Du lịch * Phong cách * Bất động sản * Thức ăn * Tình yêu * Tiền của bạn * Công nghệ cá nhân * Tạp chí T"
+      },
+      {
+        "en": "* 36 Hours * Ask Well * The Hunt * Modern Love * Where to Eat * Vows * Social Q’s * The Ethicist * Ask the Therapist",
+        "vi": "* 36 giờ * Hỏi kỹ * Cuộc đi săn * Tình yêu hiện đại * Ăn ở đâu * Lời thề * Câu hỏi xã hội * Nhà đạo đức * Hỏi nhà trị liệu"
+      },
+      {
+        "en": "* The Weekender Unwind with stories about culture and the way we live. * Well Essential news and guidance to live your healthiest life.",
+        "vi": "* The Weekender Thư giãn với những câu chuyện về văn hóa và cách sống của chúng ta. * Tin tức và hướng dẫn cần thiết để bạn có cuộc sống khỏe mạnh nhất."
+      },
+      {
+        "en": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens",
+        "vi": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens"
+      },
+      {
+        "en": "* Interesting Times Mapping the new world order through interviews and conversations. * The Opinions You've heard the news, here's what to make of it. * The Ezra Klein Show Discussions of ideas that matter, plus book recommendations.",
+        "vi": "* Thời điểm thú vị Lập bản đồ trật tự thế giới mới thông qua các cuộc phỏng vấn và trò chuyện. * Ý kiến ​​Bạn đã nghe tin tức, đây là những gì bạn có thể hiểu. * The Ezra Klein Show Thảo luận về những ý tưởng quan trọng, cùng với các đề xuất về sách."
+      },
+      {
+        "en": "* Today's Videos * U.S. * Politics * Immigration * NY Region * Science * Business * Culture * Books * Wellness * World * Africa * Americas * Asia * South Asia * Donald Trump * Middle East Crisis * Russia-Ukraine Crisis * Visual Investigations * Opinion Video",
+        "vi": "* Video hôm nay * Hoa Kỳ * Chính trị * Nhập cư * Vùng NY * Khoa học * Kinh doanh * Văn hóa * Sách * Sức khỏe * Thế giới * Châu Phi * Châu Mỹ * Châu Á * Nam Á * Donald Trump * Khủng hoảng Trung Đông * Khủng hoảng Nga-Ukraine * Điều tra trực quan * Video ý kiến"
+      },
+      {
+        "en": "* The Headlines * The Daily * Hard Fork * The Ezra Klein Show * The Opinions * Serial Productions * The Book Review Podcast * Modern Love * Popcast * Cannonball * The Interview * The Wirecutter Show * Pablo Torre Finds Out",
+        "vi": "* Tiêu đề * Hàng ngày * Hard Fork * Buổi biểu diễn của Ezra Klein * Ý kiến ​​* Sản xuất nối tiếp * Podcast đánh giá sách * Tình yêu hiện đại * Popcast * Cannonball * Cuộc phỏng vấn * The Wirecutter Show * Pablo Torre phát hiện ra"
+      },
+      {
+        "en": "* The Interview Conversations with the world’s most fascinating people. * The Headlines Your morning listen. Top stories, in 10 minutes. * The Last 12 Weeks A five-part series … on a deadline.",
+        "vi": "* Cuộc trò chuyện phỏng vấn với những người hấp dẫn nhất thế giới. * Các Tiêu Đề Buổi sáng của bạn hãy lắng nghe. Những câu chuyện hàng đầu, trong 10 phút. * 12 Tuần Qua Một loạt bài gồm năm phần… có thời hạn."
+      },
+      {
+        "en": "* Shows Your guide to the best New York Times shows this week. * Serial Be the first to know about our new shows.",
+        "vi": "* Hiển thị hướng dẫn của bạn về các chương trình hay nhất của New York Times trong tuần này. * Serial Hãy là người đầu tiên biết về các chương trình mới của chúng tôi."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-economist-stionsanswered",
+    "source": "The Economist",
+    "sourceKey": "economist",
+    "topics": [
+      "economy",
+      "politics"
+    ],
+    "date": "2026-12-21",
+    "readTime": "8 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.economist.com/international/2026/12/21/the-war-room-newsletter-your-questions-answered",
+    "titleEn": "The War Room newsletter: Your questions answered",
+    "titleVi": "Bản tin Phòng Chiến tranh: Câu hỏi của bạn đã được giải đáp",
+    "summaryVi": "Chủ đề hiện tại * Chiến tranh ở Trung Đông * Chiến tranh ở Ukraine * Địa chính trị * Biến đổi khí hậu * Nền kinh tế thế giới * Trí tuệ nhân tạo * Công cụ theo d...",
+    "paragraphs": [
+      {
+        "en": "Current topics * War in the Middle East * War in Ukraine * Geopolitics * Climate change * The world economy * Artificial intelligence * Trump approval tracker",
+        "vi": "Chủ đề hiện tại * Chiến tranh ở Trung Đông * Chiến tranh ở Ukraine * Địa chính trị * Biến đổi khí hậu * Nền kinh tế thế giới * Trí tuệ nhân tạo * Công cụ theo dõi phê duyệt của Trump"
+      },
+      {
+        "en": "* War in the Middle East * War in Ukraine * Geopolitics * Climate change * The world economy * Artificial intelligence * Trump approval tracker",
+        "vi": "* Chiến tranh ở Trung Đông * Chiến tranh ở Ukraine * Địa chính trị * Biến đổi khí hậu * Nền kinh tế thế giới * Trí tuệ nhân tạo * Công cụ theo dõi phê duyệt của Trump"
+      },
+      {
+        "en": "* The world this week * China * United States * Europe * Britain * Middle East * Africa * Asia * The Americas * International",
+        "vi": "* Thế giới tuần này * Trung Quốc * Hoa Kỳ * Châu Âu * Anh * Trung Đông * Châu Phi * Châu Á * Châu Mỹ * Quốc tế"
+      },
+      {
+        "en": "* Business * Finance & economics * Big Mac index * Economic & financial indicators",
+        "vi": "* Kinh doanh * Tài chính & kinh tế * Chỉ số Big Mac * Các chỉ số kinh tế & tài chính"
+      },
+      {
+        "en": "* Science & technology * Briefing * Graphic detail * Interactives * Special reports * Technology Quarterly * Essay * Primers * Schools brief",
+        "vi": "* Khoa học & công nghệ * Tóm tắt * Chi tiết đồ họa * Tương tác * Báo cáo đặc biệt * Công nghệ hàng quý * Tiểu luận * Sơ lược * Tóm tắt về trường học"
+      },
+      {
+        "en": "* Weekly edition * World in brief * World Ahead * Opinion * United States * Finance & economics * Business * China * Europe * Middle East * Artificial intelligence * Culture * Games",
+        "vi": "* Ấn bản hàng tuần * Tóm tắt về thế giới * World Ahead * Ý kiến ​​* Hoa Kỳ * Tài chính & kinh tế * Kinh doanh * Trung Quốc * Châu Âu * Trung Đông * Trí tuệ nhân tạo * Văn hóa * Trò chơi"
+      },
+      {
+        "en": "Alex Turner, our defence editor, responds to readers in the final edition of 2026",
+        "vi": "Alex Turner, biên tập viên bào chữa của chúng tôi, trả lời độc giả trong ấn bản cuối cùng của năm 2026"
+      },
+      {
+        "en": "_This is the introduction to The War Room, a weekly, subscriber-only newsletter bringing exclusive insights into defence and security._",
+        "vi": "_Đây là phần giới thiệu về The War Room, bản tin hàng tuần chỉ dành cho người đăng ký, cung cấp những hiểu biết độc quyền về quốc phòng và an ninh._"
+      },
+      {
+        "en": "From world leaders to weekly columnists, everyone does better with a word limit",
+        "vi": "Từ các nhà lãnh đạo thế giới đến người phụ trách chuyên mục hàng tuần, mọi người đều làm tốt hơn nếu có giới hạn từ"
+      },
+      {
+        "en": "For those who have not experienced war, songs are a superb way to gain a sense of it, writes Alex Turner, our defence editor, who ranks our readers’ favourite wartime tracks",
+        "vi": "Alex Turner, biên tập viên quốc phòng của chúng tôi, người xếp hạng các bài hát thời chiến yêu thích của độc giả, viết: Đối với những người chưa từng trải qua chiến tranh, các bài hát là một cách tuyệt vời để hiểu về nó."
+      },
+      {
+        "en": "* [](https://www.linkedin.com/company/the-economist/) * [](https://www.instagram.com/theeconomist) * [](https://www.facebook.com/TheEconomist/) * [](https://x.com/theeconomist) * [](https://www.tiktok.com/@theeconomist) * [](https://www.youtube.com/user/economistmagazine) * [](https://www.whatsapp.com/channel/0029VacYweLAe5VlfOBglq3h)",
+        "vi": "* [](https://www.linkedin.com/company/the-economist/) * [](https://www.instagram.com/theeconomist) * [](https://www.facebook.com/TheEconomist/) * [](https://x.com/theeconomist) * [](https://www.tiktok.com/@theeconomist) * [](https://www.youtube.com/user/economistmagazine) * [](https://www.whatsapp.com/channel/0029VacYweLAe5VlfOBglq3h)"
+      },
+      {
+        "en": "* About * Reuse our content * Subscribe * Gift subscriptions * The Economist Pro * SecureDrop",
+        "vi": "* Giới thiệu * Tái sử dụng nội dung của chúng tôi * Đăng ký * Đăng ký quà tặng * The Economist Pro * SecureDrop"
+      },
+      {
+        "en": "* The Economist Group * Economist Enterprise * Economist Enterprise Events * Economist Education Courses",
+        "vi": "* The Economist Group * Economist Enterprise * Sự kiện của Economist Enterprise * Các khóa học giáo dục của Economist"
+      },
+      {
+        "en": "To enhance your experience and ensure our website runs smoothly, we use cookies and similar technologies.",
+        "vi": "Để nâng cao trải nghiệm của bạn và đảm bảo trang web của chúng tôi chạy trơn tru, chúng tôi sử dụng cookie và các công nghệ tương tự."
+      },
+      {
+        "en": "* Terms of use * Privacy * Cookie Policy * Accessibility * Modern Slavery Statement * Sitemap * Your Privacy Choices",
+        "vi": "* Điều khoản sử dụng * Quyền riêng tư * Chính sách cookie * Khả năng truy cập * Tuyên bố về chế độ nô lệ hiện đại * Sơ đồ trang web * Lựa chọn quyền riêng tư của bạn"
+      },
+      {
+        "en": "Registered in England and Wales. No. 236383 | Registered office: The Adelphi, 1-11 John Adam Street, London, WC2N 6HT | VAT Reg No: GB 340 436 876",
+        "vi": "Đã đăng ký ở Anh và xứ Wales. Số 236383 | Văn phòng đăng ký: The Adelphi, 1-11 John Adam Street, London, WC2N 6HT | Mã số VAT: GB 340 436 876"
+      },
+      {
+        "en": "Brand%2F8.0.0.0%2CChromium%2F159.0.8154.112&tw_document_href=https%3A%2F%2Fwww.economist.com%2Finternational%2F2026%2F12%2F21%2Fthe-war-room-newsletter-your-questions-answered&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1797885116320-108019749&tw_session_start=1&twpid=tw.1797885116319.428124873624053346&txn_id=tw-rcdcz-rcest&type=javascript&version=2.4.14)Brand%2F8.0.0.0%2CChromium%2F159.0.8154.112&tw_document_href=https%3A%2F%2Fwww.economist.com%2Finternational%2F2026%2F12%2F21%2Fthe-war-room-newsletter-your-questions-answered&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1797885116320-108019749&tw_session_start=1&twpid=tw.1797885116319.428124873624053346&txn_id=tw-rcdcz-rcest&type=javascript&version=2.4.14)",
+        "vi": "Thương hiệu%2F8.0.0.0%2CChromium%2F159.0.8154.112&tw_document_href=https%3A%2F%2Fwww.economist.com%2Finternational%2F2026%2F12%2F21%2Fthe-war-room-newsletter-your-questions-answered&tw_engaged_ms=2&tw_if rame_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1797885116320-108019749&tw_session_star t=1&twpid=tw.1797885116319.428124873624053346&txn_id=tw-rcdcz-rcest&type=javascript&version=2.4.14) Thương hiệu%2F8.0.0.0%2CChromium%2F159.0.8154.112&tw_document_href=https%3A%2F%2Fwww.economist.com%2Finternational%2F2026%2F12%2F21%2Fthe-war-room-newsletter-your-questions-answered&tw_engaged_ms=2&tw_if rame_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1797885116320-108019749&tw_session_star t=1&twpid=tw.1797885116319.428124873624053346&txn_id=tw-rcdcz-rcest&type=javascript&version=2.4.14)"
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-aljazeera-afficsourcerss",
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
