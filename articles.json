@@ -11,6 +11,54 @@
     "featured": false,
     "isFullText": false,
     "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/malaysias-pm-under-pressure-after-coalition-partner-quits?traffic_source=rss",
+    "titleEn": "Malaysia’s PM under pressure after coalition partner quits",
+    "titleVi": "Malaysia’s PM under pressure after coalition partner quits",
+    "summaryVi": "Malaysia’s Barisan Nasional coalition says it’s withdrawing all its ministers from the government of PM Anwar Ibrahim....",
+    "paragraphs": [
+      {
+        "en": "Malaysia’s Barisan Nasional coalition says it’s withdrawing all its ministers from the government of PM Anwar Ibrahim.",
+        "vi": "Malaysia’s Barisan Nasional coalition says it’s withdrawing all its ministers from the government of PM Anwar Ibrahim."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-21",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/features/2026/12/21/kashmirs-papier-mache-christmas-craft-caught-in-crossfire-of-distant-wars?traffic_source=rss",
+    "titleEn": "Kashmir’s papier-mache Christmas craft caught in crossfire of distant wars",
+    "titleVi": "Kashmir’s papier-mache Christmas craft caught in crossfire of distant wars",
+    "summaryVi": "For decades, Christmas orders provided a crucial source of income for the disputed region's artisans....",
+    "paragraphs": [
+      {
+        "en": "For decades, Christmas orders provided a crucial source of income for the disputed region's artisans.",
+        "vi": "For decades, Christmas orders provided a crucial source of income for the disputed region's artisans."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-21",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
     "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
     "titleEn": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
     "titleVi": "Liên minh chính trị chủ chốt thu hút sự ủng hộ dành cho Thủ tướng Malaysia Anwar Ibrahim",
