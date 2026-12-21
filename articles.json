@@ -1,5 +1,274 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "economy",
+      "tech"
+    ],
+    "date": "2026-12-21",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Four Seasons singer Frankie Valli has died aged 92",
+    "titleVi": "Ca sĩ Four Seasons Frankie Valli qua đời ở tuổi 92",
+    "summaryVi": "* Trang chủ * Tin tức * Thể thao * Kinh doanh * Công nghệ * Sức khỏe * Văn hóa * Nghệ thuật * Du lịch * Trái đất * Âm thanh * Video * Trực tiếp * Phim tài liệu...",
+    "paragraphs": [
+      {
+        "en": "* Home * News * Sport * Business * Technology * Health * Culture * Arts * Travel * Earth * Audio * Video * Live * Documentaries",
+        "vi": "* Trang chủ * Tin tức * Thể thao * Kinh doanh * Công nghệ * Sức khỏe * Văn hóa * Nghệ thuật * Du lịch * Trái đất * Âm thanh * Video * Trực tiếp * Phim tài liệu"
+      },
+      {
+        "en": "Watch: A look back at Frankie Valli's life, after the Four Seasons singer died aged 92",
+        "vi": "Xem: Nhìn lại cuộc đời Frankie Valli sau khi ca sĩ Four Seasons qua đời ở tuổi 92"
+      },
+      {
+        "en": "Frankie Valli, the Four Seasons singer who inspired the musical Jersey Boys, has died at the age of 92.",
+        "vi": "Frankie Valli, ca sĩ Four Seasons, người truyền cảm hứng cho vở nhạc kịch Jersey Boys, đã qua đời ở tuổi 92."
+      },
+      {
+        "en": "The Valli Family and The Four Seasons Organization announced the singer's death via a statement published to his website, where they described Valli as \"a voice that became part of the soundtrack of generations\".",
+        "vi": "Gia đình Valli và Tổ chức Four Seasons đã thông báo về cái chết của nam ca sĩ thông qua một tuyên bố đăng trên trang web của anh ấy, nơi họ mô tả Valli là \"giọng hát đã trở thành một phần nhạc nền của nhiều thế hệ\"."
+      },
+      {
+        "en": "\"Our hearts are broken, but we are filled with gratitude for the years we shared with him and for the extraordinary gift he leaves behind,\" it read.",
+        "vi": "“Trái tim của chúng tôi tan vỡ, nhưng chúng tôi tràn ngập lòng biết ơn vì những năm tháng chúng tôi đã chia sẻ với anh ấy cũng như món quà đặc biệt mà anh ấy đã để lại”, nó viết."
+      },
+      {
+        "en": "The band was behind hits such as Sherry, Big Girls Don't Cry, December '63 (Oh What a Night) and Walk Like a Man. He also had solo success with Can't Take My Eyes Off You and Grease.",
+        "vi": "Ban nhạc đứng sau các bản hit như Sherry, Big Girls Don't Cry, November '63 (Oh What a Night) và Walk Like a Man. Anh ấy cũng đạt được thành công solo với Can't Take My Eyes Off You và Greas."
+      },
+      {
+        "en": "The story of the Four Seasons was also the inspiration for the hugely successful Broadway and West End musical, Jersey Boys.",
+        "vi": "Câu chuyện về Bốn Mùa cũng là nguồn cảm hứng cho vở nhạc kịch Jersey Boys cực kỳ thành công ở Broadway và West End."
+      },
+      {
+        "en": "The family said he spent his final moments \"where he wanted to be - at home, surrounded by the love of his family and closest friends\", and asked for privacy as they mourned the \"tremendous loss\".",
+        "vi": "Gia đình cho biết anh đã trải qua những giây phút cuối cùng của mình \"ở nơi anh muốn - ở nhà, được bao bọc bởi tình yêu thương của gia đình và những người bạn thân nhất\", đồng thời yêu cầu sự riêng tư khi họ thương tiếc \"sự mất mát to lớn\"."
+      },
+      {
+        "en": "In their statement, his family paid tribute to his musical prowess, writing that he was \"known around the world for a voice unlike any other\" and had \"a voice that became part of the soundtrack of generations\".",
+        "vi": "Trong tuyên bố của họ, gia đình anh bày tỏ sự ngưỡng mộ đối với tài năng âm nhạc của anh, viết rằng anh \"được cả thế giới biết đến với một giọng hát không giống bất kỳ ai\" và có \"giọng hát đã trở thành một phần nhạc nền của nhiều thế hệ\"."
+      },
+      {
+        "en": "\"That unmistakable falsetto, his presence, his determination, his humor, and the enormous spirit behind it all were entirely his own.\"",
+        "vi": "\"Cái giọng giả thanh không thể nhầm lẫn đó, sự hiện diện, sự quyết tâm, sự hài hước và tinh thần to lớn đằng sau nó, tất cả đều hoàn toàn là của riêng anh ấy.\""
+      },
+      {
+        "en": "Valli was previously admitted to a Los Angeles hospital in mid-December for an undisclosed illness. His publicist told the BBC's US media partner CBS News that he had received treatment in the intensive care unit.",
+        "vi": "Valli trước đó đã được đưa vào bệnh viện Los Angeles vào giữa tháng 12 vì một căn bệnh không được tiết lộ. Người đại diện của ông nói với CBS News, đối tác truyền thông Hoa Kỳ của BBC rằng ông đã được điều trị trong phòng chăm sóc đặc biệt."
+      },
+      {
+        "en": "His bandmate Bob Gaudio paid tribute, writing that he had lost \"my partner, my dear friend and an irreplaceable part of my life\".",
+        "vi": "Người bạn cùng nhóm của anh ấy, Bob Gaudio, đã bày tỏ lòng kính trọng, viết rằng anh ấy đã mất đi \"người bạn đời, người bạn thân yêu của tôi và một phần không thể thay thế trong cuộc đời tôi\"."
+      },
+      {
+        "en": "\"More than six decades ago, Frankie and I shook hands and made a promise to one another. No elaborate contracts, no lawyers, just two young men who believed in each other and in what we could accomplish together,\" he said.",
+        "vi": "Ông nói: “Hơn sáu thập kỷ trước, Frankie và tôi đã bắt tay và hứa với nhau. Không có hợp đồng phức tạp, không có luật sư, chỉ có hai chàng trai trẻ tin tưởng lẫn nhau và vào những gì chúng tôi có thể cùng nhau đạt được”."
+      },
+      {
+        "en": "\"Of all the agreements I have made in my lifetime, none has meant more to me than that simple handshake.\"",
+        "vi": "\"Trong tất cả những thỏa thuận tôi đã ký trong đời, không có thỏa thuận nào có ý nghĩa với tôi hơn cái bắt tay đơn giản đó.\""
+      },
+      {
+        "en": "A photo from the early 70s shows Valli (centre front) alongside his Four Seasons bandmates, backstage at the Top of the Pops",
+        "vi": "Một bức ảnh từ đầu những năm 70 cho thấy Valli (ở giữa phía trước) cùng với các thành viên ban nhạc Four Seasons của anh ấy, ở hậu trường tại Top of the Pops"
+      },
+      {
+        "en": "Born Francis Castelluccio to an Italian family on May 3, 1934, Valli grew up in the projects in Newark, New Jersey.",
+        "vi": "Sinh ra Francis Castelluccio trong một gia đình người Ý vào ngày 3 tháng 5 năm 1934, Valli lớn lên trong các dự án ở Newark, New Jersey."
+      },
+      {
+        "en": "Though some of his contemporaries became involved in the mafia, his talent led him to a life of performance, where he found success both on the screen and behind a microphone.",
+        "vi": "Mặc dù một số người cùng thời với anh có dính líu đến mafia, nhưng tài năng của anh đã đưa anh đến với cuộc đời biểu diễn, nơi anh đạt được thành công cả trên màn ảnh lẫn sau micro."
+      },
+      {
+        "en": "Valli had roles as mobsters in iconic films and TV series such as Miami Vice, Witness to the Mob and The Sopranos.",
+        "vi": "Valli từng đóng vai những tên cướp trong các bộ phim và phim truyền hình mang tính biểu tượng như Miami Vice, Witness to the Mob và The Sopranos."
+      },
+      {
+        "en": "Valli continued to tour into his 90s, despite online speculation that he was being made to carry on performing.",
+        "vi": "Valli tiếp tục lưu diễn ở tuổi 90, bất chấp những đồn đoán trên mạng rằng ông bị buộc phải tiếp tục biểu diễn."
+      },
+      {
+        "en": "\"I get a chuckle from the comments wondering if someone is forcing me to go on stage,\" he told People in 2024.",
+        "vi": "“Tôi cười khúc khích trước những bình luận tự hỏi liệu có ai đó đang ép tôi lên sân khấu hay không,” anh nói với People vào năm 2024."
+      },
+      {
+        "en": "\"Nobody has ever made me do anything I didn't want to do... I plan to be doing shows as long as I can, delivering that great Four Seasons sound.\"",
+        "vi": "\"Chưa có ai bắt tôi làm bất cứ điều gì mà tôi không muốn làm... Tôi dự định sẽ biểu diễn lâu nhất có thể, mang đến âm thanh Four Seasons tuyệt vời.\""
+      },
+      {
+        "en": "He added: \"Like that line in Jersey Boys, I'm like that bunny on TV, that just keeps going and going and going. Chasing the music.\"",
+        "vi": "Anh ấy nói thêm: \"Giống như câu thoại trong Jersey Boys, tôi giống như chú thỏ trên TV, cứ tiếp tục đi và đi. Theo đuổi âm nhạc.\""
+      },
+      {
+        "en": "* Terms of Use * Subscription Terms * About the BBC * Privacy Policy * Cookies * Do not share or sell my info * Accessibility Help * Contact the BBC * Advertise with us * BBC.com Help & FAQs * Content Index * Set Preferred Source",
+        "vi": "* Điều khoản sử dụng * Điều khoản đăng ký * Giới thiệu về BBC * Chính sách bảo mật * Cookie * Không chia sẻ hoặc bán thông tin của tôi * Trợ giúp về khả năng truy cập * Liên hệ với BBC * Quảng cáo với chúng tôi * Trợ giúp & Câu hỏi thường gặp của BBC.com * Chỉ mục nội dung * Đặt nguồn ưa thích"
+      },
+      {
+        "en": "Copyright 2026 BBC. All rights reserved. The BBC is not responsible for the content of external sites.Read about our approach to external linking.",
+        "vi": "Bản quyền 2026 BBC. Mọi quyền được bảo lưu. BBC không chịu trách nhiệm về nội dung của các trang bên ngoài. Đọc về cách tiếp cận của chúng tôi đối với liên kết bên ngoài."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-21",
+    "readTime": "7 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+    "titleEn": "European investigators to help Serbia establish cause of deadly explosion",
+    "titleVi": "Các nhà điều tra châu Âu giúp Serbia xác định nguyên nhân vụ nổ chết người",
+    "summaryVi": "Một nhóm các nhà điều tra và công tố viên châu Âu dự kiến ​​sẽ đến Serbia vào thứ Hai để giúp xác định nguyên nhân vụ nổ chết người tại một nhà máy sản xuất vũ ...",
+    "paragraphs": [
+      {
+        "en": "A team of European investigators and prosecutors are set to arrive in Serbia on Monday to help establish the cause of a deadly explosion at a munitions plant near Belgrade earlier this month.",
+        "vi": "Một nhóm các nhà điều tra và công tố viên châu Âu dự kiến ​​sẽ đến Serbia vào thứ Hai để giúp xác định nguyên nhân vụ nổ chết người tại một nhà máy sản xuất vũ khí gần Belgrade hồi đầu tháng này."
+      },
+      {
+        "en": "The disaster at the factory at Barič on 12 December killed 16 people and injured more than 1,700.",
+        "vi": "Thảm họa tại nhà máy ở Barič ngày 12 tháng 12 đã khiến 16 người thiệt mạng và hơn 1.700 người bị thương."
+      },
+      {
+        "en": "A US media report has suggested US intelligence believes Russia's military spy agency was behind the explosion. Moscow has previously denied any involvement.",
+        "vi": "Một phương tiện truyền thông Mỹ đưa tin tình báo Mỹ tin rằng cơ quan gián điệp quân sự của Nga đứng đằng sau vụ nổ. Moscow trước đây đã phủ nhận bất kỳ sự liên quan nào."
+      },
+      {
+        "en": "Serbia will handle the main thrust of the investigation and a team from Eurojust - the European agency for cooperation on criminal justice - will help compare suspected sabotage and drone attacks from elsewhere in Europe.",
+        "vi": "Serbia sẽ xử lý trọng tâm chính của cuộc điều tra và một nhóm từ Eurojust - cơ quan hợp tác về tư pháp hình sự của Châu Âu - sẽ giúp so sánh các vụ nghi ngờ phá hoại và tấn công bằng máy bay không người lái từ những nơi khác ở Châu Âu."
+      },
+      {
+        "en": "Eurojust's presence could also help reassure the Serbian public that the investigation will be comprehensive and transparent.",
+        "vi": "Sự hiện diện của Eurojust cũng có thể giúp trấn an công chúng Serbia rằng cuộc điều tra sẽ toàn diện và minh bạch."
+      },
+      {
+        "en": "On Sunday, local media quoted leading Serbian prosecutor Branko Stamenkovic as saying all options remain open when investigating the cause of the incident.",
+        "vi": "Hôm Chủ Nhật, truyền thông địa phương dẫn lời công tố viên hàng đầu Serbia Branko Stamenkovic cho biết mọi phương án vẫn còn bỏ ngỏ khi điều tra nguyên nhân vụ việc."
+      },
+      {
+        "en": "After a meeting of the country's top security body on Saturday, interim Serbian President Aleksandar Čupić said Serbian prosecutors had entered the destroyed site for the first time on Thursday and were not ruling out any possible cause.",
+        "vi": "Sau cuộc họp với cơ quan an ninh hàng đầu của đất nước hôm thứ Bảy, Tổng thống lâm thời Serbia Aleksandar Čupić cho biết các công tố viên Serbia đã vào địa điểm bị phá hủy lần đầu tiên vào thứ Năm và không loại trừ bất kỳ nguyên nhân nào có thể xảy ra."
+      },
+      {
+        "en": "Investigators will now receive international help from Europe, the UK and the United States, as they sift through the devastation looking for forensic evidence.",
+        "vi": "Các nhà điều tra giờ đây sẽ nhận được sự trợ giúp quốc tế từ Châu Âu, Vương quốc Anh và Hoa Kỳ khi họ sàng lọc sự tàn phá để tìm kiếm bằng chứng pháp y."
+      },
+      {
+        "en": "The former Serbian military attache to London, Nikola Lunic, told the BBC that he is confident that investigators will find the true cause.",
+        "vi": "Cựu tùy viên quân sự Serbia tại London, Nikola Lunic, nói với BBC rằng ông tin tưởng rằng các nhà điều tra sẽ tìm ra nguyên nhân thực sự."
+      },
+      {
+        "en": "Several intelligence services across Europe have warned that Russia planned attacks on armaments factories that supply Ukraine.",
+        "vi": "Một số cơ quan tình báo trên khắp châu Âu đã cảnh báo rằng Nga đã lên kế hoạch tấn công các nhà máy sản xuất vũ khí cung cấp cho Ukraine."
+      },
+      {
+        "en": "The Russian government said that such countries will not be considered neutral.",
+        "vi": "Chính phủ Nga cho rằng những nước như vậy sẽ không được coi là trung lập."
+      },
+      {
+        "en": "The New York Times has quoted unnamed US officials and an allied intelligence figure as saying that US intelligence believed Russia's military spy agency was behind the blasts.",
+        "vi": "Tờ New York Times dẫn lời các quan chức Mỹ giấu tên và một nhân vật tình báo đồng minh nói rằng tình báo Mỹ tin rằng cơ quan gián điệp quân sự Nga đứng sau vụ nổ."
+      },
+      {
+        "en": "It also also reported that Serbian factories have quietly been shipping weapons to European intermediaries for use in Ukraine's fight against Russia.",
+        "vi": "Nó cũng báo cáo rằng các nhà máy của Serbia đã âm thầm vận chuyển vũ khí cho các trung gian châu Âu để sử dụng trong cuộc chiến của Ukraine chống lại Nga."
+      },
+      {
+        "en": "A Russian spokeswoman said Moscow was outraged by suggestions of a \"Russian connection\" to the deadly blast.",
+        "vi": "Một phát ngôn viên của Nga cho biết Moscow phẫn nộ trước những gợi ý cho rằng \"có sự liên quan của Nga\" tới vụ nổ chết người."
+      },
+      {
+        "en": "The explosion came at a politically sensitive time in Serbia, as a new government is due to be named this week, and a presidential election will be held next weekend.",
+        "vi": "Vụ nổ xảy ra vào thời điểm nhạy cảm về mặt chính trị ở Serbia, khi chính phủ mới sẽ được thành lập trong tuần này và cuộc bầu cử tổng thống sẽ được tổ chức vào cuối tuần tới."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-easonsobituary",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-21",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/21/847583087/frankie-valli-the-four-seasons-obituary",
+    "titleEn": "Frankie Valli, frontman of Four Seasons and inspiration behind Jersey Boys musical, dies at 92",
+    "titleVi": "Frankie Valli, thủ lĩnh của Four Seasons và nguồn cảm hứng đằng sau vở nhạc kịch Jersey Boys, qua đời ở tuổi 92",
+    "summaryVi": "Frankie Valli, người gốc Newark, đã qua đời ở tuổi 92. Là thủ lĩnh của nhóm The Four Seasons, ông đã thu âm hàng chục bản hit trong những năm 1960 và truyền cảm...",
+    "paragraphs": [
+      {
+        "en": "Newark native Frankie Valli has died at the age of 92. The frontman for the group The Four Seasons, he recorded dozens of hits in the 1960s and inspired the Broadway musical Jersey Boys.",
+        "vi": "Frankie Valli, người gốc Newark, đã qua đời ở tuổi 92. Là thủ lĩnh của nhóm The Four Seasons, ông đã thu âm hàng chục bản hit trong những năm 1960 và truyền cảm hứng cho vở nhạc kịch Broadway Jersey Boys."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-21",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
+    "titleEn": "Two more ships attacked in Hormuz as Iran remains defiant",
+    "titleVi": "Thêm hai tàu bị tấn công ở Hormuz khi Iran vẫn thách thức",
+    "summaryVi": "Ngoại trưởng Abbas Araghchi nói Iran sẽ không 'quỳ gối trước kẻ thù' bất chấp áp lực của Mỹ....",
+    "paragraphs": [
+      {
+        "en": "Foreign Minister Abbas Araghchi says Iran won't 'kneel before the enemy' despite US pressure.",
+        "vi": "Ngoại trưởng Abbas Araghchi nói Iran sẽ không 'quỳ gối trước kẻ thù' bất chấp áp lực của Mỹ."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-21",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
+    "titleEn": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast",
+    "titleVi": "Thẩm phán Lebanon phát lệnh bắt giữ cựu tư lệnh quân đội liên quan vụ nổ Beirut",
+    "summaryVi": "Thẩm phán dẫn đầu cuộc điều tra vụ nổ cảng năm 2020 đã ban hành lệnh bắt giữ các cựu quan chức quân sự cấp cao....",
+    "paragraphs": [
+      {
+        "en": "Judge leading investigation into 2020 port explosion has issued arrest warrants for former senior military officials.",
+        "vi": "Thẩm phán dẫn đầu cuộc điều tra vụ nổ cảng năm 2020 đã ban hành lệnh bắt giữ các cựu quan chức quân sự cấp cao."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-aljazeera-afficsourcerss",
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
