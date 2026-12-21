@@ -4,6 +4,336 @@
     "source": "BBC News",
     "sourceKey": "bbc",
     "topics": [
+      "economy",
+      "politics"
+    ],
+    "date": "2026-12-21",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "titleEn": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "titleVi": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "summaryVi": "* Home * News * Sport * Business * Technology * Health * Culture * Arts * Travel * Earth * Audio * Video * Live * Documentaries...",
+    "paragraphs": [
+      {
+        "en": "* Home * News * Sport * Business * Technology * Health * Culture * Arts * Travel * Earth * Audio * Video * Live * Documentaries",
+        "vi": "* Home * News * Sport * Business * Technology * Health * Culture * Arts * Travel * Earth * Audio * Video * Live * Documentaries"
+      },
+      {
+        "en": "The US Congress has passed export legislation imposing controls on countries building equipment with American-made AI chips, and requiring firms to track semiconductors to prevent smuggling to restricted nations.",
+        "vi": "The US Congress has passed export legislation imposing controls on countries building equipment with American-made AI chips, and requiring firms to track semiconductors to prevent smuggling to restricted nations."
+      },
+      {
+        "en": "The move comes in the wake of increased concern over whether advanced chips were illegally diverted to China and after Jensen Huang, the CEO of top chip maker Nvidia, revealed that he had an affair with a businesswoman suspected of being a Chinese spy.",
+        "vi": "The move comes in the wake of increased concern over whether advanced chips were illegally diverted to China and after Jensen Huang, the CEO of top chip maker Nvidia, revealed that he had an affair with a businesswoman suspected of being a Chinese spy."
+      },
+      {
+        "en": "Lawmakers have been alarmed in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+        "vi": "Lawmakers have been alarmed in recent weeks about the US maintaining its edge over China in the battle for chip technology."
+      },
+      {
+        "en": "The House passed the legislation on Monday in a 331-0 vote, a day after the Senate unanimously passed the package. This is considered to be a veto-proof majority.",
+        "vi": "The House passed the legislation on Monday in a 331-0 vote, a day after the Senate unanimously passed the package. This is considered to be a veto-proof majority."
+      },
+      {
+        "en": "The export control legislation includes new requirements for businesses to track their chips in an effort to stop smuggling. It includes a requirement that US allies restrict more sales of chipmaking equipment to China.",
+        "vi": "The export control legislation includes new requirements for businesses to track their chips in an effort to stop smuggling. It includes a requirement that US allies restrict more sales of chipmaking equipment to China."
+      },
+      {
+        "en": "The bill, which has been backed by both Republican and Democrat lawmakers, incorporates parts of three separate proposed bills: the AI Overwatch act, the Chip Security act and the Match act.",
+        "vi": "The bill, which has been backed by both Republican and Democrat lawmakers, incorporates parts of three separate proposed bills: the AI Overwatch act, the Chip Security act and the Match act."
+      },
+      {
+        "en": "China has said it will take \"resolute measures\" against the bill and accused the US of \"overstretching the concept of national security\" and \"abuse\" of export controls.",
+        "vi": "China has said it will take \"resolute measures\" against the bill and accused the US of \"overstretching the concept of national security\" and \"abuse\" of export controls."
+      },
+      {
+        "en": "\"It took a Nvidia scandal to wake up the American people and that's why these export controls are important to ensure it never happens again,\" Congressman Michael McCaul, a Texas Republican, said on the floor of the House before the vote. \"When the executive fails to do its job, Congress must step up to the plate.\"",
+        "vi": "\"It took a Nvidia scandal to wake up the American people and that's why these export controls are important to ensure it never happens again,\" Congressman Michael McCaul, a Texas Republican, said on the floor of the House before the vote. \"When the executive fails to do its job, Congress must step up to the plate.\""
+      },
+      {
+        "en": "Senator Elizabeth Warren, a Democrat from Massachusetts who will chair the Senate Banking Committee come January, called the effort a \"critical step\" in ensuring advanced American technology does not end up in China's hands.",
+        "vi": "Senator Elizabeth Warren, a Democrat from Massachusetts who will chair the Senate Banking Committee come January, called the effort a \"critical step\" in ensuring advanced American technology does not end up in China's hands."
+      },
+      {
+        "en": "\"Congress has a responsibility to ensure that Big Tech billionaires do not put their profits over our Nation's economic and national security,\" she said.",
+        "vi": "\"Congress has a responsibility to ensure that Big Tech billionaires do not put their profits over our Nation's economic and national security,\" she said."
+      },
+      {
+        "en": "Florida Republican Brian Mast called passing the bill among \"the most consequential national security actions\" taken by this Congress.",
+        "vi": "Florida Republican Brian Mast called passing the bill among \"the most consequential national security actions\" taken by this Congress."
+      },
+      {
+        "en": "Illinois Democrat Bill Foster, on the House floor, added that being able to locate the chips is the first step in making sure that US chips cannot be diverted to China, North Korea, Russia, Iran or other \"bad actors\".",
+        "vi": "Illinois Democrat Bill Foster, on the House floor, added that being able to locate the chips is the first step in making sure that US chips cannot be diverted to China, North Korea, Russia, Iran or other \"bad actors\"."
+      },
+      {
+        "en": "The vote came just before the House was to adjourn for the year. The newly elected Congress, chosen in November's midterm elections, will be sworn in on 3 January.",
+        "vi": "The vote came just before the House was to adjourn for the year. The newly elected Congress, chosen in November's midterm elections, will be sworn in on 3 January."
+      },
+      {
+        "en": "Momentum to pass export-control legislation has been building since Huang came to Capitol Hill earlier this month and testified that he believed that computers with Nvidia's chips were being smuggled into China.",
+        "vi": "Momentum to pass export-control legislation has been building since Huang came to Capitol Hill earlier this month and testified that he believed that computers with Nvidia's chips were being smuggled into China."
+      },
+      {
+        "en": "He was also questioned about his affair with Alice Huang, a former executive at Singapore-based firm Megaspeed, which bought billions of dollars worth of equipment containing Nvidia's advanced AI chips.",
+        "vi": "He was also questioned about his affair with Alice Huang, a former executive at Singapore-based firm Megaspeed, which bought billions of dollars worth of equipment containing Nvidia's advanced AI chips."
+      },
+      {
+        "en": "Huang said neither Nvidia nor its direct customers had transferred chips to China, but that did not seem to ease US lawmakers' concerns.",
+        "vi": "Huang said neither Nvidia nor its direct customers had transferred chips to China, but that did not seem to ease US lawmakers' concerns."
+      },
+      {
+        "en": "In prepared remarks for his classified hearing in front of the House Intelligence Committee, Huang said Nvidia would now retain ownership of its AI systems for overseas operators and it would monitor where its chips are used.",
+        "vi": "In prepared remarks for his classified hearing in front of the House Intelligence Committee, Huang said Nvidia would now retain ownership of its AI systems for overseas operators and it would monitor where its chips are used."
+      },
+      {
+        "en": "Pushback and finger-pointing: Inside Lutnick’s hearing on Nvidia chip smuggling",
+        "vi": "Pushback and finger-pointing: Inside Lutnick’s hearing on Nvidia chip smuggling"
+      },
+      {
+        "en": "Last week, Commerce Secretary Howard Lutnick was grilled by lawmakers on Capitol Hill over the smuggling of advanced AI chips into China.",
+        "vi": "Last week, Commerce Secretary Howard Lutnick was grilled by lawmakers on Capitol Hill over the smuggling of advanced AI chips into China."
+      },
+      {
+        "en": "While pushing back on allegations that he was slow to blacklist Megaspeed, Lutnick acknowledged that chip \"smuggling happens\", but insisted he had worked to close loopholes and deflected blame onto other officials.",
+        "vi": "While pushing back on allegations that he was slow to blacklist Megaspeed, Lutnick acknowledged that chip \"smuggling happens\", but insisted he had worked to close loopholes and deflected blame onto other officials."
+      },
+      {
+        "en": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+        "vi": "Jensen Huang was unsure if he had security clearance. How is that possible?"
+      },
+      {
+        "en": "* Terms of Use * Subscription Terms * About the BBC * Privacy Policy * Cookies * Do not share or sell my info * Accessibility Help * Contact the BBC * Advertise with us * BBC.com Help & FAQs * Content Index * Set Preferred Source",
+        "vi": "* Terms of Use * Subscription Terms * About the BBC * Privacy Policy * Cookies * Do not share or sell my info * Accessibility Help * Contact the BBC * Advertise with us * BBC.com Help & FAQs * Content Index * Set Preferred Source"
+      },
+      {
+        "en": "Copyright 2026 BBC. All rights reserved. The BBC is not responsible for the content of external sites.Read about our approach to external linking.",
+        "vi": "Copyright 2026 BBC. All rights reserved. The BBC is not responsible for the content of external sites.Read about our approach to external linking."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-atstayedwithus",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-21",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us",
+    "titleEn": "2026: The images that stayed with us",
+    "titleVi": "2026: The images that stayed with us",
+    "summaryVi": "Zola, 1, smiles as she turns on an LED light in her family's living room amid a 12-day power outage in Gary, Ind.'s Glen Park neighborhood on Saturday, Aug. 22,...",
+    "paragraphs": [
+      {
+        "en": "Zola, 1, smiles as she turns on an LED light in her family's living room amid a 12-day power outage in Gary, Ind.'s Glen Park neighborhood on Saturday, Aug. 22, 2026. Ashlee Rezin/Sun-Times and WBEZhide caption",
+        "vi": "Zola, 1, smiles as she turns on an LED light in her family's living room amid a 12-day power outage in Gary, Ind.'s Glen Park neighborhood on Saturday, Aug. 22, 2026. Ashlee Rezin/Sun-Times and WBEZhide caption"
+      },
+      {
+        "en": "While many people associate NPR with the stories they hear, member station photojournalists across the network are creating a rich and continually evolving visual record of life in this country.",
+        "vi": "While many people associate NPR with the stories they hear, member station photojournalists across the network are creating a rich and continually evolving visual record of life in this country."
+      },
+      {
+        "en": "Because they live and work in the places they cover, these photographers nurture relationships over time and so are often able to bear witness from an especially intimate perspective. Their sustained presence is particularly meaningful as local newsrooms continue to shrink and disappear, leaving important stories untold. Their work reveals how national stories are experienced locally while also shining a light on the people, places and events unique to their communities.",
+        "vi": "Because they live and work in the places they cover, these photographers nurture relationships over time and so are often able to bear witness from an especially intimate perspective. Their sustained presence is particularly meaningful as local newsrooms continue to shrink and disappear, leaving important stories untold. Their work reveals how national stories are experienced locally while also shining a light on the people, places and events unique to their communities."
+      },
+      {
+        "en": "As 2026 draws to a close, we asked them to look back and share some of the images that stayed with them. Here, in their own words and photographs, is a look back at the year.",
+        "vi": "As 2026 draws to a close, we asked them to look back and share some of the images that stayed with them. Here, in their own words and photographs, is a look back at the year."
+      },
+      {
+        "en": "Happy Canyon Night Show board members Bobby Corey (from left), Ben Maney, Christopher Stuvland and Casey Hunt enjoy cigars atop the Happy Canyon Night Show wagon before the Westward Ho! Parade starts in downtown Pendleton, Ore., during the Pendleton Round-Up on Sept. 18, 2026. Eli Imadali/Oregon Public Broadcastinghide caption",
+        "vi": "Happy Canyon Night Show board members Bobby Corey (from left), Ben Maney, Christopher Stuvland and Casey Hunt enjoy cigars atop the Happy Canyon Night Show wagon before the Westward Ho! Parade starts in downtown Pendleton, Ore., during the Pendleton Round-Up on Sept. 18, 2026. Eli Imadali/Oregon Public Broadcastinghide caption"
+      },
+      {
+        "en": "This summer, I covered the world-famous Pendleton Round-Up, a rodeo that brings over 50,000 fans to the small city of Pendleton, Ore., every year. For two days, I followed my nose, talking to interesting characters, chasing beautiful light and finding off-beat moments to illustrate the teeming life of the rodeo grounds instead of focusing on the arena action. When I saw five pairs of cowboy boots hanging off a wagon during the Westward Ho! Parade, I walked over to capture the moment. Over the years, I've learned just how important it is to play with your craft when you can. Covering heavy news and having little spare time on assignments can be draining, but the Round-Up reminded me to play, reconnecting me with what makes this work so special — the privilege of documenting peoples' lives to bring audiences into all the wonder-strewn little worlds full of humanity and beauty surrounding us._— Eli Imadali, Oregon Public Broadcasting_",
+        "vi": "This summer, I covered the world-famous Pendleton Round-Up, a rodeo that brings over 50,000 fans to the small city of Pendleton, Ore., every year. For two days, I followed my nose, talking to interesting characters, chasing beautiful light and finding off-beat moments to illustrate the teeming life of the rodeo grounds instead of focusing on the arena action. When I saw five pairs of cowboy boots hanging off a wagon during the Westward Ho! Parade, I walked over to capture the moment. Over the years, I've learned just how important it is to play with your craft when you can. Covering heavy news and having little spare time on assignments can be draining, but the Round-Up reminded me to play, reconnecting me with what makes this work so special — the privilege of documenting peoples' lives to bring audiences into all the wonder-strewn little worlds full of humanity and beauty surrounding us._— Eli Imadali, Oregon Public Broadcasting_"
+      },
+      {
+        "en": "Edvin Esmerovic, 18, of South St. Louis, cheers on Bosnia and Herzegovina alongside hundreds of fans at Bevo Caffe Lounge during the team's World Cup round of 32 match against the United States on Wednesday, July 1, 2026, in St. Louis' Bevo neighborhood. The U.S. won 2-0, ending Bosnia and Herzegovina's run in the tournament. Brian Munoz/St. Louis Public Radiohide caption",
+        "vi": "Edvin Esmerovic, 18, of South St. Louis, cheers on Bosnia and Herzegovina alongside hundreds of fans at Bevo Caffe Lounge during the team's World Cup round of 32 match against the United States on Wednesday, July 1, 2026, in St. Louis' Bevo neighborhood. The U.S. won 2-0, ending Bosnia and Herzegovina's run in the tournament. Brian Munoz/St. Louis Public Radiohide caption"
+      },
+      {
+        "en": "Soccer runs through the veins of St. Louis, home to one of the world's largest Bosnian communities. So when Bosnia and Herzegovina qualified for just its second World Cup, the city was electric. I spent much of the summer chasing an answer to one question: How do you photograph what it feels like to be a soccer fan? With a slow shutter speed and a sprinkle of off-camera flash in hand, I squeezed into a packed cafe in the heart of \"Little Bosnia\" alongside hundreds of sweaty, emotionally invested fans for the team's last match — against the United States. While Bosnia fell to the Stars and Stripes, these fans reminded me of the heart and community that sports help flourish. _— Brian Munoz, St. Louis Public Radio_",
+        "vi": "Soccer runs through the veins of St. Louis, home to one of the world's largest Bosnian communities. So when Bosnia and Herzegovina qualified for just its second World Cup, the city was electric. I spent much of the summer chasing an answer to one question: How do you photograph what it feels like to be a soccer fan? With a slow shutter speed and a sprinkle of off-camera flash in hand, I squeezed into a packed cafe in the heart of \"Little Bosnia\" alongside hundreds of sweaty, emotionally invested fans for the team's last match — against the United States. While Bosnia fell to the Stars and Stripes, these fans reminded me of the heart and community that sports help flourish. _— Brian Munoz, St. Louis Public Radio_"
+      },
+      {
+        "en": "Jamilah Maldonado, 13, looks out over Tall Bull Memorial Grounds as it begins to rain during the TallBull Group's welcome home powwow on the grounds in Daniels Park, south of Denver, Colo., on Sept. 5, 2026. McKenzie Lange/Colorado Public Radiohide caption",
+        "vi": "Jamilah Maldonado, 13, looks out over Tall Bull Memorial Grounds as it begins to rain during the TallBull Group's welcome home powwow on the grounds in Daniels Park, south of Denver, Colo., on Sept. 5, 2026. McKenzie Lange/Colorado Public Radiohide caption"
+      },
+      {
+        "en": "When I arrived at the memorial grounds earlier that day, I wasn't sure what story I would tell, but I knew I had to trust my urge to give up a holiday weekend and pursue it. I knew I wanted to connect with the Indigenous youth at the gathering, to explore the ways they participate in and connect with their cultures. Jamilah Maldonado, a member of the Northern Arapaho Tribe, had just exited the powwow's dance circle when we met. As a Native person living in the city, Jamilah said she faces greater challenges in the fight to carry on her cultural traditions. She was dressed head to toe in traditional regalia when we spoke, beaming and eager to share her love for her culture and the importance of connecting with her ancestors. _— McKenzie Lange, Colorado Public Radio_",
+        "vi": "When I arrived at the memorial grounds earlier that day, I wasn't sure what story I would tell, but I knew I had to trust my urge to give up a holiday weekend and pursue it. I knew I wanted to connect with the Indigenous youth at the gathering, to explore the ways they participate in and connect with their cultures. Jamilah Maldonado, a member of the Northern Arapaho Tribe, had just exited the powwow's dance circle when we met. As a Native person living in the city, Jamilah said she faces greater challenges in the fight to carry on her cultural traditions. She was dressed head to toe in traditional regalia when we spoke, beaming and eager to share her love for her culture and the importance of connecting with her ancestors. _— McKenzie Lange, Colorado Public Radio_"
+      },
+      {
+        "en": "A crowd gathers to commemorate the 250th anniversary of Evacuation Day, looking down from Dorchester Heights in Boston as reenactors march along Thomas Park Road on March 17, 2026. Robin Lubbock/WBURhide caption",
+        "vi": "A crowd gathers to commemorate the 250th anniversary of Evacuation Day, looking down from Dorchester Heights in Boston as reenactors march along Thomas Park Road on March 17, 2026. Robin Lubbock/WBURhide caption"
+      },
+      {
+        "en": "On March 17, to celebrate the withdrawal of British troops from Boston in 1776, reenactors marched to Dorchester Heights to where the cannons that convinced the British to leave were positioned 250 years ago. It was a cold but sunny morning, and crowds turned out to cheer them on along their route and watch them pass by from the hilltop that overlooks the city. I wanted to capture a moment that connected the past with the present, the history of the Heights with the people looking on 250 years later, and the message of that day for the onlookers today. I hurried up the steep street, trying to stay ahead of the marchers, gathering images of the flags and minutemen coming up the hill. At the top of Telegraph Street, I looked up at the Heights and saw a line of onlookers on the crest of the hill looking down across the cold hillside. Then I crouched low, and I waited for this moment, which seemed to muster those elements in a single frame. _— Robin Lubbock, WBUR_",
+        "vi": "On March 17, to celebrate the withdrawal of British troops from Boston in 1776, reenactors marched to Dorchester Heights to where the cannons that convinced the British to leave were positioned 250 years ago. It was a cold but sunny morning, and crowds turned out to cheer them on along their route and watch them pass by from the hilltop that overlooks the city. I wanted to capture a moment that connected the past with the present, the history of the Heights with the people looking on 250 years later, and the message of that day for the onlookers today. I hurried up the steep street, trying to stay ahead of the marchers, gathering images of the flags and minutemen coming up the hill. At the top of Telegraph Street, I looked up at the Heights and saw a line of onlookers on the crest of the hill looking down across the cold hillside. Then I crouched low, and I waited for this moment, which seemed to muster those elements in a single frame. _— Robin Lubbock, WBUR_"
+      },
+      {
+        "en": "Thousands of customers were left without power after severe storms moved through Northwest Indiana in August. As the outage in Gary reached nearly two weeks, reporter Elvia Malagón and I set out to tell the story of what it was like living under those conditions. Melissa Dixon graciously invited us into her home with her daughters and 1-year-old granddaughter, Zola, to document what she viewed as a failure by officials to provide assistance and a solution that would keep her lights on. Once night settled in and the darkness had enveloped all of us, I focused on making images using only the scarce available light in the home. When Zola picked up one of the touch-activated solar-powered LED lights that Melissa had purchased at the start of the power outage, it turned on. The joy and laughter that emanated from Zola were contagious, and everyone in the room celebrated with her — she'd turned the light on herself! Zola's authentic, raw moment of happiness had lightened moods in the entire room. That moment and its infectiousness, however brief, was a heartwarming display of resilience in an increasingly dark and unpredictable world. _— Ashlee Rezin, Sun-Times and WBEZ_",
+        "vi": "Thousands of customers were left without power after severe storms moved through Northwest Indiana in August. As the outage in Gary reached nearly two weeks, reporter Elvia Malagón and I set out to tell the story of what it was like living under those conditions. Melissa Dixon graciously invited us into her home with her daughters and 1-year-old granddaughter, Zola, to document what she viewed as a failure by officials to provide assistance and a solution that would keep her lights on. Once night settled in and the darkness had enveloped all of us, I focused on making images using only the scarce available light in the home. When Zola picked up one of the touch-activated solar-powered LED lights that Melissa had purchased at the start of the power outage, it turned on. The joy and laughter that emanated from Zola were contagious, and everyone in the room celebrated with her — she'd turned the light on herself! Zola's authentic, raw moment of happiness had lightened moods in the entire room. That moment and its infectiousness, however brief, was a heartwarming display of resilience in an increasingly dark and unpredictable world. _— Ashlee Rezin, Sun-Times and WBEZ_"
+      },
+      {
+        "en": "Alejandra's daughter, 11, sits for a portrait on Friday, Jan. 23, 2026, at the home of a nurse in Seattle. After her father was arrested by ICE, her family moved into the nurse's basement out of fear of returning home. Megan Farmer/KUOWhide caption",
+        "vi": "Alejandra's daughter, 11, sits for a portrait on Friday, Jan. 23, 2026, at the home of a nurse in Seattle. After her father was arrested by ICE, her family moved into the nurse's basement out of fear of returning home. Megan Farmer/KUOWhide caption"
+      },
+      {
+        "en": "The father of the 11-year-old girl portrayed in this image was taken by ICE agents from their apartment in Tukwila, Wash., shortly before Christmas at the end of last year. She, along with her 7-year-old brother and her mother Alejandra asked that we not publish her full name due to fear of retaliation from ICE. They were afraid to return to their home out of fear that agents would return for them, as well. Instead, they went to stay with a single mom and Seattle nurse, sharing a room together in her basement. The family planned to eventually self-deport to Venezuela to reunite with their father. The daughter said she'll miss her friends here — friends who helped her learn English. This story and image stayed with me for a few reasons — on the one hand, the kindness of virtual strangers who step in to help; on the other, I remember thinking about how full of life this young girl was, and that I had to photograph her in shadows and anonymity. _— Megan Farmer, KUOW_",
+        "vi": "The father of the 11-year-old girl portrayed in this image was taken by ICE agents from their apartment in Tukwila, Wash., shortly before Christmas at the end of last year. She, along with her 7-year-old brother and her mother Alejandra asked that we not publish her full name due to fear of retaliation from ICE. They were afraid to return to their home out of fear that agents would return for them, as well. Instead, they went to stay with a single mom and Seattle nurse, sharing a room together in her basement. The family planned to eventually self-deport to Venezuela to reunite with their father. The daughter said she'll miss her friends here — friends who helped her learn English. This story and image stayed with me for a few reasons — on the one hand, the kindness of virtual strangers who step in to help; on the other, I remember thinking about how full of life this young girl was, and that I had to photograph her in shadows and anonymity. _— Megan Farmer, KUOW_"
+      },
+      {
+        "en": "Anahi Sareñana talks to her friends during her quinceañera at the Factory of Dreams Hall in Chula Vista, Calif., on May 31, 2026. Riley Arthur/KPBShide caption",
+        "vi": "Anahi Sareñana talks to her friends during her quinceañera at the Factory of Dreams Hall in Chula Vista, Calif., on May 31, 2026. Riley Arthur/KPBShide caption"
+      },
+      {
+        "en": "When I first pitched the idea of documenting quinceañeras, I had no idea how captivated I would become by the tradition. This traditional Hispanic celebration marking a girl's transition into womanhood on her 15th birthday is ubiquitous throughout Southern California. An entire industry has developed around it, catering to everything from venues and dresses to party rentals and event planning. Like so many milestone celebrations, the associated costs can rival those of a wedding, with a 2019 study finding they average around $28,000. I was fascinated to learn the various ways families were cutting back to afford them. What began as one story quickly evolved into two, and if time had allowed, I could have easily spent the entire quarter exploring the many facets of the quinceañera industry, its cultural significance, and the communities surrounding it. _— Riley Arthur, KPBS_",
+        "vi": "When I first pitched the idea of documenting quinceañeras, I had no idea how captivated I would become by the tradition. This traditional Hispanic celebration marking a girl's transition into womanhood on her 15th birthday is ubiquitous throughout Southern California. An entire industry has developed around it, catering to everything from venues and dresses to party rentals and event planning. Like so many milestone celebrations, the associated costs can rival those of a wedding, with a 2019 study finding they average around $28,000. I was fascinated to learn the various ways families were cutting back to afford them. What began as one story quickly evolved into two, and if time had allowed, I could have easily spent the entire quarter exploring the many facets of the quinceañera industry, its cultural significance, and the communities surrounding it. _— Riley Arthur, KPBS_"
+      },
+      {
+        "en": "Confetti is launched into the air to celebrate Opal Lee's 100th birthday and the start of construction of the National Juneteenth Museum in Fort Worth, Texas, on Oct. 7, 2026. Yfat Yossifor/KERA Newshide caption",
+        "vi": "Confetti is launched into the air to celebrate Opal Lee's 100th birthday and the start of construction of the National Juneteenth Museum in Fort Worth, Texas, on Oct. 7, 2026. Yfat Yossifor/KERA Newshide caption"
+      },
+      {
+        "en": "Opal Lee (center) is a retired teacher and activist known as the Grandmother of Juneteenth. In her 80s, she led walks from Fort Worth to Washington, D.C., to demand that Juneteenth be recognized as a federal holiday. In 2021, she was present when President Biden signed a bill making Juneteenth a federal holiday into law. This moment was at a ceremony to start demolition for the future site of the National Juneteenth Museum in Fort Worth, Texas. It also coincided with Lee's 100th birthday, and the community showed up to honor her. To me, it encompassed two moments of history happening together: the start of construction for a new museum in our community, along with the celebration of an incredible human being. _— Yfat Yossifor, KERA News_",
+        "vi": "Opal Lee (center) is a retired teacher and activist known as the Grandmother of Juneteenth. In her 80s, she led walks from Fort Worth to Washington, D.C., to demand that Juneteenth be recognized as a federal holiday. In 2021, she was present when President Biden signed a bill making Juneteenth a federal holiday into law. This moment was at a ceremony to start demolition for the future site of the National Juneteenth Museum in Fort Worth, Texas. It also coincided with Lee's 100th birthday, and the community showed up to honor her. To me, it encompassed two moments of history happening together: the start of construction for a new museum in our community, along with the celebration of an incredible human being. _— Yfat Yossifor, KERA News_"
+      },
+      {
+        "en": "U.S. Immigration and Customs Enforcement agents arrest multiple men outside of Kennedy Park in Danbury, Conn., on Aug. 24, 2026. The arrest was a part of ICE's week-long clampdown that resulted in the detention of at least 100 people, according to immigrant organizations. Ayannah Brown/Connecticut Publichide caption",
+        "vi": "U.S. Immigration and Customs Enforcement agents arrest multiple men outside of Kennedy Park in Danbury, Conn., on Aug. 24, 2026. The arrest was a part of ICE's week-long clampdown that resulted in the detention of at least 100 people, according to immigrant organizations. Ayannah Brown/Connecticut Publichide caption"
+      },
+      {
+        "en": "I made this photo while on a ride along with Danbury Unites for Immigrants (DUFI), a local group that alerts neighborhoods when ICE is in the area and gives out resources on what to do if a loved one is detained. That day I was documenting a volunteer with DUFI to see the organization's process to alert the community about ICE in the area, as part of my mini-documentary called _Separation_. During the ride-along, we encountered ICE agents in unmarked vehicles and face masks swiftly detaining a few men. This moment turned out to be the start of a week-long raid in Danbury, during which, according to local immigrant organizations, more than 100 people would be arrested. This image stayed with me because in a moment where we were documenting how DUFI advocates are trying to help their community, we witnessed, in real time, the very thing so many in the community feared. _— Ayannah Brown, Connecticut Public_",
+        "vi": "I made this photo while on a ride along with Danbury Unites for Immigrants (DUFI), a local group that alerts neighborhoods when ICE is in the area and gives out resources on what to do if a loved one is detained. That day I was documenting a volunteer with DUFI to see the organization's process to alert the community about ICE in the area, as part of my mini-documentary called _Separation_. During the ride-along, we encountered ICE agents in unmarked vehicles and face masks swiftly detaining a few men. This moment turned out to be the start of a week-long raid in Danbury, during which, according to local immigrant organizations, more than 100 people would be arrested. This image stayed with me because in a moment where we were documenting how DUFI advocates are trying to help their community, we witnessed, in real time, the very thing so many in the community feared. _— Ayannah Brown, Connecticut Public_"
+      },
+      {
+        "en": "U.S. Marine Corps Sgt. Jason Hamm releases a combat drone, the Neros Archer, as it flies away toward its target at the Marine Corps Base Camp Pendleton outside Oceanside, Calif., on Friday, Jan. 23, 2026. During this portion of training, the drone is not loaded with explosives, but the drone would later carry a payload of explosives set to detonate on impact. Carolyne Corelis/KPBShide caption",
+        "vi": "U.S. Marine Corps Sgt. Jason Hamm releases a combat drone, the Neros Archer, as it flies away toward its target at the Marine Corps Base Camp Pendleton outside Oceanside, Calif., on Friday, Jan. 23, 2026. During this portion of training, the drone is not loaded with explosives, but the drone would later carry a payload of explosives set to detonate on impact. Carolyne Corelis/KPBShide caption"
+      },
+      {
+        "en": "Anytime I am in the depths of Camp Pendleton, I am in awe of the natural beauty inside of the base. Being surrounded by such untouched coastal mountain habitat is sharply juxtaposed with what members of the press were being shown: deadly combat drones, otherwise called small, unmanned aircraft systems — and specifically the exploding-on-impact Neros Archer. Marines from the Quantico, Va.-based Marine Corps Attack Drone Team were training members from the 1st Marine Division, based in Camp Pendleton, to fly and operate the drones. This style of drone is unique, in that it requires three marines to operate: one to fly the drone while wearing first-person googles, one to hold the radio signal, ensuring video, and another to guide the pilot to the target while watching on a screen. The pilot sees what the drone sees, all the way until impact and explosion. _—Carolyne Corelis, KPBS_",
+        "vi": "Anytime I am in the depths of Camp Pendleton, I am in awe of the natural beauty inside of the base. Being surrounded by such untouched coastal mountain habitat is sharply juxtaposed with what members of the press were being shown: deadly combat drones, otherwise called small, unmanned aircraft systems — and specifically the exploding-on-impact Neros Archer. Marines from the Quantico, Va.-based Marine Corps Attack Drone Team were training members from the 1st Marine Division, based in Camp Pendleton, to fly and operate the drones. This style of drone is unique, in that it requires three marines to operate: one to fly the drone while wearing first-person googles, one to hold the radio signal, ensuring video, and another to guide the pilot to the target while watching on a screen. The pilot sees what the drone sees, all the way until impact and explosion. _—Carolyne Corelis, KPBS_"
+      },
+      {
+        "en": "Graduates of the U.S. Coast Guard Academy in New London, Conn., toss their hats during a flyover at the conclusion of their commencement ceremony on May 20, 2026. Mark Mirko/Connecticut Publichide caption",
+        "vi": "Graduates of the U.S. Coast Guard Academy in New London, Conn., toss their hats during a flyover at the conclusion of their commencement ceremony on May 20, 2026. Mark Mirko/Connecticut Publichide caption"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-21",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
+    "titleEn": "Famine threatens South Sudan as millions face worsening hunger",
+    "titleVi": "Famine threatens South Sudan as millions face worsening hunger",
+    "summaryVi": "A UN-backed panel warns famine could hit parts of South Sudan by March 2027, as millions face severe hunger....",
+    "paragraphs": [
+      {
+        "en": "A UN-backed panel warns famine could hit parts of South Sudan by March 2027, as millions face severe hunger.",
+        "vi": "A UN-backed panel warns famine could hit parts of South Sudan by March 2027, as millions face severe hunger."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-21",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss",
+    "titleEn": "Venezuela’s jailed dissidents absent from Christmas celebrations",
+    "titleVi": "Venezuela’s jailed dissidents absent from Christmas celebrations",
+    "summaryVi": "Venezuelan families have marked Christmas with empty chairs for political prisoners still behind bars....",
+    "paragraphs": [
+      {
+        "en": "Venezuelan families have marked Christmas with empty chairs for political prisoners still behind bars.",
+        "vi": "Venezuelan families have marked Christmas with empty chairs for political prisoners still behind bars."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-xportsbillhtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "politics",
+      "tech"
+    ],
+    "date": "2026-12-21",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+    "titleEn": "Congress Passes New Export Restrictions on A.I. Chips",
+    "titleVi": "Congress Passes New Export Restrictions on A.I. Chips",
+    "summaryVi": "The House overwhelmingly passed legislation to tighten semiconductor export controls, highlighting growing alarm in Congress over China’s ability to access adva...",
+    "paragraphs": [
+      {
+        "en": "The House overwhelmingly passed legislation to tighten semiconductor export controls, highlighting growing alarm in Congress over China’s ability to access advanced chips.",
+        "vi": "The House overwhelmingly passed legislation to tighten semiconductor export controls, highlighting growing alarm in Congress over China’s ability to access advanced chips."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-ngdaughterhtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-21",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
+    "titleEn": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
+    "titleVi": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
+    "summaryVi": "The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company was af...",
+    "paragraphs": [
+      {
+        "en": "The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company was affected.",
+        "vi": "The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company was affected."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
       "society"
     ],
     "date": "2026-12-21",
