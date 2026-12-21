@@ -1,5 +1,77 @@
 [
   {
+    "id": "bot-npr-rtinezussoccer",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-21",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/21/nx-s1-6087174/usmnt-coach-roberto-martinez-us-soccer",
+    "titleEn": "U.S. Soccer names Roberto Martínez as head coach of the men's national team",
+    "titleVi": "Bóng đá Hoa Kỳ bổ nhiệm Roberto Martínez làm huấn luyện viên trưởng đội tuyển quốc gia nam",
+    "summaryVi": "US Soccer đã công bố Roberto Martínez là huấn luyện viên tiếp theo của đội tuyển quốc gia nam. Anh ấy đang thay thế Mauricio Pochettino, người đã rời đi sau FIF...",
+    "paragraphs": [
+      {
+        "en": "U.S. Soccer has announced Roberto Martínez as the next coach of the men's national team. He's taking over for Mauricio Pochettino, who left after the 2026 FIFA World Cup to lead Manchester United.",
+        "vi": "US Soccer đã công bố Roberto Martínez là huấn luyện viên tiếp theo của đội tuyển quốc gia nam. Anh ấy đang thay thế Mauricio Pochettino, người đã rời đi sau FIFA World Cup 2026 để dẫn dắt Manchester United."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-21",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/football-match-in-benin-halted-after-swarm-of-bees-invades-pitch?traffic_source=rss",
+    "titleEn": "Football match in Benin halted after swarm of bees invades pitch",
+    "titleVi": "Trận đấu bóng đá ở Benin tạm dừng vì đàn ong xâm chiếm sân cỏ",
+    "summaryVi": "Một trận đấu bóng đá ở Benin đã phải tạm dừng sau khi đàn ong tràn vào sân, buộc các cầu thủ phải tìm chỗ ẩn nấp....",
+    "paragraphs": [
+      {
+        "en": "A football match in Benin was halted after a swarm of bees invaded the pitch, forcing players to take cover.",
+        "vi": "Một trận đấu bóng đá ở Benin đã phải tạm dừng sau khi đàn ong tràn vào sân, buộc các cầu thủ phải tìm chỗ ẩn nấp."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-21",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions?traffic_source=rss",
+    "titleEn": "Killing of Pakistani man by India border forces deepens diplomatic tensions",
+    "titleVi": "Lực lượng biên giới Ấn Độ giết người đàn ông Pakistan làm gia tăng căng thẳng ngoại giao",
+    "summaryVi": "Rạn nứt giữa các nước láng giềng có vũ khí hạt nhân ngày càng mở rộng, với sự thù địch cũng lan sang các sân cricket và nền tảng OTT....",
+    "paragraphs": [
+      {
+        "en": "Rift between the nuclear-armed neighbours widens, with hostility also spilling into cricket grounds and OTT platforms.",
+        "vi": "Rạn nứt giữa các nước láng giềng có vũ khí hạt nhân ngày càng mở rộng, với sự thù địch cũng lan sang các sân cricket và nền tảng OTT."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-bbc-Satcampaignrss",
     "source": "BBC News",
     "sourceKey": "bbc",
