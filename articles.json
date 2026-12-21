@@ -4,6 +4,54 @@
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
     "topics": [
+      "politics"
+    ],
+    "date": "2026-12-21",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
+    "titleEn": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+    "titleVi": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+    "summaryVi": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran....",
+    "paragraphs": [
+      {
+        "en": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.",
+        "vi": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-21",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
+    "titleEn": "Sudan gold mine collapse kills at least 30 people",
+    "titleVi": "Sudan gold mine collapse kills at least 30 people",
+    "summaryVi": "The Sudanese ⁠Mineral Resources Company says deadly incident occurred after a ladder inside the shaft broke....",
+    "paragraphs": [
+      {
+        "en": "The Sudanese ⁠Mineral Resources Company says deadly incident occurred after a ladder inside the shaft broke.",
+        "vi": "The Sudanese ⁠Mineral Resources Company says deadly incident occurred after a ladder inside the shaft broke."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
       "society"
     ],
     "date": "2026-12-21",
