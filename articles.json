@@ -1,5 +1,311 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "tech"
+    ],
+    "date": "2026-12-21",
+    "readTime": "9 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+    "titleEn": "China threatens 'measures' against US laws to restrict AI chip exports",
+    "titleVi": "China threatens 'measures' against US laws to restrict AI chip exports",
+    "summaryVi": "Nvidia boss Jensen Huang had an extramarital affair with a suspected Chinese spy...",
+    "paragraphs": [
+      {
+        "en": "Nvidia boss Jensen Huang had an extramarital affair with a suspected Chinese spy",
+        "vi": "Nvidia boss Jensen Huang had an extramarital affair with a suspected Chinese spy"
+      },
+      {
+        "en": "China has threatened to take \"resolute measures\" ahead of a US vote on new laws to restrict Beijing's access to advanced AI chips, following the scandal at American semiconductor giant Nvidia.",
+        "vi": "China has threatened to take \"resolute measures\" ahead of a US vote on new laws to restrict Beijing's access to advanced AI chips, following the scandal at American semiconductor giant Nvidia."
+      },
+      {
+        "en": "The legislation would impose controls on countries that build equipment containing US AI chips, and requirements for firms to track semiconductors to prevent smuggling to restricted nations.",
+        "vi": "The legislation would impose controls on countries that build equipment containing US AI chips, and requirements for firms to track semiconductors to prevent smuggling to restricted nations."
+      },
+      {
+        "en": "Concern in the US that advanced chips have been illegally diverted to China deepened when it emerged that Nvidia chief executive, Jensen Huang, had an affair with a businesswoman suspected of being a Chinese spy.",
+        "vi": "Concern in the US that advanced chips have been illegally diverted to China deepened when it emerged that Nvidia chief executive, Jensen Huang, had an affair with a businesswoman suspected of being a Chinese spy."
+      },
+      {
+        "en": "China accused the US of \"overstretching the concept of national security\" and \"abuse\" of export controls.",
+        "vi": "China accused the US of \"overstretching the concept of national security\" and \"abuse\" of export controls."
+      },
+      {
+        "en": "A spokesperson for China's Foreign Ministry said: \"China will take resolute measures to firmly safeguard its sovereignty, security and development interests, and to protect the legitimate rights and interests of Chinese enterprises.\"",
+        "vi": "A spokesperson for China's Foreign Ministry said: \"China will take resolute measures to firmly safeguard its sovereignty, security and development interests, and to protect the legitimate rights and interests of Chinese enterprises.\""
+      },
+      {
+        "en": "Calls for tighter controls on advanced technology have grown since Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+        "vi": "Calls for tighter controls on advanced technology have grown since Huang was grilled by Congress about whether he knew chips were being smuggled into China."
+      },
+      {
+        "en": "He was questioned about his affair with Alice Huang (no relation), the former boss of Singapore-based firm Megaspeed, which bought billions of dollars worth of equipment containing Nvidia's advanced AI chips.",
+        "vi": "He was questioned about his affair with Alice Huang (no relation), the former boss of Singapore-based firm Megaspeed, which bought billions of dollars worth of equipment containing Nvidia's advanced AI chips."
+      },
+      {
+        "en": "US senators voted in favour of the new laws early on Sunday, days after its Banking Committee questioned Commerce Secretary Howard Lutnick over his department's enforcement of export controls against Megaspeed.",
+        "vi": "US senators voted in favour of the new laws early on Sunday, days after its Banking Committee questioned Commerce Secretary Howard Lutnick over his department's enforcement of export controls against Megaspeed."
+      },
+      {
+        "en": "Supporters of tighter chip export rules argue the measures are needed to preserve the US lead over China in AI - a sector seen as critical to economic and military dominance.",
+        "vi": "Supporters of tighter chip export rules argue the measures are needed to preserve the US lead over China in AI - a sector seen as critical to economic and military dominance."
+      },
+      {
+        "en": "On Sunday, Democratic Senator Chuck Schumer said: \"When the House passes this bill tomorrow, it throws up a giant stop sign telling Jensen Huang and Nvidia: stop putting your profits over American security.\"",
+        "vi": "On Sunday, Democratic Senator Chuck Schumer said: \"When the House passes this bill tomorrow, it throws up a giant stop sign telling Jensen Huang and Nvidia: stop putting your profits over American security.\""
+      },
+      {
+        "en": "Republican Senator Jim Banks described the laws as \"the strongest package of export controls of all time\" which will stop the US's best chips from going to China.",
+        "vi": "Republican Senator Jim Banks described the laws as \"the strongest package of export controls of all time\" which will stop the US's best chips from going to China."
+      },
+      {
+        "en": "Thea Kendler, former US assistant secretary of commerce for export administration under then President Joe Biden, said it was \"certainly possible\" that China will retaliate against the new laws.",
+        "vi": "Thea Kendler, former US assistant secretary of commerce for export administration under then President Joe Biden, said it was \"certainly possible\" that China will retaliate against the new laws."
+      },
+      {
+        "en": "But Kendler, now at partner at US law firm Mayer Brown, added: \"We need to look not just at potential retaliation against the United States, but also against our allies and partners who certain of these measures would require to get on board with US controls.\"",
+        "vi": "But Kendler, now at partner at US law firm Mayer Brown, added: \"We need to look not just at potential retaliation against the United States, but also against our allies and partners who certain of these measures would require to get on board with US controls.\""
+      },
+      {
+        "en": "On Monday, the Singapore government said it was considering changing its law to protect US chip security.",
+        "vi": "On Monday, the Singapore government said it was considering changing its law to protect US chip security."
+      },
+      {
+        "en": "It also widened an investigation into Megaspeed and suspected illegal shipments of advanced AI chips to China.",
+        "vi": "It also widened an investigation into Megaspeed and suspected illegal shipments of advanced AI chips to China."
+      },
+      {
+        "en": "The government has appointed an inspector to probe Megaspeed as well as Monster Investment, Aurica and Luxuriate Your Life - all based in Singapore.",
+        "vi": "The government has appointed an inspector to probe Megaspeed as well as Monster Investment, Aurica and Luxuriate Your Life - all based in Singapore."
+      },
+      {
+        "en": "The Singapore Police Force and Singapore Customs have been investigating Megaspeed and a number of other firms since February 2025.",
+        "vi": "The Singapore Police Force and Singapore Customs have been investigating Megaspeed and a number of other firms since February 2025."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-ststurnviolent",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "economy",
+      "politics"
+    ],
+    "date": "2026-12-21",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent",
+    "titleEn": "GOP-led Congress tackles its last priorities. And, Israel's protests turn violent",
+    "titleVi": "GOP-led Congress tackles its last priorities. And, Israel's protests turn violent",
+    "summaryVi": "Senators burned the midnight oil this weekend to finish a slate of priorities before Democrats take control of Congress. And, some protests against Israel's new...",
+    "paragraphs": [
+      {
+        "en": "Senators burned the midnight oil this weekend to finish a slate of priorities before Democrats take control of Congress. And, some protests against Israel's new government turned violent.",
+        "vi": "Senators burned the midnight oil this weekend to finish a slate of priorities before Democrats take control of Congress. And, some protests against Israel's new government turned violent."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-olicyquestions",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics",
+      "tech"
+    ],
+    "date": "2026-12-21",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
+    "titleEn": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
+    "titleVi": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
+    "summaryVi": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan....",
+    "paragraphs": [
+      {
+        "en": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\"",
+        "vi": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\""
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-21",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/philippines-president-picks-ex-comedian-vicente-sotto-as-vp?traffic_source=rss",
+    "titleEn": "Philippine’s president picks ex-comedian Vicente ‌Sotto as VP",
+    "titleVi": "Philippine’s president picks ex-comedian Vicente ‌Sotto as VP",
+    "summaryVi": "Philippine’s president picks ex-comedian Vicente ‌Sotto as VP...",
+    "paragraphs": [
+      {
+        "en": "Philippine’s president picks ex-comedian Vicente ‌Sotto as VP",
+        "vi": "Philippine’s president picks ex-comedian Vicente ‌Sotto as VP"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-21",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
+    "titleEn": "North Korea’s growing nuclear and missile arsenal, visualised",
+    "titleVi": "North Korea’s growing nuclear and missile arsenal, visualised",
+    "summaryVi": "Pyongyang has carried out six nuclear tests, has an estimated 60 warheads and has missiles that can reach the US....",
+    "paragraphs": [
+      {
+        "en": "Pyongyang has carried out six nuclear tests, has an estimated 60 warheads and has missiles that can reach the US.",
+        "vi": "Pyongyang has carried out six nuclear tests, has an estimated 60 warheads and has missiles that can reach the US."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-departmenthtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-21",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/21/us/trump-immigration-doj-justice-department.html",
+    "titleEn": "Trump’s Immigration Push Is ‘Crushing’ U.S. Attorneys’ Offices",
+    "titleVi": "Trump’s Immigration Push Is ‘Crushing’ U.S. Attorneys’ Offices",
+    "summaryVi": "$1/week for your first yearLog in[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubs...",
+    "paragraphs": [
+      {
+        "en": "$1/week for your first yearLog in[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3FcampaignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F21%252Fus%252Ftrump-immigration-doj-justice-department.html&asset=masthead)",
+        "vi": "$1/week for your first yearLog in[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3FcampaignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F21%252Fus%252Ftrump-immigration-doj-justice-department.html&asset=masthead)"
+      },
+      {
+        "en": "* U.S. * Politics * New York * California * Education * Health * Obituaries * Science * Climate * Weather * Sports * Business * Tech * The Upshot * The Magazine",
+        "vi": "* U.S. * Politics * New York * California * Education * Health * Obituaries * Science * Climate * Weather * Sports * Business * Tech * The Upshot * The Magazine"
+      },
+      {
+        "en": "* Donald Trump * Supreme Court * Congress * Immigration * Abortion * Latest Polls",
+        "vi": "* Donald Trump * Supreme Court * Congress * Immigration * Abortion * Latest Polls"
+      },
+      {
+        "en": "* The Morning Make sense of the day’s news and ideas. * The Evening Catch up on big news, and wind down to end your day.",
+        "vi": "* The Morning Make sense of the day’s news and ideas. * The Evening Catch up on big news, and wind down to end your day."
+      },
+      {
+        "en": "* World * Africa * Americas * Asia * Australia * Canada * Europe * Middle East * Science * Climate * Weather * Health * Obituaries",
+        "vi": "* World * Africa * Americas * Asia * Australia * Canada * Europe * Middle East * Science * Climate * Weather * Health * Obituaries"
+      },
+      {
+        "en": "* Middle East Crisis * Russia-Ukraine War * China International Relations * The Global Profile * Leer en Español",
+        "vi": "* Middle East Crisis * Russia-Ukraine War * China International Relations * The Global Profile * Leer en Español"
+      },
+      {
+        "en": "* The World A guide to understanding the news, made for readers around the globe.",
+        "vi": "* The World A guide to understanding the news, made for readers around the globe."
+      },
+      {
+        "en": "* Your Places: Global Update The latest news for any part of the world you select. * Canada Letter Backstories and analysis from our Canadian correspondents.",
+        "vi": "* Your Places: Global Update The latest news for any part of the world you select. * Canada Letter Backstories and analysis from our Canadian correspondents."
+      },
+      {
+        "en": "* Business * Tech * Economy * Media * Finance and Markets * DealBook * Personal Tech * Energy Transition * Your Money",
+        "vi": "* Business * Tech * Economy * Media * Finance and Markets * DealBook * Personal Tech * Energy Transition * Your Money"
+      },
+      {
+        "en": "* DealBook The most crucial business and policy news you need to know. * On Tech Our best tech reporting from the week.",
+        "vi": "* DealBook The most crucial business and policy news you need to know. * On Tech Our best tech reporting from the week."
+      },
+      {
+        "en": "* Hard Fork Our tech journalists help you make sense of the rapidly changing tech world.",
+        "vi": "* Hard Fork Our tech journalists help you make sense of the rapidly changing tech world."
+      },
+      {
+        "en": "* Today's Arts * Book Review * Best Sellers * Dance * Movies * Music * Television * Theater * Pop Culture * T Magazine * Visual Arts",
+        "vi": "* Today's Arts * Book Review * Best Sellers * Dance * Movies * Music * Television * Theater * Pop Culture * T Magazine * Visual Arts"
+      },
+      {
+        "en": "* 100 Best Movies of the 21st Century * Critic’s Picks * What to Read * What to Watch * What to Listen To * 5 Minutes to Make You Love Music",
+        "vi": "* 100 Best Movies of the 21st Century * Critic’s Picks * What to Read * What to Watch * What to Listen To * 5 Minutes to Make You Love Music"
+      },
+      {
+        "en": "* Books Reviews, news and features to help you find your next read. * Watching Streaming TV and movie recommendations.",
+        "vi": "* Books Reviews, news and features to help you find your next read. * Watching Streaming TV and movie recommendations."
+      },
+      {
+        "en": "* Book Review The podcast that takes you inside the literary world. * Popcast Pop music news, new songs and albums, and artists of note.",
+        "vi": "* Book Review The podcast that takes you inside the literary world. * Popcast Pop music news, new songs and albums, and artists of note."
+      },
+      {
+        "en": "* All Lifestyle * Well * Travel * Style * Real Estate * Food * Love * Your Money * Personal Tech * T Magazine",
+        "vi": "* All Lifestyle * Well * Travel * Style * Real Estate * Food * Love * Your Money * Personal Tech * T Magazine"
+      },
+      {
+        "en": "* 36 Hours * Ask Well * The Hunt * Modern Love * Where to Eat * Vows * Social Q’s * The Ethicist * Ask the Therapist",
+        "vi": "* 36 Hours * Ask Well * The Hunt * Modern Love * Where to Eat * Vows * Social Q’s * The Ethicist * Ask the Therapist"
+      },
+      {
+        "en": "* The Weekender Unwind with stories about culture and the way we live. * Well Essential news and guidance to live your healthiest life.",
+        "vi": "* The Weekender Unwind with stories about culture and the way we live. * Well Essential news and guidance to live your healthiest life."
+      },
+      {
+        "en": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens",
+        "vi": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens"
+      },
+      {
+        "en": "* Interesting Times Mapping the new world order through interviews and conversations. * The Opinions You've heard the news, here's what to make of it. * The Ezra Klein Show Discussions of ideas that matter, plus book recommendations.",
+        "vi": "* Interesting Times Mapping the new world order through interviews and conversations. * The Opinions You've heard the news, here's what to make of it. * The Ezra Klein Show Discussions of ideas that matter, plus book recommendations."
+      },
+      {
+        "en": "* Today's Videos * U.S. * Politics * Immigration * NY Region * Science * Business * Culture * Books * Wellness * World * Africa * Americas * Asia * South Asia * Donald Trump * Middle East Crisis * Russia-Ukraine Crisis * Visual Investigations * Opinion Video",
+        "vi": "* Today's Videos * U.S. * Politics * Immigration * NY Region * Science * Business * Culture * Books * Wellness * World * Africa * Americas * Asia * South Asia * Donald Trump * Middle East Crisis * Russia-Ukraine Crisis * Visual Investigations * Opinion Video"
+      },
+      {
+        "en": "* The Headlines * The Daily * Hard Fork * The Ezra Klein Show * The Opinions * Serial Productions * The Book Review Podcast * Modern Love * Popcast * Cannonball * The Interview * The Wirecutter Show * Pablo Torre Finds Out",
+        "vi": "* The Headlines * The Daily * Hard Fork * The Ezra Klein Show * The Opinions * Serial Productions * The Book Review Podcast * Modern Love * Popcast * Cannonball * The Interview * The Wirecutter Show * Pablo Torre Finds Out"
+      },
+      {
+        "en": "* The Interview Conversations with the world’s most fascinating people. * The Headlines Your morning listen. Top stories, in 10 minutes. * The Last 12 Weeks A five-part series … on a deadline.",
+        "vi": "* The Interview Conversations with the world’s most fascinating people. * The Headlines Your morning listen. Top stories, in 10 minutes. * The Last 12 Weeks A five-part series … on a deadline."
+      },
+      {
+        "en": "* Shows Your guide to the best New York Times shows this week. * Serial Be the first to know about our new shows.",
+        "vi": "* Shows Your guide to the best New York Times shows this week. * Serial Be the first to know about our new shows."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-ilyseparations",
     "source": "NPR News",
     "sourceKey": "npr",
