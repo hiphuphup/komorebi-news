@@ -1,5 +1,227 @@
 [
   {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-21",
+    "readTime": "6 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
+    "titleEn": "Saudi-led coalition releases video of Houthi missile interceptions",
+    "titleVi": "Saudi-led coalition releases video of Houthi missile interceptions",
+    "summaryVi": "* Middle East * Africa * Asia * US & Canada * Latin America * Europe * Asia Pacific...",
+    "paragraphs": [
+      {
+        "en": "* Middle East * Africa * Asia * US & Canada * Latin America * Europe * Asia Pacific",
+        "vi": "* Middle East * Africa * Asia * US & Canada * Latin America * Europe * Asia Pacific"
+      },
+      {
+        "en": "* Explained * Sport * Opinion * Video * Interactives * More Show more sections",
+        "vi": "* Explained * Sport * Opinion * Video * Interactives * More Show more sections"
+      },
+      {
+        "en": "* Originals * Features * Economy * Human Rights * Climate Crisis * Investigations * In Pictures * Science & Technology * Podcasts * Travel * Sponsored Content",
+        "vi": "* Originals * Features * Economy * Human Rights * Climate Crisis * Investigations * In Pictures * Science & Technology * Podcasts * Travel * Sponsored Content"
+      },
+      {
+        "en": "* US-Israel war on Iran * Yemen conflict * Middle East * Africa * Asia * Asia Pacific * Europe * Latin America * US & Canada",
+        "vi": "* US-Israel war on Iran * Yemen conflict * Middle East * Africa * Asia * Asia Pacific * Europe * Latin America * US & Canada"
+      },
+      {
+        "en": "The Saudi-led coalition released footage it says shows the interception of a missile and a drone launched by Yemen’s Houthis towards Riyadh on December 19. Fighting between the two sides resumed in July, ending a period of relative calm following a 2022 UN-brokered truce.",
+        "vi": "The Saudi-led coalition released footage it says shows the interception of a missile and a drone launched by Yemen’s Houthis towards Riyadh on December 19. Fighting between the two sides resumed in July, ending a period of relative calm following a 2022 UN-brokered truce."
+      },
+      {
+        "en": "[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Faje.news%2F0ytjmc)[](https://twitter.com/intent/tweet?text=Saudi-led%20coalition%20releases%20video%20of%20Houthi%20missile%20interceptions&source=sharethiscom&related=sharethis&via=AJEnglish&url=https%3A%2F%2Faje.news%2F0ytjmc)[](whatsapp://send?text=https%3A%2F%2Faje.news%2F0ytjmc)[](https://aje.news/0ytjmc)",
+        "vi": "[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Faje.news%2F0ytjmc)[](https://twitter.com/intent/tweet?text=Saudi-led%20coalition%20releases%20video%20of%20Houthi%20missile%20interceptions&source=sharethiscom&related=sharethis&via=AJEnglish&url=https%3A%2F%2Faje.news%2F0ytjmc)[](whatsapp://send?text=https%3A%2F%2Faje.news%2F0ytjmc)[](https://aje.news/0ytjmc)"
+      },
+      {
+        "en": "* ### Hezbollah chief Naim Qassem says 10,000 killed by Israel Video Duration 01 minutes 14 seconds 01:14 * ### Students narrowly escape university fire in Hama, Syria Video Duration 00 minutes 45 seconds 00:45 * ### Lebanon’s PM reacts after shooting death at Hezbollah protest Video Duration 00 minutes 37 seconds 00:37 * ### Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war Video Duration 01 minutes 30 seconds 01:30 * ### Beirut shooting leaves one person dead after Hezbollah rally Video Duration 01 minutes 33 seconds 01:33 * ### Jerusalem Daily: Israeli protests against Eisenkot government intensify Video Duration 03 minutes 12 seconds 03:12 * ### Chile suspends Anglo American copper mine after toxic river spill Video Duration 01 minutes 47 seconds 01:47",
+        "vi": "* ### Hezbollah chief Naim Qassem says 10,000 killed by Israel Video Duration 01 minutes 14 seconds 01:14 * ### Students narrowly escape university fire in Hama, Syria Video Duration 00 minutes 45 seconds 00:45 * ### Lebanon’s PM reacts after shooting death at Hezbollah protest Video Duration 00 minutes 37 seconds 00:37 * ### Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war Video Duration 01 minutes 30 seconds 01:30 * ### Beirut shooting leaves one person dead after Hezbollah rally Video Duration 01 minutes 33 seconds 01:33 * ### Jerusalem Daily: Israeli protests against Eisenkot government intensify Video Duration 03 minutes 12 seconds 03:12 * ### Chile suspends Anglo American copper mine after toxic river spill Video Duration 01 minutes 47 seconds 01:47"
+      },
+      {
+        "en": "* About Us * Code of Ethics * Terms and Conditions * EU/EEA Regulatory Notice * Privacy Policy * Cookie Policy * Cookie Preferences Your Privacy Rights * Accessibility Statement * Sitemap * Work for us",
+        "vi": "* About Us * Code of Ethics * Terms and Conditions * EU/EEA Regulatory Notice * Privacy Policy * Cookie Policy * Cookie Preferences Your Privacy Rights * Accessibility Statement * Sitemap * Work for us"
+      },
+      {
+        "en": "* Contact Us * User Accounts Help * Advertise with us * Stay Connected * Newsletters * Channel Finder * TV Schedule * Podcasts * Submit a Tip * Paid Partner Content",
+        "vi": "* Contact Us * User Accounts Help * Advertise with us * Stay Connected * Newsletters * Channel Finder * TV Schedule * Podcasts * Submit a Tip * Paid Partner Content"
+      },
+      {
+        "en": "* Al Jazeera Arabic * Al Jazeera English * Al Jazeera Investigative Unit * Al Jazeera Mubasher * Al Jazeera Documentary * Al Jazeera Balkans * AJ+",
+        "vi": "* Al Jazeera Arabic * Al Jazeera English * Al Jazeera Investigative Unit * Al Jazeera Mubasher * Al Jazeera Documentary * Al Jazeera Balkans * AJ+"
+      },
+      {
+        "en": "* Al Jazeera Centre for Studies * Al Jazeera Media Institute * Learn Arabic * Al Jazeera Centre for Public Liberties & Human Rights * Al Jazeera Forum * Al Jazeera Hotel Partners",
+        "vi": "* Al Jazeera Centre for Studies * Al Jazeera Media Institute * Learn Arabic * Al Jazeera Centre for Public Liberties & Human Rights * Al Jazeera Forum * Al Jazeera Hotel Partners"
+      },
+      {
+        "en": "* [](https://www.facebook.com/aljazeera) * [](https://twitter.com/ajenglish) * [](https://www.youtube.com/aljazeeraenglish) * [](https://www.instagram.com/aljazeeraenglish/?hl=en) * [](https://www.aljazeera.com/xml/rss/all.xml) * [](https://bsky.app/profile/aljazeera.com) * [](https://www.tiktok.com/@aljazeeraenglish)",
+        "vi": "* [](https://www.facebook.com/aljazeera) * [](https://twitter.com/ajenglish) * [](https://www.youtube.com/aljazeeraenglish) * [](https://www.instagram.com/aljazeeraenglish/?hl=en) * [](https://www.aljazeera.com/xml/rss/all.xml) * [](https://bsky.app/profile/aljazeera.com) * [](https://www.tiktok.com/@aljazeeraenglish)"
+      },
+      {
+        "en": "We process your personal information to measure and improve our sites and service, to assist our marketing campaigns and to provide personalised content and advertising. By clicking the button on the right, you can exercise your privacy rights. For more information see our privacy noticeLearn more about our Cookie Policy.",
+        "vi": "We process your personal information to measure and improve our sites and service, to assist our marketing campaigns and to provide personalised content and advertising. By clicking the button on the right, you can exercise your privacy rights. For more information see our privacy noticeLearn more about our Cookie Policy."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "economy",
+      "politics"
+    ],
+    "date": "2026-12-21",
+    "readTime": "10 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+    "titleEn": "US Senate passes chip export controls amid Nvidia scandal",
+    "titleVi": "US Senate passes chip export controls amid Nvidia scandal",
+    "summaryVi": "_The bills would give Congress power over advanced chip exports and impose new rules ⁠on businesses to track their chips._...",
+    "paragraphs": [
+      {
+        "en": "_The bills would give Congress power over advanced chip exports and impose new rules ⁠on businesses to track their chips._",
+        "vi": "_The bills would give Congress power over advanced chip exports and impose new rules ⁠on businesses to track their chips._"
+      },
+      {
+        "en": "The United States Senate has approved export control legislation to stem the flow of advanced artificial intelligence chips to foreign adversaries amid mounting pressure to curb China’s access to sensitive US technology amid the Nvidia scandal.",
+        "vi": "The United States Senate has approved export control legislation to stem the flow of advanced artificial intelligence chips to foreign adversaries amid mounting pressure to curb China’s access to sensitive US technology amid the Nvidia scandal."
+      },
+      {
+        "en": "The trio of bills had wide bipartisan support and passed without objection early Sunday during an overnight session, as senators wrapped up their work for the year. The House of Representatives is expected to approve similar legislation on Monday.",
+        "vi": "The trio of bills had wide bipartisan support and passed without objection early Sunday during an overnight session, as senators wrapped up their work for the year. The House of Representatives is expected to approve similar legislation on Monday."
+      },
+      {
+        "en": "list of 3 items * list 1 of 3Nvidia’s Huang announces new safeguards to prevent chip transfers to China * list 2 of 3‘You’re hurting your country’: Lutnick grilled over Nvidia scandal * list 3 of 3Why is the world fighting over AI chips?",
+        "vi": "list of 3 items * list 1 of 3Nvidia’s Huang announces new safeguards to prevent chip transfers to China * list 2 of 3‘You’re hurting your country’: Lutnick grilled over Nvidia scandal * list 3 of 3Why is the world fighting over AI chips?"
+      },
+      {
+        "en": "end of list “Passing these bills is a critical step forward to ensure advanced American technology does not end up in the hands of China or other countries of concern,” said Senator Elizabeth Warren, the top Democrat on the Senate Banking Committee.",
+        "vi": "end of list “Passing these bills is a critical step forward to ensure advanced American technology does not end up in the hands of China or other countries of concern,” said Senator Elizabeth Warren, the top Democrat on the Senate Banking Committee."
+      },
+      {
+        "en": "Lawmakers had hoped to include the export controls in a sweeping defence policy bill. When that legislation faltered, they acted quickly to pass them on their own.",
+        "vi": "Lawmakers had hoped to include the export controls in a sweeping defence policy bill. When that legislation faltered, they acted quickly to pass them on their own."
+      },
+      {
+        "en": "The legislation comes amid a widening congressional investigation into President Donald Trump’s administration’s handling of exports as Nvidia’s most advanced AI chips reached China despite US restrictions.",
+        "vi": "The legislation comes amid a widening congressional investigation into President Donald Trump’s administration’s handling of exports as Nvidia’s most advanced AI chips reached China despite US restrictions."
+      },
+      {
+        "en": "Senate Democratic Leader Chuck Schumer ⁠said the legislation was aimed in particular at US chipmaker Nvidia.",
+        "vi": "Senate Democratic Leader Chuck Schumer ⁠said the legislation was aimed in particular at US chipmaker Nvidia."
+      },
+      {
+        "en": "02:48 At least one killed, several wounded in Beirut shooting near Hezbollah rally",
+        "vi": "02:48 At least one killed, several wounded in Beirut shooting near Hezbollah rally"
+      },
+      {
+        "en": "One of the three bills passed on Sunday, the Chip Security Act, would require exported chips to include location verification technologies or other ways to track the products and ensure they are not being improperly diverted.",
+        "vi": "One of the three bills passed on Sunday, the Chip Security Act, would require exported chips to include location verification technologies or other ways to track the products and ensure they are not being improperly diverted."
+      },
+      {
+        "en": "The AI Overwatch Act would tighten restrictions on exports of advanced AI chips to China and certain other countries.",
+        "vi": "The AI Overwatch Act would tighten restrictions on exports of advanced AI chips to China and certain other countries."
+      },
+      {
+        "en": "A third bill, the MATCH Act, would require federal agencies to work more closely with US allies to ensure semiconductor manufacturing equipment and other hardware are not being exported to countries of concern.",
+        "vi": "A third bill, the MATCH Act, would require federal agencies to work more closely with US allies to ensure semiconductor manufacturing equipment and other hardware are not being exported to countries of concern."
+      },
+      {
+        "en": "Get instant alerts and updates based on your interests. Be the first to know when big stories happen.",
+        "vi": "Get instant alerts and updates based on your interests. Be the first to know when big stories happen."
+      },
+      {
+        "en": "“A world where Communist China leads in AI is bad for America and the rest of the world. The Senate took an important step towards protecting America’s leadership and countering Communist China,” said Republican Senator Pete Ricketts, who co-sponsored the MATCH Act, in a post on X.",
+        "vi": "“A world where Communist China leads in AI is bad for America and the rest of the world. The Senate took an important step towards protecting America’s leadership and countering Communist China,” said Republican Senator Pete Ricketts, who co-sponsored the MATCH Act, in a post on X."
+      },
+      {
+        "en": "“We cannot afford further delays in the global tech race against Communist China. Our national security depends on it. I urge the House to pass this package as soon as possible,” he added.",
+        "vi": "“We cannot afford further delays in the global tech race against Communist China. Our national security depends on it. I urge the House to pass this package as soon as possible,” he added."
+      },
+      {
+        "en": "Nvidia CEO Jensen Huang appears before the Senate Committee on Banking, Housing, and Urban Affairs in Washington, DC, on December 3, 2026 [Mark Schiefelbein/AP]",
+        "vi": "Nvidia CEO Jensen Huang appears before the Senate Committee on Banking, Housing, and Urban Affairs in Washington, DC, on December 3, 2026 [Mark Schiefelbein/AP]"
+      },
+      {
+        "en": "Nvidia CEO Jensen Huang was grilled in multiple congressional hearings this month, during which he admitted to ⁠a romantic affair with former Megaspeed executive Alice Huang, whose company acquired billions of dollars in advanced Nvidia ⁠AI chips and who is suspected of having links to Chinese intelligence.",
+        "vi": "Nvidia CEO Jensen Huang was grilled in multiple congressional hearings this month, during which he admitted to ⁠a romantic affair with former Megaspeed executive Alice Huang, whose company acquired billions of dollars in advanced Nvidia ⁠AI chips and who is suspected of having links to Chinese intelligence."
+      },
+      {
+        "en": "Last week, senators grilled Commerce Secretary Howard Lutnick, who refused to take responsibility for the flow of US chips overseas. He shifted blame for any potential smuggling of chips and its oversight to other federal agencies.",
+        "vi": "Last week, senators grilled Commerce Secretary Howard Lutnick, who refused to take responsibility for the flow of US chips overseas. He shifted blame for any potential smuggling of chips and its oversight to other federal agencies."
+      },
+      {
+        "en": "Republican and Democratic lawmakers have shown rare bipartisan agreement about the need to better control the US-made technology, which is central to the AI race.",
+        "vi": "Republican and Democratic lawmakers have shown rare bipartisan agreement about the need to better control the US-made technology, which is central to the AI race."
+      },
+      {
+        "en": "“This is why export controls matter,” Senator Ruben Gallego said on Fox News on Sunday. “And I think our biggest concern, Democrats and Republicans, is that we don’t believe Howard Lutnick was actually properly exerting export controls.”",
+        "vi": "“This is why export controls matter,” Senator Ruben Gallego said on Fox News on Sunday. “And I think our biggest concern, Democrats and Republicans, is that we don’t believe Howard Lutnick was actually properly exerting export controls.”"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-ioneconomyhtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "politics",
+      "society"
+    ],
+    "date": "2026-12-21",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/20/us/trump-immigration-economy.html",
+    "titleEn": "Trump Officials Celebrate Immigrant Exodus With an Eye Toward Accelerating It",
+    "titleVi": "Trump Officials Celebrate Immigrant Exodus With an Eye Toward Accelerating It",
+    "summaryVi": "Officials including the White House chief of staff Stephen Miller exulted in news that more people had left the United States than arrived because of the recent...",
+    "paragraphs": [
+      {
+        "en": "Officials including the White House chief of staff Stephen Miller exulted in news that more people had left the United States than arrived because of the recent immigration crackdown.",
+        "vi": "Officials including the White House chief of staff Stephen Miller exulted in news that more people had left the United States than arrived because of the recent immigration crackdown."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-eportationhtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-21",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/19/us/somali-refugees-fear-deportation.html",
+    "titleEn": "Somali Refugees Feel Fresh Fear After Rubio Deportation Threat",
+    "titleVi": "Somali Refugees Feel Fresh Fear After Rubio Deportation Threat",
+    "summaryVi": "Thousands of Somalis who were admitted to the United States after undergoing rigorous screening have been deemed a threat to the country by the U.S. State Depar...",
+    "paragraphs": [
+      {
+        "en": "Thousands of Somalis who were admitted to the United States after undergoing rigorous screening have been deemed a threat to the country by the U.S. State Department.",
+        "vi": "Thousands of Somalis who were admitted to the United States after undergoing rigorous screening have been deemed a threat to the country by the U.S. State Department."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-echalametsnlai",
     "source": "NPR News",
     "sourceKey": "npr",
