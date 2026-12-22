@@ -1,5 +1,173 @@
 [
   {
+    "id": "bot-npr-ortonspecifics",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-22",
+    "readTime": "6 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
+    "titleEn": "CDC releases a measles-response plan, but it's short on specifics",
+    "titleVi": "CDC releases a measles-response plan, but it's short on specifics",
+    "summaryVi": "A vial of the combination measles, mumps and rubella vaccine is prepared for a 12-month-old child at Tiger Pediatrics in Easley, S.C., in March, 2026. Mary Conl...",
+    "paragraphs": [
+      {
+        "en": "A vial of the combination measles, mumps and rubella vaccine is prepared for a 12-month-old child at Tiger Pediatrics in Easley, S.C., in March, 2026. Mary Conlon/APhide caption",
+        "vi": "A vial of the combination measles, mumps and rubella vaccine is prepared for a 12-month-old child at Tiger Pediatrics in Easley, S.C., in March, 2026. Mary Conlon/APhide caption"
+      },
+      {
+        "en": "NEW YORK — Federal health officials on Tuesday released the outlines of a plan to stop the continual spread of measles in the U.S., but provided little information on specific next steps or whether there will be additional money to fund more work.",
+        "vi": "NEW YORK — Federal health officials on Tuesday released the outlines of a plan to stop the continual spread of measles in the U.S., but provided little information on specific next steps or whether there will be additional money to fund more work."
+      },
+      {
+        "en": "The CDC's plan comes a month after the country lost its status as a nation that had eliminated ongoing measles transmission and nearly two years since the vaccine-preventable illness began surging in the U.S.",
+        "vi": "The CDC's plan comes a month after the country lost its status as a nation that had eliminated ongoing measles transmission and nearly two years since the vaccine-preventable illness began surging in the U.S."
+      },
+      {
+        "en": "The information released Tuesday offers an overarching future strategy focused on preparedness and response, winning trust from communities, bolstering vaccination efforts, improving tracking and taking steps to help stop outbreaks outside the U.S.",
+        "vi": "The information released Tuesday offers an overarching future strategy focused on preparedness and response, winning trust from communities, bolstering vaccination efforts, improving tracking and taking steps to help stop outbreaks outside the U.S."
+      },
+      {
+        "en": "More details about the cost and implementation are to be released in February, said Dr. Erica Schwartz, who took over as head of the Centers for Disease Control and Prevention in August.",
+        "vi": "More details about the cost and implementation are to be released in February, said Dr. Erica Schwartz, who took over as head of the Centers for Disease Control and Prevention in August."
+      },
+      {
+        "en": "\"This is a plan that we should have had long ago,\" said Dr. Amesh Adalja, an infectious disease doctor in the Pittsburgh area and a senior scholar at the Johns Hopkins Center for Health Security.",
+        "vi": "\"This is a plan that we should have had long ago,\" said Dr. Amesh Adalja, an infectious disease doctor in the Pittsburgh area and a senior scholar at the Johns Hopkins Center for Health Security."
+      },
+      {
+        "en": "\"The plan does admit the problem,\" he added. \"But they don't really have targets. They don't have a budget. They don't have a deadline. They don't have someone in charge. They don't have kind of metrics that they're trying to hit.\"",
+        "vi": "\"The plan does admit the problem,\" he added. \"But they don't really have targets. They don't have a budget. They don't have a deadline. They don't have someone in charge. They don't have kind of metrics that they're trying to hit.\""
+      },
+      {
+        "en": "The plan was put together with input from other health agencies and experts.",
+        "vi": "The plan was put together with input from other health agencies and experts."
+      },
+      {
+        "en": "\"Until now, the U.S. has not had a shared plan to coordinate actions to eliminate measles again,\" said Noel Brewer, a University of North Carolina public health professor who was involved in reviewing the plan. \"It will be important to add the many details that make plans like this a success. This includes who is tasked with the actions, and by when.\"",
+        "vi": "\"Until now, the U.S. has not had a shared plan to coordinate actions to eliminate measles again,\" said Noel Brewer, a University of North Carolina public health professor who was involved in reviewing the plan. \"It will be important to add the many details that make plans like this a success. This includes who is tasked with the actions, and by when.\""
+      },
+      {
+        "en": "\"We estimate that it could take three to seven years to regain elimination status, and that is not a timeline I want us to simply accept. If we can get there sooner, we should,\" Schwartz said.",
+        "vi": "\"We estimate that it could take three to seven years to regain elimination status, and that is not a timeline I want us to simply accept. If we can get there sooner, we should,\" Schwartz said."
+      },
+      {
+        "en": "The government has been taking some steps. In August and September, the CDC awarded $100 million — in two tranches — in added money to support state and local measles-response work. But state and local health officials say the cost to respond to the growing epidemic is far higher than that.",
+        "vi": "The government has been taking some steps. In August and September, the CDC awarded $100 million — in two tranches — in added money to support state and local measles-response work. But state and local health officials say the cost to respond to the growing epidemic is far higher than that."
+      },
+      {
+        "en": "Measles is one of the most contagious diseases known to medicine, but vaccines had safely stopped the virus' spread in the U.S. for 30 years. Over those decades, measles had become a medical rarity in the U.S., with deaths from the disease virtually unheard of.",
+        "vi": "Measles is one of the most contagious diseases known to medicine, but vaccines had safely stopped the virus' spread in the U.S. for 30 years. Over those decades, measles had become a medical rarity in the U.S., with deaths from the disease virtually unheard of."
+      },
+      {
+        "en": "But nearly 2,300 confirmed measles cases were reported in the U.S. last year, and more than 9,200 so far this year, according to the CDC. The counts include more than two dozen deaths. Experts say the reported case numbers likely undercount the actual number of infections.",
+        "vi": "But nearly 2,300 confirmed measles cases were reported in the U.S. last year, and more than 9,200 so far this year, according to the CDC. The counts include more than two dozen deaths. Experts say the reported case numbers likely undercount the actual number of infections."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-22",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/22/im-a-nazi-israeli-students-call-palestinian-prisoners-animals?traffic_source=rss",
+    "titleEn": "‘I’m a Nazi’: Israeli students call Palestinian prisoners ‘animals’",
+    "titleVi": "‘I’m a Nazi’: Israeli students call Palestinian prisoners ‘animals’",
+    "summaryVi": "Students shout down a teacher who argued Palestinian detainees have basic rights and should be protected from abuse....",
+    "paragraphs": [
+      {
+        "en": "Students shout down a teacher who argued Palestinian detainees have basic rights and should be protected from abuse.",
+        "vi": "Students shout down a teacher who argued Palestinian detainees have basic rights and should be protected from abuse."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-22",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/sports/2026/12/22/india-beat-sri-lanka-by-5-wickets-as-axar-abhishek-and-sooryavanshi-shine?traffic_source=rss",
+    "titleEn": "India beat Sri Lanka by 5 wickets as Axar, Abhishek and Sooryavanshi shine",
+    "titleVi": "India beat Sri Lanka by 5 wickets as Axar, Abhishek and Sooryavanshi shine",
+    "summaryVi": "India's Abhishek Sharma top-scores with 48 after opening stand of 57 with Vaibhav Sooryavanshi, Axar Patel takes 4-26....",
+    "paragraphs": [
+      {
+        "en": "India's Abhishek Sharma top-scores with 48 after opening stand of 57 with Vaibhav Sooryavanshi, Axar Patel takes 4-26.",
+        "vi": "India's Abhishek Sharma top-scores with 48 after opening stand of 57 with Vaibhav Sooryavanshi, Axar Patel takes 4-26."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-keplanninghtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-22",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html",
+    "titleEn": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
+    "titleVi": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
+    "summaryVi": "The Pentagon is sending forces to the naval base at Guantánamo Bay for exercises and stepping up surveillance flights as officials weigh attacks on targets like...",
+    "paragraphs": [
+      {
+        "en": "The Pentagon is sending forces to the naval base at Guantánamo Bay for exercises and stepping up surveillance flights as officials weigh attacks on targets like Cuba’s drone fleet.",
+        "vi": "The Pentagon is sending forces to the naval base at Guantánamo Bay for exercises and stepping up surveillance flights as officials weigh attacks on targets like Cuba’s drone fleet."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-earingiranhtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-22",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/22/us/politics/hegseth-senate-hearing-iran.html",
+    "titleEn": "Hegseth Summoned to Testify Before Senate Panel in January",
+    "titleVi": "Hegseth Summoned to Testify Before Senate Panel in January",
+    "summaryVi": "Senator Jack Reed, the incoming Democratic chairman of the Senate Armed Services Committee, said the hearing would focus on the war with Iran....",
+    "paragraphs": [
+      {
+        "en": "Senator Jack Reed, the incoming Democratic chairman of the Senate Armed Services Committee, said the hearing would focus on the war with Iran.",
+        "vi": "Senator Jack Reed, the incoming Democratic chairman of the Senate Armed Services Committee, said the hearing would focus on the war with Iran."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-bbc-Satcampaignrss",
     "source": "BBC News",
     "sourceKey": "bbc",
