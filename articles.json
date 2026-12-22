@@ -1,5 +1,255 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-22",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+    "titleEn": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+    "titleVi": "'Họ muốn làm tổn thương một thế hệ': Người Iran kể về việc tra tấn và hành quyết ngày càng leo thang",
+    "summaryVi": "'Họ muốn làm tổn thương một thế hệ': Người Iran kể về việc tra tấn và hành quyết ngày càng leo thang...",
+    "paragraphs": [
+      {
+        "en": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+        "vi": "'Họ muốn làm tổn thương một thế hệ': Người Iran kể về việc tra tấn và hành quyết ngày càng leo thang"
+      },
+      {
+        "en": "Rights groups say political prisoners in Iran are being executed at a rate not seen in decades",
+        "vi": "Các nhóm nhân quyền cho biết các tù nhân chính trị ở Iran đang bị hành quyết với tỷ lệ chưa từng thấy trong nhiều thập kỷ"
+      },
+      {
+        "en": "A week after thousands of Iranian protesters were gunned down in January, Azar - not her real name - crept out of her house in the dead of night.",
+        "vi": "Một tuần sau khi hàng ngàn người biểu tình ở Iran bị bắn chết vào tháng 1, Azar - không phải tên thật - đã lẻn ra khỏi nhà trong đêm khuya."
+      },
+      {
+        "en": "With a spray can, she and two other women scrawled \"Death to the Dictator\" on a wall near her home in Isfahan, along with other slogans calling for an end to the regime.",
+        "vi": "Với một bình xịt, cô và hai người phụ nữ khác viết nguệch ngoạc dòng chữ \"Cái chết cho kẻ độc tài\" trên bức tường gần nhà cô ở Isfahan, cùng với những khẩu hiệu khác kêu gọi chấm dứt chế độ."
+      },
+      {
+        "en": "\"We couldn't stay silent,\" says the 36-year-old, who had been studying for a master's degree when the nationwide uprising was crushed with a degree of bloodshed unprecedented in Iran's modern history.",
+        "vi": "“Chúng tôi không thể giữ im lặng”, người đàn ông 36 tuổi đang học thạc sĩ khi cuộc nổi dậy toàn quốc bị dập tắt với mức độ đổ máu chưa từng có trong lịch sử hiện đại của Iran cho biết."
+      },
+      {
+        "en": "\"We were enraged by all the killing and we couldn't just sit there and do nothing.\"",
+        "vi": "“Chúng tôi phẫn nộ trước toàn bộ vụ giết chóc và chúng tôi không thể chỉ ngồi đó và không làm gì cả.”"
+      },
+      {
+        "en": "The women had barely finished when two vehicles approached, carrying plain-clothed members of the Basij - a volunteer militia loyal to the regime. They beat the women as they put them under arrest.",
+        "vi": "Những người phụ nữ chưa kịp hoàn thành công việc thì có hai chiếc xe tiến đến, chở các thành viên mặc thường phục của Basij - lực lượng dân quân tình nguyện trung thành với chế độ. Họ đánh đập những người phụ nữ khi bắt giữ họ."
+      },
+      {
+        "en": "Human rights activists say her experience is part of a wider pattern of torture and abuse that has intensified since January's deadly crackdown, much of it hidden from the outside world.",
+        "vi": "Các nhà hoạt động nhân quyền nói rằng trải nghiệm của cô là một phần của hình thức tra tấn và lạm dụng ngày càng gia tăng kể từ cuộc đàn áp chết người vào tháng 1, phần lớn được giấu kín với thế giới bên ngoài."
+      },
+      {
+        "en": "At a police station, she says, the women were interrogated and struck again with batons, rifle butts and boots.",
+        "vi": "Cô cho biết, tại đồn cảnh sát, những người phụ nữ bị thẩm vấn và lại bị đánh bằng dùi cui, báng súng và ủng."
+      },
+      {
+        "en": "\"They forced our legs apart and kicked us violently,\" Azar told us by telephone from a neighbouring country. \"They were constantly beating us. I had bleeding afterwards after being struck in the abdomen and private parts. I had a gun put to my head. I had pepper spray sprayed in my mouth to stop me screaming.\"",
+        "vi": "Azar kể với chúng tôi qua điện thoại từ một nước láng giềng: “Họ trói chân chúng tôi và đá chúng tôi một cách thô bạo”. \"Họ liên tục đánh đập chúng tôi. Sau đó, tôi bị chảy máu sau khi bị đánh vào bụng và vùng kín. Tôi bị dí súng vào đầu. Tôi bị xịt hơi cay vào miệng để ngăn tôi la hét.\""
+      },
+      {
+        "en": "Eleven months later, she remains traumatised. She says she has nightmares every night about being imprisoned, chased and beaten. She now has to take sleeping tablets and anti-anxiety medication.",
+        "vi": "Mười một tháng sau, cô vẫn bị tổn thương. Cô cho biết hàng đêm cô đều gặp ác mộng về việc bị cầm tù, truy đuổi và đánh đập. Hiện cô phải uống thuốc ngủ và thuốc chống lo âu."
+      },
+      {
+        "en": "\"Before this happened, I was someone who was not afraid of anything,\" she says. \"Now I'm scared to close the bathroom door.\"",
+        "vi": "Cô nói: “Trước khi điều này xảy ra, tôi là người không sợ bất cứ điều gì. \"Bây giờ tôi sợ đóng cửa phòng tắm.\""
+      },
+      {
+        "en": "Azar, not her real name, fled Iran after she was released on bail but says she still does not feel safe",
+        "vi": "Azar, không phải tên thật, đã trốn khỏi Iran sau khi được tại ngoại nhưng nói rằng cô vẫn không cảm thấy an toàn"
+      },
+      {
+        "en": "Another detainee who also fled Iran says interrogators used him as a \"punch bag\" to pressure him to confess to having a connection with Israel. He had been injured by metal birdshot pellets while taking part in a protest in northern Iran.",
+        "vi": "Một tù nhân khác cũng trốn khỏi Iran cho biết những người thẩm vấn đã sử dụng anh ta như một \"túi đấm\" để gây áp lực buộc anh ta phải thú nhận có liên hệ với Israel. Anh ta đã bị thương bởi những viên đạn kim loại bắn chim khi tham gia một cuộc biểu tình ở miền bắc Iran."
+      },
+      {
+        "en": "\"When I asked for antibiotics when the wounds became infected, they put me in solitary confinement. I was lucky to survive,\" he said.",
+        "vi": "\"Khi tôi yêu cầu dùng thuốc kháng sinh khi vết thương bị nhiễm trùng, họ đã biệt giam tôi. Tôi may mắn sống sót\", anh nói."
+      },
+      {
+        "en": "According to Amnesty International, torture is \"systematic\" in Iran from the moment of arrest. Its Iran researcher, Raha Bahreini, says threats to kill, rape or abuse relatives of detainees - as a form of psychological torture - appear to have intensified dramatically since January.",
+        "vi": "Theo Tổ chức Ân xá Quốc tế, việc tra tấn mang tính \"có hệ thống\" ở Iran ngay từ thời điểm bị bắt. Nhà nghiên cứu người Iran của tổ chức này, Raha Bahreini, cho biết những lời đe dọa giết, hãm hiếp hoặc lạm dụng người thân của những người bị giam giữ - như một hình thức tra tấn tâm lý - dường như đã gia tăng đáng kể kể từ tháng Giêng."
+      },
+      {
+        "en": "\"Torturing relatives in front of their detained loved ones or threatening to do so is reported shockingly more often now,\" she says.",
+        "vi": "Cô nói: “Việc tra tấn người thân trước mặt người thân bị giam giữ hoặc đe dọa làm như vậy được báo cáo thường xuyên hơn một cách gây sốc”."
+      },
+      {
+        "en": "The Iranian embassy in London did not respond to a request for comment. It has previously told the BBC that \"torture for the purposes of obtaining confessions or information is prohibited under Iranian law\".",
+        "vi": "Đại sứ quán Iran ở London đã không trả lời yêu cầu bình luận. Trước đây họ đã nói với BBC rằng \"tra tấn nhằm mục đích lấy lời thú tội hoặc lấy thông tin đều bị cấm theo luật Iran\"."
+      },
+      {
+        "en": "But human rights activists and lawyers say it is routinely used to extract confessions, while sexual abuse and threats against detainees' families have become increasingly common since January.",
+        "vi": "Nhưng các nhà hoạt động nhân quyền và luật sư nói rằng nó thường được sử dụng để lấy lời thú tội, trong khi việc lạm dụng tình dục và đe dọa gia đình những người bị giam giữ ngày càng trở nên phổ biến kể từ tháng Giêng."
+      },
+      {
+        "en": "Thousands of people were killed in the crackdown that followed mass anti-government protests in January",
+        "vi": "Hàng ngàn người đã thiệt mạng trong cuộc đàn áp sau các cuộc biểu tình chống chính phủ hàng loạt vào tháng 1"
+      },
+      {
+        "en": "\"Women are stripped naked and humiliated,\" one lawyer told us over the phone from inside Iran. \"Their breasts are often touched. In many cases, they are subjected to all kinds of sexual assault, with penetration being the only thing that doesn't take place.\"",
+        "vi": "“Phụ nữ bị lột trần và làm nhục”, một luật sư nói với chúng tôi qua điện thoại từ bên trong Iran. \"Ngực của họ thường bị chạm vào. Trong nhiều trường hợp, họ phải chịu đủ mọi hình thức tấn công tình dục, trong đó việc xâm nhập là điều duy nhất không xảy ra.\""
+      },
+      {
+        "en": "Men have been given electric shocks to their testicles, the lawyer said, and been beaten so badly they have broken ribs and dislocated shoulders.",
+        "vi": "Luật sư cho biết, nhiều người đàn ông đã bị điện giật vào tinh hoàn và bị đánh đập dã man đến mức gãy xương sườn và trật khớp vai."
+      },
+      {
+        "en": "They describe another form of torture known as \"chickening\" which involves prisoners being suspended upside down from their feet. They told us some prisoners have then had a bag put over their heads and boiling water put underneath them so that the steam causes the bag to cling to their face.",
+        "vi": "Họ mô tả một hình thức tra tấn khác được gọi là \"làm gà\" trong đó tù nhân bị treo ngược chân lên. Họ kể với chúng tôi rằng một số tù nhân sau đó đã bị một chiếc túi trùm lên đầu và đổ nước sôi bên dưới để hơi nước khiến chiếc túi bám vào mặt họ."
+      },
+      {
+        "en": "We're not identifying the lawyer because of the risks they face in defending protesters. The Iranian authorities have been using a new counter-espionage law to crack down further on communication with journalists and human rights organisations outside the country.",
+        "vi": "Chúng tôi không nêu tên luật sư vì những rủi ro mà họ gặp phải khi bào chữa cho người biểu tình. Chính quyền Iran đã sử dụng luật phản gián mới để ngăn chặn hơn nữa hoạt động liên lạc với các nhà báo và tổ chức nhân quyền bên ngoài đất nước."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-shareschildren",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics",
+      "tech"
+    ],
+    "date": "2026-12-22",
+    "readTime": "8 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children",
+    "titleEn": "2 SpaceX shares arrive in millions of Trump Accounts for children",
+    "titleVi": "2 cổ phiếu SpaceX đến hàng triệu Tài khoản Trump dành cho trẻ em",
+    "summaryVi": "Tổng thống Donald Trump, thứ hai bên phải, nhảy múa khi rời đi sau khi phát biểu trong một sự kiện về Trump Accounts, tại khu bất động sản Mar-a-Lago của ông ở ...",
+    "paragraphs": [
+      {
+        "en": "President Donald Trump, second right, dances as he departs after speaking during an event about Trump Accounts, at his Mar-a-Lago estate in Palm Beach, Fla., Monday, Dec. 21, 2026. Jacquelyn Martin/APhide caption",
+        "vi": "Tổng thống Donald Trump, thứ hai bên phải, nhảy múa khi rời đi sau khi phát biểu trong một sự kiện về Trump Accounts, tại khu bất động sản Mar-a-Lago của ông ở Palm Beach, Fla., Thứ Hai, ngày 21 tháng 12 năm 2026. Jacquelyn Martin/APhide chú thích"
+      },
+      {
+        "en": "WASHINGTON — Two shares of SpaceX stock arrived Monday in the Trump Accounts of millions of American children, President Donald Trump announced at Mar-a-Lago.",
+        "vi": "WASHINGTON – Hai cổ phiếu của cổ phiếu SpaceX đã xuất hiện hôm thứ Hai trong Tài khoản Trump của hàng triệu trẻ em Mỹ, Tổng thống Donald Trump tuyên bố tại Mar-a-Lago."
+      },
+      {
+        "en": "The rocket company SpaceX said it would donate one share to each account, and CEO Elon Musk said he'd match it with another.",
+        "vi": "Công ty tên lửa SpaceX cho biết họ sẽ tặng một cổ phiếu cho mỗi tài khoản và CEO Elon Musk cho biết ông sẽ tặng nó với một cổ phiếu khác."
+      },
+      {
+        "en": "SpaceX launched the biggest-ever initial public stock offering in June. Its stock was trading Monday at just over $150 a share. So the two shares landing in Trump Accounts Monday were worth more than $300 together.",
+        "vi": "SpaceX đã triển khai đợt chào bán cổ phiếu lần đầu ra công chúng lớn nhất từ ​​trước đến nay vào tháng 6. Cổ phiếu của nó được giao dịch hôm thứ Hai với giá chỉ hơn 150 USD một cổ phiếu. Vì vậy, hai cổ phiếu cập bến Trump Accounts hôm thứ Hai có tổng trị giá hơn 300 USD."
+      },
+      {
+        "en": "Treasury Secretary Scott Bessent said Monday that his department has set up more than 70 million Trump Accounts for children. More than 9 million of the accounts have been claimed.",
+        "vi": "Bộ trưởng Tài chính Scott Bessent hôm thứ Hai cho biết bộ của ông đã thiết lập hơn 70 triệu Tài khoản Trump cho trẻ em. Hơn 9 triệu tài khoản đã được xác nhận."
+      },
+      {
+        "en": "The Trump Accounts program, introduced earlier this year, allows parents to claim special investment accounts for children under age 18. The IRS website says children are eligible as long as they \"will not turn 18 before the end of the calendar year in which the account is established.\"",
+        "vi": "Chương trình Tài khoản Trump, được giới thiệu vào đầu năm nay, cho phép cha mẹ yêu cầu các tài khoản đầu tư đặc biệt cho trẻ em dưới 18 tuổi. Trang web IRS cho biết trẻ em đủ điều kiện miễn là chúng \"không đủ 18 tuổi trước khi kết thúc năm dương lịch mà tài khoản được thiết lập.\""
+      },
+      {
+        "en": "The Treasury Department says every eligible child with a valid Social Security number has a Trump Account. But parents and legal guardians still need to formally activate them.",
+        "vi": "Bộ Tài chính cho biết mọi trẻ em đủ điều kiện có số An sinh xã hội hợp lệ đều có Tài khoản Trump. Nhưng cha mẹ và người giám hộ hợp pháp vẫn cần phải chính thức kích hoạt chúng."
+      },
+      {
+        "en": "The government will make a $1,000 contribution for some babies after the account is claimed. To qualify for the $1,000 seed money, a baby must be a U.S. citizen, have a Social Security number and be born between Jan. 1, 2025, and Dec. 31, 2028, covering Trump's current term.",
+        "vi": "Chính phủ sẽ đóng góp 1.000 USD cho một số em bé sau khi tài khoản được xác nhận. Để đủ điều kiện nhận số tiền ban đầu 1.000 USD, em bé phải là công dân Hoa Kỳ, có số An sinh xã hội và sinh từ ngày 1 tháng 1 năm 2025 đến ngày 31 tháng 12 năm 2028, trong nhiệm kỳ hiện tại của Trump."
+      },
+      {
+        "en": "Parents can contribute up to $2,500 annually in pretax income, much as they can with retirement accounts. Employers, relatives, friends, local governments and philanthropic groups can also pitch in. Yearly contributions are capped at $5,000, although contributions from governments and charities don't count toward that total.",
+        "vi": "Cha mẹ có thể đóng góp tới 2.500 đô la hàng năm vào thu nhập trước thuế, nhiều nhất có thể bằng tài khoản hưu trí. Người sử dụng lao động, người thân, bạn bè, chính quyền địa phương và các nhóm từ thiện cũng có thể tham gia. Đóng góp hàng năm được giới hạn ở mức 5.000 USD, mặc dù đóng góp từ chính phủ và tổ chức từ thiện không được tính vào tổng số đó."
+      },
+      {
+        "en": "The accounts were originally intended to hold only diversified index funds, but the Treasury Department issued temporary regulations in late September that allowed individual shares to be donated. The shares typically must be held for at least five years.",
+        "vi": "Các tài khoản ban đầu chỉ nhằm mục đích nắm giữ các quỹ chỉ số đa dạng, nhưng Bộ Tài chính đã ban hành quy định tạm thời vào cuối tháng 9 cho phép quyên góp cổ phiếu riêng lẻ. Cổ phiếu thường phải được nắm giữ trong ít nhất 5 năm."
+      },
+      {
+        "en": "Treasury's regulations acknowledged that with donations of individual company stock, as opposed to cash, \"Trump account beneficiaries will bear some additional risk in the form of increased portfolio concentration.\"",
+        "vi": "Các quy định của Kho bạc thừa nhận rằng với việc quyên góp cổ phiếu của từng công ty, thay vì tiền mặt, \"Những người thụ hưởng tài khoản Trump sẽ phải chịu một số rủi ro bổ sung dưới hình thức tăng cường tập trung danh mục đầu tư.\""
+      },
+      {
+        "en": "But the Sept. 30 regulations also concluded that allowing stock gifts would mean beneficiaries would likely receive more contributions.",
+        "vi": "Nhưng quy định ngày 30 tháng 9 cũng kết luận rằng việc cho phép tặng quà bằng cổ phiếu có nghĩa là những người thụ hưởng có thể sẽ nhận được nhiều khoản đóng góp hơn."
+      },
+      {
+        "en": "\"Donors are attracted by the hope that a stock contribution with a five-year holding period may lead recipients and their families to feel that they have a stake in the fate of the corporation to a greater extent than if the child's holdings of the corporation were only through an index fund,\" the regulations said.",
+        "vi": "“Các nhà tài trợ bị thu hút bởi hy vọng rằng việc đóng góp cổ phiếu với thời gian nắm giữ 5 năm có thể khiến người nhận và gia đình họ cảm thấy rằng họ có cổ phần lớn hơn trong số phận của tập đoàn so với việc đứa trẻ nắm giữ cổ phần của tập đoàn chỉ thông qua một quỹ chỉ số,” quy định cho biết."
+      },
+      {
+        "en": "The SpaceX offering briefly made Musk a trillionaire. But the shares subsequently dipped and he went back to being a billionaire — though he remained the world's richest man.",
+        "vi": "Việc cung cấp SpaceX đã nhanh chóng đưa Musk trở thành tỷ phú nghìn tỷ. Nhưng sau đó cổ phiếu giảm giá và ông trở lại thành tỷ phú dù ông vẫn là người giàu nhất thế giới."
+      },
+      {
+        "en": "Musk donated a stunning $276 million to Republican candidates in last month's midterm elections. But Democrats took back control of Congress and flipped six governors' offices.",
+        "vi": "Musk đã quyên góp số tiền đáng kinh ngạc 276 triệu USD cho các ứng cử viên Đảng Cộng hòa trong cuộc bầu cử giữa nhiệm kỳ vào tháng trước. Nhưng đảng Dân chủ đã giành lại quyền kiểm soát Quốc hội và lật đổ sáu văn phòng thống đốc."
+      },
+      {
+        "en": "Posting on his social media platform X, Musk told parents, \"Please let me know if you encounter any problems with receiving the SpaceX shares for your children and I will address them right away.''",
+        "vi": "Đăng trên nền tảng mạng xã hội X của mình, Musk nói với các bậc cha mẹ: “Xin vui lòng cho tôi biết nếu bạn gặp bất kỳ vấn đề nào khi nhận cổ phần SpaceX cho con mình và tôi sẽ giải quyết chúng ngay lập tức”."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics",
+      "society"
+    ],
+    "date": "2026-12-22",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/opinions/2026/12/22/the-german-government-risks-losing-the-public-on-foreign-policy?traffic_source=rss",
+    "titleEn": "The German government risks losing the public on foreign policy",
+    "titleVi": "Chính phủ Đức có nguy cơ mất lòng công chúng về chính sách đối ngoại",
+    "summaryVi": "Trung tâm chính trị đã đánh mất ngôn ngữ hòa bình vào tay cánh hữu và cánh tả....",
+    "paragraphs": [
+      {
+        "en": "The political centre has lost the language of peace to the fringes on the right and left.",
+        "vi": "Trung tâm chính trị đã đánh mất ngôn ngữ hòa bình vào tay cánh hữu và cánh tả."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-22",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
+    "titleEn": "Iran’s IRGC says it hit US Patriot missile site at Kuwait military base",
+    "titleVi": "IRGC của Iran cho biết họ đã tấn công địa điểm tên lửa Patriot của Mỹ tại căn cứ quân sự Kuwait",
+    "summaryVi": "Kuwait cho biết lực lượng phòng không đã tấn công tên lửa và máy bay không người lái....",
+    "paragraphs": [
+      {
+        "en": "Kuwait says air defences engage missiles and drones.",
+        "vi": "Kuwait cho biết lực lượng phòng không đã tấn công tên lửa và máy bay không người lái."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-aljazeera-afficsourcerss",
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
