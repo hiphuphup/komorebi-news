@@ -1,5 +1,220 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "economy",
+      "tech"
+    ],
+    "date": "2026-12-22",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+    "titleVi": "Số người chết trong vụ nổ ở Serbia tăng lên 20 khi Nga tiếp tục phủ nhận liên quan",
+    "summaryVi": "* Trang chủ * Tin tức * Thể thao * Kinh doanh * Công nghệ * Sức khỏe * Văn hóa * Nghệ thuật * Du lịch * Trái đất * Âm thanh * Video * Trực tiếp * Phim tài liệu...",
+    "paragraphs": [
+      {
+        "en": "* Home * News * Sport * Business * Technology * Health * Culture * Arts * Travel * Earth * Audio * Video * Live * Documentaries",
+        "vi": "* Trang chủ * Tin tức * Thể thao * Kinh doanh * Công nghệ * Sức khỏe * Văn hóa * Nghệ thuật * Du lịch * Trái đất * Âm thanh * Video * Trực tiếp * Phim tài liệu"
+      },
+      {
+        "en": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+        "vi": "Số người chết trong vụ nổ ở Serbia tăng lên 20 khi Nga tiếp tục phủ nhận liên quan"
+      },
+      {
+        "en": "More than 2,200 buildings were damaged in the 12 December blast, official say",
+        "vi": "Hơn 2.200 tòa nhà bị hư hại trong vụ nổ ngày 12/12"
+      },
+      {
+        "en": "Twenty people are now known to have died in the devastating blast at the Prva Iskra munitions factory in Barič earlier this month, Serbia's acting interior minister has said.",
+        "vi": "Quyền Bộ trưởng Nội vụ Serbia cho biết, 20 người hiện được biết đã thiệt mạng trong vụ nổ kinh hoàng tại nhà máy sản xuất vũ khí Prva Iskra ở Barič hồi đầu tháng này."
+      },
+      {
+        "en": "Ivica Dačić told Serbian TV that one more person had died in hospital and three others had been confirmed as victims, in addition to the 16 previously identified.",
+        "vi": "Ivica Dačić nói với đài truyền hình Serbia rằng một người nữa đã chết trong bệnh viện và ba người khác được xác nhận là nạn nhân, ngoài 16 người được xác định trước đó."
+      },
+      {
+        "en": "Serbian authorities have not ruled out sabotage as the cause of the blast at the site south-west of Belgrade, and Russia has vehemently denied a US report that it had any involvement.",
+        "vi": "Chính quyền Serbia không loại trừ khả năng phá hoại là nguyên nhân gây ra vụ nổ tại địa điểm phía tây nam Belgrade, và Nga đã kịch liệt bác bỏ báo cáo của Mỹ rằng họ có bất kỳ sự liên quan nào."
+      },
+      {
+        "en": "\"We categorically deny this. The Serbs themselves also deny it, and I ask you to take note of that,\" said Kremlin spokesperson Dmitry Peskov.",
+        "vi": "Người phát ngôn Điện Kremlin Dmitry Peskov cho biết: \"Chúng tôi kiên quyết phủ nhận điều này. Bản thân người Serbia cũng phủ nhận điều đó và tôi yêu cầu các bạn lưu ý đến điều đó\"."
+      },
+      {
+        "en": "More than 1,700 people were injured and thousands more displaced in the 12 December blast that tore through one of Europe's few producers of TNT, used primarily for military munitions. The blast triggered further explosions and fires around Barič.",
+        "vi": "Hơn 1.700 người bị thương và hàng ngàn người khác phải di dời trong vụ nổ ngày 12 tháng 12 xé nát một trong số ít nhà sản xuất thuốc nổ TNT của châu Âu, vốn được sử dụng chủ yếu để sản xuất đạn dược quân sự. Vụ nổ gây ra thêm nhiều vụ nổ và hỏa hoạn xung quanh Barič."
+      },
+      {
+        "en": "The New York Times has cited unnamed officials as saying that US intelligence believed Russia's GRU military spy agency was behind the blasts.",
+        "vi": "Tờ New York Times dẫn lời các quan chức giấu tên nói rằng tình báo Mỹ tin rằng cơ quan gián điệp quân sự GRU của Nga đứng sau vụ nổ."
+      },
+      {
+        "en": "Peskov told reporters on Tuesday that Western and US newspapers often blamed Russia without evidence, and stressed that accusations surrounding the Barič blast were \"completely baseless\" and \"nothing whatsoever to do with reality\".",
+        "vi": "Peskov nói với các phóng viên hôm thứ Ba rằng các tờ báo phương Tây và Mỹ thường đổ lỗi cho Nga mà không có bằng chứng, đồng thời nhấn mạnh rằng những cáo buộc xung quanh vụ nổ ở Barič là \"hoàn toàn vô căn cứ\" và \"không liên quan gì đến thực tế\"."
+      },
+      {
+        "en": "A team of European investigators and prosecutors arrived in Serbia on Monday to help Serbian investigators establish the cause of the blast.",
+        "vi": "Một nhóm điều tra viên và công tố viên châu Âu đã tới Serbia hôm thứ Hai để giúp các nhà điều tra Serbia xác định nguyên nhân vụ nổ."
+      },
+      {
+        "en": "Serbian prosecutors first entered the devastated site late last week, and investigators inspected some 370 buildings on Monday on the edge of the so-called red zone in Barič, officials said. Emergency officials have told Serbian media that more than 2,240 homes were badly damaged and 198 houses completely destroyed, citing European satellite imagery.",
+        "vi": "Các công tố viên Serbia lần đầu tiên đến địa điểm bị tàn phá vào cuối tuần trước và các nhà điều tra đã kiểm tra khoảng 370 tòa nhà vào thứ Hai ở rìa cái gọi là vùng đỏ ở Barič, các quan chức cho biết. Các quan chức khẩn cấp nói với truyền thông Serbia rằng hơn 2.240 ngôi nhà bị hư hại nặng và 198 ngôi nhà bị phá hủy hoàn toàn, trích dẫn hình ảnh vệ tinh châu Âu."
+      },
+      {
+        "en": "According to Serbian authorities, 22 people are still in a serious condition in hospital, while more than 200 remain in hospital.",
+        "vi": "Theo nhà chức trách Serbia, 22 người vẫn đang trong tình trạng nghiêm trọng tại bệnh viện, trong khi hơn 200 người vẫn đang nằm viện."
+      },
+      {
+        "en": "A European Commission spokesman said on Monday that it was for Serbian authorities to determine why the blast happened, but added that \"we are deeply concerned by these intelligence reports, and we will be following everything very closely\".",
+        "vi": "Một phát ngôn viên của Ủy ban Châu Âu cho biết hôm thứ Hai rằng chính quyền Serbia phải xác định lý do tại sao vụ nổ xảy ra, nhưng nói thêm rằng \"chúng tôi quan ngại sâu sắc về những báo cáo tình báo này và chúng tôi sẽ theo dõi mọi thứ rất chặt chẽ\"."
+      },
+      {
+        "en": "Questions have also been raised about whether explosives were being stored at the plant well above the permitted limit.",
+        "vi": "Các câu hỏi cũng được đặt ra về việc liệu chất nổ có được cất giữ tại nhà máy vượt quá giới hạn cho phép hay không."
+      },
+      {
+        "en": "However, German Chancellor Friedrich Merz has said that \"we don't yet know for certain, but it's pretty much a given that this attack on this explosives plant has something to do with the war in Ukraine\".",
+        "vi": "Tuy nhiên, Thủ tướng Đức Friedrich Merz đã nói rằng \"chúng tôi chưa biết chắc chắn, nhưng gần như chắc chắn rằng cuộc tấn công vào nhà máy thuốc nổ này có liên quan gì đó đến cuộc chiến ở Ukraine\"."
+      },
+      {
+        "en": "Russia has said it also wants to take part in the inquiry and, on a visit to Belgrade on Monday, Russian Economy Minister Maxim Reshetnikov spoke of \"an information campaign targeting Russian-Serbian relations\".",
+        "vi": "Nga cho biết họ cũng muốn tham gia vào cuộc điều tra và trong chuyến thăm Belgrade hôm thứ Hai, Bộ trưởng Kinh tế Nga Maxim Reshetnikov đã nói về \"một chiến dịch thông tin nhắm vào quan hệ Nga-Serbia\"."
+      },
+      {
+        "en": "Reshetnikov's visit came at the invitation of a caretaker Serbian minister, Nenad Popović, who chairs a Serbian-Russian co-operation committee. He said his delegation also sought to help rebuild the munitions plant at Barič.",
+        "vi": "Chuyến thăm của Reshetnikov diễn ra theo lời mời của Bộ trưởng Serbia tạm quyền, Nenad Popović, người chủ trì ủy ban hợp tác Serbia-Nga. Ông cho biết phái đoàn của ông cũng tìm cách giúp xây dựng lại nhà máy sản xuất đạn dược tại Barič."
+      },
+      {
+        "en": "The blast and subsequent investigation have come amid a lengthy power vacuum in Serbia, after a student movement won parliamentary elections in October. A caretaker government remains in place, although a new prime minister is due to be announced at midnight local time on Tuesday.",
+        "vi": "Vụ nổ và cuộc điều tra sau đó diễn ra trong bối cảnh có khoảng trống quyền lực kéo dài ở Serbia, sau khi phong trào sinh viên giành chiến thắng trong cuộc bầu cử quốc hội vào tháng 10. Chính phủ lâm thời vẫn được giữ nguyên, mặc dù thủ tướng mới sẽ được công bố vào nửa đêm theo giờ địa phương ngày thứ Ba."
+      },
+      {
+        "en": "Under former president Aleksandar Vučić, Serbia had sought to maintain strong ties with Russia while maintaining its bid to join the European Union. However, last year Moscow accused Belgrade of betrayal, alleging that Serbian munitions had found their way to Ukraine via Nato countries such as the Czech Republic.",
+        "vi": "Dưới thời cựu tổng thống Aleksandar Vučić, Serbia đã tìm cách duy trì mối quan hệ bền chặt với Nga trong khi vẫn duy trì nỗ lực gia nhập Liên minh châu Âu. Tuy nhiên, năm ngoái Moscow đã cáo buộc Belgrade phản bội, cho rằng đạn dược của Serbia đã tìm đường đến Ukraine thông qua các nước NATO như Cộng hòa Séc."
+      },
+      {
+        "en": "Serbia's incoming government is likely to face heavy scrutiny from the outset, and Serbian voters are due to go to the polls again on 27 December to choose their next president.",
+        "vi": "Chính phủ sắp tới của Serbia có thể sẽ phải đối mặt với sự giám sát chặt chẽ ngay từ đầu và các cử tri Serbia sẽ lại đi bỏ phiếu vào ngày 27 tháng 12 để chọn ra tổng thống tiếp theo của họ."
+      },
+      {
+        "en": "3 days ago ## Romania accuses Russia of attacking three cargo ships in Nato country's waters Concern has been growing across Europe over Russian moves against countries backing Ukraine. 3 days ago",
+        "vi": "3 ngày trước ## Romania cáo buộc Nga tấn công ba tàu chở hàng trong vùng biển của nước NATO Mối lo ngại ngày càng gia tăng trên khắp châu Âu trước các động thái của Nga chống lại các nước ủng hộ Ukraine. 3 ngày trước"
+      },
+      {
+        "en": "4 days ago ## At least 15 migrants dead as dinghy hits rocks off Italian island Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing. 4 days ago",
+        "vi": "4 ngày trước ## Ít nhất 15 người di cư thiệt mạng khi xuồng ba lá đâm vào đá ngoài khơi đảo Ý. 8 người trong số họ là phụ nữ và 7 người là trẻ em. Thêm 32 người đã được cứu, trong khi một số người khác vẫn mất tích. 4 ngày trước"
+      },
+      {
+        "en": "5 days ago ## Sicily to offer €500 a month to stop young people leaving The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions. 5 days ago",
+        "vi": "5 ngày trước ## Sicily cung cấp € 500 một tháng để ngăn chặn những người trẻ rời đi. Biện pháp này là động lực mới nhất nhằm ngăn chặn tình trạng di cư từ một trong những khu vực nghèo nhất của Ý. 5 ngày trước"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-olsstalledrule",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "tech"
+    ],
+    "date": "2026-12-22",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
+    "titleEn": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
+    "titleVi": "Quy tắc bị đình trệ tại văn phòng kiểm soát xuất khẩu bí mật làm nổi bật sự rối loạn chức năng của chip AI của Hoa Kỳ",
+    "summaryVi": "Các quan chức hiện tại và trước đây của Cục Công nghiệp và An ninh của Bộ Thương mại mô tả một quy trình kiểm soát xuất khẩu đang sa lầy vào tình trạng rối loạn...",
+    "paragraphs": [
+      {
+        "en": "Current and former officials at Commerce's Bureau of Industry and Security describe an export control process mired in dysfunction, hampered by micromanaging and indecision by its chief.",
+        "vi": "Các quan chức hiện tại và trước đây của Cục Công nghiệp và An ninh của Bộ Thương mại mô tả một quy trình kiểm soát xuất khẩu đang sa lầy vào tình trạng rối loạn chức năng, bị cản trở bởi sự quản lý vi mô và sự thiếu quyết đoán của người đứng đầu cơ quan này."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-exportcontrols",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics",
+      "tech"
+    ],
+    "date": "2026-12-22",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+    "titleEn": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+    "titleVi": "Trung Quốc cảnh báo biện pháp đáp trả nếu Mỹ ban hành lệnh kiểm soát xuất khẩu AI của Quốc hội",
+    "summaryVi": "Các nhà phân tích cho rằng các nhà phát triển AI Trung Quốc có thể phải đối mặt với sự chậm trễ trong việc triển khai mô hình AI mới do các biện pháp kiểm soát ...",
+    "paragraphs": [
+      {
+        "en": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls.",
+        "vi": "Các nhà phân tích cho rằng các nhà phát triển AI Trung Quốc có thể phải đối mặt với sự chậm trễ trong việc triển khai mô hình AI mới do các biện pháp kiểm soát xuất khẩu chặt chẽ hơn của Mỹ."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "economy",
+      "environment"
+    ],
+    "date": "2026-12-22",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+    "titleEn": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+    "titleVi": "Iran trải qua một đợt đóng cửa khác trong bối cảnh khủng hoảng năng lượng, dịch cúm bùng phát",
+    "summaryVi": "Khi các biện pháp trừng phạt làm tăng thêm tình trạng bất ổn kinh tế, người dân cũng phải đối mặt với tình trạng thiếu năng lượng, góp phần gây ô nhiễm không kh...",
+    "paragraphs": [
+      {
+        "en": "As sanctions add to economic turmoil, people also challenged by energy shortages, which contribute to air pollution.",
+        "vi": "Khi các biện pháp trừng phạt làm tăng thêm tình trạng bất ổn kinh tế, người dân cũng phải đối mặt với tình trạng thiếu năng lượng, góp phần gây ô nhiễm không khí."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-22",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-students-shave-heads-in-solidarity-with-detained-palestinian?traffic_source=rss",
+    "titleEn": "Israeli students shave heads in solidarity with detained Palestinian",
+    "titleVi": "Sinh viên Israel cạo đầu thể hiện tình đoàn kết với người Palestine bị giam giữ",
+    "summaryVi": "Sinh viên Israel tại Đại học Do Thái ở Jerusalem cạo trọc đầu để thể hiện tình đoàn kết với sinh viên Palestine Mahdi...",
+    "paragraphs": [
+      {
+        "en": "Israeli students at the Hebrew University of Jerusalem shaved their heads in solidarity with Palestinian student Mahdi",
+        "vi": "Sinh viên Israel tại Đại học Do Thái ở Jerusalem cạo trọc đầu để thể hiện tình đoàn kết với sinh viên Palestine Mahdi"
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-teriawolbachia",
     "source": "NPR News",
     "sourceKey": "npr",
