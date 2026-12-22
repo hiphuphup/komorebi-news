@@ -4,6 +4,55 @@
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
     "topics": [
+      "economy",
+      "politics"
+    ],
+    "date": "2026-12-22",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss",
+    "titleEn": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
+    "titleVi": "Cơ quan tình báo Úc đổ lỗi cho tội phạm ‘cơ hội’ gây ra các cuộc tấn công mạng",
+    "summaryVi": "Thủ tướng Anthony Albanese thề sẽ bảo vệ người tiêu dùng và doanh nghiệp, duy trì hoạt động của chuỗi cung ứng....",
+    "paragraphs": [
+      {
+        "en": "Prime Minister Anthony Albanese vows to protect consumers and businesses, keep supply chains running.",
+        "vi": "Thủ tướng Anthony Albanese thề sẽ bảo vệ người tiêu dùng và doanh nghiệp, duy trì hoạt động của chuỗi cung ứng."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "economy"
+    ],
+    "date": "2026-12-22",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/palestinian-man-saves-puppy-after-israeli-demolition?traffic_source=rss",
+    "titleEn": "Palestinian man saves puppy after Israeli demolition",
+    "titleVi": "Người đàn ông Palestine cứu chú chó con sau khi Israel phá hủy",
+    "summaryVi": "Một người đàn ông Palestine đã giải cứu một chú chó con bị mắc kẹt dưới đống đổ nát của một ngôi nhà bị Israel phá hủy ở Bờ Tây bị chiếm đóng....",
+    "paragraphs": [
+      {
+        "en": "A Palestinian man rescued a puppy trapped under the rubble of a home demolished by Israel in the Occupied West Bank.",
+        "vi": "Một người đàn ông Palestine đã giải cứu một chú chó con bị mắc kẹt dưới đống đổ nát của một ngôi nhà bị Israel phá hủy ở Bờ Tây bị chiếm đóng."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
       "politics"
     ],
     "date": "2026-12-22",
