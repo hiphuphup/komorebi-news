@@ -1,5 +1,170 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "economy",
+      "tech"
+    ],
+    "date": "2026-12-22",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+    "titleEn": "What we know about Ukraine's new ballistic missile",
+    "titleVi": "What we know about Ukraine's new ballistic missile",
+    "summaryVi": "* Home * News * Sport * Business * Technology * Health * Culture * Arts * Travel * Earth * Audio * Video * Live * Documentaries...",
+    "paragraphs": [
+      {
+        "en": "* Home * News * Sport * Business * Technology * Health * Culture * Arts * Travel * Earth * Audio * Video * Live * Documentaries",
+        "vi": "* Home * News * Sport * Business * Technology * Health * Culture * Arts * Travel * Earth * Audio * Video * Live * Documentaries"
+      },
+      {
+        "en": "As Russia and Ukraine intensify their attacks on bridges ahead of the first of three 48-hour ceasefires, Ukrainian president Zelensky claimed a domestically-produced ballistic missile had successfully hit a Russian target for the first time.",
+        "vi": "As Russia and Ukraine intensify their attacks on bridges ahead of the first of three 48-hour ceasefires, Ukrainian president Zelensky claimed a domestically-produced ballistic missile had successfully hit a Russian target for the first time."
+      },
+      {
+        "en": "Posting on X, Zelensky said \"Ukraine's FP-7 - our ballistic missile - was used against a Russian military target today. Sucessfully.\"",
+        "vi": "Posting on X, Zelensky said \"Ukraine's FP-7 - our ballistic missile - was used against a Russian military target today. Sucessfully.\""
+      },
+      {
+        "en": "BBC correspondent Paul Adams explains why this development is so important in Ukraine's war against Russia.",
+        "vi": "BBC correspondent Paul Adams explains why this development is so important in Ukraine's war against Russia."
+      },
+      {
+        "en": "## 'Like the Berlin Wall': Families react to Estonia closing its border with Russia",
+        "vi": "## 'Like the Berlin Wall': Families react to Estonia closing its border with Russia"
+      },
+      {
+        "en": "## 'Danger seems greater all the time': Ukrainians search for missing after Russian strikes",
+        "vi": "## 'Danger seems greater all the time': Ukrainians search for missing after Russian strikes"
+      },
+      {
+        "en": "## Wes Streeting calls Putin a 'cold-blooded killer' as he meets Zelensky in Kyiv",
+        "vi": "## Wes Streeting calls Putin a 'cold-blooded killer' as he meets Zelensky in Kyiv"
+      },
+      {
+        "en": "## Inside Serbian town of Baric after deadly factory blast Europe correspondent Nick Beake reports from inside Baric a day after a deadly blast killed 13 people. Europe",
+        "vi": "## Inside Serbian town of Baric after deadly factory blast Europe correspondent Nick Beake reports from inside Baric a day after a deadly blast killed 13 people. Europe"
+      },
+      {
+        "en": "## 'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, Serbia's PM says. Europe",
+        "vi": "## 'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, Serbia's PM says. Europe"
+      },
+      {
+        "en": "## 'It's a catastrophe': Moment blast rips through Serbia explosives factory A number of people are dead and hundreds injured, local officials say. Europe",
+        "vi": "## 'It's a catastrophe': Moment blast rips through Serbia explosives factory A number of people are dead and hundreds injured, local officials say. Europe"
+      },
+      {
+        "en": "## How AfD's Ulrich Siegmund made history in Germany after election win The former air freshener salesman became the first state premier from a far-right party in the country's post-war era. Europe",
+        "vi": "## How AfD's Ulrich Siegmund made history in Germany after election win The former air freshener salesman became the first state premier from a far-right party in the country's post-war era. Europe"
+      },
+      {
+        "en": "## Moment French billionaire is slapped in the face as he arrives at court French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges. Europe",
+        "vi": "## Moment French billionaire is slapped in the face as he arrives at court French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges. Europe"
+      },
+      {
+        "en": "## Who are Spain's People's Party and what do they stand for? Spain's conservative People's Party (PP) leader Alberto Núñez Feijóo has won snap elections, opening the door to the far-right taking a share of power for the first time in more than half a century. Europe",
+        "vi": "## Who are Spain's People's Party and what do they stand for? Spain's conservative People's Party (PP) leader Alberto Núñez Feijóo has won snap elections, opening the door to the far-right taking a share of power for the first time in more than half a century. Europe"
+      },
+      {
+        "en": "## Spain's far right eyeing role in power for first time in 51 years Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition. Europe",
+        "vi": "## Spain's far right eyeing role in power for first time in 51 years Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition. Europe"
+      },
+      {
+        "en": "## Why Spain's election is so important Millions of Spaniards have voted in an election that could see the far-right return to power. Europe",
+        "vi": "## Why Spain's election is so important Millions of Spaniards have voted in an election that could see the far-right return to power. Europe"
+      },
+      {
+        "en": "## 'It's impossible': Spain's young people on housing ahead of Sunday's election Europe correspondent Nick Beake speaks to one couple kept apart by high rents in Valencia. Europe",
+        "vi": "## 'It's impossible': Spain's young people on housing ahead of Sunday's election Europe correspondent Nick Beake speaks to one couple kept apart by high rents in Valencia. Europe"
+      },
+      {
+        "en": "## Watch: BBC confronts German man suspected of supplying migrant gangs with small boats Nearly a third of crossings in early 2026 allegedly involved boats or engines from Marvin Reuter's firm. Europe",
+        "vi": "## Watch: BBC confronts German man suspected of supplying migrant gangs with small boats Nearly a third of crossings in early 2026 allegedly involved boats or engines from Marvin Reuter's firm. Europe"
+      },
+      {
+        "en": "## Who is taking part in France's recent street protests? President Macron has blamed the unrest on the radical left, but who are the protesters and what are they fighting for? Europe",
+        "vi": "## Who is taking part in France's recent street protests? President Macron has blamed the unrest on the radical left, but who are the protesters and what are they fighting for? Europe"
+      },
+      {
+        "en": "## What the new UK-EU deal could mean for future post-Brexit relations The BBC's political and Europe editors analyse the new agreements between the UK and EU. Europe",
+        "vi": "## What the new UK-EU deal could mean for future post-Brexit relations The BBC's political and Europe editors analyse the new agreements between the UK and EU. Europe"
+      },
+      {
+        "en": "## Cost of living protests sweep across Europe Thousands marched across European cities on Friday to protest against the cost of living and other issues. Europe",
+        "vi": "## Cost of living protests sweep across Europe Thousands marched across European cities on Friday to protest against the cost of living and other issues. Europe"
+      },
+      {
+        "en": "## What we know about the latest Russian missile strikes on Ukraine Russia struck bridges and railway stations in the capital Kyiv in a major attack. Europe",
+        "vi": "## What we know about the latest Russian missile strikes on Ukraine Russia struck bridges and railway stations in the capital Kyiv in a major attack. Europe"
+      },
+      {
+        "en": "## Inside the old gas pipeline where Ukraine is fighting an underground war with Russia Watch: The BBC's Jonathan Beale joins Ukrainian forces taking the battle below ground and out of sight of Russian drones. Europe",
+        "vi": "## Inside the old gas pipeline where Ukraine is fighting an underground war with Russia Watch: The BBC's Jonathan Beale joins Ukrainian forces taking the battle below ground and out of sight of Russian drones. Europe"
+      },
+      {
+        "en": "## BBC reports from Kyiv bridge hit by Russian attack The BBC's Sarah Rainsford spoke to residents near the site of the overnight strike. Europe",
+        "vi": "## BBC reports from Kyiv bridge hit by Russian attack The BBC's Sarah Rainsford spoke to residents near the site of the overnight strike. Europe"
+      },
+      {
+        "en": "## Protesters gather in Spain for first general strike in 14 years Thousands are protesting across Spain over housing and the high cost of living. Europe",
+        "vi": "## Protesters gather in Spain for first general strike in 14 years Thousands are protesting across Spain over housing and the high cost of living. Europe"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-22",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
+    "titleEn": "Live: Israel’s Eisenkot to meet Trump, marking first foreign trip as PM",
+    "titleVi": "Live: Israel’s Eisenkot to meet Trump, marking first foreign trip as PM",
+    "summaryVi": "Eisenkot will meet Trump at his Florida home, bypassing the White House and Washington in first visit to the US....",
+    "paragraphs": [
+      {
+        "en": "Eisenkot will meet Trump at his Florida home, bypassing the White House and Washington in first visit to the US.",
+        "vi": "Eisenkot will meet Trump at his Florida home, bypassing the White House and Washington in first visit to the US."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-22",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss",
+    "titleEn": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
+    "titleVi": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
+    "summaryVi": "This is the second major landslide to hit the country in two weeks, after heavy rains linked to El Nino....",
+    "paragraphs": [
+      {
+        "en": "This is the second major landslide to hit the country in two weeks, after heavy rains linked to El Nino.",
+        "vi": "This is the second major landslide to hit the country in two weeks, after heavy rains linked to El Nino."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-ortonspecifics",
     "source": "NPR News",
     "sourceKey": "npr",
