@@ -1,5 +1,298 @@
 [
   {
+    "id": "bot-npr-teriawolbachia",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-22",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia",
+    "titleEn": "Add bacteria to mosquito eggs to stop viruses. Release the bugs. Then what happens?",
+    "titleVi": "Thêm vi khuẩn vào trứng muỗi để ngăn chặn virus. Giải phóng các lỗi. Sau đó chuyện gì sẽ xảy ra?",
+    "summaryVi": "Công nhân tại Công nghiệp sinh học Joinville Wolbaccia ở Brazil làm việc với trứng muỗi. Ian Cheibub cho chú thích của NPRhide...",
+    "paragraphs": [
+      {
+        "en": "Workers at the Joinville Wolbaccia BioIndustry in Brazil work with mosquito eggs. Ian Cheibub for NPRhide caption",
+        "vi": "Công nhân tại Công nghiệp sinh học Joinville Wolbaccia ở Brazil làm việc với trứng muỗi. Ian Cheibub cho chú thích của NPRhide"
+      },
+      {
+        "en": "Brazilian biologist Kenia Lutiele smiles as she describes driving through the hills of Belo Horizonte with thousands of mosquitoes in the car, packed in clear plastic tubes. She'd pull them out, one by one, and free the bugs from the car window.",
+        "vi": "Nhà sinh vật học người Brazil Kenia Lutiele mỉm cười khi mô tả việc lái xe qua những ngọn đồi ở Belo Horizonte với hàng nghìn con muỗi trong xe, được nhét trong những ống nhựa trong. Cô ấy sẽ kéo chúng ra, từng con một và giải phóng những con bọ khỏi cửa sổ ô tô."
+      },
+      {
+        "en": "\"We would release the mosquitoes along a pre-established route,\" she says. \"It always happened in the morning, to avoid having too many people in the street.\"",
+        "vi": "Cô nói: “Chúng tôi sẽ thả muỗi theo một lộ trình đã được xác định trước”. \"Việc này luôn diễn ra vào buổi sáng để tránh có quá nhiều người trên đường.\""
+      },
+      {
+        "en": "These weren't just any mosquitoes. They were part of a randomized trial to evaluate a new way to prevent deadly mosquito-borne viruses in Brazil: by releasing mosquitoes that cannot transmit these diseases to humans.",
+        "vi": "Đây không chỉ là muỗi. Chúng là một phần của cuộc thử nghiệm ngẫu nhiên nhằm đánh giá một phương pháp mới nhằm ngăn chặn các loại virus gây chết người do muỗi truyền ở Brazil: bằng cách thả những con muỗi không thể truyền những căn bệnh này sang người."
+      },
+      {
+        "en": "\"It brings public health to the population and hope to people in the fight against arboviruses,\" Lutiele says.",
+        "vi": "Lutiele nói: “Nó mang lại sức khỏe cộng đồng cho người dân và hy vọng cho mọi người trong cuộc chiến chống lại arbovirus."
+      },
+      {
+        "en": "The insects she's released are known as Wolbachia mosquitoes. Their eggs are inoculated with a naturally-occurring bacteria that doesn't kill the insects but makes it difficult for them to catch and transmit viruses like dengue, chikungunya and Zika.",
+        "vi": "Những con côn trùng cô thả ra được gọi là muỗi Wolbachia. Trứng của chúng được tiêm một loại vi khuẩn tự nhiên không giết chết côn trùng nhưng khiến chúng khó bắt và truyền các loại vi-rút như sốt xuất huyết, chikungunya và Virus Zika."
+      },
+      {
+        "en": "Mosquito eggs inoculated with the wolbachia bacteria eggs in Brazil. Ian Cheibub for NPRhide caption",
+        "vi": "Trứng muỗi được tiêm trứng vi khuẩn Wolbachia ở Brazil. Ian Cheibub cho chú thích của NPRhide"
+      },
+      {
+        "en": "Wolbachia mosquitoes have been released in 16 countries over the past 15 years. But it's only recently that scientists have started to publish large-scale, randomized trials to document how well the intervention works. It's an urgent research effort as urbanization and climate change have contributed to worsening outbreaks of dengue around the world.",
+        "vi": "Muỗi Wolbachia đã được thả ở 16 quốc gia trong 15 năm qua. Nhưng chỉ gần đây các nhà khoa học mới bắt đầu công bố các thử nghiệm ngẫu nhiên, quy mô lớn để chứng minh hiệu quả hoạt động của biện pháp can thiệp này. Đây là một nỗ lực nghiên cứu khẩn cấp vì đô thị hóa và biến đổi khí hậu đã góp phần làm trầm trọng thêm dịch bệnh sốt xuất huyết trên toàn thế giới."
+      },
+      {
+        "en": "\"It's not that dengue kills a lot, but it destroys the health system. People get sick, they don't go to work — it creates havoc for three months,\" says Dr. Mauro Teixeira of the Federal University of Minas Gerais, one of four co-principal investigators who led the project. \"We had a feeling that we needed to do something about it.\"",
+        "vi": "Tiến sĩ Mauro Teixeira thuộc Đại học Liên bang Minas Gerais, một trong bốn đồng hiệu trưởng dẫn đầu dự án, cho biết: \"Không phải bệnh sốt xuất huyết giết chết nhiều người mà nó phá hủy hệ thống y tế. Mọi người bị bệnh, họ không đi làm - nó gây ra sự tàn phá trong ba tháng\". \"Chúng tôi có cảm giác rằng chúng tôi cần phải làm điều gì đó về vấn đề này.\""
+      },
+      {
+        "en": "The method starts in a factory, run by the World Mosquito Program — a nonprofit research organization run by Australia's Monash University. With microscopic needles, technicians inoculate mosquito eggs with Wolbachia bacteria.",
+        "vi": "Phương pháp này bắt đầu tại một nhà máy do Chương trình Muỗi Thế giới - một tổ chức nghiên cứu phi lợi nhuận do Đại học Monash của Australia điều hành. Bằng những chiếc kim siêu nhỏ, kỹ thuật viên cấy vi khuẩn Wolbachia vào trứng muỗi."
+      },
+      {
+        "en": "In a seven-year-long study funded by the Brazilian Ministry of Health and the National Institutes of Health (NIH), researchers say they found definitive evidence that releasing Wolbachia mosquitoes in a community significantly reduced the transmission of dengue and other arboviruses by about 68%.",
+        "vi": "Trong một nghiên cứu kéo dài 7 năm do Bộ Y tế Brazil và Viện Y tế Quốc gia (NIH) tài trợ, các nhà nghiên cứu cho biết họ đã tìm thấy bằng chứng rõ ràng rằng việc thả muỗi Wolbachia trong cộng đồng làm giảm đáng kể sự lây truyền bệnh sốt xuất huyết và các loại arbovirus khác khoảng 68%."
+      },
+      {
+        "en": "The results are expected to be formally peer reviewed and published in mid-2027. Investigators shared their results at the annual meeting of the American Society of Tropical Medicine and Hygiene in November, held near Washington, D.C. in National Harbor, Maryland, in November",
+        "vi": "Kết quả dự kiến ​​sẽ được bình duyệt chính thức và công bố vào giữa năm 2027. Các nhà điều tra đã chia sẻ kết quả của họ tại cuộc họp thường niên của Hiệp hội Y học Nhiệt đới và Vệ sinh Hoa Kỳ vào tháng 11, được tổ chức gần Washington, D.C. ở National Harbor, Maryland, vào tháng 11."
+      },
+      {
+        "en": "To test how effective the Wolbachia mosquitos are at preventing virus transmission, World Mosquito Program technicians released the insects in 29 geographic clusters around the city of Belo Horizonte. No mosquitoes were released in an additional 29 control clusters. All 58 areas were provided with standard mosquito intervention techniques, such as insecticide spraying.",
+        "vi": "Để kiểm tra mức độ hiệu quả của muỗi Wolbachia trong việc ngăn chặn sự lây truyền vi rút, các kỹ thuật viên của Chương trình Muỗi Thế giới đã thả côn trùng này vào 29 cụm địa lý xung quanh thành phố Belo Horizonte. Không có muỗi nào được thả trong 29 cụm đối chứng bổ sung. Tất cả 58 khu vực đều được cung cấp các kỹ thuật ngăn chặn muỗi tiêu chuẩn như phun thuốc trừ sâu."
+      },
+      {
+        "en": "In previous major trials, researchers have released only male Wolbachia mosquitos. When they mate with female Wolbachia mosquitos, the eggs they produce are sterile.",
+        "vi": "Trong các thử nghiệm lớn trước đây, các nhà nghiên cứu chỉ thả muỗi Wolbachia đực vào. Khi chúng giao phối với muỗi cái Wolbachia, trứng chúng tạo ra sẽ vô trùng."
+      },
+      {
+        "en": "For the Brazil trial, researchers released both male and female Wolbachia mosquitoes. The females inoculated with Wolbachia produce offspring that also carry the bacterium, allowing the intervention to continue into future insect generations.",
+        "vi": "Đối với thử nghiệm ở Brazil, các nhà nghiên cứu đã thả cả muỗi Wolbachia đực và cái. Những con cái được tiêm Wolbachia sinh ra con cái cũng mang vi khuẩn, cho phép sự can thiệp tiếp tục đến các thế hệ côn trùng trong tương lai."
+      },
+      {
+        "en": "\"The idea is to replace the wild mosquitoes with the Wolbachia mosquitoes, over time,\" Dr. Srilatha Edupuganti of Emory University, another principal investigator. \"People are still going to be bitten, but there's simply low transmission of the viruses.\"",
+        "vi": "Tiến sĩ Srilatha Edupuganti của Đại học Emory, một nhà nghiên cứu chính khác cho biết: “Ý tưởng là theo thời gian sẽ thay thế muỗi hoang dã bằng muỗi Wolbachia”. \"Mọi người vẫn sẽ bị cắn, nhưng tốc độ lây truyền vi rút ở mức thấp.\""
+      },
+      {
+        "en": "To test the prevalence of dengue and other arborviruses in the neighborhoods, scientists took annual blood samples from schoolchildren living near the clusters where the mosquitoes were released.",
+        "vi": "Để kiểm tra mức độ phổ biến của bệnh sốt xuất huyết và các loại virus arbor khác trong khu vực lân cận, các nhà khoa học đã lấy mẫu máu hàng năm từ học sinh sống gần các cụm nơi muỗi được thả ra."
+      },
+      {
+        "en": "\"One of the attractions of Belo Horizonte was that it really represents Brazil. It has poor, it has rich populations. We could really understand the effect of this for all segments of society,\" said Yale epidemiologist Albert Icksang Ko, another principal investigator.",
+        "vi": "Nhà dịch tễ học Albert Icksang Ko của Yale, một nhà nghiên cứu chính khác, cho biết: “Một trong những điểm hấp dẫn của Belo Horizonte là nó thực sự đại diện cho Brazil. Nơi đây có dân số nghèo, dân số giàu. Chúng tôi thực sự có thể hiểu được tác động của điều này đối với mọi thành phần trong xã hội”."
+      },
+      {
+        "en": "After collecting blood samples, scientists then tested if the children had been exposed to the viruses by studying the antibodies in their blood. Only about a quarter of people <>infected with dengue develop <> symptoms; antibodies could provide a more accurate picture of how often the viruses were transmitted.",
+        "vi": "Sau khi thu thập mẫu máu, các nhà khoa học kiểm tra xem trẻ em có tiếp xúc với vi-rút hay không bằng cách nghiên cứu các kháng thể trong máu của chúng. Chỉ khoảng 1/4 số người <>nhiễm sốt xuất huyết phát triển <> các triệu chứng; kháng thể có thể cung cấp một bức tranh chính xác hơn về tần suất lây truyền của virus."
+      },
+      {
+        "en": "In 2024, researchers hit their biggest stress test: a record-breaking outbreak of dengue in Brazil that sickened an estimated 6.5 million people. As field hospitals popped up in tents around Belo Horizonte, Teixeira worried about the families participating in the study.",
+        "vi": "Vào năm 2024, các nhà nghiên cứu đã thực hiện bài kiểm tra căng thẳng lớn nhất của họ: đợt bùng phát sốt xuất huyết kỷ lục ở Brazil khiến khoảng 6,5 triệu người mắc bệnh. Khi các bệnh viện dã chiến mọc lên trong các căn lều xung quanh Belo Horizonte, Teixeira lo lắng cho những gia đình tham gia nghiên cứu."
+      },
+      {
+        "en": "\"All of a sudden, you look around the city and waiting hours in emergency units were like 12 hours to be seen,\" Teixeira says. \"At the peak of the epidemic, the system went completely out of control — and that's when things can go really wrong\" in terms of patient care.",
+        "vi": "Teixeira nói: “Đột ​​nhiên, bạn nhìn quanh thành phố và thấy hàng giờ chờ đợi trong các đơn vị cấp cứu lên tới 12 giờ mới được nhìn thấy”. \"Vào đỉnh điểm của dịch bệnh, hệ thống hoàn toàn mất kiểm soát - và đó là lúc mọi thứ có thể trở nên thực sự sai lầm\" về mặt chăm sóc bệnh nhân."
+      },
+      {
+        "en": "Researchers also wondered if the outbreak was too big for the Wolbachia mosquitoes to make a meaningful impact. As Brazil rolled out a dengue vaccination drive in response to the outbreak, researchers raced to collect the last round of blood samples before the kids got their shots.",
+        "vi": "Các nhà nghiên cứu cũng tự hỏi liệu đợt bùng phát có quá lớn để muỗi Wolbachia tạo ra tác động có ý nghĩa hay không. Khi Brazil triển khai đợt tiêm chủng sốt xuất huyết để đối phó với dịch bệnh bùng phát, các nhà nghiên cứu đã chạy đua để thu thập đợt mẫu máu cuối cùng trước khi bọn trẻ được tiêm phòng."
+      },
+      {
+        "en": "In preliminary results shared at the annual meeting of the American Society of Tropical Medicine and Hygiene, the researchers found that in geographic clusters with Wolbachia mosquito releases, only 4% of the blood samples showed evidence of infection with an arbovirus, such as dengue or chikungunya. This was significantly lower than the control group, where 14% of samples showed evidence of infection.",
+        "vi": "Trong kết quả sơ bộ được chia sẻ tại cuộc họp thường niên của Hiệp hội Y học Nhiệt đới và Vệ sinh Hoa Kỳ, các nhà nghiên cứu phát hiện ra rằng ở các cụm địa lý có muỗi Wolbachia phát tán, chỉ có 4% mẫu máu cho thấy bằng chứng nhiễm arbovirus, chẳng hạn như sốt xuất huyết hoặc chikungunya. Tỷ lệ này thấp hơn đáng kể so với nhóm đối chứng, trong đó 14% mẫu cho thấy có bằng chứng nhiễm trùng."
+      },
+      {
+        "en": "\"We were just thrilled that we had such an effective impact,\" said Edupuganti.",
+        "vi": "Edupuganti cho biết: “Chúng tôi rất vui mừng vì đã có được tác động hiệu quả như vậy”."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-yathomeparents",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-22",
+    "readTime": "7 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents",
+    "titleEn": "119th Congress comes to a close. And, Trump aims to expand federal childcare program",
+    "titleVi": "Đại hội 119 sắp kết thúc. Và, Trump đặt mục tiêu mở rộng chương trình chăm sóc trẻ em liên bang",
+    "summaryVi": "Bão Giáng sinh, Eisenkot gặp Trump, trợ cấp cho các bậc cha mẹ ở nhà...",
+    "paragraphs": [
+      {
+        "en": "Christmas Storm, Eisenkot Meets With Trump, Subsidies For Stay-At-Home Parents",
+        "vi": "Bão Giáng sinh, Eisenkot gặp Trump, trợ cấp cho các bậc cha mẹ ở nhà"
+      },
+      {
+        "en": "* Download * Embed <iframe src=\"https://www.npr.org/player/embed/g-s1-160794/nx-s1-mx-6088649-1\" width=\"100%\" height=\"290\" frameborder=\"0\" scrolling=\"no\" title=\"NPR embedded audio player\">",
+        "vi": "* Tải xuống * Nhúng <iframe src=\"https://www.npr.org/player/embed/g-s1-160794/nx-s1-mx-6088649-1\" width=\"100%\" Height=\"290\" frameborder=\"0\" Scrolling=\"no\" title=\"Trình phát âm thanh nhúng NPR\">"
+      },
+      {
+        "en": "_Good morning. You're reading the Up First newsletter._Subscribe_here to get it delivered to your inbox, and_listen_to the Up First podcast for all the news you need to start your day._",
+        "vi": "_Chào buổi sáng. Bạn đang đọc bản tin Up First._Đăng ký_tại đây để nhận bản tin này được gửi tới hộp thư đến của bạn và_nghe_podcast Up First để biết tất cả tin tức bạn cần để bắt đầu ngày mới._"
+      },
+      {
+        "en": "The 119th Congress has wrapped up after a final weekendof Senate activity and a few last votes in the House yesterday. As one of its last matters of business, Congress passed a bill that makes it harder to sell chips to international customers. Despite advancing major pieces of legislation, including the One Big Beautiful Bill Act, lawmakers returned home after a session that, by many measures, fell short of the expectations Republicans had after securing control of Congress two years ago. Here's what experts say will be the legacy of the 119th Congress.",
+        "vi": "Đại hội lần thứ 119 đã kết thúc sau hoạt động cuối tuần cuối cùng của Thượng viện và một vài cuộc bỏ phiếu cuối cùng tại Hạ viện ngày hôm qua. Là một trong những vấn đề kinh doanh cuối cùng của mình, Quốc hội đã thông qua dự luật khiến việc bán chip cho khách hàng quốc tế trở nên khó khăn hơn. Mặc dù đã thúc đẩy các dự luật quan trọng, bao gồm Đạo luật One Big Beautiful Bill, các nhà lập pháp đã trở về nhà sau một phiên họp mà theo nhiều thước đo, không đạt được kỳ vọng mà đảng Cộng hòa có được sau khi giành được quyền kiểm soát Quốc hội hai năm trước. Đây là những gì các chuyên gia cho rằng sẽ là di sản của Đại hội lần thứ 119."
+      },
+      {
+        "en": "The U.S. Capitol is seen on Dec. 19, 2026. Tom Brenner/Getty Imageshide caption",
+        "vi": "Tòa nhà Quốc hội Hoa Kỳ được nhìn thấy vào ngày 19 tháng 12 năm 2026. Chú thích của Tom Brenner/Getty Imageshide"
+      },
+      {
+        "en": "Israel's new Prime Minister Gadi Eisenkot heads to President Trump'sMar-a-Lago resort today for the first in-person meeting between the two leaders. Trump has only worked with one Israeli prime minister — Benjamin Netanyahu. The president hasn't said much publicly about Eisenkot, but spoke admirably of the new prime minister's military career at the G20 summit last week.",
+        "vi": "Thủ tướng mới của Israel Gadi Eisenkot hôm nay tới khu nghỉ dưỡng Mar-a-Lago của Tổng thống Trump để có cuộc gặp trực tiếp đầu tiên giữa hai nhà lãnh đạo. Trump chỉ làm việc với một thủ tướng Israel - Benjamin Netanyahu. Tổng thống chưa công khai nói nhiều về Eisenkot, nhưng đã nói một cách đáng ngưỡng mộ về sự nghiệp quân sự của tân thủ tướng tại hội nghị thượng đỉnh G20 vào tuần trước."
+      },
+      {
+        "en": "* 🎧Eisenkot must balance his desire for a good relationship with Trump while navigating an incoming Democrat-controlled Congress, NPR's Danielle Kurtzleben tells _Up First_. To strengthen U.S.-Israel relations, he likely doesn't want to appear overly close to Trump. Kurtzleben says she'll be watching for conversations about Trump's 20-point peace plan for Israel and Gaza, the war in Iran and a potential request for an extension of U.S. military aid to Israel through 2028.",
+        "vi": "* 🎧Eisenkot phải cân bằng giữa mong muốn có một mối quan hệ tốt đẹp với Trump trong khi điều hành Quốc hội sắp tới do Đảng Dân chủ kiểm soát, Danielle Kurtzleben của NPR nói với _Up First_. Để tăng cường quan hệ Mỹ-Israel, ông có thể không muốn tỏ ra quá thân thiết với Trump. Kurtzleben cho biết cô sẽ theo dõi các cuộc trò chuyện về kế hoạch hòa bình 20 điểm của Trump dành cho Israel và Gaza, cuộc chiến ở Iran và khả năng yêu cầu gia hạn viện trợ quân sự của Mỹ cho Israel đến năm 2028."
+      },
+      {
+        "en": "The Trump administration wants to expand a federal childcare programthat offers subsidies to low-income, working families to also include married, stay-at-home parents whose spouses work. The proposal also takes into account the immigration status of the child's parents. The Department of Health and Human Services said in a press release that the move was part of the administration's \"pro-family agenda.\"",
+        "vi": "Chính quyền Trump muốn mở rộng một chương trình chăm sóc trẻ em liên bang nhằm cung cấp các khoản trợ cấp cho các gia đình lao động, có thu nhập thấp, bao gồm cả các bậc cha mẹ đã kết hôn, nội trợ và có vợ hoặc chồng đi làm. Đề xuất này cũng tính đến tình trạng nhập cư của cha mẹ đứa trẻ. Bộ Y tế và Dịch vụ Nhân sinh cho biết trong một thông cáo báo chí rằng động thái này là một phần trong \"chương trình nghị sự ủng hộ gia đình\" của chính quyền."
+      },
+      {
+        "en": "* 🎧 The program doesn't have nearly enough money to meet the current demand, NPR's Joe Hernandez says. The new proposal would mean more families vying for the same resources. Naomi Cahn, professor at the University of Virginia School of Law, tells Hernandez that this move \"doesn't solve the underlying problems of our inadequate childcare system in the U.S.\"",
+        "vi": "* 🎧 Chương trình gần như không có đủ tiền để đáp ứng nhu cầu hiện tại, Joe Hernandez của NPR cho biết. Đề xuất mới có nghĩa là sẽ có nhiều gia đình tranh giành các nguồn lực tương tự. Naomi Cahn, giáo sư tại Trường Luật Đại học Virginia, nói với Hernandez rằng động thái này “không giải quyết được các vấn đề cơ bản của hệ thống chăm sóc trẻ em không đầy đủ ở Hoa Kỳ”."
+      },
+      {
+        "en": "U.S. visa processing delays have left thousands of families separated by oceans and continents this holiday season. The Cato Institute estimates that more than 200,000 immigrants currently residing in their home countries are awaiting visa approval. A majority of them have a spouse or children who are U.S. citizens. Here's how the Trump administration's visa policy has led to a new wave of family separations.",
+        "vi": "Sự chậm trễ trong quá trình xử lý thị thực của Hoa Kỳ đã khiến hàng nghìn gia đình bị chia cắt bởi các đại dương và lục địa trong mùa lễ này. Viện Cato ước tính có hơn 200.000 người nhập cư hiện đang cư trú tại quê hương của họ đang chờ phê duyệt thị thực. Phần lớn trong số họ có vợ/chồng hoặc con cái là công dân Hoa Kỳ. Đây là lý do tại sao chính sách thị thực của chính quyền Trump đã dẫn đến một làn sóng ly tán gia đình mới."
+      },
+      {
+        "en": "* 👪 The Trump administration's decision to ban immigrants from 75 countries caused delays in entry to the U.S., but a federal judge ruled the ban illegal in August. * 👪 Soon after the judge's ruling, the State Department paused visa processing worldwide for a couple of months to train consular officials to identify migrants who may be a public charge. * 👪 A federal judge ruled this month that the Trump administration must process visas affected by the ban. * 👪 A State Department spokesperson tells NPR that the agency \"will take the time necessary in every visa case to uphold the highest standards of screening and vetting of visa applicants. Consular officers continue to process K-1 visa applicants as capacity allows.\"",
+        "vi": "* 👪 Quyết định cấm người nhập cư từ 75 quốc gia của chính quyền Trump đã gây ra sự chậm trễ trong việc nhập cảnh vào Hoa Kỳ, nhưng một thẩm phán liên bang đã phán quyết lệnh cấm này là bất hợp pháp vào tháng 8. * 👪 Ngay sau phán quyết của thẩm phán, Bộ Ngoại giao đã tạm dừng việc xử lý thị thực trên toàn thế giới trong vài tháng để đào tạo các quan chức lãnh sự cách xác định những người di cư có thể là gánh nặng xã hội. * 👪 Một thẩm phán liên bang đã ra phán quyết trong tháng này rằng chính quyền Trump phải xử lý các thị thực bị ảnh hưởng bởi lệnh cấm. * 👪 Người phát ngôn của Bộ Ngoại giao nói với NPR rằng cơ quan này \"sẽ dành thời gian cần thiết trong mọi trường hợp cấp thị thực để duy trì các tiêu chuẩn cao nhất về sàng lọc và kiểm tra người xin thị thực. Các viên chức lãnh sự tiếp tục xử lý những người xin thị thực K-1 khi năng lực cho phép.\""
+      },
+      {
+        "en": "Zola, 1, smiles as she turns on an LED light in her family's living room amid a 12-day power outage in Gary, Ind.'s Glen Park neighborhood on Saturday, Aug. 22, 2026. Ashlee Rezin/Sun-Times and WBEZhide caption",
+        "vi": "Zola, 1 tuổi, mỉm cười khi bật đèn LED trong phòng khách của gia đình trong bối cảnh mất điện kéo dài 12 ngày ở khu phố Glen Park của Gary, Ind. vào Thứ Bảy, ngày 22 tháng 8 năm 2026. Chú thích của Ashlee Rezin / Sun-Times và WBEZhide"
+      },
+      {
+        "en": "Photojournalists at NPR's member stations capture a vibrant visual record of life in the communities where they live and work. They've built relationships that allow them to share intimate perspectives and bring depth to stories. Their continued presence is crucial as local newsrooms shrink and important stories go untold. As 2026 comes to a close, NPR has asked them to look back at this year and share images that have stayed with them.",
+        "vi": "Các phóng viên ảnh tại các đài thành viên của NPR ghi lại những hình ảnh trực quan sống động về cuộc sống trong cộng đồng nơi họ sống và làm việc. Họ đã xây dựng những mối quan hệ cho phép họ chia sẻ những quan điểm sâu sắc và mang lại chiều sâu cho câu chuyện. Sự hiện diện liên tục của họ là rất quan trọng khi các phòng tin tức địa phương thu hẹp lại và những câu chuyện quan trọng không được kể ra. Khi năm 2026 sắp kết thúc, NPR đã yêu cầu họ nhìn lại năm nay và chia sẻ những hình ảnh còn lưu lại trong họ."
+      },
+      {
+        "en": "U.S. Soccer has tapped Roberto Martínez to be the next coach of its men's national soccer team. The former head coach of Portugal and Belgium takes over for Mauricio Pochettino who left after the 2026 FIFA World Cup to lead Manchester United. Mark Blinch/Getty Imageshide caption",
+        "vi": "US Soccer đã chọn Roberto Martínez làm huấn luyện viên tiếp theo của đội tuyển bóng đá nam quốc gia. Cựu huấn luyện viên trưởng của Bồ Đào Nha và Bỉ tiếp quản Mauricio Pochettino, người đã rời đi sau FIFA World Cup 2026 để dẫn dắt Manchester United. Hình ảnh Mark Blinch/Gettyẩn chú thích"
+      },
+      {
+        "en": "1. Roberto Martínez has been named head coach of the U.S. men's national soccer team. 2. In the U.S., chestnuts are becoming increasingly popular, though they remain a minor crop. Demand prompted farmers to double their chestnut-planting space between 2017 and 2022. (via KCUR) 3. Two historic Black-owned banks, Mechanics and Farmers Bank in North Carolina and Optus Financial in South Carolina, have merged to create the largest Black-owned bank in the U.S.",
+        "vi": "1. Roberto Martínez đã được bổ nhiệm làm huấn luyện viên trưởng của đội tuyển bóng đá nam quốc gia Hoa Kỳ. 2. Ở Mỹ, hạt dẻ ngày càng trở nên phổ biến, mặc dù chúng vẫn chỉ là một loại cây trồng nhỏ. Nhu cầu đã thúc đẩy nông dân tăng gấp đôi diện tích trồng hạt dẻ từ năm 2017 đến năm 2022. (thông qua KCUR) 3. Hai ngân hàng lịch sử thuộc sở hữu của người da đen, Ngân hàng Cơ khí và Nông dân ở Bắc Carolina và Optus Financial ở Nam Carolina, đã hợp nhất để tạo ra ngân hàng lớn nhất do người da đen làm chủ ở Hoa Kỳ."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "economy"
+    ],
+    "date": "2026-12-22",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/22/israeli-forces-besiege-balata-camp-arrest-dozens-in-west-bank-raids?traffic_source=rss",
+    "titleEn": "Israeli forces besiege Balata camp, arrest dozens in West Bank raids",
+    "titleVi": "Lực lượng Israel bao vây trại Balata, bắt giữ hàng chục người trong cuộc đột kích ở Bờ Tây",
+    "summaryVi": "Người dân lo sợ phải di dời hàng loạt khi binh lính chiếm giữ nhà cửa...",
+    "paragraphs": [
+      {
+        "en": "Residents fear mass displacement as soldiers seize homes.",
+        "vi": "Người dân lo sợ phải di dời hàng loạt khi binh lính chiếm giữ nhà cửa"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-22",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran?traffic_source=rss",
+    "titleEn": "Bodies of Iranians killed in drone strike arrive in Iran",
+    "titleVi": "Thi thể của người Iran thiệt mạng trong cuộc tấn công bằng máy bay không người lái đã đến Iran",
+    "summaryVi": "Thi thể của ba công dân Iran thiệt mạng trong cuộc tấn công bằng máy bay không người lái ở miền nam Iraq đã được đưa về Iran...",
+    "paragraphs": [
+      {
+        "en": "The bodies of three Iranian nationals killed in a drone strike in southern Iraq have arrived in Iran",
+        "vi": "Thi thể của ba công dân Iran thiệt mạng trong cuộc tấn công bằng máy bay không người lái ở miền nam Iraq đã được đưa về Iran"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-ackinmateshtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-22",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-pardons-black-inmates.html",
+    "titleEn": "Amid Pardons for Trump Allies, Rejections for Long-Serving Black Inmates",
+    "titleVi": "Giữa những lời ân xá dành cho các đồng minh của Trump, những lời từ chối dành cho các tù nhân da đen đã thụ án lâu năm",
+    "summaryVi": "Các chính sách tư pháp hình sự của tổng thống đã giúp ích cho nhiều tù nhân. Nhưng những quyết định khoan hồng của ông lại có lợi cho những người giàu có và có ...",
+    "paragraphs": [
+      {
+        "en": "The president’s criminal justice policies have helped many inmates. But his clemency decisions have favored the wealthy and well-connected.",
+        "vi": "Các chính sách tư pháp hình sự của tổng thống đã giúp ích cho nhiều tù nhân. Nhưng những quyết định khoan hồng của ông lại có lợi cho những người giàu có và có quan hệ tốt."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-rancetrumphtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "politics",
+      "society"
+    ],
+    "date": "2026-12-22",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
+    "titleEn": "Thousands of Legal Immigrants Are Losing U.S. Health Insurance",
+    "titleVi": "Hàng ngàn người nhập cư hợp pháp đang mất bảo hiểm y tế Hoa Kỳ",
+    "summaryVi": "Chính quyền Trump và Quốc hội do Đảng Cộng hòa kiểm soát đã thu hẹp các quy định về tính đủ điều kiện đối với Medicare và Medicaid, khiến những người thụ hưởng ...",
+    "paragraphs": [
+      {
+        "en": "The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care.",
+        "vi": "Chính quyền Trump và Quốc hội do Đảng Cộng hòa kiểm soát đã thu hẹp các quy định về tính đủ điều kiện đối với Medicare và Medicaid, khiến những người thụ hưởng lâu năm không được tiếp cận dịch vụ chăm sóc."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-congresslegacy",
     "source": "NPR News",
     "sourceKey": "npr",
