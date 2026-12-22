@@ -4,6 +4,54 @@
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
     "topics": [
+      "society"
+    ],
+    "date": "2026-12-22",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/why-cleaning-human-waste-in-pakistan-is-a-question-of-caste?traffic_source=rss",
+    "titleEn": "Why cleaning human waste in Pakistan is a question of caste",
+    "titleVi": "Tại sao việc dọn dẹp chất thải của con người ở Pakistan lại là một vấn đề đẳng cấp",
+    "summaryVi": "Chúng xuống cống, dọn chất thải của con người bằng tay không và có nguy cơ tử vong vì khí độc....",
+    "paragraphs": [
+      {
+        "en": "They descend into sewers, clear human waste with their bare hands and risk dying from toxic gases.",
+        "vi": "Chúng xuống cống, dọn chất thải của con người bằng tay không và có nguy cơ tử vong vì khí độc."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-22",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss",
+    "titleEn": "Palestine Weekly: New Israeli government talks change, but attacks continue",
+    "titleVi": "Tuần báo Palestine: Các cuộc đàm phán của chính phủ Israel mới thay đổi, nhưng các cuộc tấn công vẫn tiếp tục",
+    "summaryVi": "Trong tuần đầu tiên, chính phủ mới của Israel đã cam kết kiềm chế. Nhưng các vụ bắt giữ, phê duyệt giải quyết, giết người vẫn tiếp tục....",
+    "paragraphs": [
+      {
+        "en": "In its first full week, Israel's new government pledged restraint. But arrests, settlement approvals, killings carry on.",
+        "vi": "Trong tuần đầu tiên, chính phủ mới của Israel đã cam kết kiềm chế. Nhưng các vụ bắt giữ, phê duyệt giải quyết, giết người vẫn tiếp tục."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
       "economy",
       "politics"
     ],
