@@ -1,5 +1,102 @@
 [
   {
+    "id": "bot-npr-congresslegacy",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics",
+      "society"
+    ],
+    "date": "2026-12-22",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/22/nx-s1-6069817/119th-congress-legacy",
+    "titleEn": "The legacy of the outgoing Congress? Little legislation and waning power, experts say",
+    "titleVi": "Di sản của Quốc hội sắp mãn nhiệm? Các chuyên gia nói rằng ít luật pháp và quyền lực suy yếu",
+    "summaryVi": "Các nhà lập pháp đã trở về nhà trong tuần này sau một phiên họp mà theo nhiều biện pháp, đã không đạt được những kỳ vọng cao cả mà Đảng Cộng hòa đã hình dung sa...",
+    "paragraphs": [
+      {
+        "en": "Lawmakers returned home this week after a session that by many measures, fell short of the once lofty expectations that Republicans envisioned after securing unified control of Washington two years ago.",
+        "vi": "Các nhà lập pháp đã trở về nhà trong tuần này sau một phiên họp mà theo nhiều biện pháp, đã không đạt được những kỳ vọng cao cả mà Đảng Cộng hòa đã hình dung sau khi giành được quyền kiểm soát thống nhất đối với Washington hai năm trước."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-entialelection",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-22",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/22/nx-s1-6058839/swing-state-2028-presidential-election",
+    "titleEn": "2028's presidential swing states could be larger after Democrats won big this year",
+    "titleVi": "Các bang xung đột về tổng thống năm 2028 có thể lớn hơn sau khi đảng Dân chủ thắng lớn trong năm nay",
+    "summaryVi": "Đã có bảy bang xung đột tổ chức một số cuộc bầu cử tổng thống. Nhưng giờ đây, chiến thắng giữa kỳ của Đảng Dân chủ ở các bang có truyền thống đỏ khiến các đảng ...",
+    "paragraphs": [
+      {
+        "en": "There have been seven swing states for a few presidential elections. But now, Democratic midterm wins in traditionally red states have the parties rethinking 2028 with a potentially broader map.",
+        "vi": "Đã có bảy bang xung đột tổ chức một số cuộc bầu cử tổng thống. Nhưng giờ đây, chiến thắng giữa kỳ của Đảng Dân chủ ở các bang có truyền thống đỏ khiến các đảng phải suy nghĩ lại về năm 2028 với một bản đồ có khả năng rộng hơn."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-22",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china?traffic_source=rss",
+    "titleEn": "Is Japan’s $410bn defence overhaul aimed at countering China?",
+    "titleVi": "Cuộc đại tu quốc phòng trị giá 410 tỷ USD của Nhật Bản có nhằm chống lại Trung Quốc?",
+    "summaryVi": "Tokyo chi hàng tỷ USD cho quốc phòng khi công bố kế hoạch trong bối cảnh thách thức quân sự ngày càng tăng ở Châu Á Thái Bình Dương...",
+    "paragraphs": [
+      {
+        "en": "Tokyo to spend billions on defence as it announces plan amid growing military challenges in the Asia Pacific.",
+        "vi": "Tokyo chi hàng tỷ USD cho quốc phòng khi công bố kế hoạch trong bối cảnh thách thức quân sự ngày càng tăng ở Châu Á Thái Bình Dương"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-22",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
+    "titleEn": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
+    "titleVi": "Iran chuyển UAE lên Hội đồng Bảo an Liên hợp quốc về tuyên bố của quan chức về các cuộc đình công",
+    "summaryVi": "Người phát ngôn Bộ Ngoại giao Iran cho biết Tehran cũng đã chính thức chuyển lời phản đối tới chính phủ UAE....",
+    "paragraphs": [
+      {
+        "en": "Spokesman for Iran's foreign ministry says Tehran has also formally conveyed its protest to the UAE government.",
+        "vi": "Người phát ngôn Bộ Ngoại giao Iran cho biết Tehran cũng đã chính thức chuyển lời phản đối tới chính phủ UAE."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-bbc-Satcampaignrss",
     "source": "BBC News",
     "sourceKey": "bbc",
