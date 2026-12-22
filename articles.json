@@ -1,5 +1,170 @@
 [
   {
+    "id": "bot-npr-ortcontrolbill",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics",
+      "tech"
+    ],
+    "date": "2026-12-22",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+    "titleEn": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+    "titleVi": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+    "summaryVi": "Accessibility links * Skip to main content * Keyboard shortcuts for audio player...",
+    "paragraphs": [
+      {
+        "en": "Accessibility links * Skip to main content * Keyboard shortcuts for audio player",
+        "vi": "Accessibility links * Skip to main content * Keyboard shortcuts for audio player"
+      },
+      {
+        "en": "* Newsletters * Sign InPersonalize Your Experience * NPR Shop * Get NPR+ * Donate * Local Station * NPR Network",
+        "vi": "* Newsletters * Sign InPersonalize Your Experience * NPR Shop * Get NPR+ * Donate * Local Station * NPR Network"
+      },
+      {
+        "en": "Close Navigation Menu * Home * NewsExpand/collapse submenu for News * National * World * Politics * Business * Health * Science * Climate * Race",
+        "vi": "Close Navigation Menu * Home * NewsExpand/collapse submenu for News * National * World * Politics * Business * Health * Science * Climate * Race"
+      },
+      {
+        "en": "* CultureExpand/collapse submenu for Culture * Books * Movies * Television * Pop Culture * Food * Art & Design * Performing Arts * Life Kit * Gaming",
+        "vi": "* CultureExpand/collapse submenu for Culture * Books * Movies * Television * Pop Culture * Food * Art & Design * Performing Arts * Life Kit * Gaming"
+      },
+      {
+        "en": "* MusicExpand/collapse submenu for Music * The Best Music of 2026 * Tiny Desk * All Songs Considered * Music Features * Live Sessions",
+        "vi": "* MusicExpand/collapse submenu for Music * The Best Music of 2026 * Tiny Desk * All Songs Considered * Music Features * Live Sessions"
+      },
+      {
+        "en": "Daily * Morning Edition * Weekend Edition Saturday * Weekend Edition Sunday * All Things Considered * Up First * Here & Now * NPR Politics Podcast",
+        "vi": "Daily * Morning Edition * Weekend Edition Saturday * Weekend Edition Sunday * All Things Considered * Up First * Here & Now * NPR Politics Podcast"
+      },
+      {
+        "en": "Featured * Wait Wait...Don't Tell Me! * Fresh Air * Wild Card with Rachel Martin * It's Been a Minute * Machine Gods",
+        "vi": "Featured * Wait Wait...Don't Tell Me! * Fresh Air * Wild Card with Rachel Martin * It's Been a Minute * Machine Gods"
+      },
+      {
+        "en": "* Search * Newsletters * NPR Shop * Get NPR+ * Sign InPersonalize Your Experience",
+        "vi": "* Search * Newsletters * NPR Shop * Get NPR+ * Sign InPersonalize Your Experience"
+      },
+      {
+        "en": "* [](https://www.npr.org/music/) * The Best Music of 2026 * Tiny Desk * All Songs Considered * Music Features * Live Sessions",
+        "vi": "* [](https://www.npr.org/music/) * The Best Music of 2026 * Tiny Desk * All Songs Considered * Music Features * Live Sessions"
+      },
+      {
+        "en": "Here’s what’s in the new bill limiting Nvidia chip sales to ChinaThe legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.",
+        "vi": "Here’s what’s in the new bill limiting Nvidia chip sales to ChinaThe legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment."
+      },
+      {
+        "en": "[](https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill)",
+        "vi": "[](https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill)"
+      },
+      {
+        "en": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+        "vi": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill"
+      },
+      {
+        "en": "An Nvidia AI supercomputer is displayed at the Ronald Reagan Building and International Trade Center for Nvidia's GTC developer conference in Washington, DC, on Dec. 1, 2026. Brendan Smialowski/AFP via Getty Imageshide caption",
+        "vi": "An Nvidia AI supercomputer is displayed at the Ronald Reagan Building and International Trade Center for Nvidia's GTC developer conference in Washington, DC, on Dec. 1, 2026. Brendan Smialowski/AFP via Getty Imageshide caption"
+      },
+      {
+        "en": "Congress has taken its first concrete actions in response to the growing scandal involving the artificial intelligence chipmaker Nvidia by tightening the rules that control the sharing of sensitive technology.",
+        "vi": "Congress has taken its first concrete actions in response to the growing scandal involving the artificial intelligence chipmaker Nvidia by tightening the rules that control the sharing of sensitive technology."
+      },
+      {
+        "en": "After a weekend vote by the Senate, the House voted unanimously on Monday to clamp down on the number and types of chips sold to international customers, to add trackers to those chips and to put restrictions on exporting advanced chipmaking equipment.",
+        "vi": "After a weekend vote by the Senate, the House voted unanimously on Monday to clamp down on the number and types of chips sold to international customers, to add trackers to those chips and to put restrictions on exporting advanced chipmaking equipment."
+      },
+      {
+        "en": "[](https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation)",
+        "vi": "[](https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation)"
+      },
+      {
+        "en": "Sen. Elizabeth Warren, D-Mass. said the bills making up this package have been circulating for a year and a half. She told NPR in an interview that lawmakers were close to approving them when \"Jensen Huang and Nvidia came to Washington and somehow managed with their lobbying to kill the bills,\" referring to the company's past efforts to influence policy and regulation in Washington D.C.",
+        "vi": "Sen. Elizabeth Warren, D-Mass. said the bills making up this package have been circulating for a year and a half. She told NPR in an interview that lawmakers were close to approving them when \"Jensen Huang and Nvidia came to Washington and somehow managed with their lobbying to kill the bills,\" referring to the company's past efforts to influence policy and regulation in Washington D.C."
+      },
+      {
+        "en": "But the effort to put strong controls on exports of advanced AI chips only regained momentum after Huang owned up to multiple affairs, including one with a woman suspected of having links with a Chinese intelligence agency, and admitted to Congress that some of Nvidia's most advanced chips were being diverted to China.",
+        "vi": "But the effort to put strong controls on exports of advanced AI chips only regained momentum after Huang owned up to multiple affairs, including one with a woman suspected of having links with a Chinese intelligence agency, and admitted to Congress that some of Nvidia's most advanced chips were being diverted to China."
+      },
+      {
+        "en": "[](https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing)",
+        "vi": "[](https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing)"
+      },
+      {
+        "en": "Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing",
+        "vi": "Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing"
+      },
+      {
+        "en": "\"The Senate passed the strongest package of export controls of all time, including my Overwatch bill, which will stop our best chips from going to China,\" Sen. Jim Banks, R-Ind., posted on X on Sunday.",
+        "vi": "\"The Senate passed the strongest package of export controls of all time, including my Overwatch bill, which will stop our best chips from going to China,\" Sen. Jim Banks, R-Ind., posted on X on Sunday."
+      },
+      {
+        "en": "The bills were initially added to the annual defense authorization bill. After that legislation was voted down three times this month, lawmakers split the export controls bills into a separate measure known as the Export Controls Modernization Act.",
+        "vi": "The bills were initially added to the annual defense authorization bill. After that legislation was voted down three times this month, lawmakers split the export controls bills into a separate measure known as the Export Controls Modernization Act."
+      },
+      {
+        "en": "Nvidia did not immediately respond to a request for comment about congressional passage of the new export control bill.",
+        "vi": "Nvidia did not immediately respond to a request for comment about congressional passage of the new export control bill."
+      },
+      {
+        "en": "Exports of the most advanced AI chips to China and other countries of concern are banned under the new law. For less powerful chips, the Commerce Department, which approves the sales of sensitive technologies, must give Congress 15 days notice before approving export licenses.",
+        "vi": "Exports of the most advanced AI chips to China and other countries of concern are banned under the new law. For less powerful chips, the Commerce Department, which approves the sales of sensitive technologies, must give Congress 15 days notice before approving export licenses."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-22",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
+    "titleEn": "Sirens sound as Kuwait comes under Iranian attack",
+    "titleVi": "Sirens sound as Kuwait comes under Iranian attack",
+    "summaryVi": "Sirens sounded across Kuwait City as the military responded to missile and drone threats....",
+    "paragraphs": [
+      {
+        "en": "Sirens sounded across Kuwait City as the military responded to missile and drone threats.",
+        "vi": "Sirens sounded across Kuwait City as the military responded to missile and drone threats."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-22",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+    "titleEn": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+    "titleVi": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+    "summaryVi": "IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad....",
+    "paragraphs": [
+      {
+        "en": "IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad.",
+        "vi": "IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-bbc-Satcampaignrss",
     "source": "BBC News",
     "sourceKey": "bbc",
