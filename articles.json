@@ -1,5 +1,53 @@
 [
   {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-22",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss",
+    "titleEn": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
+    "titleVi": "Phiến quân do Kabila lãnh đạo được cho là đã chiếm giữ thị trấn quan trọng của Cộng hòa Dân chủ Congo gần Uvira",
+    "summaryVi": "Chính quyền Nam Kivu tranh cãi về việc bắt giữ được báo cáo khi giao tranh tái diễn khiến dân thường phải chạy trốn về phía Burundi....",
+    "paragraphs": [
+      {
+        "en": "South Kivu authorities dispute the reported capture as renewed fighting sends civilians fleeing towards Burundi.",
+        "vi": "Chính quyền Nam Kivu tranh cãi về việc bắt giữ được báo cáo khi giao tranh tái diễn khiến dân thường phải chạy trốn về phía Burundi."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-22",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss",
+    "titleEn": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
+    "titleVi": "Nhà báo người Azerbaijan bị bỏ tù chết trong khi bị giam giữ; công tố viên mở cuộc điều tra",
+    "summaryVi": "Bộ Tư pháp liệt kê suy tim mạch cấp tính là nguyên nhân tử vong sơ bộ....",
+    "paragraphs": [
+      {
+        "en": "Justice ministry lists acute cardiovascular failure as preliminary cause of death.",
+        "vi": "Bộ Tư pháp liệt kê suy tim mạch cấp tính là nguyên nhân tử vong sơ bộ."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-ortcontrolbill",
     "source": "NPR News",
     "sourceKey": "npr",
