@@ -4,6 +4,78 @@
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
     "topics": [
+      "politics"
+    ],
+    "date": "2026-12-23",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+    "titleEn": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+    "titleVi": "Trump gặp Eisenkot của Israel, nói rằng ông 'không có kế hoạch ngay lập tức' đối với Iran",
+    "summaryVi": "Tổng thống Mỹ gặp Eisenkot của Israel ở Florida, nói rằng ông sẽ ủng hộ Israel nếu nước này hành động chống lại Hamas vì không giải giáp vũ khí....",
+    "paragraphs": [
+      {
+        "en": "US president meets Israel's Eisenkot in Florida, says he would back Israel if it acts against Hamas for not disarming.",
+        "vi": "Tổng thống Mỹ gặp Eisenkot của Israel ở Florida, nói rằng ông sẽ ủng hộ Israel nếu nước này hành động chống lại Hamas vì không giải giáp vũ khí."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-23",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
+    "titleEn": "Anti-Eisenkot government protests in Israel",
+    "titleVi": "Biểu tình chống chính phủ Eisenkot ở Israel",
+    "summaryVi": "Hàng nghìn người Israel đang biểu tình trong một đêm nữa chống lại chính phủ của Thủ tướng Gadi Eisenkot....",
+    "paragraphs": [
+      {
+        "en": "Thousands of Israelis are protesting for another night against Prime Minister Gadi Eisenkot’s government.",
+        "vi": "Hàng nghìn người Israel đang biểu tình trong một đêm nữa chống lại chính phủ của Thủ tướng Gadi Eisenkot."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-tingisraelhtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-23",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
+    "titleEn": "Trump, After Meeting With Israel’s Eisenkot, Warns Iran to ‘Behave’",
+    "titleVi": "Trump, sau cuộc gặp với Eisenkot của Israel, cảnh báo Iran hãy 'cư xử'",
+    "summaryVi": "Tổng thống Trump và Thủ tướng Gadi Eisenkot của Israel dự kiến ​​sẽ có một mặt trận thống nhất sau cuộc gặp đầu tiên, với việc tổng thống cảnh báo rằng Tehran s...",
+    "paragraphs": [
+      {
+        "en": "President Trump and Prime Minister Gadi Eisenkot of Israel projected a united front after their first meeting, with the president warning that Tehran would face consequences if it did not “behave.”",
+        "vi": "Tổng thống Trump và Thủ tướng Gadi Eisenkot của Israel dự kiến ​​sẽ có một mặt trận thống nhất sau cuộc gặp đầu tiên, với việc tổng thống cảnh báo rằng Tehran sẽ phải đối mặt với hậu quả nếu không “cư xử đúng mực”."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
       "society"
     ],
     "date": "2026-12-23",
