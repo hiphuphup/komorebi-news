@@ -1,5 +1,286 @@
 [
   {
+    "id": "bot-npr-sholidaytravel",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-23",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
+    "titleEn": "Snow and heavy rains are making a mess of Christmas holiday travel",
+    "titleVi": "Tuyết và mưa lớn đang làm xáo trộn chuyến du lịch nghỉ lễ Giáng sinh",
+    "summaryVi": "Du khách đến Sân bay Quốc tế John F. Kennedy, Thứ Tư, ngày 23 tháng 12 năm 2026, ở New York. Chú thích của Yuki Iwamura/APhide...",
+    "paragraphs": [
+      {
+        "en": "Travelers arrive at John F. Kennedy International Airport, Wednesday, Dec. 23, 2026, in New York. Yuki Iwamura/APhide caption",
+        "vi": "Du khách đến Sân bay Quốc tế John F. Kennedy, Thứ Tư, ngày 23 tháng 12 năm 2026, ở New York. Chú thích của Yuki Iwamura/APhide"
+      },
+      {
+        "en": "DES MOINES, Iowa — Holiday travelers across much of the Midwest and along the East Coast should brace for rainy, slippery and windy conditions over the next two days leading into Christmas Day.",
+        "vi": "DES MOINES, Iowa – Những người đi nghỉ mát trên khắp vùng Trung Tây và dọc theo Bờ biển phía Đông nên chuẩn bị ứng phó với điều kiện mưa, trơn trượt và gió trong hai ngày tới trước Ngày Giáng sinh."
+      },
+      {
+        "en": "Already, a winter storm kept major stretches of two Iowa interstates shut down early Wednesday, while a tornado damaged more than 100 homes in southeast Texas and killed at least one person Tuesday evening.",
+        "vi": "Hiện tại, một cơn bão mùa đông đã khiến hai tuyến đường liên bang ở Iowa phải đóng cửa vào sáng sớm thứ Tư, trong khi một cơn lốc xoáy đã làm hư hại hơn 100 ngôi nhà ở phía đông nam Texas và giết chết ít nhất một người vào tối thứ Ba."
+      },
+      {
+        "en": "Rain quickly changed to snow in the Plains and Midwest, while areas farther south saw rain.",
+        "vi": "Mưa nhanh chóng chuyển thành tuyết ở vùng Đồng bằng và Trung Tây, trong khi các khu vực xa hơn về phía nam có mưa."
+      },
+      {
+        "en": "\"Our plows are rolling,\" the Iowa Department of Transportation posted online early Wednesday. Many routes were snow-covered, and some were impassable.",
+        "vi": "“Máy cày của chúng tôi đang lăn”, Bộ Giao thông Vận tải Iowa đăng trực tuyến vào đầu ngày thứ Tư. Nhiều tuyến đường bị tuyết bao phủ và một số tuyến đường không thể đi qua được."
+      },
+      {
+        "en": "Extreme rains in the Northeast on Thursday could bring flooding from New York to Maine. New York City officials said up to 3 inches (8 centimeters) of rain could fall by Friday morning and warned people who live in basement apartments to be prepared.",
+        "vi": "Những cơn mưa cực lớn ở vùng Đông Bắc vào thứ Năm có thể gây lũ lụt từ New York đến Maine. Các quan chức thành phố New York cho biết lượng mưa có thể lên tới 3 inch (8 cm) vào sáng thứ Sáu và cảnh báo những người sống trong các căn hộ dưới tầng hầm hãy chuẩn bị sẵn sàng."
+      },
+      {
+        "en": "The Federal Aviation Administration advised that flight delays were possible Wednesday from Minneapolis and Chicago to Philadelphia and Atlanta on what's expected to be the busiest day for holiday air travel.",
+        "vi": "Cục Hàng không Liên bang khuyến cáo rằng các chuyến bay có thể bị trì hoãn vào thứ Tư từ Minneapolis và Chicago đến Philadelphia và Atlanta vào ngày được cho là bận rộn nhất đối với việc di chuyển bằng đường hàng không trong kỳ nghỉ lễ."
+      },
+      {
+        "en": "The flight-tracking site FlightAware showed delays already popping up Wednesday morning in Atlanta and at Chicago's O'Hare Airport.",
+        "vi": "Trang web theo dõi chuyến bay FlightAware cho thấy sự chậm trễ đã xuất hiện vào sáng thứ Tư tại Atlanta và tại Sân bay O'Hare của Chicago."
+      },
+      {
+        "en": "A traveler rides the air train at John F. Kennedy International Airport, Wednesday, Dec. 23, 2026, in New York. Yuki Iwamura/APhide caption",
+        "vi": "Một du khách đi tàu hàng không tại Sân bay Quốc tế John F. Kennedy, Thứ Tư, ngày 23 tháng 12 năm 2026, ở New York. Chú thích của Yuki Iwamura/APhide"
+      },
+      {
+        "en": "Across a narrow path of central Iowa, the winter storm dumped at least 6 inches (15 centimeters) of snow and more in some spots by late Wednesday morning, the National Weather Service said.",
+        "vi": "Cơ quan Thời tiết Quốc gia cho biết, trên một con đường hẹp ở trung tâm Iowa, cơn bão mùa đông đã đổ tuyết dày ít nhất 6 inch (15 cm) và nhiều hơn nữa ở một số nơi vào cuối buổi sáng thứ Tư."
+      },
+      {
+        "en": "Many roads in central and northern Iowa, including near Des Moines, were covered with snow, and the state transportation department advised drivers not to travel on them.",
+        "vi": "Nhiều con đường ở miền trung và miền bắc Iowa, bao gồm cả gần Des Moines, bị tuyết bao phủ và bộ giao thông vận tải bang khuyến cáo người lái xe không nên di chuyển trên đó."
+      },
+      {
+        "en": "Much of central Iowa was under a blizzard warning. There were several crashes, stalled vehicles and abandoned semitrucks Wednesday, according to traffic alerts from the department.",
+        "vi": "Phần lớn miền trung Iowa nằm trong cảnh báo bão tuyết. Theo cảnh báo giao thông từ bộ, đã có một số vụ va chạm, xe chết máy và xe bán tải bị bỏ rơi hôm thứ Tư."
+      },
+      {
+        "en": "In Jasper County, Texas, near the Louisiana state line, residents navigated major tree and power line damage after a tornado barreled through Tuesday night.",
+        "vi": "Tại Quận Jasper, Texas, gần ranh giới bang Louisiana, người dân đã sơ tán cây cối và đường dây điện bị hư hại lớn sau khi một cơn lốc xoáy kéo dài suốt đêm thứ Ba."
+      },
+      {
+        "en": "The person who died had been critically injured at a paper mill in the small town of Evadale, where the sheriff's office described the damage as \"catastrophic.\"",
+        "vi": "Người chết bị thương nặng tại một nhà máy giấy ở thị trấn nhỏ Evadale, nơi văn phòng cảnh sát trưởng mô tả thiệt hại là \"thảm khốc\"."
+      },
+      {
+        "en": "Several other people were injured, Jasper County Judge Mark Allen said Wednesday. Among those people, one was in critical but stable condition and about a half-dozen others had minor injuries, he said.",
+        "vi": "Một số người khác bị thương, Thẩm phán Mark Allen của Quận Jasper cho biết hôm thứ Tư. Trong số những người đó, một người đang trong tình trạng nguy kịch nhưng ổn định và khoảng nửa tá người khác bị thương nhẹ, ông nói."
+      },
+      {
+        "en": "Emergency crews went door to door to check on residents. \"We believe we have accounted for everyone thus far,\" he said.",
+        "vi": "Lực lượng cứu hộ đã đến từng nhà để kiểm tra người dân. “Chúng tôi tin rằng chúng tôi đã tính đến tất cả mọi người cho đến nay,” ông nói."
+      },
+      {
+        "en": "Images from the area showed a tractor-trailer and a mobile home flipped onto their sides and several homes stripped of their roofs.",
+        "vi": "Hình ảnh từ khu vực cho thấy một chiếc xe đầu kéo và một ngôi nhà di động bị lật nghiêng và một số ngôi nhà bị tốc mái."
+      },
+      {
+        "en": "Allen said many people will return to severely damaged or destroyed homes, and about 3,200 homes and businesses in the county are currently without power.",
+        "vi": "Allen cho biết nhiều người sẽ quay trở lại những ngôi nhà bị hư hại hoặc phá hủy nghiêm trọng, và khoảng 3.200 ngôi nhà và cơ sở kinh doanh trong quận hiện không có điện."
+      },
+      {
+        "en": "Heavy traffic is seen at O'Hare International Airport in Chicago, Wednesday, Dec. 23, 2026. Nam Y. Huh/APhide caption",
+        "vi": "Giao thông đông đúc được nhìn thấy tại Sân bay Quốc tế O'Hare ở Chicago, Thứ Tư, ngày 23 tháng 12 năm 2026. Nam Y. Huh/APhide chú thích"
+      },
+      {
+        "en": "Heavy rain was expected across the East Coast from Wednesday through Christmas Eve.",
+        "vi": "Dự kiến ​​sẽ có mưa lớn trên khắp Bờ Đông từ thứ Tư đến đêm Giáng sinh."
+      },
+      {
+        "en": "Several airports said they were closely monitoring forecasts to ensure that enough workers are available to help during the worst of the weather.",
+        "vi": "Một số sân bay cho biết họ đang theo dõi chặt chẽ các dự báo để đảm bảo có đủ công nhân sẵn sàng trợ giúp trong thời tiết xấu nhất."
+      },
+      {
+        "en": "Transportation Secretary Sean Duffy predicted that nearly 50,000 flights would take off across the U.S. on Wednesday and recommended that travelers check their flight statuses before leaving for the airport.",
+        "vi": "Bộ trưởng Giao thông Vận tải Sean Duffy dự đoán rằng gần 50.000 chuyến bay sẽ cất cánh trên khắp nước Mỹ vào thứ Tư và khuyến nghị du khách nên kiểm tra tình trạng chuyến bay của mình trước khi rời sân bay."
+      },
+      {
+        "en": "John Taylor was flying from Newark, New Jersey, to Florida on Wednesday to spend time with his mother before eventually heading back home to Los Angeles.",
+        "vi": "John Taylor đã bay từ Newark, New Jersey, đến Florida vào thứ Tư để dành thời gian với mẹ trước khi trở về nhà ở Los Angeles."
+      },
+      {
+        "en": "He's been keeping a close eye on the weather from coast to coast. \"Fingers crossed we get home safely and quickly and without delay,\" he said.",
+        "vi": "Anh ấy đang theo dõi chặt chẽ thời tiết từ bờ biển này sang bờ biển khác. Ông nói: “Không ngờ chúng tôi về nhà an toàn, nhanh chóng và không bị chậm trễ”."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "economy",
+      "politics"
+    ],
+    "date": "2026-12-23",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
+    "titleEn": "Argentina approves tax breaks to attract AI data centre investment",
+    "titleVi": "Argentina chấp thuận giảm thuế để thu hút đầu tư vào trung tâm dữ liệu AI",
+    "summaryVi": "Milei tìm cách thúc đẩy nền kinh tế trước cuộc bầu cử năm tới, nhưng các nhà phê bình cảnh báo về rủi ro đối với nguồn cung cấp nước và năng lượng....",
+    "paragraphs": [
+      {
+        "en": "Milei seeks to boost the economy ahead of next year's elections, but critics warn of risks to water and energy supplies.",
+        "vi": "Milei tìm cách thúc đẩy nền kinh tế trước cuộc bầu cử năm tới, nhưng các nhà phê bình cảnh báo về rủi ro đối với nguồn cung cấp nước và năng lượng."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-23",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss",
+    "titleEn": "Is NATO still fit for purpose? Military chief on a changing threat",
+    "titleVi": "NATO vẫn phù hợp với mục đích? Chỉ huy quân sự trước mối đe dọa đang thay đổi",
+    "summaryVi": "Người đứng đầu quân đội NATO cho biết liên minh này đang đầu tư vào việc lấp đầy những khoảng trống khi Mỹ giảm bớt các cam kết của mình....",
+    "paragraphs": [
+      {
+        "en": "NATO's military chief says the alliance is investing in filling gaps as the US scales down its commitments.",
+        "vi": "Người đứng đầu quân đội NATO cho biết liên minh này đang đầu tư vào việc lấp đầy những khoảng trống khi Mỹ giảm bớt các cam kết của mình."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-tsblockadehtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "economy"
+    ],
+    "date": "2026-12-23",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html",
+    "titleEn": "How the U.S. Blockade Has Crushed Iran’s Oil Exports",
+    "titleVi": "Sự phong tỏa của Hoa Kỳ đã ảnh hưởng đến xuất khẩu dầu của Iran như thế nào",
+    "summaryVi": "$1/tuần cho năm đầu tiên của bạnNhật ký trong[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytime...",
+    "paragraphs": [
+      {
+        "en": "$1/week for your first yearLog in[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3FcampaignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F23%252Fbusiness%252Firan-oil-exports-blockade.html&asset=masthead)",
+        "vi": "$1/tuần cho năm đầu tiên của bạnNhật ký trong[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer %3FcampaignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F23%252Fbusiness%252Firan-oil-exports-blockade.html&asset=masthead)"
+      },
+      {
+        "en": "* U.S. * Politics * New York * California * Education * Health * Obituaries * Science * Climate * Weather * Sports * Business * Tech * The Upshot * The Magazine",
+        "vi": "* Hoa Kỳ * Chính trị * New York * California * Giáo dục * Y tế * Cáo phó * Khoa học * Khí hậu * Thời tiết * Thể thao * Kinh doanh * Công nghệ * Kết quả cuối cùng * Tạp chí"
+      },
+      {
+        "en": "* Donald Trump * Supreme Court * Congress * Immigration * Abortion * Latest Polls",
+        "vi": "* Donald Trump * Tòa án tối cao * Quốc hội * Nhập cư * Phá thai * Cuộc thăm dò mới nhất"
+      },
+      {
+        "en": "* The Morning Make sense of the day’s news and ideas. * The Evening Catch up on big news, and wind down to end your day.",
+        "vi": "* Buổi sáng Tìm hiểu tin tức và ý tưởng trong ngày. * Buổi tối Cập nhật những tin tức quan trọng và thư giãn để kết thúc một ngày của bạn."
+      },
+      {
+        "en": "* World * Africa * Americas * Asia * Australia * Canada * Europe * Middle East * Science * Climate * Weather * Health * Obituaries",
+        "vi": "* Thế giới * Châu Phi * Châu Mỹ * Châu Á * Úc * Canada * Châu Âu * Trung Đông * Khoa học * Khí hậu * Thời tiết * Sức khỏe * Cáo phó"
+      },
+      {
+        "en": "* Middle East Crisis * Russia-Ukraine War * China International Relations * The Global Profile * Leer en Español",
+        "vi": "* Khủng hoảng Trung Đông * Chiến tranh Nga-Ukraine * Quan hệ quốc tế Trung Quốc * Hồ sơ toàn cầu * Leer en Español"
+      },
+      {
+        "en": "* The World A guide to understanding the news, made for readers around the globe.",
+        "vi": "* Thế giới Hướng dẫn hiểu tin tức, dành cho độc giả trên toàn cầu."
+      },
+      {
+        "en": "* Your Places: Global Update The latest news for any part of the world you select. * Canada Letter Backstories and analysis from our Canadian correspondents.",
+        "vi": "* Địa điểm của bạn: Cập nhật toàn cầu Tin tức mới nhất về bất kỳ nơi nào trên thế giới mà bạn chọn. * Câu chuyện và phân tích về Thư Canada từ các phóng viên Canada của chúng tôi."
+      },
+      {
+        "en": "* Business * Tech * Economy * Media * Finance and Markets * DealBook * Personal Tech * Energy Transition * Your Money",
+        "vi": "* Kinh doanh * Công nghệ * Kinh tế * Truyền thông * Tài chính và Thị trường * Sổ giao dịch * Công nghệ cá nhân * Chuyển đổi năng lượng * Tiền của bạn"
+      },
+      {
+        "en": "* DealBook The most crucial business and policy news you need to know. * On Tech Our best tech reporting from the week.",
+        "vi": "* DealBook Những tin tức chính sách và kinh doanh quan trọng nhất mà bạn cần biết. * Về công nghệ Báo cáo công nghệ tốt nhất của chúng tôi trong tuần."
+      },
+      {
+        "en": "* Hard Fork Our tech journalists help you make sense of the rapidly changing tech world.",
+        "vi": "* Hard Fork Các nhà báo công nghệ của chúng tôi giúp bạn hiểu được thế giới công nghệ đang thay đổi nhanh chóng."
+      },
+      {
+        "en": "* Today's Arts * Book Review * Best Sellers * Dance * Movies * Music * Television * Theater * Pop Culture * T Magazine * Visual Arts",
+        "vi": "* Nghệ thuật ngày nay * Đánh giá sách * Sách bán chạy nhất * Khiêu vũ * Phim * Âm nhạc * Truyền hình * Sân khấu * Văn hóa đại chúng * Tạp chí T * Nghệ thuật tạo hình"
+      },
+      {
+        "en": "* 100 Best Movies of the 21st Century * Critic’s Picks * What to Read * What to Watch * What to Listen To * 5 Minutes to Make You Love Music",
+        "vi": "* 100 Phim Hay Nhất Thế Kỷ 21 * Lựa Chọn Của Nhà Phê Bình * Đọc Gì * Xem Gì * Nghe Gì * 5 Phút Khiến Bạn Yêu Âm Nhạc"
+      },
+      {
+        "en": "* Books Reviews, news and features to help you find your next read. * Watching Streaming TV and movie recommendations.",
+        "vi": "* Đánh giá sách, tin tức và tính năng để giúp bạn tìm lần đọc tiếp theo. * Xem khuyến nghị truyền hình trực tuyến và phim."
+      },
+      {
+        "en": "* Book Review The podcast that takes you inside the literary world. * Popcast Pop music news, new songs and albums, and artists of note.",
+        "vi": "* Đánh giá sách Podcast đưa bạn vào thế giới văn học. * Tin tức nhạc Popcast Popcast, các bài hát và album mới cũng như các nghệ sĩ nổi tiếng."
+      },
+      {
+        "en": "* All Lifestyle * Well * Travel * Style * Real Estate * Food * Love * Your Money * Personal Tech * T Magazine",
+        "vi": "* Tất cả phong cách sống * Vâng * Du lịch * Phong cách * Bất động sản * Thức ăn * Tình yêu * Tiền của bạn * Công nghệ cá nhân * Tạp chí T"
+      },
+      {
+        "en": "* 36 Hours * Ask Well * The Hunt * Modern Love * Where to Eat * Vows * Social Q’s * The Ethicist * Ask the Therapist",
+        "vi": "* 36 giờ * Hỏi kỹ * Cuộc đi săn * Tình yêu hiện đại * Ăn ở đâu * Lời thề * Câu hỏi xã hội * Nhà đạo đức * Hỏi nhà trị liệu"
+      },
+      {
+        "en": "* The Weekender Unwind with stories about culture and the way we live. * Well Essential news and guidance to live your healthiest life.",
+        "vi": "* The Weekender Thư giãn với những câu chuyện về văn hóa và cách sống của chúng ta. * Tin tức và hướng dẫn cần thiết để bạn có cuộc sống khỏe mạnh nhất."
+      },
+      {
+        "en": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens",
+        "vi": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens"
+      },
+      {
+        "en": "* Interesting Times Mapping the new world order through interviews and conversations. * The Opinions You've heard the news, here's what to make of it. * The Ezra Klein Show Discussions of ideas that matter, plus book recommendations.",
+        "vi": "* Thời điểm thú vị Lập bản đồ trật tự thế giới mới thông qua các cuộc phỏng vấn và trò chuyện. * Ý kiến ​​Bạn đã nghe tin tức, đây là những gì bạn có thể hiểu. * The Ezra Klein Show Thảo luận về những ý tưởng quan trọng, cùng với các đề xuất về sách."
+      },
+      {
+        "en": "* Today's Videos * U.S. * Politics * Immigration * NY Region * Science * Business * Culture * Books * Wellness * World * Africa * Americas * Asia * South Asia * Donald Trump * Middle East Crisis * Russia-Ukraine Crisis * Visual Investigations * Opinion Video",
+        "vi": "* Video hôm nay * Hoa Kỳ * Chính trị * Nhập cư * Vùng NY * Khoa học * Kinh doanh * Văn hóa * Sách * Sức khỏe * Thế giới * Châu Phi * Châu Mỹ * Châu Á * Nam Á * Donald Trump * Khủng hoảng Trung Đông * Khủng hoảng Nga-Ukraine * Điều tra trực quan * Video ý kiến"
+      },
+      {
+        "en": "* The Headlines * The Daily * Hard Fork * The Ezra Klein Show * The Opinions * Serial Productions * The Book Review Podcast * Modern Love * Popcast * Cannonball * The Interview * The Wirecutter Show * Pablo Torre Finds Out",
+        "vi": "* Tiêu đề * Hàng ngày * Hard Fork * Buổi biểu diễn của Ezra Klein * Ý kiến ​​* Sản xuất nối tiếp * Podcast đánh giá sách * Tình yêu hiện đại * Popcast * Cannonball * Cuộc phỏng vấn * The Wirecutter Show * Pablo Torre phát hiện ra"
+      },
+      {
+        "en": "* The Interview Conversations with the world’s most fascinating people. * The Headlines Your morning listen. Top stories, in 10 minutes. * The Last 12 Weeks A five-part series … on a deadline.",
+        "vi": "* Cuộc trò chuyện phỏng vấn với những người hấp dẫn nhất thế giới. * Các Tiêu Đề Buổi sáng của bạn hãy lắng nghe. Những câu chuyện hàng đầu, trong 10 phút. * 12 Tuần Qua Một loạt bài gồm năm phần… có thời hạn."
+      },
+      {
+        "en": "* Shows Your guide to the best New York Times shows this week. * Serial Be the first to know about our new shows.",
+        "vi": "* Hiển thị hướng dẫn của bạn về các chương trình hay nhất của New York Times trong tuần này. * Serial Hãy là người đầu tiên biết về các chương trình mới của chúng tôi."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-bbc-Satcampaignrss",
     "source": "BBC News",
     "sourceKey": "bbc",
