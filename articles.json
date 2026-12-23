@@ -4,6 +4,54 @@
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
     "topics": [
+      "society"
+    ],
+    "date": "2026-12-23",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/planes-dicey-landing-in-las-vegas?traffic_source=rss",
+    "titleEn": "Plane’s dicey landing in Las Vegas",
+    "titleVi": "Plane’s dicey landing in Las Vegas",
+    "summaryVi": "A United Airlines plane has had a near miss in Las Vegas as strong winds forced it to abort its landing....",
+    "paragraphs": [
+      {
+        "en": "A United Airlines plane has had a near miss in Las Vegas as strong winds forced it to abort its landing.",
+        "vi": "A United Airlines plane has had a near miss in Las Vegas as strong winds forced it to abort its landing."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-23",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss",
+    "titleEn": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
+    "titleVi": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
+    "summaryVi": "WMO says 2026 is among the hottest years on record as El Nino strengthens, and warns that 2027 could be even hotter....",
+    "paragraphs": [
+      {
+        "en": "WMO says 2026 is among the hottest years on record as El Nino strengthens, and warns that 2027 could be even hotter.",
+        "vi": "WMO says 2026 is among the hottest years on record as El Nino strengthens, and warns that 2027 could be even hotter."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
       "politics"
     ],
     "date": "2026-12-23",
