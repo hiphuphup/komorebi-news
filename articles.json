@@ -1,5 +1,54 @@
 [
   {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "economy",
+      "politics"
+    ],
+    "date": "2026-12-23",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
+    "titleEn": "‘Toyflation’ hits Christmas gift prices in US",
+    "titleVi": "'Lạm phát đồ chơi' chạm mức giá quà tặng Giáng sinh ở Mỹ",
+    "summaryVi": "Giá đồ chơi ở Mỹ đã tăng 13% kể từ khi cuộc chiến với Iran bắt đầu, do thuế quan và chi phí vận chuyển cao hơn....",
+    "paragraphs": [
+      {
+        "en": "Toy prices in the US have risen 13% since the war on Iran began, driven by tariffs and higher shipping costs.",
+        "vi": "Giá đồ chơi ở Mỹ đã tăng 13% kể từ khi cuộc chiến với Iran bắt đầu, do thuế quan và chi phí vận chuyển cao hơn."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "economy"
+    ],
+    "date": "2026-12-23",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
+    "titleEn": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+    "titleVi": "Cuộc tấn công bằng máy bay không người lái nhắm vào ba tàu chở dầu gần Basra, Iraq tạm dừng xuất khẩu dầu",
+    "summaryVi": "Một quan chức an ninh nói với Al Jazeera rằng Iraq không thể xuất khẩu dầu khi các cuộc tấn công bằng máy bay không người lái leo thang gần cảng Basra....",
+    "paragraphs": [
+      {
+        "en": "A security official tells Al Jazeera Iraq is unable to export oil as drone attacks escalate near the port of Basra.",
+        "vi": "Một quan chức an ninh nói với Al Jazeera rằng Iraq không thể xuất khẩu dầu khi các cuộc tấn công bằng máy bay không người lái leo thang gần cảng Basra."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-sholidaytravel",
     "source": "NPR News",
     "sourceKey": "npr",
