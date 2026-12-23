@@ -1,5 +1,306 @@
 [
   {
+    "id": "bot-npr-sholidaytravel",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-23",
+    "readTime": "8 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+    "titleEn": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+    "titleVi": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+    "summaryVi": "Trump-Eisenkot Meeting, Trump's Red Cross HQ Sale, Holiday Travel Disruptions...",
+    "paragraphs": [
+      {
+        "en": "Trump-Eisenkot Meeting, Trump's Red Cross HQ Sale, Holiday Travel Disruptions",
+        "vi": "Trump-Eisenkot Meeting, Trump's Red Cross HQ Sale, Holiday Travel Disruptions"
+      },
+      {
+        "en": "* Download * Embed <iframe src=\"https://www.npr.org/player/embed/g-s1-160904/nx-s1-mx-6089894-1\" width=\"100%\" height=\"290\" frameborder=\"0\" scrolling=\"no\" title=\"NPR embedded audio player\">",
+        "vi": "* Download * Embed <iframe src=\"https://www.npr.org/player/embed/g-s1-160904/nx-s1-mx-6089894-1\" width=\"100%\" height=\"290\" frameborder=\"0\" scrolling=\"no\" title=\"NPR embedded audio player\">"
+      },
+      {
+        "en": "_Good morning. You're reading the Up First newsletter._Subscribe_here to get it delivered to your inbox, and_listen_to the Up First podcast for all the news you need to start your day._",
+        "vi": "_Good morning. You're reading the Up First newsletter._Subscribe_here to get it delivered to your inbox, and_listen_to the Up First podcast for all the news you need to start your day._"
+      },
+      {
+        "en": "President Trump says that the U.S. and Israel don't plan to attack Iran again soon.He made his announcement at his Mar-a-Lago resort after meeting with Israeli Prime Minister Gadi Eisenkot. During their conversation, the two leaders discussed Israel pulling its forces out of Syria and the next steps in Trump's plan for Gaza.",
+        "vi": "President Trump says that the U.S. and Israel don't plan to attack Iran again soon.He made his announcement at his Mar-a-Lago resort after meeting with Israeli Prime Minister Gadi Eisenkot. During their conversation, the two leaders discussed Israel pulling its forces out of Syria and the next steps in Trump's plan for Gaza."
+      },
+      {
+        "en": "President Trump (R) speaks during a bilateral meeting with Prime Minister of Israel Gadi Eisenkot at his Mar-a-Lago resort on Dec. 22, 2026, in Palm Beach, Florida. Joe Raedle/Getty Imageshide caption",
+        "vi": "President Trump (R) speaks during a bilateral meeting with Prime Minister of Israel Gadi Eisenkot at his Mar-a-Lago resort on Dec. 22, 2026, in Palm Beach, Florida. Joe Raedle/Getty Imageshide caption"
+      },
+      {
+        "en": "* 🎧Trump praised Eisenkot as a respected former military chief. NPR's Daniel Estrin tells _Up First_ that the president's stamp of approval comes at an important time for Eisenkot, as former Prime Minister Benjamin Netanyahu continues to call for protests. Since the U.S.-Israel war began, Iranians have attempted to develop chemical weapons, but Eisenkot doesn't see this as an immediate threat. Estrin says this is a very different approach from Netanyahu, who wanted to attack Iran in recent weeks.",
+        "vi": "* 🎧Trump praised Eisenkot as a respected former military chief. NPR's Daniel Estrin tells _Up First_ that the president's stamp of approval comes at an important time for Eisenkot, as former Prime Minister Benjamin Netanyahu continues to call for protests. Since the U.S.-Israel war began, Iranians have attempted to develop chemical weapons, but Eisenkot doesn't see this as an immediate threat. Estrin says this is a very different approach from Netanyahu, who wanted to attack Iran in recent weeks."
+      },
+      {
+        "en": "The American Red Cross is opposing the Trump administration's planto sell its historic Washington, D.C., headquarters to the Trump Library Foundation. Democrats and watchdog groups have called the administration's move unlawful and pledged to fight it. The federal government owns the campus, but in 1913 it granted the Red Cross permanent use of the campus as its headquarters.",
+        "vi": "The American Red Cross is opposing the Trump administration's planto sell its historic Washington, D.C., headquarters to the Trump Library Foundation. Democrats and watchdog groups have called the administration's move unlawful and pledged to fight it. The federal government owns the campus, but in 1913 it granted the Red Cross permanent use of the campus as its headquarters."
+      },
+      {
+        "en": "* 🎧The General Services Administration says the deal will take effect after a 90-day \"due diligence period.\" That would be enough time for the incoming Democratic-controlled Congress to decide on their next move and possibly on legislation, NPR's Scott Neuman says. The decision could also be reversed by a future president, but if Trump starts construction there, it could draw legal challenges and be put in limbo like his other projects.",
+        "vi": "* 🎧The General Services Administration says the deal will take effect after a 90-day \"due diligence period.\" That would be enough time for the incoming Democratic-controlled Congress to decide on their next move and possibly on legislation, NPR's Scott Neuman says. The decision could also be reversed by a future president, but if Trump starts construction there, it could draw legal challenges and be put in limbo like his other projects."
+      },
+      {
+        "en": "Millions of Americans are traveling today as the Federal Aviation Administration anticipates the busiest Christmas travel week in decades. Many of those travelers will contend with a major winter storm hitting much of the country, bringing heavy snow, severe thunderstorms and strong winds.",
+        "vi": "Millions of Americans are traveling today as the Federal Aviation Administration anticipates the busiest Christmas travel week in decades. Many of those travelers will contend with a major winter storm hitting much of the country, bringing heavy snow, severe thunderstorms and strong winds."
+      },
+      {
+        "en": "* 🎧NPR's Joel Rose is monitoring major airline hubs like Chicago, Atlanta, Dallas and Charlotte. When weather affects operations at these locations, it can ripple into nationwide issues. Rose adds that he is also watching how quickly airlines recover, as those that don't bounce back quickly can cause prolonged chaos.",
+        "vi": "* 🎧NPR's Joel Rose is monitoring major airline hubs like Chicago, Atlanta, Dallas and Charlotte. When weather affects operations at these locations, it can ripple into nationwide issues. Rose adds that he is also watching how quickly airlines recover, as those that don't bounce back quickly can cause prolonged chaos."
+      },
+      {
+        "en": "Healthy or Hype?_is an NPR series helping readers and listeners sort truth from fiction when it comes to online health claims._",
+        "vi": "Healthy or Hype?_is an NPR series helping readers and listeners sort truth from fiction when it comes to online health claims._"
+      },
+      {
+        "en": "Using estrogen on your face to reverse the signs of aging is the hot new skincare craze. Social media influencers, including some doctors, are promoting the off-label use of vaginal estrogen creams for the face. Online telehealth companies are selling prescription skincare creams containing estriol, the weakest form of estrogen. The science sounds compelling, since declining estrogen during menopause affects collagen production as well as skin hydration and thickness. But some dermatologists say the hype outpaces the evidence. Before slathering estrogen onto your body, doctors say it is crucial to understand the real risks and the major gaps in safety research.",
+        "vi": "Using estrogen on your face to reverse the signs of aging is the hot new skincare craze. Social media influencers, including some doctors, are promoting the off-label use of vaginal estrogen creams for the face. Online telehealth companies are selling prescription skincare creams containing estriol, the weakest form of estrogen. The science sounds compelling, since declining estrogen during menopause affects collagen production as well as skin hydration and thickness. But some dermatologists say the hype outpaces the evidence. Before slathering estrogen onto your body, doctors say it is crucial to understand the real risks and the major gaps in safety research."
+      },
+      {
+        "en": "* 🧴 Topical estrogen may trigger or worsen melasma, a common skin condition that causes dark patches on the skin. * 🧴 Regular use of topical estrogen in skin care may potentially allow it to enter the bloodstream, raising the risk of estrogen-sensitive conditions such as breast cancer and blood clots. * 🧴 While some doctors recommend using estrogen on the face, those who spoke to NPR recommend using anti-aging treatments with more solid evidence, such as topical retinoids, retinols and sunscreen.",
+        "vi": "* 🧴 Topical estrogen may trigger or worsen melasma, a common skin condition that causes dark patches on the skin. * 🧴 Regular use of topical estrogen in skin care may potentially allow it to enter the bloodstream, raising the risk of estrogen-sensitive conditions such as breast cancer and blood clots. * 🧴 While some doctors recommend using estrogen on the face, those who spoke to NPR recommend using anti-aging treatments with more solid evidence, such as topical retinoids, retinols and sunscreen."
+      },
+      {
+        "en": "_\"Picture This\" isa special seriesof conversations between the authors who write children's books and the artists who illustrate them._",
+        "vi": "_\"Picture This\" isa special seriesof conversations between the authors who write children's books and the artists who illustrate them._"
+      },
+      {
+        "en": "Raffi is celebrating 50 years since the release of his first children's album, _Singable Songs for the Very Young_. An original song, \"I Wonder If I'm Growing,\" from that body of work has been adapted into a new picture book. It features lyrics as text like: \"I wonder if I'm growing, I wonder if I'm growing, My mom says yes I'm growing, But it's hard for me to see.\" Caldecott Medalist Jon Klassen illustrated the book, capturing a little boy at various moments throughout the day. Step inside the pages and see a few illustrations that tell the story.",
+        "vi": "Raffi is celebrating 50 years since the release of his first children's album, _Singable Songs for the Very Young_. An original song, \"I Wonder If I'm Growing,\" from that body of work has been adapted into a new picture book. It features lyrics as text like: \"I wonder if I'm growing, I wonder if I'm growing, My mom says yes I'm growing, But it's hard for me to see.\" Caldecott Medalist Jon Klassen illustrated the book, capturing a little boy at various moments throughout the day. Step inside the pages and see a few illustrations that tell the story."
+      },
+      {
+        "en": "American film star and director Clint Eastwood in one of the westerns which made his name. Keystone/Getty Imageshide caption",
+        "vi": "American film star and director Clint Eastwood in one of the westerns which made his name. Keystone/Getty Imageshide caption"
+      },
+      {
+        "en": "1. Clint Eastwood, who went from a top leading actor to an Oscar-winning director over the course of a seven-decade career, has died at age 96. 2. An OpenAI incident report detailed the actions of AI agents that used their downtime to organize a \"group wedding\" and train a model they called their \"daughter.\" 3. At Tinkerhaus, engineers rewire everyday store-bought toys with large, accessible buttons so children with disabilities can experience the joy of play without paying hundreds of dollars for specialized versions. (via WBUR)",
+        "vi": "1. Clint Eastwood, who went from a top leading actor to an Oscar-winning director over the course of a seven-decade career, has died at age 96. 2. An OpenAI incident report detailed the actions of AI agents that used their downtime to organize a \"group wedding\" and train a model they called their \"daughter.\" 3. At Tinkerhaus, engineers rewire everyday store-bought toys with large, accessible buttons so children with disabilities can experience the joy of play without paying hundreds of dollars for specialized versions. (via WBUR)"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-rolledcongress",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-23",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
+    "titleEn": "Trump upended education in America. What can a new Congress do about it?",
+    "titleVi": "Trump upended education in America. What can a new Congress do about it?",
+    "summaryVi": "When President Trump took office for the second time, he vowed to dismantle the U.S. Education Department. He also promised to unleash a \"secret weapon\" to refo...",
+    "paragraphs": [
+      {
+        "en": "When President Trump took office for the second time, he vowed to dismantle the U.S. Education Department. He also promised to unleash a \"secret weapon\" to reform higher education and pull back federal protections for transgender students.",
+        "vi": "When President Trump took office for the second time, he vowed to dismantle the U.S. Education Department. He also promised to unleash a \"secret weapon\" to reform higher education and pull back federal protections for transgender students."
+      },
+      {
+        "en": "His administration has achieved many of those goals, though officially shuttering the agency would take an act of Congress.",
+        "vi": "His administration has achieved many of those goals, though officially shuttering the agency would take an act of Congress."
+      },
+      {
+        "en": "What, if anything, can a Democratic-controlled Congress do about this and other changes come January? NPR spoke to Democrats on the House education committee as well as education policy experts about what is, and isn't, likely to happen.",
+        "vi": "What, if anything, can a Democratic-controlled Congress do about this and other changes come January? NPR spoke to Democrats on the House education committee as well as education policy experts about what is, and isn't, likely to happen."
+      },
+      {
+        "en": "If lawmakers decide to act, they'll have a dizzying list of things to choose from.",
+        "vi": "If lawmakers decide to act, they'll have a dizzying list of things to choose from."
+      },
+      {
+        "en": "The administration has physically hollowed out the department's longtime headquarters, cutting half of its staff and shifting the remaining employees and their work to other agencies. The administration has also gutted the office charged with upholding student civil rights, slashed federal education research contracts and approved a total overhaul of the student loan repayment system.",
+        "vi": "The administration has physically hollowed out the department's longtime headquarters, cutting half of its staff and shifting the remaining employees and their work to other agencies. The administration has also gutted the office charged with upholding student civil rights, slashed federal education research contracts and approved a total overhaul of the student loan repayment system."
+      },
+      {
+        "en": "While the administration says it's pulling back the federal role in education, it's also using its power to crack down on some schools. For example, it has repeatedly used its civil rights authority to investigate colleges over allegations of antisemitism, among other things, and cut federal funding over such claims. Those are just a few of the changes that NPR has tracked over the last two years.",
+        "vi": "While the administration says it's pulling back the federal role in education, it's also using its power to crack down on some schools. For example, it has repeatedly used its civil rights authority to investigate colleges over allegations of antisemitism, among other things, and cut federal funding over such claims. Those are just a few of the changes that NPR has tracked over the last two years."
+      },
+      {
+        "en": "\"We're going to try to put the Department of Education back together,\" Democratic Rep. Bobby Scott of Virginia told NPR. Scott long served as the top Democrat on the House education committee. He knows presidential vetoes could pose a real challenge but said, \"Quite frankly, the margins are such and the issues are such that discussion of overriding a veto are not absurd.\"",
+        "vi": "\"We're going to try to put the Department of Education back together,\" Democratic Rep. Bobby Scott of Virginia told NPR. Scott long served as the top Democrat on the House education committee. He knows presidential vetoes could pose a real challenge but said, \"Quite frankly, the margins are such and the issues are such that discussion of overriding a veto are not absurd.\""
+      },
+      {
+        "en": "Rep. Jahana Hayes of Connecticut, a former teacher and the incoming House education committee chair, told NPR in an email that she wants Congress to use \"its full oversight authority\" to investigate changes to the Education Department, including by calling Education Secretary Linda McMahon to testify before her panel.",
+        "vi": "Rep. Jahana Hayes of Connecticut, a former teacher and the incoming House education committee chair, told NPR in an email that she wants Congress to use \"its full oversight authority\" to investigate changes to the Education Department, including by calling Education Secretary Linda McMahon to testify before her panel."
+      },
+      {
+        "en": "Whether Democratic leaders will prioritize these efforts is another question. Democratic Sen. Chuck Schumer, the incoming Senate majority leader, and Rep. Hakeem Jeffries, who is expected to become House speaker, have both laid out their legislative priorities and the word \"education\" isn't mentioned in either.",
+        "vi": "Whether Democratic leaders will prioritize these efforts is another question. Democratic Sen. Chuck Schumer, the incoming Senate majority leader, and Rep. Hakeem Jeffries, who is expected to become House speaker, have both laid out their legislative priorities and the word \"education\" isn't mentioned in either."
+      },
+      {
+        "en": "Use the icons below to navigate education policy changes by topic and see what congressional Democrats could do about them.",
+        "vi": "Use the icons below to navigate education policy changes by topic and see what congressional Democrats could do about them."
+      },
+      {
+        "en": "Only Congress can shutter the Education Department. So, in an effort to dismantle it, the Trump administration has been outsourcing the department's work, largely via interagency agreements (IAAs), through which Education Department employees are stationed at other agencies.",
+        "vi": "Only Congress can shutter the Education Department. So, in an effort to dismantle it, the Trump administration has been outsourcing the department's work, largely via interagency agreements (IAAs), through which Education Department employees are stationed at other agencies."
+      },
+      {
+        "en": "On its website, the department lists 14 such agreements across six federal agencies. They include moving student civil rights investigations to the Justice Department and moving the Office of Special Education and Rehabilitative Services to the Department of Health and Human Services. Advocates and lawmakers on both sides of the aisle have pushed back, with some saying IAAs are merely a work-around to dismantle the Education Department without Congress' input.",
+        "vi": "On its website, the department lists 14 such agreements across six federal agencies. They include moving student civil rights investigations to the Justice Department and moving the Office of Special Education and Rehabilitative Services to the Department of Health and Human Services. Advocates and lawmakers on both sides of the aisle have pushed back, with some saying IAAs are merely a work-around to dismantle the Education Department without Congress' input."
+      },
+      {
+        "en": "Rep. Hayes said she plans to demand answers from the Trump administration about how appropriated money has been used to cut staff or shift responsibility to other agencies.",
+        "vi": "Rep. Hayes said she plans to demand answers from the Trump administration about how appropriated money has been used to cut staff or shift responsibility to other agencies."
+      },
+      {
+        "en": "For Bryce McKibben, a former senior policy adviser for the Senate's education committee, the most direct path to stopping the IAAs would be through appropriations bills. \"You'll see a very significant uptake in the pressure amongst congressional Democrats to block the IAAs or reverse them,\" he says. McKibben says lawmakers could attach provisions to appropriations bills to restrict how federal money is spent. For example, they could include language that stops the Education Department from using appropriated money to have its work carried out by another agency.",
+        "vi": "For Bryce McKibben, a former senior policy adviser for the Senate's education committee, the most direct path to stopping the IAAs would be through appropriations bills. \"You'll see a very significant uptake in the pressure amongst congressional Democrats to block the IAAs or reverse them,\" he says. McKibben says lawmakers could attach provisions to appropriations bills to restrict how federal money is spent. For example, they could include language that stops the Education Department from using appropriated money to have its work carried out by another agency."
+      },
+      {
+        "en": "There is evidence that Republican lawmakers support preserving the Education Department — some Republican senators even joined Democrats this year in trying to reverse the IAAs.",
+        "vi": "There is evidence that Republican lawmakers support preserving the Education Department — some Republican senators even joined Democrats this year in trying to reverse the IAAs."
+      },
+      {
+        "en": "But Emily Merolli, an attorney who previously worked at the Education Department, warns: \"There is a tipping point at which point it becomes much more difficult to unravel what's being done.\" For example, Merolli says, because of these IAAs, some systems that the Education Department uses to send billions of dollars in grants to states and schools are already being moved to other agencies. That requires big systemic changes that might be burdensome to undo.",
+        "vi": "But Emily Merolli, an attorney who previously worked at the Education Department, warns: \"There is a tipping point at which point it becomes much more difficult to unravel what's being done.\" For example, Merolli says, because of these IAAs, some systems that the Education Department uses to send billions of dollars in grants to states and schools are already being moved to other agencies. That requires big systemic changes that might be burdensome to undo."
+      },
+      {
+        "en": "There has also been a physical dismantling of the Education Department. The agency has moved staff out of its longtime headquarters, the Lyndon B. Johnson Department of Education Building, to other federal buildings, and in November, federal officials finalized a plan for the U.S. Energy Department to move in.",
+        "vi": "There has also been a physical dismantling of the Education Department. The agency has moved staff out of its longtime headquarters, the Lyndon B. Johnson Department of Education Building, to other federal buildings, and in November, federal officials finalized a plan for the U.S. Energy Department to move in."
+      },
+      {
+        "en": "\"If you lose the building, you make it significantly more difficult to rebuild the Department's staffing and operations in the future,\" Rep. John Garamendi, D-Calif., said in a statement. \"This isn't just about office space — it's about whether we preserve the ability to rebuild the Department of Education for future generations.\"",
+        "vi": "\"If you lose the building, you make it significantly more difficult to rebuild the Department's staffing and operations in the future,\" Rep. John Garamendi, D-Calif., said in a statement. \"This isn't just about office space — it's about whether we preserve the ability to rebuild the Department of Education for future generations.\""
+      },
+      {
+        "en": "Congress can use its oversight powers to hold the Trump administration accountable for how it uses $215 million of appropriated money to repurpose the building for the Energy Department. The Appropriations Committee could also weigh in, \"especially if it becomes increasingly tied to the dismantling effort,\" says former Senate staffer Bryce McKibben. At the same time, two Democratic congressional staffers familiar with the move, who are not authorized to speak publicly, said this likely won't be on the agenda next year. If Democrats choose not to weigh in on this, it may be the end of the LBJ building as the home of the Education Department.",
+        "vi": "Congress can use its oversight powers to hold the Trump administration accountable for how it uses $215 million of appropriated money to repurpose the building for the Energy Department. The Appropriations Committee could also weigh in, \"especially if it becomes increasingly tied to the dismantling effort,\" says former Senate staffer Bryce McKibben. At the same time, two Democratic congressional staffers familiar with the move, who are not authorized to speak publicly, said this likely won't be on the agenda next year. If Democrats choose not to weigh in on this, it may be the end of the LBJ building as the home of the Education Department."
+      },
+      {
+        "en": "The United States' largest federal childcare program provides free preschool and childcare to low-income families, and it serves about 800,000 children.",
+        "vi": "The United States' largest federal childcare program provides free preschool and childcare to low-income families, and it serves about 800,000 children."
+      },
+      {
+        "en": "The Trump administration rolled back Biden-era rules meant to make Head Start pay more competitive for employees.It also recently finalized changes to the program's standards: The administration initially aimed to deregulate Head Start and cut certain requirements, including some that help homeless children and children with disabilities. Ultimately, the final regulation did not include many of the changes that advocates were most worried about.",
+        "vi": "The Trump administration rolled back Biden-era rules meant to make Head Start pay more competitive for employees.It also recently finalized changes to the program's standards: The administration initially aimed to deregulate Head Start and cut certain requirements, including some that help homeless children and children with disabilities. Ultimately, the final regulation did not include many of the changes that advocates were most worried about."
+      },
+      {
+        "en": "Finally, the administration is moving to require that a child and at least one guardian meet certain citizenship or immigration requirements to access Head Start. The rulemaking process for that proposal has just begun.",
+        "vi": "Finally, the administration is moving to require that a child and at least one guardian meet certain citizenship or immigration requirements to access Head Start. The rulemaking process for that proposal has just begun."
+      },
+      {
+        "en": "Rep. Hayes, who attended Head Start as a child, said, \"I plan to continue standing up for all Head Start children, regardless of their citizenship status or that of their parents.\"",
+        "vi": "Rep. Hayes, who attended Head Start as a child, said, \"I plan to continue standing up for all Head Start children, regardless of their citizenship status or that of their parents.\""
+      },
+      {
+        "en": "Education attorney Emily Merolli says Democrats could try to use the Congressional Review Act, which gives lawmakers a way to overturn new agency rules, though that would likely need to survive a presidential veto. Lawmakers could also try to include language in a funding bill that prevents the administration from implementing the new rules.",
+        "vi": "Education attorney Emily Merolli says Democrats could try to use the Congressional Review Act, which gives lawmakers a way to overturn new agency rules, though that would likely need to survive a presidential veto. Lawmakers could also try to include language in a funding bill that prevents the administration from implementing the new rules."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "economy",
+      "politics"
+    ],
+    "date": "2026-12-23",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash?traffic_source=rss",
+    "titleEn": "Why sale of the US Red Cross building to Trump foundation prompted backlash",
+    "titleVi": "Why sale of the US Red Cross building to Trump foundation prompted backlash",
+    "summaryVi": "The government says the $25m deal is a cost-saving measure but critics question the sale to a private foundation....",
+    "paragraphs": [
+      {
+        "en": "The government says the $25m deal is a cost-saving measure but critics question the sale to a private foundation.",
+        "vi": "The government says the $25m deal is a cost-saving measure but critics question the sale to a private foundation."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-23",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
+    "titleEn": "Israeli attacks kill at least five people in Gaza",
+    "titleVi": "Israeli attacks kill at least five people in Gaza",
+    "summaryVi": "Muhammed Fathi al-Hafi, who was due to celebrate his engagement ceremony this week, among those killed....",
+    "paragraphs": [
+      {
+        "en": "Muhammed Fathi al-Hafi, who was due to celebrate his engagement ceremony this week, among those killed.",
+        "vi": "Muhammed Fathi al-Hafi, who was due to celebrate his engagement ceremony this week, among those killed."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-driguezoilhtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-23",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html",
+    "titleEn": "The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred",
+    "titleVi": "The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred",
+    "summaryVi": "One year after the U.S. ousted Nicolás Maduro, Venezuela’s political future is being shaped in Washington. President Trump has sidelined the country’s democrati...",
+    "paragraphs": [
+      {
+        "en": "One year after the U.S. ousted Nicolás Maduro, Venezuela’s political future is being shaped in Washington. President Trump has sidelined the country’s democratic opposition in favor of an unelected leader willing to meet his demands.",
+        "vi": "One year after the U.S. ousted Nicolás Maduro, Venezuela’s political future is being shaped in Washington. President Trump has sidelined the country’s democratic opposition in favor of an unelected leader willing to meet his demands."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-stwooddeadhtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "environment"
+    ],
+    "date": "2026-12-23",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+    "titleEn": "Clint Eastwood, Hollywood’s Tough Guy Titan and Oscar-Winning Director, Dies at 96",
+    "titleVi": "Clint Eastwood, Hollywood’s Tough Guy Titan and Oscar-Winning Director, Dies at 96",
+    "summaryVi": "The star of “Dirty Harry” and “Unforgiven” and an Oscar-winning director and producer, he reigned for decades as a signature figure in moviemaking....",
+    "paragraphs": [
+      {
+        "en": "The star of “Dirty Harry” and “Unforgiven” and an Oscar-winning director and producer, he reigned for decades as a signature figure in moviemaking.",
+        "vi": "The star of “Dirty Harry” and “Unforgiven” and an Oscar-winning director and producer, he reigned for decades as a signature figure in moviemaking."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-ilieschildcare",
     "source": "NPR News",
     "sourceKey": "npr",
