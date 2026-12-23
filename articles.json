@@ -1,5 +1,333 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-23",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+    "titleVi": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+    "summaryVi": "At least 14 people have been killed and two dozen injured in Russian air attacks on Kyiv, Zaporizhzhia and Dnipro, according to Ukrainian authorities, ahead of ...",
+    "paragraphs": [
+      {
+        "en": "At least 14 people have been killed and two dozen injured in Russian air attacks on Kyiv, Zaporizhzhia and Dnipro, according to Ukrainian authorities, ahead of the first of three 48-hour ceasefires set to begin on Wednesday night.",
+        "vi": "At least 14 people have been killed and two dozen injured in Russian air attacks on Kyiv, Zaporizhzhia and Dnipro, according to Ukrainian authorities, ahead of the first of three 48-hour ceasefires set to begin on Wednesday night."
+      },
+      {
+        "en": "The overnight barrage was one of the most sustained on Kyiv in recent weeks, beginning with a wave of drones before at least a dozen ballistic missiles hit the city.",
+        "vi": "The overnight barrage was one of the most sustained on Kyiv in recent weeks, beginning with a wave of drones before at least a dozen ballistic missiles hit the city."
+      },
+      {
+        "en": "At least four more people were killed when a road was struck and 14 cars caught fire in the city's Podilskyi district, the city's mayor said on Wednesday afternoon.",
+        "vi": "At least four more people were killed when a road was struck and 14 cars caught fire in the city's Podilskyi district, the city's mayor said on Wednesday afternoon."
+      },
+      {
+        "en": "In Zaporizhzhia, at least seven people were killed, including a mother and her two daughters, when a drone hit an apartment building.",
+        "vi": "In Zaporizhzhia, at least seven people were killed, including a mother and her two daughters, when a drone hit an apartment building."
+      },
+      {
+        "en": "\"It is important that the world not remain silent about yet another Russian war crime – killings and destruction ahead of Christmas,\" Ukrainian President Volodymyr Zelensky said.",
+        "vi": "\"It is important that the world not remain silent about yet another Russian war crime – killings and destruction ahead of Christmas,\" Ukrainian President Volodymyr Zelensky said."
+      },
+      {
+        "en": "Writing on X, he accused Russia of \"displaying its utterly asinine evil and its desire to destroy lives\".",
+        "vi": "Writing on X, he accused Russia of \"displaying its utterly asinine evil and its desire to destroy lives\"."
+      },
+      {
+        "en": "Kyrylo Budanov, head of the president's office, described Russia's alleged attacks on civilian infrastructure \"one day before the ceasefire and on the eve of Christmas\" as a \"rare perversion\".",
+        "vi": "Kyrylo Budanov, head of the president's office, described Russia's alleged attacks on civilian infrastructure \"one day before the ceasefire and on the eve of Christmas\" as a \"rare perversion\"."
+      },
+      {
+        "en": "Both Ukraine and Russia deny targeting civilians in their military actions.",
+        "vi": "Both Ukraine and Russia deny targeting civilians in their military actions."
+      },
+      {
+        "en": "In the capital, at least six people were killed and 18 injured, according to local officials. One person was found dead in the courtyard of a five-story building damaged by a strike, according to Mayor Vitali Klitschko.",
+        "vi": "In the capital, at least six people were killed and 18 injured, according to local officials. One person was found dead in the courtyard of a five-story building damaged by a strike, according to Mayor Vitali Klitschko."
+      },
+      {
+        "en": "Russian ballistic missiles hit residential buildings, a school, and infrastructure sites, Klitschko said. Two apartment buildings were hit in a western Kyiv suburb, and emergency crews were trying to rescue at least one family from rubble.",
+        "vi": "Russian ballistic missiles hit residential buildings, a school, and infrastructure sites, Klitschko said. Two apartment buildings were hit in a western Kyiv suburb, and emergency crews were trying to rescue at least one family from rubble."
+      },
+      {
+        "en": "One of the overnight attacks in Kyiv caused damage to residential buildings",
+        "vi": "One of the overnight attacks in Kyiv caused damage to residential buildings"
+      },
+      {
+        "en": "Thousands of people were forced to shelter underground amid the attacks on Ukraine's capital, which felt relentless.",
+        "vi": "Thousands of people were forced to shelter underground amid the attacks on Ukraine's capital, which felt relentless."
+      },
+      {
+        "en": "Jet-powered drones being intercepted by the city's air defence units could be heard for hours overnight, as could the window-rattling blasts of ballistic and cruise missiles.",
+        "vi": "Jet-powered drones being intercepted by the city's air defence units could be heard for hours overnight, as could the window-rattling blasts of ballistic and cruise missiles."
+      },
+      {
+        "en": "Emergency power cuts left streets plunged into darkness and the aftershocks reverberated long after the initial explosions.",
+        "vi": "Emergency power cuts left streets plunged into darkness and the aftershocks reverberated long after the initial explosions."
+      },
+      {
+        "en": "Kyiv authorities confirmed on Wednesday morning that 360,000 families had been left without power following the strikes, while Ukraine's main power provider DTEK said emergency power outages remained in place across the capital.",
+        "vi": "Kyiv authorities confirmed on Wednesday morning that 360,000 families had been left without power following the strikes, while Ukraine's main power provider DTEK said emergency power outages remained in place across the capital."
+      },
+      {
+        "en": "Ukraine's foreign minister said Russia had \"tried to damage\" the Kyiv Hydroelectric Power Plant dam during its wave of overnight strikes.",
+        "vi": "Ukraine's foreign minister said Russia had \"tried to damage\" the Kyiv Hydroelectric Power Plant dam during its wave of overnight strikes."
+      },
+      {
+        "en": "\"Such deliberatestrikes on a major civilian infrastructureobject create unacceptable humanitarian risks for civilians,\" Andrii Sybiha wrote on X.",
+        "vi": "\"Such deliberatestrikes on a major civilian infrastructureobject create unacceptable humanitarian risks for civilians,\" Andrii Sybiha wrote on X."
+      },
+      {
+        "en": "In Vidradnyi, a neighbourhood in the city's south-west, a cleanup was well under way by mid-morning on Wednesday.",
+        "vi": "In Vidradnyi, a neighbourhood in the city's south-west, a cleanup was well under way by mid-morning on Wednesday."
+      },
+      {
+        "en": "A small park, surrounded by apartment blocks, took the full brunt of an explosion at around 01:00.",
+        "vi": "A small park, surrounded by apartment blocks, took the full brunt of an explosion at around 01:00."
+      },
+      {
+        "en": "Heavy pieces of jagged metal - fragments of a ballistic missile - were scattered around the rim of a muddy crater. The blast shattered windows, damaged roofs and set fire to cars over a wide radius. Repair work was going on in a badly damaged kindergarten.",
+        "vi": "Heavy pieces of jagged metal - fragments of a ballistic missile - were scattered around the rim of a muddy crater. The blast shattered windows, damaged roofs and set fire to cars over a wide radius. Repair work was going on in a badly damaged kindergarten."
+      },
+      {
+        "en": "Ludmyla, a pensioner, had arrived from across the river to help clean up her son's apartment.",
+        "vi": "Ludmyla, a pensioner, had arrived from across the river to help clean up her son's apartment."
+      },
+      {
+        "en": "\"Is this the ceasefire that's coming tomorrow?\" she asked, as she filled up a bucket with broken glass.",
+        "vi": "\"Is this the ceasefire that's coming tomorrow?\" she asked, as she filled up a bucket with broken glass."
+      },
+      {
+        "en": "One man, who happened to be outside when the missile landed less than 20 metres away, was killed instantly.",
+        "vi": "One man, who happened to be outside when the missile landed less than 20 metres away, was killed instantly."
+      },
+      {
+        "en": "Attacks on Kyiv continued into the daytime on Wednesday, where officials said at least four people were killed in a strike on the city's Podilskyi district.",
+        "vi": "Attacks on Kyiv continued into the daytime on Wednesday, where officials said at least four people were killed in a strike on the city's Podilskyi district."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-23",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+    "titleVi": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+    "summaryVi": "Tributes have poured in following the death of actor and director Clint Eastwood, with Hollywood peers celebrating his towering career and his friendship behind...",
+    "paragraphs": [
+      {
+        "en": "Tributes have poured in following the death of actor and director Clint Eastwood, with Hollywood peers celebrating his towering career and his friendship behind the scenes.",
+        "vi": "Tributes have poured in following the death of actor and director Clint Eastwood, with Hollywood peers celebrating his towering career and his friendship behind the scenes."
+      },
+      {
+        "en": "\"They say you should never meet your heroes. They never met Clint,\" said actor Arnold Schwarzenegger.",
+        "vi": "\"They say you should never meet your heroes. They never met Clint,\" said actor Arnold Schwarzenegger."
+      },
+      {
+        "en": "Director Steven Spielberg said Eastwood \"made some of the best movies of the past 55 years\", while Barbra Streisand agreed that Eastwood left \"an indelible mark on American cinema\".",
+        "vi": "Director Steven Spielberg said Eastwood \"made some of the best movies of the past 55 years\", while Barbra Streisand agreed that Eastwood left \"an indelible mark on American cinema\"."
+      },
+      {
+        "en": "Eastwood, whose films included Dirty Harry, Unforgiven and The Good, The Bad and The Ugly, died \"of natural causes\" at the age of 96 on Tuesday at his ranch in California, his spokesperson said.",
+        "vi": "Eastwood, whose films included Dirty Harry, Unforgiven and The Good, The Bad and The Ugly, died \"of natural causes\" at the age of 96 on Tuesday at his ranch in California, his spokesperson said."
+      },
+      {
+        "en": "In his tribute, Schwarzenegger said Eastwood had been his idol, and then \"the man on the screen became my friend\" and \"my teacher\".",
+        "vi": "In his tribute, Schwarzenegger said Eastwood had been his idol, and then \"the man on the screen became my friend\" and \"my teacher\"."
+      },
+      {
+        "en": "\"I could ask him anything, and he never held back. He gave the best advice in the world,\" Schwarzenegger wrote in an X post.",
+        "vi": "\"I could ask him anything, and he never held back. He gave the best advice in the world,\" Schwarzenegger wrote in an X post."
+      },
+      {
+        "en": "\"I know how lucky I am. As kids, we all dream about meeting our idols. Somehow, I turned mine into my buddy.\"",
+        "vi": "\"I know how lucky I am. As kids, we all dream about meeting our idols. Somehow, I turned mine into my buddy.\""
+      },
+      {
+        "en": "Spielberg said Eastwood had been \"my pal\" since 1971, and reflected that his choices as a director \"seemed effortless because he trusted his gut\".",
+        "vi": "Spielberg said Eastwood had been \"my pal\" since 1971, and reflected that his choices as a director \"seemed effortless because he trusted his gut\"."
+      },
+      {
+        "en": "The Jaws and Jurassic Park filmmaker added: \"I just loved hanging around with him talking shop. As time goes by I will miss him more and more.\"",
+        "vi": "The Jaws and Jurassic Park filmmaker added: \"I just loved hanging around with him talking shop. As time goes by I will miss him more and more.\""
+      },
+      {
+        "en": "Streisand praised Eastwood for his \"rare combination of strength, sensitivity, and artistic independence\".",
+        "vi": "Streisand praised Eastwood for his \"rare combination of strength, sensitivity, and artistic independence\"."
+      },
+      {
+        "en": "The actress and singer, who presented Eastwood with two Oscars, wrote on Instagram: \"Whether in front of the camera or behind it, he always brought a distinctive vision and an unmistakable authenticity to his work.\"",
+        "vi": "The actress and singer, who presented Eastwood with two Oscars, wrote on Instagram: \"Whether in front of the camera or behind it, he always brought a distinctive vision and an unmistakable authenticity to his work.\""
+      },
+      {
+        "en": "Steven Spielberg was among the producers of Eastwood's 2006 war movie Flags of Our Fathers",
+        "vi": "Steven Spielberg was among the producers of Eastwood's 2006 war movie Flags of Our Fathers"
+      },
+      {
+        "en": "Eastwood appeared in more than 60 films over a career spanning seven decades.",
+        "vi": "Eastwood appeared in more than 60 films over a career spanning seven decades."
+      },
+      {
+        "en": "He gained international recognition as the Man With No Name, the taciturn gunslinger in Italian director Sergio Leone's Dollars trilogy in the 1960s.",
+        "vi": "He gained international recognition as the Man With No Name, the taciturn gunslinger in Italian director Sergio Leone's Dollars trilogy in the 1960s."
+      },
+      {
+        "en": "After the spectacular Old West shoot-outs of The Good, The Bad and The Ugly, Eastwood reappeared, gun in hand, in the 1970s as maverick San Francisco police inspector Dirty Harry.",
+        "vi": "After the spectacular Old West shoot-outs of The Good, The Bad and The Ugly, Eastwood reappeared, gun in hand, in the 1970s as maverick San Francisco police inspector Dirty Harry."
+      },
+      {
+        "en": "Eastwood also went on to become one of Hollywood's most acclaimed directors. He won four competitive Oscars - best director and best picture for 1992's Unforgiven, and the same awards for 2004's Million Dollar Baby.",
+        "vi": "Eastwood also went on to become one of Hollywood's most acclaimed directors. He won four competitive Oscars - best director and best picture for 1992's Unforgiven, and the same awards for 2004's Million Dollar Baby."
+      },
+      {
+        "en": "US President Donald Trump was among those to pay tribute to the \"fantastic\" Eastwood, writing on social media that he \"had a style that was unique - the coolest of them all\".",
+        "vi": "US President Donald Trump was among those to pay tribute to the \"fantastic\" Eastwood, writing on social media that he \"had a style that was unique - the coolest of them all\"."
+      },
+      {
+        "en": "He also praised the filmmaker for being \"one of the few that had the courage in Hollywood to come out and spew Conservative thought\". Eastwood was a registered Republican in his youth and later described himself as a Libertarian.",
+        "vi": "He also praised the filmmaker for being \"one of the few that had the courage in Hollywood to come out and spew Conservative thought\". Eastwood was a registered Republican in his youth and later described himself as a Libertarian."
+      },
+      {
+        "en": "Hilary Swank, who was directed by Eastwood in a performance that earned her the Oscar for best actress for Million Dollar Baby, said he was \"nothing short of magic\".",
+        "vi": "Hilary Swank, who was directed by Eastwood in a performance that earned her the Oscar for best actress for Million Dollar Baby, said he was \"nothing short of magic\"."
+      },
+      {
+        "en": "\"Your kindness, humility, gentleness, deep presence, quiet grace and hilarious sense of humour made an indelible mark on me,\" she wrote on Instagram.",
+        "vi": "\"Your kindness, humility, gentleness, deep presence, quiet grace and hilarious sense of humour made an indelible mark on me,\" she wrote on Instagram."
+      },
+      {
+        "en": "Morgan Freeman, who starred with Eastwood in both Unforgiven and Million Dollar Baby, hailed Eastwood as \"not only a legendary filmmaker, but a friend\".",
+        "vi": "Morgan Freeman, who starred with Eastwood in both Unforgiven and Million Dollar Baby, hailed Eastwood as \"not only a legendary filmmaker, but a friend\"."
+      },
+      {
+        "en": "\"We were blessed to have had the privilege of working with him and experiencing firsthand his remarkable talent, his quiet wisdom, and his generosity of spirit,\" Freeman said in a joint statement with film producer Lori McCreary.",
+        "vi": "\"We were blessed to have had the privilege of working with him and experiencing firsthand his remarkable talent, his quiet wisdom, and his generosity of spirit,\" Freeman said in a joint statement with film producer Lori McCreary."
+      },
+      {
+        "en": "Arnold Schwarzenegger led the tributes, writing: \"Thank you for everything, my friend. I'll miss you.\"",
+        "vi": "Arnold Schwarzenegger led the tributes, writing: \"Thank you for everything, my friend. I'll miss you.\""
+      },
+      {
+        "en": "Morgan Freeman and Hilary Swank were both directed by Eastwood in Million Dollar Baby",
+        "vi": "Morgan Freeman and Hilary Swank were both directed by Eastwood in Million Dollar Baby"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-ninvestigation",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-23",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
+    "titleEn": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
+    "titleVi": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
+    "summaryVi": "Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking. She says Epstein's death in prison and new allegations against...",
+    "paragraphs": [
+      {
+        "en": "Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking. She says Epstein's death in prison and new allegations against President Trump merit further scrutiny.",
+        "vi": "Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking. She says Epstein's death in prison and new allegations against President Trump merit further scrutiny."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-iamkennedydead",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-23",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
+    "titleEn": "Novelist William Kennedy, who made Albany his muse, dies at 98",
+    "titleVi": "Novelist William Kennedy, who made Albany his muse, dies at 98",
+    "summaryVi": "In a career that spanned seven decades, William Kennedy put his hometown of Albany, N.Y., on the literary map. The author of Legs and Ironweed said the strength...",
+    "paragraphs": [
+      {
+        "en": "In a career that spanned seven decades, William Kennedy put his hometown of Albany, N.Y., on the literary map. The author of Legs and Ironweed said the strength of his writing was rooted in his city.",
+        "vi": "In a career that spanned seven decades, William Kennedy put his hometown of Albany, N.Y., on the literary map. The author of Legs and Ironweed said the strength of his writing was rooted in his city."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-23",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss",
+    "titleEn": "Spain withdraws from Eurovision over Gaza for second consecutive year",
+    "titleVi": "Spain withdraws from Eurovision over Gaza for second consecutive year",
+    "summaryVi": "The country is the third to boycott next year's competition after Ireland and the Netherlands....",
+    "paragraphs": [
+      {
+        "en": "The country is the third to boycott next year's competition after Ireland and the Netherlands.",
+        "vi": "The country is the third to boycott next year's competition after Ireland and the Netherlands."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-23",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss",
+    "titleEn": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
+    "titleVi": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
+    "summaryVi": "The country recorded its first case in October, linked to a traveller who came to Kenya from the DRC....",
+    "paragraphs": [
+      {
+        "en": "The country recorded its first case in October, linked to a traveller who came to Kenya from the DRC.",
+        "vi": "The country recorded its first case in October, linked to a traveller who came to Kenya from the DRC."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-aljazeera-afficsourcerss",
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
