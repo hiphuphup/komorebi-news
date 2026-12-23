@@ -1,5 +1,194 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-23",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+    "titleEn": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+    "titleVi": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+    "summaryVi": "* Home * News * Sport * Earth * Reel * Worklife * Travel * Culture * Future * Music * TV * Weather * Sounds...",
+    "paragraphs": [
+      {
+        "en": "* Home * News * Sport * Earth * Reel * Worklife * Travel * Culture * Future * Music * TV * Weather * Sounds",
+        "vi": "* Home * News * Sport * Earth * Reel * Worklife * Travel * Culture * Future * Music * TV * Weather * Sounds"
+      },
+      {
+        "en": "* Home * Climate * World * US & Canada * UK * Business * Tech * Science * Entertainment & Arts * Health",
+        "vi": "* Home * Climate * World * US & Canada * UK * Business * Tech * Science * Entertainment & Arts * Health"
+      },
+      {
+        "en": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+        "vi": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting"
+      },
+      {
+        "en": "Trump says both Netanyahu and Eisekot are 'equal' in showing strength against Iran",
+        "vi": "Trump says both Netanyahu and Eisekot are 'equal' in showing strength against Iran"
+      },
+      {
+        "en": "US President Donald Trump has said there are no immediate plans for further military action in Iran after talks with Israel's new Prime Minister Gadi Eisenkot.",
+        "vi": "US President Donald Trump has said there are no immediate plans for further military action in Iran after talks with Israel's new Prime Minister Gadi Eisenkot."
+      },
+      {
+        "en": "The conflicts in Iran and Gaza had been expected to top the agenda at the first meeting of the leaders, held on Tuesday at the US president's Mar-a-Lago resort.",
+        "vi": "The conflicts in Iran and Gaza had been expected to top the agenda at the first meeting of the leaders, held on Tuesday at the US president's Mar-a-Lago resort."
+      },
+      {
+        "en": "Afterwards, Trump was asked about how Israel should approach the disarming of Hamas, a condition of Trump's 20-point Gaza peace plan, and said that this was a decision for Eisenkot. \"I wouldn't have to support it, but I would support them going in and taking care of Hamas if that did happen,\" Trump said.",
+        "vi": "Afterwards, Trump was asked about how Israel should approach the disarming of Hamas, a condition of Trump's 20-point Gaza peace plan, and said that this was a decision for Eisenkot. \"I wouldn't have to support it, but I would support them going in and taking care of Hamas if that did happen,\" Trump said."
+      },
+      {
+        "en": "\"I would like to thank you for your contribution to our national security and to our prosperity,\" Eisenkot said after the meeting, which he described as \"very good\".",
+        "vi": "\"I would like to thank you for your contribution to our national security and to our prosperity,\" Eisenkot said after the meeting, which he described as \"very good\"."
+      },
+      {
+        "en": "Eisenkot has said he wanted to prevent Iran from having a nuclear weapon, but has not called for regime change.",
+        "vi": "Eisenkot has said he wanted to prevent Iran from having a nuclear weapon, but has not called for regime change."
+      },
+      {
+        "en": "He has committed his government to Trump's Gaza peace plan, under which Hamas would give up its weapons, Israeli forces would withdraw and the territory would be rebuilt.",
+        "vi": "He has committed his government to Trump's Gaza peace plan, under which Hamas would give up its weapons, Israeli forces would withdraw and the territory would be rebuilt."
+      },
+      {
+        "en": "The new prime minister had previously insisted reconstruction there cannot begin until Hamas has been disarmed, and has ruled out withdrawing troops in the foreseeable future.",
+        "vi": "The new prime minister had previously insisted reconstruction there cannot begin until Hamas has been disarmed, and has ruled out withdrawing troops in the foreseeable future."
+      },
+      {
+        "en": "Trump, in remarks after the meeting, also briefly touched on Syria and said he expected it to \"get along well\" with Israel under leader Ahmed al-Sharaa.",
+        "vi": "Trump, in remarks after the meeting, also briefly touched on Syria and said he expected it to \"get along well\" with Israel under leader Ahmed al-Sharaa."
+      },
+      {
+        "en": "\"I believe they'll, you know, the territory that Syria is, I believe that Israel will be granting that back,\" he said, without specifying if he was referring to land Israel seized in 2024, or the Golan Heights, which it captured in 1967. Trump has been vocally supportive of Syria's new leader Ahmed al-Sharaa, who he has called \"one of the big success stories in the Middle East\" since Sharaa's forces ousted the former dictator Bashar al-Assad in 2024.",
+        "vi": "\"I believe they'll, you know, the territory that Syria is, I believe that Israel will be granting that back,\" he said, without specifying if he was referring to land Israel seized in 2024, or the Golan Heights, which it captured in 1967. Trump has been vocally supportive of Syria's new leader Ahmed al-Sharaa, who he has called \"one of the big success stories in the Middle East\" since Sharaa's forces ousted the former dictator Bashar al-Assad in 2024."
+      },
+      {
+        "en": "Eisenkot told reporters after the meeting: \"We agreed to have a dialogue on Syria but didn't decide on the structure.\"",
+        "vi": "Eisenkot told reporters after the meeting: \"We agreed to have a dialogue on Syria but didn't decide on the structure.\""
+      },
+      {
+        "en": "This is the first time that Trump has worked with any Israeli prime minister apart from Benjamin Netanyahu, who frequently used their meetings to push for more US military aid and strikes to support Israel's operations in Iran.",
+        "vi": "This is the first time that Trump has worked with any Israeli prime minister apart from Benjamin Netanyahu, who frequently used their meetings to push for more US military aid and strikes to support Israel's operations in Iran."
+      },
+      {
+        "en": "The US and Israel are still close allies, but that relationship has become more politically challenging in the US.",
+        "vi": "The US and Israel are still close allies, but that relationship has become more politically challenging in the US."
+      },
+      {
+        "en": "Washington has provided billions of dollars of military aid to Israel, but public support for the country in the US has reached a low point. The rapport the two leaders build could be key to determining whether, and to what extent, the US continues to support Israel.",
+        "vi": "Washington has provided billions of dollars of military aid to Israel, but public support for the country in the US has reached a low point. The rapport the two leaders build could be key to determining whether, and to what extent, the US continues to support Israel."
+      },
+      {
+        "en": "Trump was close with Netanyahu, who had a deep understanding of American politics. And he had Trump's ear, particularly when it came to pushing for more strikes on Iran.",
+        "vi": "Trump was close with Netanyahu, who had a deep understanding of American politics. And he had Trump's ear, particularly when it came to pushing for more strikes on Iran."
+      },
+      {
+        "en": "Trump became frustrated with a lack of progress on his Gaza peace plan, which was agreed last year, as hostilities have continued there.",
+        "vi": "Trump became frustrated with a lack of progress on his Gaza peace plan, which was agreed last year, as hostilities have continued there."
+      },
+      {
+        "en": "The war that he and Netanyahu started in Iran earlier this year also came with significant political cost in the US.",
+        "vi": "The war that he and Netanyahu started in Iran earlier this year also came with significant political cost in the US."
+      },
+      {
+        "en": "The public backlash was clear in the US midterm election results, where voters demonstrated their anger at the impact the war was having on the cost of living by handing Congress to the Democrats.",
+        "vi": "The public backlash was clear in the US midterm election results, where voters demonstrated their anger at the impact the war was having on the cost of living by handing Congress to the Democrats."
+      },
+      {
+        "en": "Still. Trump endorsed Netanyahu in the recent elections in Israel. But he has since said Eisenkot would be an \"excellent\" prime minister.",
+        "vi": "Still. Trump endorsed Netanyahu in the recent elections in Israel. But he has since said Eisenkot would be an \"excellent\" prime minister."
+      },
+      {
+        "en": "* Benjamin Netanyahu * Israel * Donald Trump * Iran war * Gaza * United States * Iran * Middle East",
+        "vi": "* Benjamin Netanyahu * Israel * Donald Trump * Iran war * Gaza * United States * Iran * Middle East"
+      },
+      {
+        "en": "* 0:50 Christmas Eve supermoon set to light up sky. 00:00:50, play video Christmas Eve supermoon set to light up sky * 1:36 Who are the men jailed for the sexual abuse of Joanne Young? 00:01:36, play video Who are the men jailed for the sexual abuse of Joanne Young? * 1:08 Man convicted of threatening Andrew Mountbatten-Windsor. 00:01:08, play video Man convicted of threatening Andrew Mountbatten-Windsor * 0:52 Why US plans to restrict overseas sales of AI chips matters. 00:00:52, play video Why US plans to restrict overseas sales of AI chips matters * 1:53 Bodycam shows mum plead with boy who murdered teen. 00:01:53, play video Bodycam shows mum plead with boy who murdered teen * 1:17 Judge gives emotional speech to wrongfully convicted man. 00:01:17, play video Judge gives emotional speech to wrongfully convicted man * 1:31 Why are women discovering they have ADHD as adults? 00:01:31, play video Why are women discovering they have ADHD as adults? * 0:48 Bellingham on 'unconditional love' for home town Dudley. 00:00:48, play video Bellingham on 'unconditional love' for home town Dudley * 0:39 Post-credit scene added to all Avengers: Doomsday screenings. 00:00:39, play video Post-credit scene added to all Avengers: Doomsday screenings * 0:29 Thousands celebrate winter solstice at Stonehenge. 00:00:29, play video Thousands celebrate winter solstice at Stonehenge * 0:37 Xbox Live suffers 'major outage' as players locked out of games. 00:00:37, play video Xbox Live suffers 'major outage' as players locked out of games * 0:39 Pope Leo XIV meets F1 champion Kimi Antonelli. 00:00:39, play video Pope Leo XIV meets F1 champion Kimi Antonelli * 0:36 SpaceX successfully catches booster after Starship rocket launch. 00:00:36, play video SpaceX successfully catches booster after Starship rocket launch * 0:54 Messi scores hat-trick in Tevez farewell match. 00:00:54, play video Messi scores hat-trick in Tevez farewell match * 0:33 How to watch the Ursid meteor shower. 00:00:33, play video How to watch the Ursid meteor shower * 1:14 Disability football club scores a dream Premier League visit. 00:01:14, play video Disability football club scores a dream Premier League visit * 1:05 Can Britain's benefit capital turn things around? 00:01:05, play video Can Britain's benefit capital turn things around? * 1:21 How I navigated the first Christmas without my dad. 00:01:21, play video How I navigated the first Christmas without my dad * 1:24 Has PM Andy Burnham delivered on his promise on rough sleeping? 00:01:24, play video Has PM Andy Burnham delivered on his promise on rough sleeping? * 1:22 Why is Iran still attacking ships near the Strait of Hormuz? 00:01:22, play video Why is Iran still attacking ships near the Strait of Hormuz?",
+        "vi": "* 0:50 Christmas Eve supermoon set to light up sky. 00:00:50, play video Christmas Eve supermoon set to light up sky * 1:36 Who are the men jailed for the sexual abuse of Joanne Young? 00:01:36, play video Who are the men jailed for the sexual abuse of Joanne Young? * 1:08 Man convicted of threatening Andrew Mountbatten-Windsor. 00:01:08, play video Man convicted of threatening Andrew Mountbatten-Windsor * 0:52 Why US plans to restrict overseas sales of AI chips matters. 00:00:52, play video Why US plans to restrict overseas sales of AI chips matters * 1:53 Bodycam shows mum plead with boy who murdered teen. 00:01:53, play video Bodycam shows mum plead with boy who murdered teen * 1:17 Judge gives emotional speech to wrongfully convicted man. 00:01:17, play video Judge gives emotional speech to wrongfully convicted man * 1:31 Why are women discovering they have ADHD as adults? 00:01:31, play video Why are women discovering they have ADHD as adults? * 0:48 Bellingham on 'unconditional love' for home town Dudley. 00:00:48, play video Bellingham on 'unconditional love' for home town Dudley * 0:39 Post-credit scene added to all Avengers: Doomsday screenings. 00:00:39, play video Post-credit scene added to all Avengers: Doomsday screenings * 0:29 Thousands celebrate winter solstice at Stonehenge. 00:00:29, play video Thousands celebrate winter solstice at Stonehenge * 0:37 Xbox Live suffers 'major outage' as players locked out of games. 00:00:37, play video Xbox Live suffers 'major outage' as players locked out of games * 0:39 Pope Leo XIV meets F1 champion Kimi Antonelli. 00:00:39, play video Pope Leo XIV meets F1 champion Kimi Antonelli * 0:36 SpaceX successfully catches booster after Starship rocket launch. 00:00:36, play video SpaceX successfully catches booster after Starship rocket launch * 0:54 Messi scores hat-trick in Tevez farewell match. 00:00:54, play video Messi scores hat-trick in Tevez farewell match * 0:33 How to watch the Ursid meteor shower. 00:00:33, play video How to watch the Ursid meteor shower * 1:14 Disability football club scores a dream Premier League visit. 00:01:14, play video Disability football club scores a dream Premier League visit * 1:05 Can Britain's benefit capital turn things around? 00:01:05, play video Can Britain's benefit capital turn things around? * 1:21 How I navigated the first Christmas without my dad. 00:01:21, play video How I navigated the first Christmas without my dad * 1:24 Has PM Andy Burnham delivered on his promise on rough sleeping? 00:01:24, play video Has PM Andy Burnham delivered on his promise on rough sleeping? * 1:22 Why is Iran still attacking ships near the Strait of Hormuz? 00:01:22, play video Why is Iran still attacking ships near the Strait of Hormuz?"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-7trumpeisenkot",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "economy",
+      "politics"
+    ],
+    "date": "2026-12-23",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+    "titleEn": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+    "titleVi": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+    "summaryVi": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically...",
+    "paragraphs": [
+      {
+        "en": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
+        "vi": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-23",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely?traffic_source=rss",
+    "titleEn": "Syria wants Assad regime to face justice, but returns from Russia unlikely",
+    "titleVi": "Syria wants Assad regime to face justice, but returns from Russia unlikely",
+    "summaryVi": "Bashar al-Assad is living an isolated life in Russia, but his extradition is still a longshot, analysts say....",
+    "paragraphs": [
+      {
+        "en": "Bashar al-Assad is living an isolated life in Russia, but his extradition is still a longshot, analysts say.",
+        "vi": "Bashar al-Assad is living an isolated life in Russia, but his extradition is still a longshot, analysts say."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-23",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/features/2026/12/23/why-ancient-greece-and-rome-still-matter-to-the-european-far-right?traffic_source=rss",
+    "titleEn": "Why ancient Greece and Rome still matter to the European far right",
+    "titleVi": "Why ancient Greece and Rome still matter to the European far right",
+    "summaryVi": "Nazism and fascism evoked their own versions of the ancient past for their agendas – a strategy employed today....",
+    "paragraphs": [
+      {
+        "en": "Nazism and fascism evoked their own versions of the ancient past for their agendas – a strategy employed today.",
+        "vi": "Nazism and fascism evoked their own versions of the ancient past for their agendas – a strategy employed today."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-aljazeera-afficsourcerss",
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
