@@ -1,5 +1,102 @@
 [
   {
+    "id": "bot-npr-ilieschildcare",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-23",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/23/nx-s1-6060467/women-grandmothers-older-families-childcare",
+    "titleEn": "Women are becoming grandmothers later. What that means for families",
+    "titleVi": "Women are becoming grandmothers later. What that means for families",
+    "summaryVi": "New research finds older grandmotherhood can mean less time to help care for grandkids and share family history. It's happening as more families rely on grandpa...",
+    "paragraphs": [
+      {
+        "en": "New research finds older grandmotherhood can mean less time to help care for grandkids and share family history. It's happening as more families rely on grandparents to avoid expensive childcare.",
+        "vi": "New research finds older grandmotherhood can mean less time to help care for grandkids and share family history. It's happening as more families rely on grandparents to avoid expensive childcare."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-ilddevelopment",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "tech"
+    ],
+    "date": "2026-12-23",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/23/nx-s1-6088076/ai-toys-common-sense-media-child-development",
+    "titleEn": "AI toys this Christmas? Not so fast, Santa. Experts say they're a bad idea",
+    "titleVi": "AI toys this Christmas? Not so fast, Santa. Experts say they're a bad idea",
+    "summaryVi": "A new survey finds most parents are uncomfortable with AI toys claiming to be their child's friend and confidante. Meanwhile, New York and California have alrea...",
+    "paragraphs": [
+      {
+        "en": "A new survey finds most parents are uncomfortable with AI toys claiming to be their child's friend and confidante. Meanwhile, New York and California have already suspended sales of such toys.",
+        "vi": "A new survey finds most parents are uncomfortable with AI toys claiming to be their child's friend and confidante. Meanwhile, New York and California have already suspended sales of such toys."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics",
+      "society"
+    ],
+    "date": "2026-12-23",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss",
+    "titleEn": "Children killed in Pakistani attack on Afghanistan, says Taliban",
+    "titleVi": "Children killed in Pakistani attack on Afghanistan, says Taliban",
+    "summaryVi": "A Pakistani attack in Afghanistan has killed 12 people, mostly women and children, according to the Taliban government....",
+    "paragraphs": [
+      {
+        "en": "A Pakistani attack in Afghanistan has killed 12 people, mostly women and children, according to the Taliban government.",
+        "vi": "A Pakistani attack in Afghanistan has killed 12 people, mostly women and children, according to the Taliban government."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-23",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon?traffic_source=rss",
+    "titleEn": "First commercial flight departs from Rene Mouawad airport in Lebanon",
+    "titleVi": "First commercial flight departs from Rene Mouawad airport in Lebanon",
+    "summaryVi": "The airport becomes a second hub for international flights from Lebanon....",
+    "paragraphs": [
+      {
+        "en": "The airport becomes a second hub for international flights from Lebanon.",
+        "vi": "The airport becomes a second hub for international flights from Lebanon."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-aljazeera-afficsourcerss",
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
