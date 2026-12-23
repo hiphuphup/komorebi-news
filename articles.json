@@ -1,5 +1,78 @@
 [
   {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-23",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/jerusalem-daily-eisenkot-gifts-trump-olive-tree-made-from-gaza?traffic_source=rss",
+    "titleEn": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
+    "titleVi": "Nhật báo Jerusalem: Eisenkot tặng Trump cây ô liu làm từ Gaza",
+    "summaryVi": "Nhật báo Jerusalem: Eisenkot tặng Trump cây ô liu làm từ Gaza...",
+    "paragraphs": [
+      {
+        "en": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
+        "vi": "Nhật báo Jerusalem: Eisenkot tặng Trump cây ô liu làm từ Gaza"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-23",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/sports/2026/12/23/man-citys-maresca-defends-under-fire-keeper-donnarumma-mistakes-happen?traffic_source=rss",
+    "titleEn": "Man City’s Maresca defends under-fire Donnarumma as Newcastle trip looms",
+    "titleVi": "Maresca của Man City bảo vệ Donnarumma dưới hỏa lực khi chuyến đi đến Newcastle sắp diễn ra",
+    "summaryVi": "Gianluigi Donnarumma của Ý đã mắc 5 lỗi trực tiếp dẫn đến bàn thua mùa này, đe dọa đến chức vô địch của Man City....",
+    "paragraphs": [
+      {
+        "en": "Italy's Gianluigi Donnarumma has made five errors ​leading directly to goals this season, threatening City's title tilt.",
+        "vi": "Gianluigi Donnarumma của Ý đã mắc 5 lỗi trực tiếp dẫn đến bàn thua mùa này, đe dọa đến chức vô địch của Man City."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-entustrumphtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "economy",
+      "politics"
+    ],
+    "date": "2026-12-23",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/article/venezuela-government-us-trump.html",
+    "titleEn": "Here’s How the United States Is Ruling Venezuela",
+    "titleVi": "Đây là cách Hoa Kỳ cai trị Venezuela",
+    "summaryVi": "Gần một năm sau cuộc đột kích của Mỹ bắt giữ tổng thống Venezuela, chính quyền Trump chịu trách nhiệm đưa ra các quyết định quan trọng và phần lớn doanh thu từ ...",
+    "paragraphs": [
+      {
+        "en": "Nearly a year after a U.S. raid that captured Venezuela’s president, the Trump administration is in charge of major decisions and much of the country’s oil revenue.",
+        "vi": "Gần một năm sau cuộc đột kích của Mỹ bắt giữ tổng thống Venezuela, chính quyền Trump chịu trách nhiệm đưa ra các quyết định quan trọng và phần lớn doanh thu từ dầu mỏ của đất nước."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-sholidaytravel",
     "source": "NPR News",
     "sourceKey": "npr",
