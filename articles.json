@@ -1,5 +1,77 @@
 [
   {
+    "id": "bot-npr-stmasceasefire",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-24",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+    "titleEn": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+    "titleVi": "Nga và Ukraine cáo buộc nhau vi phạm lệnh ngừng bắn dịp Giáng sinh",
+    "summaryVi": "Nga và Ukraine cáo buộc nhau vi phạm lệnh ngừng bắn kéo dài hai ngày trong dịp Giáng sinh. Đây là lần đầu tiên trong ba lần tạm dừng kỳ nghỉ kéo dài 48 giờ được...",
+    "paragraphs": [
+      {
+        "en": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
+        "vi": "Nga và Ukraine cáo buộc nhau vi phạm lệnh ngừng bắn kéo dài hai ngày trong dịp Giáng sinh. Đây là lần đầu tiên trong ba lần tạm dừng kỳ nghỉ kéo dài 48 giờ được lên kế hoạch, cùng với những lần tạm dừng khác được ấn định cho Năm Mới và Giáng sinh Chính thống."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-24",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc?traffic_source=rss",
+    "titleEn": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
+    "titleVi": "CDC Châu Phi cho biết: “Khó ngăn chặn Ebola do cuộc chiến ở DRC”",
+    "summaryVi": "CDC Châu Phi cho biết: “Khó ngăn chặn Ebola do cuộc chiến ở DRC”...",
+    "paragraphs": [
+      {
+        "en": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
+        "vi": "CDC Châu Phi cho biết: “Khó ngăn chặn Ebola do cuộc chiến ở DRC”"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-24",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq?traffic_source=rss",
+    "titleEn": "From ‘shareholder’ to mere neighbour? Why Iran is lashing out at Iraq",
+    "titleVi": "Từ 'cổ đông' đến hàng xóm đơn thuần? Tại sao Iran tấn công Iraq",
+    "summaryVi": "Các chuyên gia cho rằng nỗ lực của al-Zaidi nhằm hạn chế ảnh hưởng của Iran và làm sâu sắc thêm mối quan hệ với Mỹ có nguy cơ biến Iraq thành một chiến trường t...",
+    "paragraphs": [
+      {
+        "en": "Experts say al-Zaidi’s push to curb Iran’s influence and deepen US ties risks turning Iraq into a direct battleground.",
+        "vi": "Các chuyên gia cho rằng nỗ lực của al-Zaidi nhằm hạn chế ảnh hưởng của Iran và làm sâu sắc thêm mối quan hệ với Mỹ có nguy cơ biến Iraq thành một chiến trường trực tiếp."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-bbc-Satcampaignrss",
     "source": "BBC News",
     "sourceKey": "bbc",
