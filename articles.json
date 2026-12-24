@@ -4,6 +4,78 @@
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
     "topics": [
+      "politics"
+    ],
+    "date": "2026-12-24",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
+    "titleEn": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
+    "titleVi": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
+    "summaryVi": "Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict....",
+    "paragraphs": [
+      {
+        "en": "Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict.",
+        "vi": "Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-24",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss",
+    "titleEn": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0",
+    "titleVi": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0",
+    "summaryVi": "Sri Lanka stumble in pursuit of India's 191-8 in second T20, as Tharindu and Kishan hit fifties respectively....",
+    "paragraphs": [
+      {
+        "en": "Sri Lanka stumble in pursuit of India's 191-8 in second T20, as Tharindu and Kishan hit fifties respectively.",
+        "vi": "Sri Lanka stumble in pursuit of India's 191-8 in second T20, as Tharindu and Kishan hit fifties respectively."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-uangnvidiahtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "tech"
+    ],
+    "date": "2026-12-24",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html",
+    "titleEn": "Inside Elon Musk’s Relationship With Jensen Huang",
+    "titleVi": "Inside Elon Musk’s Relationship With Jensen Huang",
+    "summaryVi": "The two tech titans have fostered a mutually beneficial friendship, but tensions have surfaced in private....",
+    "paragraphs": [
+      {
+        "en": "The two tech titans have fostered a mutually beneficial friendship, but tensions have surfaced in private.",
+        "vi": "The two tech titans have fostered a mutually beneficial friendship, but tensions have surfaced in private."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
       "society"
     ],
     "date": "2026-12-24",
