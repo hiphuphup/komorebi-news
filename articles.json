@@ -1,5 +1,442 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-24",
+    "readTime": "11 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Ukraine and European allies call for 48-hour truce to extend into January",
+    "titleVi": "Ukraine and European allies call for 48-hour truce to extend into January",
+    "summaryVi": "In Zaporizhzhia, residents discussed whether they should use the silence to take children to the park, visit the municipal Christmas tree or sleep...",
+    "paragraphs": [
+      {
+        "en": "In Zaporizhzhia, residents discussed whether they should use the silence to take children to the park, visit the municipal Christmas tree or sleep",
+        "vi": "In Zaporizhzhia, residents discussed whether they should use the silence to take children to the park, visit the municipal Christmas tree or sleep"
+      },
+      {
+        "en": "Ukraine and several of its European allies have called for a current 48-hour Christmas ceasefire with Russia to be extended across the festive period.",
+        "vi": "Ukraine and several of its European allies have called for a current 48-hour Christmas ceasefire with Russia to be extended across the festive period."
+      },
+      {
+        "en": "Ukrainian President Volodymyr Zelensky said he had proposed making three separate two-day truces between now and Orthodox Christmas in January one continuous one.",
+        "vi": "Ukrainian President Volodymyr Zelensky said he had proposed making three separate two-day truces between now and Orthodox Christmas in January one continuous one."
+      },
+      {
+        "en": "The UK, France, Germany, Italy, Poland and the European Commission joined him in urging a \"full and continuous ceasefire, on land, in the sky and at sea\" between the two Christmases.",
+        "vi": "The UK, France, Germany, Italy, Poland and the European Commission joined him in urging a \"full and continuous ceasefire, on land, in the sky and at sea\" between the two Christmases."
+      },
+      {
+        "en": "This latest temporary break in fighting - which began at 23:00 on Wednesday (21:00 GMT) - appears to have held after a heavy Russian aerial bombardment in the lead-up.",
+        "vi": "This latest temporary break in fighting - which began at 23:00 on Wednesday (21:00 GMT) - appears to have held after a heavy Russian aerial bombardment in the lead-up."
+      },
+      {
+        "en": "The three short ceasefires, timed to coincide with the two Christmases and New Years, were brokered by the US earlier this month.",
+        "vi": "The three short ceasefires, timed to coincide with the two Christmases and New Years, were brokered by the US earlier this month."
+      },
+      {
+        "en": "They said they hoped the individual breaks in fighting \"bring an end to the appalling Russian strikes which have yet again, yesterday, killed civilians and targeted energy and water infrastructure in Ukraine\".",
+        "vi": "They said they hoped the individual breaks in fighting \"bring an end to the appalling Russian strikes which have yet again, yesterday, killed civilians and targeted energy and water infrastructure in Ukraine\"."
+      },
+      {
+        "en": "They said this moment \"represents a unique opportunity to move towards a more permanent peace\".",
+        "vi": "They said this moment \"represents a unique opportunity to move towards a more permanent peace\"."
+      },
+      {
+        "en": "\"Ukraine is ready to end the war, and Russia needs to be ready. That is where this readiness should be,\" he wrote on Thursday.",
+        "vi": "\"Ukraine is ready to end the war, and Russia needs to be ready. That is where this readiness should be,\" he wrote on Thursday."
+      },
+      {
+        "en": "\"Many of our cities are still recovering from yesterday's massive Russian strike. We will use every hour of silence in the war to protect people's lives.\"",
+        "vi": "\"Many of our cities are still recovering from yesterday's massive Russian strike. We will use every hour of silence in the war to protect people's lives.\""
+      },
+      {
+        "en": "Russian presidential spokesman Dmitry Peskov told reporters that Moscow was \"operating on the assumption that three ceasefires have been agreed upon\", adding: \"No other decision have been made.\"",
+        "vi": "Russian presidential spokesman Dmitry Peskov told reporters that Moscow was \"operating on the assumption that three ceasefires have been agreed upon\", adding: \"No other decision have been made.\""
+      },
+      {
+        "en": "Ukrainians greeted the start of this ceasefire with a mixture of relief and scepticism. Both Kyiv and Moscow have accused one another of violating previous truces.",
+        "vi": "Ukrainians greeted the start of this ceasefire with a mixture of relief and scepticism. Both Kyiv and Moscow have accused one another of violating previous truces."
+      },
+      {
+        "en": "In the southern city of Zaporizhzhia, less than 20 miles (32km) from Russian forces, residents discussed whether they should use the silence to take children to the park, visit the municipal Christmas tree or simply sleep.",
+        "vi": "In the southern city of Zaporizhzhia, less than 20 miles (32km) from Russian forces, residents discussed whether they should use the silence to take children to the park, visit the municipal Christmas tree or simply sleep."
+      },
+      {
+        "en": "Meanwhile in Kyiv, Olha, 41, told the BBC she planned to spend the day with friends and catching up on sleep - but remained unconvinced the short reprieve would usher in a longer period of peace.",
+        "vi": "Meanwhile in Kyiv, Olha, 41, told the BBC she planned to spend the day with friends and catching up on sleep - but remained unconvinced the short reprieve would usher in a longer period of peace."
+      },
+      {
+        "en": "\"I don't believe the war will finish soon, honestly - and I don't have any friends who believe it will either.\"",
+        "vi": "\"I don't believe the war will finish soon, honestly - and I don't have any friends who believe it will either.\""
+      },
+      {
+        "en": "At least 16 people were killed in the lead-up to the ceasefire - nine, including a mother and her two daughters, in Zaporizhzhia and six in Kyiv.",
+        "vi": "At least 16 people were killed in the lead-up to the ceasefire - nine, including a mother and her two daughters, in Zaporizhzhia and six in Kyiv."
+      },
+      {
+        "en": "Russia launched more than 80 missiles and 200 drones before the ceasefire came into effect, killing a 58-year-old woman in Dnipro and setting the Kyiv offices of the International Committee of the Red Cross (ICRC) on fire.",
+        "vi": "Russia launched more than 80 missiles and 200 drones before the ceasefire came into effect, killing a 58-year-old woman in Dnipro and setting the Kyiv offices of the International Committee of the Red Cross (ICRC) on fire."
+      },
+      {
+        "en": "\"I asked them not to do it,\" US President Donald Trump, who backed the individual ceasefires, told Axios on Wednesday. \"You can only do so much.\"",
+        "vi": "\"I asked them not to do it,\" US President Donald Trump, who backed the individual ceasefires, told Axios on Wednesday. \"You can only do so much.\""
+      },
+      {
+        "en": "Previous ceasefires have been marked by a barrage of Russian attacks in the lead-up, while Moscow has repeatedly targeted Ukrainian energy infrastructure over successive winters.",
+        "vi": "Previous ceasefires have been marked by a barrage of Russian attacks in the lead-up, while Moscow has repeatedly targeted Ukrainian energy infrastructure over successive winters."
+      },
+      {
+        "en": "Both Russia and Ukraine's defence ministries have said they would uphold the ceasefire, but warned that they would respond to violations.",
+        "vi": "Both Russia and Ukraine's defence ministries have said they would uphold the ceasefire, but warned that they would respond to violations."
+      },
+      {
+        "en": "The governors of two Russian regions, Rostov and Bryansk, said shortly after the latest began that Ukrainian drone strikes had killed two people and injured six others. It is unclear whether attacks occurred before or after the ceasefire came into effect.",
+        "vi": "The governors of two Russian regions, Rostov and Bryansk, said shortly after the latest began that Ukrainian drone strikes had killed two people and injured six others. It is unclear whether attacks occurred before or after the ceasefire came into effect."
+      },
+      {
+        "en": "Russia's full-scale invasion of Ukraine began in 2022, with 2026 on course to become its deadliest for civilians so far.",
+        "vi": "Russia's full-scale invasion of Ukraine began in 2022, with 2026 on course to become its deadliest for civilians so far."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-ssiaceasefires",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-24",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+    "titleEn": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+    "titleVi": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+    "summaryVi": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a ...",
+    "paragraphs": [
+      {
+        "en": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
+        "vi": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-ombingpakistan",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-24",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+    "titleEn": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+    "titleVi": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+    "summaryVi": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the c...",
+    "paragraphs": [
+      {
+        "en": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.",
+        "vi": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-24",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/burkina-faso-mali-niger-warn-against-plots-to-destabilise-aes-alliance?traffic_source=rss",
+    "titleEn": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
+    "titleVi": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
+    "summaryVi": "Military leaders of Burkina Faso, Mali and Niger have vowed to fight attempts to ‘destabilise’ their AES alliance....",
+    "paragraphs": [
+      {
+        "en": "Military leaders of Burkina Faso, Mali and Niger have vowed to fight attempts to ‘destabilise’ their AES alliance.",
+        "vi": "Military leaders of Burkina Faso, Mali and Niger have vowed to fight attempts to ‘destabilise’ their AES alliance."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-24",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/sports/2026/12/24/celtics-rally-past-blazers-for-10th-nba-win-in-row-spurs-hawks-also-win?traffic_source=rss",
+    "titleEn": "Celtics rally past Blazers for 10th NBA win in row; Spurs, Hawks also win",
+    "titleVi": "Celtics rally past Blazers for 10th NBA win in row; Spurs, Hawks also win",
+    "summaryVi": "Boston Celtics beat Portland Trail Blazers in OT, as Neemias Queta stars; Atlanta Hawks and San Antonio Spurs also win....",
+    "paragraphs": [
+      {
+        "en": "Boston Celtics beat Portland Trail Blazers in OT, as Neemias Queta stars; Atlanta Hawks and San Antonio Spurs also win.",
+        "vi": "Boston Celtics beat Portland Trail Blazers in OT, as Neemias Queta stars; Atlanta Hawks and San Antonio Spurs also win."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-ualassaulthtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-24",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/24/us/fraternities-jane-doe-sexual-assault.html",
+    "titleEn": "Decades Apart, Dozens of Jane Does Tell the Same Fraternity Rape Stories",
+    "titleVi": "Decades Apart, Dozens of Jane Does Tell the Same Fraternity Rape Stories",
+    "summaryVi": "$1/week for your first yearLog in[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubs...",
+    "paragraphs": [
+      {
+        "en": "$1/week for your first yearLog in[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3FcampaignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F24%252Fus%252Ffraternities-jane-doe-sexual-assault.html&asset=masthead)",
+        "vi": "$1/week for your first yearLog in[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3FcampaignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F24%252Fus%252Ffraternities-jane-doe-sexual-assault.html&asset=masthead)"
+      },
+      {
+        "en": "* U.S. * Politics * New York * California * Education * Health * Obituaries * Science * Climate * Weather * Sports * Business * Tech * The Upshot * The Magazine",
+        "vi": "* U.S. * Politics * New York * California * Education * Health * Obituaries * Science * Climate * Weather * Sports * Business * Tech * The Upshot * The Magazine"
+      },
+      {
+        "en": "* Donald Trump * Supreme Court * Congress * Immigration * Abortion * Latest Polls",
+        "vi": "* Donald Trump * Supreme Court * Congress * Immigration * Abortion * Latest Polls"
+      },
+      {
+        "en": "* The Morning Make sense of the day’s news and ideas. * The Evening Catch up on big news, and wind down to end your day.",
+        "vi": "* The Morning Make sense of the day’s news and ideas. * The Evening Catch up on big news, and wind down to end your day."
+      },
+      {
+        "en": "* World * Africa * Americas * Asia * Australia * Canada * Europe * Middle East * Science * Climate * Weather * Health * Obituaries",
+        "vi": "* World * Africa * Americas * Asia * Australia * Canada * Europe * Middle East * Science * Climate * Weather * Health * Obituaries"
+      },
+      {
+        "en": "* Middle East Crisis * Russia-Ukraine War * China International Relations * The Global Profile * Leer en Español",
+        "vi": "* Middle East Crisis * Russia-Ukraine War * China International Relations * The Global Profile * Leer en Español"
+      },
+      {
+        "en": "* The World A guide to understanding the news, made for readers around the globe.",
+        "vi": "* The World A guide to understanding the news, made for readers around the globe."
+      },
+      {
+        "en": "* Your Places: Global Update The latest news for any part of the world you select. * Canada Letter Backstories and analysis from our Canadian correspondents.",
+        "vi": "* Your Places: Global Update The latest news for any part of the world you select. * Canada Letter Backstories and analysis from our Canadian correspondents."
+      },
+      {
+        "en": "* Business * Tech * Economy * Media * Finance and Markets * DealBook * Personal Tech * Energy Transition * Your Money",
+        "vi": "* Business * Tech * Economy * Media * Finance and Markets * DealBook * Personal Tech * Energy Transition * Your Money"
+      },
+      {
+        "en": "* DealBook The most crucial business and policy news you need to know. * On Tech Our best tech reporting from the week.",
+        "vi": "* DealBook The most crucial business and policy news you need to know. * On Tech Our best tech reporting from the week."
+      },
+      {
+        "en": "* Hard Fork Our tech journalists help you make sense of the rapidly changing tech world.",
+        "vi": "* Hard Fork Our tech journalists help you make sense of the rapidly changing tech world."
+      },
+      {
+        "en": "* Today's Arts * Book Review * Best Sellers * Dance * Movies * Music * Television * Theater * Pop Culture * T Magazine * Visual Arts",
+        "vi": "* Today's Arts * Book Review * Best Sellers * Dance * Movies * Music * Television * Theater * Pop Culture * T Magazine * Visual Arts"
+      },
+      {
+        "en": "* 100 Best Movies of the 21st Century * Critic’s Picks * What to Read * What to Watch * What to Listen To * 5 Minutes to Make You Love Music",
+        "vi": "* 100 Best Movies of the 21st Century * Critic’s Picks * What to Read * What to Watch * What to Listen To * 5 Minutes to Make You Love Music"
+      },
+      {
+        "en": "* Books Reviews, news and features to help you find your next read. * Watching Streaming TV and movie recommendations.",
+        "vi": "* Books Reviews, news and features to help you find your next read. * Watching Streaming TV and movie recommendations."
+      },
+      {
+        "en": "* Book Review The podcast that takes you inside the literary world. * Popcast Pop music news, new songs and albums, and artists of note.",
+        "vi": "* Book Review The podcast that takes you inside the literary world. * Popcast Pop music news, new songs and albums, and artists of note."
+      },
+      {
+        "en": "* All Lifestyle * Well * Travel * Style * Real Estate * Food * Love * Your Money * Personal Tech * T Magazine",
+        "vi": "* All Lifestyle * Well * Travel * Style * Real Estate * Food * Love * Your Money * Personal Tech * T Magazine"
+      },
+      {
+        "en": "* 36 Hours * Ask Well * The Hunt * Modern Love * Where to Eat * Vows * Social Q’s * The Ethicist * Ask the Therapist",
+        "vi": "* 36 Hours * Ask Well * The Hunt * Modern Love * Where to Eat * Vows * Social Q’s * The Ethicist * Ask the Therapist"
+      },
+      {
+        "en": "* The Weekender Unwind with stories about culture and the way we live. * Well Essential news and guidance to live your healthiest life.",
+        "vi": "* The Weekender Unwind with stories about culture and the way we live. * Well Essential news and guidance to live your healthiest life."
+      },
+      {
+        "en": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens",
+        "vi": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens"
+      },
+      {
+        "en": "* Interesting Times Mapping the new world order through interviews and conversations. * The Opinions You've heard the news, here's what to make of it. * The Ezra Klein Show Discussions of ideas that matter, plus book recommendations.",
+        "vi": "* Interesting Times Mapping the new world order through interviews and conversations. * The Opinions You've heard the news, here's what to make of it. * The Ezra Klein Show Discussions of ideas that matter, plus book recommendations."
+      },
+      {
+        "en": "* Today's Videos * U.S. * Politics * Immigration * NY Region * Science * Business * Culture * Books * Wellness * World * Africa * Americas * Asia * South Asia * Donald Trump * Middle East Crisis * Russia-Ukraine Crisis * Visual Investigations * Opinion Video",
+        "vi": "* Today's Videos * U.S. * Politics * Immigration * NY Region * Science * Business * Culture * Books * Wellness * World * Africa * Americas * Asia * South Asia * Donald Trump * Middle East Crisis * Russia-Ukraine Crisis * Visual Investigations * Opinion Video"
+      },
+      {
+        "en": "* The Headlines * The Daily * Hard Fork * The Ezra Klein Show * The Opinions * Serial Productions * The Book Review Podcast * Modern Love * Popcast * Cannonball * The Interview * The Wirecutter Show * Pablo Torre Finds Out",
+        "vi": "* The Headlines * The Daily * Hard Fork * The Ezra Klein Show * The Opinions * Serial Productions * The Book Review Podcast * Modern Love * Popcast * Cannonball * The Interview * The Wirecutter Show * Pablo Torre Finds Out"
+      },
+      {
+        "en": "* The Interview Conversations with the world’s most fascinating people. * The Headlines Your morning listen. Top stories, in 10 minutes. * The Last 12 Weeks A five-part series … on a deadline.",
+        "vi": "* The Interview Conversations with the world’s most fascinating people. * The Headlines Your morning listen. Top stories, in 10 minutes. * The Last 12 Weeks A five-part series … on a deadline."
+      },
+      {
+        "en": "* Shows Your guide to the best New York Times shows this week. * Serial Be the first to know about our new shows.",
+        "vi": "* Shows Your guide to the best New York Times shows this week. * Serial Be the first to know about our new shows."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-psmugglinghtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "politics",
+      "tech"
+    ],
+    "date": "2026-12-24",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+    "titleEn": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+    "titleVi": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+    "summaryVi": "* Howard Lutnick’s Testimony * A.I. Race * White House Influence * Jensen Huang * Megaspeed * Timeline * Have a Tip?...",
+    "paragraphs": [
+      {
+        "en": "* Howard Lutnick’s Testimony * A.I. Race * White House Influence * Jensen Huang * Megaspeed * Timeline * Have a Tip?",
+        "vi": "* Howard Lutnick’s Testimony * A.I. Race * White House Influence * Jensen Huang * Megaspeed * Timeline * Have a Tip?"
+      },
+      {
+        "en": "Credit...Photo Illustration by Mark Harris; Source images via Chalinee Thirasupa/Reuters; Mike Segar/Reuters; Ann Wang/Reuters; Getty",
+        "vi": "Credit...Photo Illustration by Mark Harris; Source images via Chalinee Thirasupa/Reuters; Mike Segar/Reuters; Ann Wang/Reuters; Getty"
+      },
+      {
+        "en": "[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3FcampaignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F24%252Ftechnology%252Fnvidia-supermicro-chip-smuggling.html&asset=masthead)",
+        "vi": "[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3FcampaignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F24%252Ftechnology%252Fnvidia-supermicro-chip-smuggling.html&asset=masthead)"
+      },
+      {
+        "en": "* U.S. * Politics * New York * California * Education * Health * Obituaries * Science * Climate * Weather * Sports * Business * Tech * The Upshot * The Magazine",
+        "vi": "* U.S. * Politics * New York * California * Education * Health * Obituaries * Science * Climate * Weather * Sports * Business * Tech * The Upshot * The Magazine"
+      },
+      {
+        "en": "* Donald Trump * Supreme Court * Congress * Immigration * Abortion * Latest Polls",
+        "vi": "* Donald Trump * Supreme Court * Congress * Immigration * Abortion * Latest Polls"
+      },
+      {
+        "en": "* The Morning Make sense of the day’s news and ideas. * The Evening Catch up on big news, and wind down to end your day.",
+        "vi": "* The Morning Make sense of the day’s news and ideas. * The Evening Catch up on big news, and wind down to end your day."
+      },
+      {
+        "en": "* World * Africa * Americas * Asia * Australia * Canada * Europe * Middle East * Science * Climate * Weather * Health * Obituaries",
+        "vi": "* World * Africa * Americas * Asia * Australia * Canada * Europe * Middle East * Science * Climate * Weather * Health * Obituaries"
+      },
+      {
+        "en": "* Middle East Crisis * Russia-Ukraine War * China International Relations * The Global Profile * Leer en Español",
+        "vi": "* Middle East Crisis * Russia-Ukraine War * China International Relations * The Global Profile * Leer en Español"
+      },
+      {
+        "en": "* The World A guide to understanding the news, made for readers around the globe.",
+        "vi": "* The World A guide to understanding the news, made for readers around the globe."
+      },
+      {
+        "en": "* Your Places: Global Update The latest news for any part of the world you select. * Canada Letter Backstories and analysis from our Canadian correspondents.",
+        "vi": "* Your Places: Global Update The latest news for any part of the world you select. * Canada Letter Backstories and analysis from our Canadian correspondents."
+      },
+      {
+        "en": "* Business * Tech * Economy * Media * Finance and Markets * DealBook * Personal Tech * Energy Transition * Your Money",
+        "vi": "* Business * Tech * Economy * Media * Finance and Markets * DealBook * Personal Tech * Energy Transition * Your Money"
+      },
+      {
+        "en": "* DealBook The most crucial business and policy news you need to know. * On Tech Our best tech reporting from the week.",
+        "vi": "* DealBook The most crucial business and policy news you need to know. * On Tech Our best tech reporting from the week."
+      },
+      {
+        "en": "* Hard Fork Our tech journalists help you make sense of the rapidly changing tech world.",
+        "vi": "* Hard Fork Our tech journalists help you make sense of the rapidly changing tech world."
+      },
+      {
+        "en": "* Today's Arts * Book Review * Best Sellers * Dance * Movies * Music * Television * Theater * Pop Culture * T Magazine * Visual Arts",
+        "vi": "* Today's Arts * Book Review * Best Sellers * Dance * Movies * Music * Television * Theater * Pop Culture * T Magazine * Visual Arts"
+      },
+      {
+        "en": "* 100 Best Movies of the 21st Century * Critic’s Picks * What to Read * What to Watch * What to Listen To * 5 Minutes to Make You Love Music",
+        "vi": "* 100 Best Movies of the 21st Century * Critic’s Picks * What to Read * What to Watch * What to Listen To * 5 Minutes to Make You Love Music"
+      },
+      {
+        "en": "* Books Reviews, news and features to help you find your next read. * Watching Streaming TV and movie recommendations.",
+        "vi": "* Books Reviews, news and features to help you find your next read. * Watching Streaming TV and movie recommendations."
+      },
+      {
+        "en": "* Book Review The podcast that takes you inside the literary world. * Popcast Pop music news, new songs and albums, and artists of note.",
+        "vi": "* Book Review The podcast that takes you inside the literary world. * Popcast Pop music news, new songs and albums, and artists of note."
+      },
+      {
+        "en": "* All Lifestyle * Well * Travel * Style * Real Estate * Food * Love * Your Money * Personal Tech * T Magazine",
+        "vi": "* All Lifestyle * Well * Travel * Style * Real Estate * Food * Love * Your Money * Personal Tech * T Magazine"
+      },
+      {
+        "en": "* 36 Hours * Ask Well * The Hunt * Modern Love * Where to Eat * Vows * Social Q’s * The Ethicist * Ask the Therapist",
+        "vi": "* 36 Hours * Ask Well * The Hunt * Modern Love * Where to Eat * Vows * Social Q’s * The Ethicist * Ask the Therapist"
+      },
+      {
+        "en": "* The Weekender Unwind with stories about culture and the way we live. * Well Essential news and guidance to live your healthiest life.",
+        "vi": "* The Weekender Unwind with stories about culture and the way we live. * Well Essential news and guidance to live your healthiest life."
+      },
+      {
+        "en": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens",
+        "vi": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens"
+      },
+      {
+        "en": "* Interesting Times Mapping the new world order through interviews and conversations. * The Opinions You've heard the news, here's what to make of it. * The Ezra Klein Show Discussions of ideas that matter, plus book recommendations.",
+        "vi": "* Interesting Times Mapping the new world order through interviews and conversations. * The Opinions You've heard the news, here's what to make of it. * The Ezra Klein Show Discussions of ideas that matter, plus book recommendations."
+      },
+      {
+        "en": "* Today's Videos * U.S. * Politics * Immigration * NY Region * Science * Business * Culture * Books * Wellness * World * Africa * Americas * Asia * South Asia * Donald Trump * Middle East Crisis * Russia-Ukraine Crisis * Visual Investigations * Opinion Video",
+        "vi": "* Today's Videos * U.S. * Politics * Immigration * NY Region * Science * Business * Culture * Books * Wellness * World * Africa * Americas * Asia * South Asia * Donald Trump * Middle East Crisis * Russia-Ukraine Crisis * Visual Investigations * Opinion Video"
+      },
+      {
+        "en": "* The Headlines * The Daily * Hard Fork * The Ezra Klein Show * The Opinions * Serial Productions * The Book Review Podcast * Modern Love * Popcast * Cannonball * The Interview * The Wirecutter Show * Pablo Torre Finds Out",
+        "vi": "* The Headlines * The Daily * Hard Fork * The Ezra Klein Show * The Opinions * Serial Productions * The Book Review Podcast * Modern Love * Popcast * Cannonball * The Interview * The Wirecutter Show * Pablo Torre Finds Out"
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-yaidatacenters",
     "source": "NPR News",
     "sourceKey": "npr",
