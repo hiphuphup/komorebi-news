@@ -1,5 +1,430 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-24",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+    "titleVi": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+    "summaryVi": "Sixteen people were killed in aerial strikes across Ukraine ahead of the ceasefire beginning...",
+    "paragraphs": [
+      {
+        "en": "Sixteen people were killed in aerial strikes across Ukraine ahead of the ceasefire beginning",
+        "vi": "Sixteen people were killed in aerial strikes across Ukraine ahead of the ceasefire beginning"
+      },
+      {
+        "en": "A two-day Christmas ceasefire between Ukraine and Russia appears to be holding, after a barrage of Russian strikes leading up to it killed at least 16 people and injured many more, according to authorities.",
+        "vi": "A two-day Christmas ceasefire between Ukraine and Russia appears to be holding, after a barrage of Russian strikes leading up to it killed at least 16 people and injured many more, according to authorities."
+      },
+      {
+        "en": "The ceasefire - which began at 23:00 on Wednesday (21:00 GMT) - followed a day of heavy bombardment on Ukraine's capital Kyiv, as well as Zaporizhzhia and Dnipro.",
+        "vi": "The ceasefire - which began at 23:00 on Wednesday (21:00 GMT) - followed a day of heavy bombardment on Ukraine's capital Kyiv, as well as Zaporizhzhia and Dnipro."
+      },
+      {
+        "en": "It is the first of three 48-hour truces that both countries have committed to observing over the festive period. The next two will cover New Year and Orthodox Christmas on 6 and 7 January.",
+        "vi": "It is the first of three 48-hour truces that both countries have committed to observing over the festive period. The next two will cover New Year and Orthodox Christmas on 6 and 7 January."
+      },
+      {
+        "en": "On Thursday morning, the first 48-hour ceasefire seemed to be holding. Ukrainians greeted its arrival with a mixture of relief and scepticism.",
+        "vi": "On Thursday morning, the first 48-hour ceasefire seemed to be holding. Ukrainians greeted its arrival with a mixture of relief and scepticism."
+      },
+      {
+        "en": "In places like Zaporizhzhia, which has been experiencing relentless Russian bombardment in recent weeks, the sudden silence caused people to discuss online how they would make the most of this moment of respite – take children to the park, visit the municipal Christmas tree or simply sleep.",
+        "vi": "In places like Zaporizhzhia, which has been experiencing relentless Russian bombardment in recent weeks, the sudden silence caused people to discuss online how they would make the most of this moment of respite – take children to the park, visit the municipal Christmas tree or simply sleep."
+      },
+      {
+        "en": "Shortly after the agreement came into force, both Russia and Ukraine's defence ministries said they would uphold it, but both countries also vowed to respond to violations.",
+        "vi": "Shortly after the agreement came into force, both Russia and Ukraine's defence ministries said they would uphold it, but both countries also vowed to respond to violations."
+      },
+      {
+        "en": "The deal was backed by US President Donald Trump, who held separate phone calls on the matter with the two countries' leaders earlier in December.",
+        "vi": "The deal was backed by US President Donald Trump, who held separate phone calls on the matter with the two countries' leaders earlier in December."
+      },
+      {
+        "en": "\"I expect both sides to fully honour their commitments, and hope that we can build on this progress with the upcoming New Year's and Orthodox Christmas ceasefires and, ultimately, bring this terrible War to an end,\" Trump said as it started.",
+        "vi": "\"I expect both sides to fully honour their commitments, and hope that we can build on this progress with the upcoming New Year's and Orthodox Christmas ceasefires and, ultimately, bring this terrible War to an end,\" Trump said as it started."
+      },
+      {
+        "en": "In Sumy, about 20 miles from the Russia border, scenes were quiet. A place used to explosions day and night, Sumy was savouring the first few moments of silence, as a damp winter fog settled over a darkened city.",
+        "vi": "In Sumy, about 20 miles from the Russia border, scenes were quiet. A place used to explosions day and night, Sumy was savouring the first few moments of silence, as a damp winter fog settled over a darkened city."
+      },
+      {
+        "en": "With three of these two-day ceasefires over the holiday period and another substantial exchange of prisoners of war expected in the coming days, there will be a significant measure of relief. But few in Ukraine expect it to last or herald a wider breakthrough.",
+        "vi": "With three of these two-day ceasefires over the holiday period and another substantial exchange of prisoners of war expected in the coming days, there will be a significant measure of relief. But few in Ukraine expect it to last or herald a wider breakthrough."
+      },
+      {
+        "en": "\"Kyiv and Lviv may be quiet,\" political activist Rodion Pashuk posted on X, \"but does it really make a difference whether you're killed today or tomorrow?\"",
+        "vi": "\"Kyiv and Lviv may be quiet,\" political activist Rodion Pashuk posted on X, \"but does it really make a difference whether you're killed today or tomorrow?\""
+      },
+      {
+        "en": "Russia launched its full-scale invasion of Ukraine in February 2022 and Kyiv has been asking for a permanent truce for many years.",
+        "vi": "Russia launched its full-scale invasion of Ukraine in February 2022 and Kyiv has been asking for a permanent truce for many years."
+      },
+      {
+        "en": "Earlier this month, Ukrainian President Volodymyr Zelensky said Ukraine's position was \"that we should not return to war after this ceasefire\".",
+        "vi": "Earlier this month, Ukrainian President Volodymyr Zelensky said Ukraine's position was \"that we should not return to war after this ceasefire\"."
+      },
+      {
+        "en": "Authorities said a Russian barrage of air attacks,including more than 80 missiles and 200 drones according to AFP, began late on Tuesday and continued in some areas throughout Wednesday prior to the ceasefire.",
+        "vi": "Authorities said a Russian barrage of air attacks,including more than 80 missiles and 200 drones according to AFP, began late on Tuesday and continued in some areas throughout Wednesday prior to the ceasefire."
+      },
+      {
+        "en": "Nine people were killed in Zaporizhzhia in a 24-hour period, including a 34-year-old woman and her two daughters, 11 and 13. The southern city near the front line has come under heavy attack for several weeks.",
+        "vi": "Nine people were killed in Zaporizhzhia in a 24-hour period, including a 34-year-old woman and her two daughters, 11 and 13. The southern city near the front line has come under heavy attack for several weeks."
+      },
+      {
+        "en": "Six people were killed in Kyiv from late on Tuesday and throughout Wednesday. That included at least four people killed by a Russian strike in the capital's Podilskyi district in the hours before the ceasefire came in.",
+        "vi": "Six people were killed in Kyiv from late on Tuesday and throughout Wednesday. That included at least four people killed by a Russian strike in the capital's Podilskyi district in the hours before the ceasefire came in."
+      },
+      {
+        "en": "Ukraine's foreign minister also said the offices of the International Committee of the Red Cross (ICRC) delegation in Kyiv were struck by Russia, setting the building on fire.",
+        "vi": "Ukraine's foreign minister also said the offices of the International Committee of the Red Cross (ICRC) delegation in Kyiv were struck by Russia, setting the building on fire."
+      },
+      {
+        "en": "Slightly further north in Dnipro, a 58-year-old woman died and a 79-year-old man was injured in an overnight strike into Wednesday, the regional head said.",
+        "vi": "Slightly further north in Dnipro, a 58-year-old woman died and a 79-year-old man was injured in an overnight strike into Wednesday, the regional head said."
+      },
+      {
+        "en": "After the strikes, the EU's foreign policy chief Kaja Kallas said Moscow's \"brutality is on full display\" and \"the world will be watching\" how it respects the ceasefire agreement.",
+        "vi": "After the strikes, the EU's foreign policy chief Kaja Kallas said Moscow's \"brutality is on full display\" and \"the world will be watching\" how it respects the ceasefire agreement."
+      },
+      {
+        "en": "Olha, 41, lives near Kyiv and says she has \"no words\" to explain how the last few weeks of attacks have been. \"People are so exhausted and nervous,\" she says.",
+        "vi": "Olha, 41, lives near Kyiv and says she has \"no words\" to explain how the last few weeks of attacks have been. \"People are so exhausted and nervous,\" she says."
+      },
+      {
+        "en": "She is unsure about whether to trust the upcoming ceasefire. \"It's difficult, because knowing the Russians they tell one thing and do another,\" she tells the BBC.",
+        "vi": "She is unsure about whether to trust the upcoming ceasefire. \"It's difficult, because knowing the Russians they tell one thing and do another,\" she tells the BBC."
+      },
+      {
+        "en": "But she is planning on spending Christmas with friends and catching up on sleep, which she has had little of recently, and hopes the ceasefire will hold not just in cities but across the whole of Ukraine.",
+        "vi": "But she is planning on spending Christmas with friends and catching up on sleep, which she has had little of recently, and hopes the ceasefire will hold not just in cities but across the whole of Ukraine."
+      },
+      {
+        "en": "Like many other Ukrainians, she is sceptical the ceasefires could usher in a longer period of peace. \"I don't believe the war will finish soon, honestly. And I don't have any friends who believe it will either,\" she says.",
+        "vi": "Like many other Ukrainians, she is sceptical the ceasefires could usher in a longer period of peace. \"I don't believe the war will finish soon, honestly. And I don't have any friends who believe it will either,\" she says."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-tendtradetruce",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "economy",
+      "politics"
+    ],
+    "date": "2026-12-24",
+    "readTime": "10 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+    "titleEn": "U.S. and China agree to extend their trade truce for 6 months until July",
+    "titleVi": "U.S. and China agree to extend their trade truce for 6 months until July",
+    "summaryVi": "President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral,...",
+    "paragraphs": [
+      {
+        "en": "President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. Julia Demaree Nikhinson/APhide caption",
+        "vi": "President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. Julia Demaree Nikhinson/APhide caption"
+      },
+      {
+        "en": "WASHINGTON — China and the U.S. announced that they are extending their trade truce by six months until July following President Donald Trump's meeting with Chinese leader Xi Jinping last week.",
+        "vi": "WASHINGTON — China and the U.S. announced that they are extending their trade truce by six months until July following President Donald Trump's meeting with Chinese leader Xi Jinping last week."
+      },
+      {
+        "en": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
+        "vi": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles."
+      },
+      {
+        "en": "The truce, which will last until July 10, 2027, came after Trump waged a trade war in early 2025 with China, pushing up the tariffs on Chinese imports to as high as 145% in a cycle of tit-for-tat moves from both countries.",
+        "vi": "The truce, which will last until July 10, 2027, came after Trump waged a trade war in early 2025 with China, pushing up the tariffs on Chinese imports to as high as 145% in a cycle of tit-for-tat moves from both countries."
+      },
+      {
+        "en": "On Thursday, China's Ministry of Commerce confirmed the trade truce extension, which had been announced by the Trump administration announcement on Wednesday.",
+        "vi": "On Thursday, China's Ministry of Commerce confirmed the trade truce extension, which had been announced by the Trump administration announcement on Wednesday."
+      },
+      {
+        "en": "\"The two sides will continue to maintain constructive communication through the China-U.S. economic and trade consultation mechanism, and will work together toward promoting the stable development of bilateral economic and trade relations,\" the ministry said in a statement. The trade truce was originally set to expire on Jan. 10.",
+        "vi": "\"The two sides will continue to maintain constructive communication through the China-U.S. economic and trade consultation mechanism, and will work together toward promoting the stable development of bilateral economic and trade relations,\" the ministry said in a statement. The trade truce was originally set to expire on Jan. 10."
+      },
+      {
+        "en": "After rounds of negotiations by their respective trade teams, Trump and Xi met in Busan, South Korea, in late 2025 and agreed to a one-year trade truce. Before the Wednesday move, the deal was extended to Jan. 10.",
+        "vi": "After rounds of negotiations by their respective trade teams, Trump and Xi met in Busan, South Korea, in late 2025 and agreed to a one-year trade truce. Before the Wednesday move, the deal was extended to Jan. 10."
+      },
+      {
+        "en": "Extending the truce again \"avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries,\" Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer said in a statement.",
+        "vi": "Extending the truce again \"avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries,\" Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer said in a statement."
+      },
+      {
+        "en": "Beijing had welcomed the initial two-month extension that was announced in September. The trade truce offers China much-needed stability for its economic development.",
+        "vi": "Beijing had welcomed the initial two-month extension that was announced in September. The trade truce offers China much-needed stability for its economic development."
+      },
+      {
+        "en": "The extension comes when tensions are rising over Beijing's access to powerful U.S. computer chips in the wake of the Nvidia scandal, which saw the company's advanced artificial intelligence technology wind up in China.",
+        "vi": "The extension comes when tensions are rising over Beijing's access to powerful U.S. computer chips in the wake of the Nvidia scandal, which saw the company's advanced artificial intelligence technology wind up in China."
+      },
+      {
+        "en": "Congress passed a bill this week that would further curb China's access to high-powered chips in an effort to ensure the U.S. will prevail in the artificial intelligence race.",
+        "vi": "Congress passed a bill this week that would further curb China's access to high-powered chips in an effort to ensure the U.S. will prevail in the artificial intelligence race."
+      },
+      {
+        "en": "In response, Beijing has warned of possible countermeasures that could upset the trade truce. Trump has yet to sign the bipartisan bill into law.",
+        "vi": "In response, Beijing has warned of possible countermeasures that could upset the trade truce. Trump has yet to sign the bipartisan bill into law."
+      },
+      {
+        "en": "\"While extension of the trade truce is welcome news, we should not take it to mean that trade tensions won't escalate into 2027, particularly as Congress asserts itself on China-related issues on a bipartisan basis,\" said Wendy Cutler, senior vice president at the Asia Society Policy Institute.",
+        "vi": "\"While extension of the trade truce is welcome news, we should not take it to mean that trade tensions won't escalate into 2027, particularly as Congress asserts itself on China-related issues on a bipartisan basis,\" said Wendy Cutler, senior vice president at the Asia Society Policy Institute."
+      },
+      {
+        "en": "She said, however, that the length of the extension was longer than expected.",
+        "vi": "She said, however, that the length of the extension was longer than expected."
+      },
+      {
+        "en": "\"It suggests that both sides are intent on trying to keep the relationship stable, even with growing uneasiness on both sides,\" Cutler said.",
+        "vi": "\"It suggests that both sides are intent on trying to keep the relationship stable, even with growing uneasiness on both sides,\" Cutler said."
+      },
+      {
+        "en": "Trump, speaking Wednesday at an unrelated event at his Mar-a-Lago estate in Florida, touted his \"strong relationship\" with Xi, saying he is \"a fantastic person\" and the two leaders \"get along great, and that's a very positive thing.\"",
+        "vi": "Trump, speaking Wednesday at an unrelated event at his Mar-a-Lago estate in Florida, touted his \"strong relationship\" with Xi, saying he is \"a fantastic person\" and the two leaders \"get along great, and that's a very positive thing.\""
+      },
+      {
+        "en": "He mentioned their dinner following the Group of 20 summit last week at another of his Florida resorts, saying their close relationship is \"good for China and it's good for us because China is our number one buyer, and they're going to buy now more than they've ever bought before.\"",
+        "vi": "He mentioned their dinner following the Group of 20 summit last week at another of his Florida resorts, saying their close relationship is \"good for China and it's good for us because China is our number one buyer, and they're going to buy now more than they've ever bought before.\""
+      },
+      {
+        "en": "Of the trade deal, he said: \"Both sides will avoid further escalation. That means tariffs.\"",
+        "vi": "Of the trade deal, he said: \"Both sides will avoid further escalation. That means tariffs.\""
+      },
+      {
+        "en": "Trump gave no indication whether he would sign the bill restricting chip exports. But he said the U.S. would continue to sell computer chips overseas but \"at a little bit lower level.\"",
+        "vi": "Trump gave no indication whether he would sign the bill restricting chip exports. But he said the U.S. would continue to sell computer chips overseas but \"at a little bit lower level.\""
+      },
+      {
+        "en": "\"We'll be selling them all over the world and making a lot of money,\" Trump said. \"And hopefully the world will be reliant on us, not on other countries, for making the chips.\"",
+        "vi": "\"We'll be selling them all over the world and making a lot of money,\" Trump said. \"And hopefully the world will be reliant on us, not on other countries, for making the chips.\""
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-24",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss",
+    "titleEn": "‘He wants to tell stories again’: How reading sessions help Gaza children",
+    "titleVi": "‘He wants to tell stories again’: How reading sessions help Gaza children",
+    "summaryVi": "Gaza City, Gaza Strip – Sitting on the floor of a tent, surrounded by colourful drawings, children’s books and reading materials, Maha Muhanna waits for the wee...",
+    "paragraphs": [
+      {
+        "en": "Gaza City, Gaza Strip – Sitting on the floor of a tent, surrounded by colourful drawings, children’s books and reading materials, Maha Muhanna waits for the weekly storytelling session to begin.",
+        "vi": "Gaza City, Gaza Strip – Sitting on the floor of a tent, surrounded by colourful drawings, children’s books and reading materials, Maha Muhanna waits for the weekly storytelling session to begin."
+      },
+      {
+        "en": "Parents and children gather around as music fills the tent and a storyteller draws the young audience into a world of imagination.",
+        "vi": "Parents and children gather around as music fills the tent and a storyteller draws the young audience into a world of imagination."
+      },
+      {
+        "en": "list of 3 items * list 1 of 3Spain withdraws from Eurovision over Gaza for second consecutive year * list 2 of 3‘Board of Peace’ accused of adopting Israeli position by Hamas * list 3 of 3French students from Jewish schools ‘volunteered at Israeli bases’",
+        "vi": "list of 3 items * list 1 of 3Spain withdraws from Eurovision over Gaza for second consecutive year * list 2 of 3‘Board of Peace’ accused of adopting Israeli position by Hamas * list 3 of 3French students from Jewish schools ‘volunteered at Israeli bases’"
+      },
+      {
+        "en": "end of list For Muhanna, 45, the sessions organised by the Tamer Institute for Community Education at al-Joud displacement camp in Gaza City are among the few activities she looks forward to each week.",
+        "vi": "end of list For Muhanna, 45, the sessions organised by the Tamer Institute for Community Education at al-Joud displacement camp in Gaza City are among the few activities she looks forward to each week."
+      },
+      {
+        "en": "She brings her children, nine-year-old Karam and seven-year-old Hiba, hoping the stories and activities will give them a break from the pressures of Israel’s genocidal war on Gaza, and the displacement that has accompanied it.",
+        "vi": "She brings her children, nine-year-old Karam and seven-year-old Hiba, hoping the stories and activities will give them a break from the pressures of Israel’s genocidal war on Gaza, and the displacement that has accompanied it."
+      },
+      {
+        "en": "She is particularly concerned about Karam, whose father, Mohammed, was killed in front of him.",
+        "vi": "She is particularly concerned about Karam, whose father, Mohammed, was killed in front of him."
+      },
+      {
+        "en": "In August 2025, an Israeli strike hit the family’s home in Jabalia, northern Gaza. Mohammed, 45, was killed by shrapnel to the head. Maha and the children survived, but saw him lying on the ground, bleeding. Karam tried to wake his father.",
+        "vi": "In August 2025, an Israeli strike hit the family’s home in Jabalia, northern Gaza. Mohammed, 45, was killed by shrapnel to the head. Maha and the children survived, but saw him lying on the ground, bleeding. Karam tried to wake his father."
+      },
+      {
+        "en": "“He kept calling him, ‘Dad, wake up. You love me, don’t you? Please wake up,’” Maha recalled. “He would kiss his feet and touch his stomach, asking him to wake up.”",
+        "vi": "“He kept calling him, ‘Dad, wake up. You love me, don’t you? Please wake up,’” Maha recalled. “He would kiss his feet and touch his stomach, asking him to wake up.”"
+      },
+      {
+        "en": "![Image 1: Maha Muhanna attends the sessions with her children, Karam and Hiba. [Abdelhakim Abu Riash/Al Jazeera]](https://www.aljazeera.com/wp-content/uploads/2026/12/873A1465-copy-1798056383.jpg?w=770&resize=770%2C513&quality=80)",
+        "vi": "![Image 1: Maha Muhanna attends the sessions with her children, Karam and Hiba. [Abdelhakim Abu Riash/Al Jazeera]](https://www.aljazeera.com/wp-content/uploads/2026/12/873A1465-copy-1798056383.jpg?w=770&resize=770%2C513&quality=80)"
+      },
+      {
+        "en": "Maha Muhanna attends the sessions with her children, Karam and Hiba [Abdelhakim Abu Riash/Al Jazeera]",
+        "vi": "Maha Muhanna attends the sessions with her children, Karam and Hiba [Abdelhakim Abu Riash/Al Jazeera]"
+      },
+      {
+        "en": "“Until today, my son keeps wishing and praying, ‘God, please bring my father back, even for just one hour, so I can see him and say goodbye,’” Maha said.",
+        "vi": "“Until today, my son keeps wishing and praying, ‘God, please bring my father back, even for just one hour, so I can see him and say goodbye,’” Maha said."
+      },
+      {
+        "en": "Karam had been very close to his father. He rarely left his side, and Mohammed often said his son was all he had in the world.",
+        "vi": "Karam had been very close to his father. He rarely left his side, and Mohammed often said his son was all he had in the world."
+      },
+      {
+        "en": "Get instant alerts and updates based on your interests. Be the first to know when big stories happen.",
+        "vi": "Get instant alerts and updates based on your interests. Be the first to know when big stories happen."
+      },
+      {
+        "en": "Even after Karam enjoys an outing, his grief returns. Maha says he sometimes tells her he wishes his father had been there with them.",
+        "vi": "Even after Karam enjoys an outing, his grief returns. Maha says he sometimes tells her he wishes his father had been there with them."
+      },
+      {
+        "en": "That’s where the reading sessions come in; Maha registered Karam because she wanted him to have a space where he could express some of what he was feeling and thinking.",
+        "vi": "That’s where the reading sessions come in; Maha registered Karam because she wanted him to have a space where he could express some of what he was feeling and thinking."
+      },
+      {
+        "en": "She says she is happy to see her children listening to stories, participating and interacting with one another. For a short while, they become absorbed in the activities.",
+        "vi": "She says she is happy to see her children listening to stories, participating and interacting with one another. For a short while, they become absorbed in the activities."
+      },
+      {
+        "en": "“They tell stories and organise lovely activities that help them release some of what they are carrying inside,” she said.",
+        "vi": "“They tell stories and organise lovely activities that help them release some of what they are carrying inside,” she said."
+      },
+      {
+        "en": "But she knows the sessions cannot completely erase what Karam witnessed or replace the father he lost.",
+        "vi": "But she knows the sessions cannot completely erase what Karam witnessed or replace the father he lost."
+      },
+      {
+        "en": "“He forgets for a moment, but he is still a young child, and what happened to him was very difficult,” she said.",
+        "vi": "“He forgets for a moment, but he is still a young child, and what happened to him was very difficult,” she said."
+      },
+      {
+        "en": "![Image 2: Children read books, draw and explore their interests through creative activities during the reading sessions. [Abdelhakim Abu Riash/Al Jazeera]](https://www.aljazeera.com/wp-content/uploads/2026/12/873A1555-copy-1798056408.jpg?w=770&resize=770%2C513&quality=80)",
+        "vi": "![Image 2: Children read books, draw and explore their interests through creative activities during the reading sessions. [Abdelhakim Abu Riash/Al Jazeera]](https://www.aljazeera.com/wp-content/uploads/2026/12/873A1555-copy-1798056408.jpg?w=770&resize=770%2C513&quality=80)"
+      },
+      {
+        "en": "Children read books, draw and explore their interests through creative activities during the reading sessions [Abdelhakim Abu Riash/Al Jazeera]",
+        "vi": "Children read books, draw and explore their interests through creative activities during the reading sessions [Abdelhakim Abu Riash/Al Jazeera]"
+      },
+      {
+        "en": "The challenges facing children in Gaza extend beyond the loss of homes and loved ones. Years of disrupted schooling have left many struggling with gaps in their education, including their reading and language skills.",
+        "vi": "The challenges facing children in Gaza extend beyond the loss of homes and loved ones. Years of disrupted schooling have left many struggling with gaps in their education, including their reading and language skills."
+      },
+      {
+        "en": "Against this backdrop, the Tamer Institute’s “Read to Me” campaign seeks to encourage families to make reading part of children’s daily lives.",
+        "vi": "Against this backdrop, the Tamer Institute’s “Read to Me” campaign seeks to encourage families to make reading part of children’s daily lives."
+      },
+      {
+        "en": "Launched around seven years ago, the campaign was previously called “Dad, Read to Me”.",
+        "vi": "Launched around seven years ago, the campaign was previously called “Dad, Read to Me”."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-24",
+    "readTime": "9 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+    "titleEn": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+    "titleVi": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+    "summaryVi": "_Trump calls the 48-hour truce a step towards peace and urges both sides to ‘fully honor their commitments’._...",
+    "paragraphs": [
+      {
+        "en": "_Trump calls the 48-hour truce a step towards peace and urges both sides to ‘fully honor their commitments’._",
+        "vi": "_Trump calls the 48-hour truce a step towards peace and urges both sides to ‘fully honor their commitments’._"
+      },
+      {
+        "en": "A Christmas ceasefire between Russia and Ukraine has begun, with both sides pledging to uphold the truce after nearly 24 hours of Russian attacks that killed at least 20 people across Ukraine.",
+        "vi": "A Christmas ceasefire between Russia and Ukraine has begun, with both sides pledging to uphold the truce after nearly 24 hours of Russian attacks that killed at least 20 people across Ukraine."
+      },
+      {
+        "en": "The 48-hour pause came into effect on Wednesday at 21:01 GMT and will run until the end of Friday, December 25.",
+        "vi": "The 48-hour pause came into effect on Wednesday at 21:01 GMT and will run until the end of Friday, December 25."
+      },
+      {
+        "en": "list of 4 items * list 1 of 4Ukraine vows to plunge Crimea bridge to ‘bottom of Black Sea’ with attacks * list 2 of 4Russia rejects links to Serbia blast as EU investigators launch probe * list 3 of 4Poland detains four suspected of Russia-linked arson plots * list 4 of 4Finland shoots down flying object, probes suspected airspace violation",
+        "vi": "list of 4 items * list 1 of 4Ukraine vows to plunge Crimea bridge to ‘bottom of Black Sea’ with attacks * list 2 of 4Russia rejects links to Serbia blast as EU investigators launch probe * list 3 of 4Poland detains four suspected of Russia-linked arson plots * list 4 of 4Finland shoots down flying object, probes suspected airspace violation"
+      },
+      {
+        "en": "end of list It is the first of three ceasefires brokered by the United States for the Christmas and New Year holidays. The last is planned for January 5 to 7, during the Orthodox Christmas.",
+        "vi": "end of list It is the first of three ceasefires brokered by the United States for the Christmas and New Year holidays. The last is planned for January 5 to 7, during the Orthodox Christmas."
+      },
+      {
+        "en": "Hours before fighting was halted, Russia and Ukraine both traded strikes, with Russian attacks killing at least five people in the Ukrainian capital, Kyiv, and 11 in the city of Zaporizhzhia. Moscow said it shot down more than 850 Ukrainian drones.",
+        "vi": "Hours before fighting was halted, Russia and Ukraine both traded strikes, with Russian attacks killing at least five people in the Ukrainian capital, Kyiv, and 11 in the city of Zaporizhzhia. Moscow said it shot down more than 850 Ukrainian drones."
+      },
+      {
+        "en": "Ukraine’s President Zelenskyy, speaking before the truce came into effect, said his country was “ready to do everything necessary” to ensure “this silence”. But he pledged that his forces would “respond in kind if there are any violations by Russia”.",
+        "vi": "Ukraine’s President Zelenskyy, speaking before the truce came into effect, said his country was “ready to do everything necessary” to ensure “this silence”. But he pledged that his forces would “respond in kind if there are any violations by Russia”."
+      },
+      {
+        "en": "Russia’s Ministry of Defence issued a similar statement, promising an “appropriate response” to any violation.",
+        "vi": "Russia’s Ministry of Defence issued a similar statement, promising an “appropriate response” to any violation."
+      },
+      {
+        "en": "The two countries agreed to the truces after US President Donald Trump held separate calls with Zelenskyy and President Vladimir Putin of Russia on December 11.",
+        "vi": "The two countries agreed to the truces after US President Donald Trump held separate calls with Zelenskyy and President Vladimir Putin of Russia on December 11."
+      },
+      {
+        "en": "Trump, in a statement on his Truth Social, called the ceasefire a step towards peace.",
+        "vi": "Trump, in a statement on his Truth Social, called the ceasefire a step towards peace."
+      },
+      {
+        "en": "“I expect both sides to fully honor their commitments, and hope that we can build on this progress with the upcoming New Year’s and Orthodox Christmas Ceasefires and, ultimately, bring this terrible War to an END,” he wrote on Wednesday night.",
+        "vi": "“I expect both sides to fully honor their commitments, and hope that we can build on this progress with the upcoming New Year’s and Orthodox Christmas Ceasefires and, ultimately, bring this terrible War to an END,” he wrote on Wednesday night."
+      },
+      {
+        "en": "Despite the holiday truces, US-led negotiations have made no progress towards a permanent end to Europe’s worst conflict since World War II.",
+        "vi": "Despite the holiday truces, US-led negotiations have made no progress towards a permanent end to Europe’s worst conflict since World War II."
+      },
+      {
+        "en": "Get instant alerts and updates based on your interests. Be the first to know when big stories happen.",
+        "vi": "Get instant alerts and updates based on your interests. Be the first to know when big stories happen."
+      },
+      {
+        "en": "Trump’s relationship with Zelenskyy has grown increasingly strained. At the Group of 20 summit earlier this month, he accused the Ukrainian leader of dragging out the war and called Putin a “friend”.",
+        "vi": "Trump’s relationship with Zelenskyy has grown increasingly strained. At the Group of 20 summit earlier this month, he accused the Ukrainian leader of dragging out the war and called Putin a “friend”."
+      },
+      {
+        "en": "Putin has recently hardened his demands for sweeping territorial and political concessions from Ukraine. At his annual year-end televised conference this month, he declined to say when the war might end.",
+        "vi": "Putin has recently hardened his demands for sweeping territorial and political concessions from Ukraine. At his annual year-end televised conference this month, he declined to say when the war might end."
+      },
+      {
+        "en": "Kaja Kallas, the European Union’s top diplomat, said the “world will be watching how Russia respects” the agreement.",
+        "vi": "Kaja Kallas, the European Union’s top diplomat, said the “world will be watching how Russia respects” the agreement."
+      },
+      {
+        "en": "“The Kremlin’s brutality is on full display, even on the eve of Christmas,” she wrote on X. “There must be no impunity for Russia’s crimes.”",
+        "vi": "“The Kremlin’s brutality is on full display, even on the eve of Christmas,” she wrote on X. “There must be no impunity for Russia’s crimes.”"
+      },
+      {
+        "en": "Hundreds of thousands of people have been killed since Russia invaded in February 2022. Millions more have been forced from their homes in eastern and southern Ukraine, which has been devastated by the fighting.",
+        "vi": "Hundreds of thousands of people have been killed since Russia invaded in February 2022. Millions more have been forced from their homes in eastern and southern Ukraine, which has been devastated by the fighting."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-aljazeera-afficsourcerss",
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
