@@ -1,5 +1,101 @@
 [
   {
+    "id": "bot-npr-yaidatacenters",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "tech"
+    ],
+    "date": "2026-12-24",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+    "titleEn": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
+    "titleVi": "Bầu trời đêm sẽ thay đổi đáng kể nếu SpaceX ra mắt 1 triệu trung tâm dữ liệu AI",
+    "summaryVi": "Với 17.000 vệ tinh đã hoạt động trên quỹ đạo, những vệt chúng để lại trong các bức ảnh chụp từ kính thiên văn trên mặt đất đã có tác động đến thiên văn học. Sự ...",
+    "paragraphs": [
+      {
+        "en": "With 17,000 satellites already in orbit, the streaks they leave in photographs from ground-based telescopes are already having an impact on astronomy. An exponential jump from data centers in space could make the situation much worse.",
+        "vi": "Với 17.000 vệ tinh đã hoạt động trên quỹ đạo, những vệt chúng để lại trong các bức ảnh chụp từ kính thiên văn trên mặt đất đã có tác động đến thiên văn học. Sự nhảy vọt theo cấp số nhân từ các trung tâm dữ liệu trong không gian có thể khiến tình hình trở nên tồi tệ hơn nhiều."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-thefourseasons",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-24",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/24/nx-s1-6088794/remembering-frankie-valli-the-falsetto-voiced-frontman-of-the-four-seasons",
+    "titleEn": "Remembering Frankie Valli, the falsetto-voiced frontman of The Four Seasons",
+    "titleVi": "Tưởng nhớ Frankie Valli, thủ lĩnh giọng giả của The Four Seasons",
+    "summaryVi": "Valli, qua đời ngày 20 tháng 12, có hàng chục ca khúc lọt vào top 40 hit trong thập niên 1960 và 70, trong đó có \"Sherry\" và \"Big Girls Don't Cry\". Cuộc đời của...",
+    "paragraphs": [
+      {
+        "en": "Valli, who died Dec. 20, had dozens of top 40 hits in the 1960s and '70s, including \"Sherry\" and \"Big Girls Don't Cry.\" His life inspired the Broadway hit Jersey Boys . Originally broadcast in 2007.",
+        "vi": "Valli, qua đời ngày 20 tháng 12, có hàng chục ca khúc lọt vào top 40 hit trong thập niên 1960 và 70, trong đó có \"Sherry\" và \"Big Girls Don't Cry\". Cuộc đời của ông đã truyền cảm hứng cho vở nhạc kịch Jersey Boys của Broadway. Được phát sóng lần đầu vào năm 2007."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-24",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss",
+    "titleEn": "Holiday travellers face delays as storms sweep across US",
+    "titleVi": "Du khách đi nghỉ phải đối mặt với sự chậm trễ khi bão quét qua nước Mỹ",
+    "summaryVi": "Thời tiết mùa đông khắc nghiệt đang làm gián đoạn việc đi lại khắp các vùng của Hoa Kỳ trước kỳ nghỉ lễ Giáng sinh....",
+    "paragraphs": [
+      {
+        "en": "Severe winter weather is disrupting travel across parts of the United States ahead of the Christmas holiday.",
+        "vi": "Thời tiết mùa đông khắc nghiệt đang làm gián đoạn việc đi lại khắp các vùng của Hoa Kỳ trước kỳ nghỉ lễ Giáng sinh."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-24",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
+    "titleEn": "Death toll from Nepal flood disaster rises to 4,568",
+    "titleVi": "Số người chết vì thảm họa lũ lụt ở Nepal tăng lên 4.568",
+    "summaryVi": "Ít nhất 541 người, trong đó có 38 người nước ngoài, nằm trong số những người được tuyên bố đã chết sau trận lụt tháng 8....",
+    "paragraphs": [
+      {
+        "en": "At least 541 people, including 38 ⁠foreigners, are among those who have been declared ​dead after August floods.",
+        "vi": "Ít nhất 541 người, trong đó có 38 người nước ngoài, nằm trong số những người được tuyên bố đã chết sau trận lụt tháng 8."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-ebelow5dollars",
     "source": "NPR News",
     "sourceKey": "npr",
