@@ -4,6 +4,171 @@
     "source": "BBC News",
     "sourceKey": "bbc",
     "topics": [
+      "economy",
+      "society"
+    ],
+    "date": "2026-12-24",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+    "titleEn": "US and China agree to extend trade truce by six months",
+    "titleVi": "US and China agree to extend trade truce by six months",
+    "summaryVi": "* Home * News * Sport * Earth * Reel * Worklife * Travel * Culture * Future * Music * TV * Weather * Sounds...",
+    "paragraphs": [
+      {
+        "en": "* Home * News * Sport * Earth * Reel * Worklife * Travel * Culture * Future * Music * TV * Weather * Sounds",
+        "vi": "* Home * News * Sport * Earth * Reel * Worklife * Travel * Culture * Future * Music * TV * Weather * Sounds"
+      },
+      {
+        "en": "* Home * Climate * World * US & Canada * UK * Business * Tech * Science * Entertainment & Arts * Health",
+        "vi": "* Home * Climate * World * US & Canada * UK * Business * Tech * Science * Entertainment & Arts * Health"
+      },
+      {
+        "en": "* Business * New Tech Economy * Artificial Intelligence * Technology of Business * Africa Business * Paths to Success",
+        "vi": "* Business * New Tech Economy * Artificial Intelligence * Technology of Business * Africa Business * Paths to Success"
+      },
+      {
+        "en": "The US and China have agreed to extend their trade truce by six months, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on Wednesday.",
+        "vi": "The US and China have agreed to extend their trade truce by six months, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on Wednesday."
+      },
+      {
+        "en": "The pair said in a statement that the extension \"avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries\".",
+        "vi": "The pair said in a statement that the extension \"avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries\"."
+      },
+      {
+        "en": "The move comes as US President Donald Trump weighs whether to approve a sweeping bipartisan law to tighten restrictions on advanced American semiconductor exports - a proposal that Beijing has criticised.",
+        "vi": "The move comes as US President Donald Trump weighs whether to approve a sweeping bipartisan law to tighten restrictions on advanced American semiconductor exports - a proposal that Beijing has criticised."
+      },
+      {
+        "en": "China has yet to comment on the agreement. The BBC has contacted the Chinese embassy in Washington DC for comment.",
+        "vi": "China has yet to comment on the agreement. The BBC has contacted the Chinese embassy in Washington DC for comment."
+      },
+      {
+        "en": "Bessent posted on X that Washington's relationship with Beijing was \"the strongest it has ever been\" on the back of four \"historic\" meetings with President Xi Jinping.",
+        "vi": "Bessent posted on X that Washington's relationship with Beijing was \"the strongest it has ever been\" on the back of four \"historic\" meetings with President Xi Jinping."
+      },
+      {
+        "en": "\"We will continue to work with our Chinese counterparts to deliver a trading relationship that brings more production back to the US, while safeguarding our national security,\" Bessent wrote.",
+        "vi": "\"We will continue to work with our Chinese counterparts to deliver a trading relationship that brings more production back to the US, while safeguarding our national security,\" Bessent wrote."
+      },
+      {
+        "en": "Trump said during an agricultural event in Florida on Wednesday that the six-month extension would help \"avoid further escalation\" and allow the US to \"continue our unprecedented progress\".",
+        "vi": "Trump said during an agricultural event in Florida on Wednesday that the six-month extension would help \"avoid further escalation\" and allow the US to \"continue our unprecedented progress\"."
+      },
+      {
+        "en": "The truce extension would also be great for farmers,Trump said during a signing of a new law that will expand access to loans and other measures for American producers.",
+        "vi": "The truce extension would also be great for farmers,Trump said during a signing of a new law that will expand access to loans and other measures for American producers."
+      },
+      {
+        "en": "Beijing had previously agreed to buy more US agricultural products as part of a truce agreement with the White House.",
+        "vi": "Beijing had previously agreed to buy more US agricultural products as part of a truce agreement with the White House."
+      },
+      {
+        "en": "The latest agreement was\"good for China, and it's good for us because China's our number one buyer, and they're going to buy now more than they've ever bought before,\" Trump said.",
+        "vi": "The latest agreement was\"good for China, and it's good for us because China's our number one buyer, and they're going to buy now more than they've ever bought before,\" Trump said."
+      },
+      {
+        "en": "US Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer pictured in September",
+        "vi": "US Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer pictured in September"
+      },
+      {
+        "en": "The president has long argued that tariffs would address trade imbalances between the US and its economic partners.",
+        "vi": "The president has long argued that tariffs would address trade imbalances between the US and its economic partners."
+      },
+      {
+        "en": "Last year, the US bought more than $200bn more goods from China than it sold to it, down by roughly half from its 2018 peak.",
+        "vi": "Last year, the US bought more than $200bn more goods from China than it sold to it, down by roughly half from its 2018 peak."
+      },
+      {
+        "en": "The extension means that the trade truce agreement struck by the sides in South Korea in October 2025 will now stay in place until at least 10 July next year.",
+        "vi": "The extension means that the trade truce agreement struck by the sides in South Korea in October 2025 will now stay in place until at least 10 July next year."
+      },
+      {
+        "en": "The sides had agreed to a substantial reduction in tariffs between the world's two biggest economies as well as the removal of export controls that threatened to impair global economic growth.",
+        "vi": "The sides had agreed to a substantial reduction in tariffs between the world's two biggest economies as well as the removal of export controls that threatened to impair global economic growth."
+      },
+      {
+        "en": "Under the deal, Beijing agreed to buy US agricultural goods as well as to suspend export restrictions on rare earths, which are essential for most technology manufacturing and of which China refines 90% of global supplies.",
+        "vi": "Under the deal, Beijing agreed to buy US agricultural goods as well as to suspend export restrictions on rare earths, which are essential for most technology manufacturing and of which China refines 90% of global supplies."
+      },
+      {
+        "en": "The latest extension will be useful to both sides given this week's new export controls on computer chips that Congress passed, former Assistant US Trade Representative for China Jeff Moon told the BBC.",
+        "vi": "The latest extension will be useful to both sides given this week's new export controls on computer chips that Congress passed, former Assistant US Trade Representative for China Jeff Moon told the BBC."
+      },
+      {
+        "en": "Trump has so far declined to commit to signing the export control legislation that would restrict sales of the most advanced American AI chips abroad.",
+        "vi": "Trump has so far declined to commit to signing the export control legislation that would restrict sales of the most advanced American AI chips abroad."
+      },
+      {
+        "en": "Semiconductors are at the centre of the US and China's technology race as chips power AI development, modern military systems and economic competitiveness.",
+        "vi": "Semiconductors are at the centre of the US and China's technology race as chips power AI development, modern military systems and economic competitiveness."
+      },
+      {
+        "en": "The US president would need time to work out an arrangement with Beijing and prevent retaliation, Moon said.",
+        "vi": "The US president would need time to work out an arrangement with Beijing and prevent retaliation, Moon said."
+      },
+      {
+        "en": "Beijing, meanwhile, wants the time because it believes Trump has temporarily lost control of US export policy, but could gradually blunt Congress' tougher measures through weak enforcement, Moon added.",
+        "vi": "Beijing, meanwhile, wants the time because it believes Trump has temporarily lost control of US export policy, but could gradually blunt Congress' tougher measures through weak enforcement, Moon added."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "tech"
+    ],
+    "date": "2026-12-24",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
+    "titleEn": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+    "titleVi": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+    "summaryVi": "Elon Musk's company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service....",
+    "paragraphs": [
+      {
+        "en": "Elon Musk's company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service.",
+        "vi": "Elon Musk's company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-24",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
+    "titleEn": "US judge halts Trump administration’s bid to expel Somali refugees",
+    "titleVi": "US judge halts Trump administration’s bid to expel Somali refugees",
+    "summaryVi": "Campaigners welcome stay order, describing the administration's bid to expel Somali refugees as a 'baseless attack'....",
+    "paragraphs": [
+      {
+        "en": "Campaigners welcome stay order, describing the administration's bid to expel Somali refugees as a 'baseless attack'.",
+        "vi": "Campaigners welcome stay order, describing the administration's bid to expel Somali refugees as a 'baseless attack'."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
       "politics",
       "tech"
     ],
