@@ -1,5 +1,77 @@
 [
   {
+    "id": "bot-npr-rainsandfloods",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "economy"
+    ],
+    "date": "2026-12-24",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
+    "titleEn": "Small fixes helping cities like New York recover faster from heavy rains and floods",
+    "titleVi": "Small fixes helping cities like New York recover faster from heavy rains and floods",
+    "summaryVi": "Expanding sewer capacity is costly and time consuming. But smaller fixes, like raised steps at subway entrances, sidewalk rain gardens and a rake in the right h...",
+    "paragraphs": [
+      {
+        "en": "Expanding sewer capacity is costly and time consuming. But smaller fixes, like raised steps at subway entrances, sidewalk rain gardens and a rake in the right hands can make a difference.",
+        "vi": "Expanding sewer capacity is costly and time consuming. But smaller fixes, like raised steps at subway entrances, sidewalk rain gardens and a rake in the right hands can make a difference."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "economy"
+    ],
+    "date": "2026-12-24",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
+    "titleEn": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
+    "titleVi": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
+    "summaryVi": "Al Jazeera’s Nida Ibrahim reflects on Christmas Eve in her hometown of Bethlehem, in the occupied West Bank....",
+    "paragraphs": [
+      {
+        "en": "Al Jazeera’s Nida Ibrahim reflects on Christmas Eve in her hometown of Bethlehem, in the occupied West Bank.",
+        "vi": "Al Jazeera’s Nida Ibrahim reflects on Christmas Eve in her hometown of Bethlehem, in the occupied West Bank."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-24",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
+    "titleEn": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
+    "titleVi": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
+    "summaryVi": "Iraqi gov't reports 'explosion' in Jurf al-Sakhar while security sources say Kataib Hezbollah members killed....",
+    "paragraphs": [
+      {
+        "en": "Iraqi gov't reports 'explosion' in Jurf al-Sakhar while security sources say Kataib Hezbollah members killed.",
+        "vi": "Iraqi gov't reports 'explosion' in Jurf al-Sakhar while security sources say Kataib Hezbollah members killed."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-aljazeera-afficsourcerss",
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
