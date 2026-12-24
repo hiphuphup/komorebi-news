@@ -4,6 +4,164 @@
     "source": "BBC News",
     "sourceKey": "bbc",
     "topics": [
+      "politics",
+      "tech"
+    ],
+    "date": "2026-12-24",
+    "readTime": "11 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+    "titleVi": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+    "summaryVi": "Elon Musk's SpaceX on Wednesday has said it imposed speed limits on ‌its internet satellite service Starlink in Ukraine in October, claiming the country had vio...",
+    "paragraphs": [
+      {
+        "en": "Elon Musk's SpaceX on Wednesday has said it imposed speed limits on ‌its internet satellite service Starlink in Ukraine in October, claiming the country had violated the terms of its contract with the US government.",
+        "vi": "Elon Musk's SpaceX on Wednesday has said it imposed speed limits on ‌its internet satellite service Starlink in Ukraine in October, claiming the country had violated the terms of its contract with the US government."
+      },
+      {
+        "en": "The restrictions remain in place in Ukrainian territories occupied by Russia, according to SpaceX and Ukraine.",
+        "vi": "The restrictions remain in place in Ukrainian territories occupied by Russia, according to SpaceX and Ukraine."
+      },
+      {
+        "en": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity during its war with Russia.",
+        "vi": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity during its war with Russia."
+      },
+      {
+        "en": "SpaceX said the US Air Force had confirmed that imposing caps on the speed of the service in Ukraine was \"consistent with our contractual obligations,\" a claim the BBC has asked the US Department of Defense to confirm.",
+        "vi": "SpaceX said the US Air Force had confirmed that imposing caps on the speed of the service in Ukraine was \"consistent with our contractual obligations,\" a claim the BBC has asked the US Department of Defense to confirm."
+      },
+      {
+        "en": "Starlink has become a vital tool for Ukraine's defense. It uses the SpaceX technology for internet access that allows it to fight Russia's jet-powered drones.",
+        "vi": "Starlink has become a vital tool for Ukraine's defense. It uses the SpaceX technology for internet access that allows it to fight Russia's jet-powered drones."
+      },
+      {
+        "en": "The Chargé d'Affaires at the Ukrainian Embassy in Washington, Denys Sienik, told the BBC that its understanding had been that \"the use case involving low-speed aerial platforms\" was permitted under its contract. Prior to the speed restrictions, it had received no communications suggesting the systems were being misused.",
+        "vi": "The Chargé d'Affaires at the Ukrainian Embassy in Washington, Denys Sienik, told the BBC that its understanding had been that \"the use case involving low-speed aerial platforms\" was permitted under its contract. Prior to the speed restrictions, it had received no communications suggesting the systems were being misused."
+      },
+      {
+        "en": "Ukraine said it has asked SpaceX and the US military for clarity on the issue.",
+        "vi": "Ukraine said it has asked SpaceX and the US military for clarity on the issue."
+      },
+      {
+        "en": "\"While it is for the US Air Force Programme Office to assess and comment on compliance with the contract between the US Air Force and SpaceX, Ukraine has approached both parties on multiple occasions with a proposal to discuss the matter and seek clarification,\" Sienik said.",
+        "vi": "\"While it is for the US Air Force Programme Office to assess and comment on compliance with the contract between the US Air Force and SpaceX, Ukraine has approached both parties on multiple occasions with a proposal to discuss the matter and seek clarification,\" Sienik said."
+      },
+      {
+        "en": "\"The Ukrainian side has also expressed its readiness to engage in immediate consultations should any contractual or technical adjustments be necessary.\"",
+        "vi": "\"The Ukrainian side has also expressed its readiness to engage in immediate consultations should any contractual or technical adjustments be necessary.\""
+      },
+      {
+        "en": "The Department of Defense did not respond to BBC inquiries asking for verification of SpaceX's claim that the throttling of Starlink speeds in Ukraine had been in line with contractual obligations.",
+        "vi": "The Department of Defense did not respond to BBC inquiries asking for verification of SpaceX's claim that the throttling of Starlink speeds in Ukraine had been in line with contractual obligations."
+      },
+      {
+        "en": "SpaceX said it stopped limiting Ukraine's Starlink usage after it became clear that some of the drone activity was aimed at protecting territory that remains under Ukrainian control.",
+        "vi": "SpaceX said it stopped limiting Ukraine's Starlink usage after it became clear that some of the drone activity was aimed at protecting territory that remains under Ukrainian control."
+      },
+      {
+        "en": "It continues to impose a limit in Russian-controlled parts of Ukraine to try and \"prevent the use of the Starlink network for offensive drone operations,\" the company added.",
+        "vi": "It continues to impose a limit in Russian-controlled parts of Ukraine to try and \"prevent the use of the Starlink network for offensive drone operations,\" the company added."
+      },
+      {
+        "en": "Sienik said that Russia's occupation does not alter the legal status of those territories as part of Ukraine.",
+        "vi": "Sienik said that Russia's occupation does not alter the legal status of those territories as part of Ukraine."
+      },
+      {
+        "en": "\"Unfortunately, the introduction of these restrictions coincided with a significant escalation of Russian aerial attacks against Ukraine,\" Sienik said. He cited United Nations data showing more than 14,000 civilian casualties were recorded between June and November 2026 - a 76 percent increase compared with the same period last year.",
+        "vi": "\"Unfortunately, the introduction of these restrictions coincided with a significant escalation of Russian aerial attacks against Ukraine,\" Sienik said. He cited United Nations data showing more than 14,000 civilian casualties were recorded between June and November 2026 - a 76 percent increase compared with the same period last year."
+      },
+      {
+        "en": "The company's briefing on Wednesday comes as Musk and SpaceX prepare for more scrutiny from Congress which will soon be controlled by Democrats.",
+        "vi": "The company's briefing on Wednesday comes as Musk and SpaceX prepare for more scrutiny from Congress which will soon be controlled by Democrats."
+      },
+      {
+        "en": "In October, after Ukrainian President Volodymyr Zelensky said the unexpected throttling of service hindered operations for days, Democrat Senator Richard Blumenthal responded by launching an inquiry into the US government's dependence on SpaceX.",
+        "vi": "In October, after Ukrainian President Volodymyr Zelensky said the unexpected throttling of service hindered operations for days, Democrat Senator Richard Blumenthal responded by launching an inquiry into the US government's dependence on SpaceX."
+      },
+      {
+        "en": "SpaceX said on Wednesday that it \"has fully briefed members of Congress in both chambers and relevant Committees on a bipartisan basis on this matter.\"",
+        "vi": "SpaceX said on Wednesday that it \"has fully briefed members of Congress in both chambers and relevant Committees on a bipartisan basis on this matter.\""
+      },
+      {
+        "en": "And last week, Musk was pictured socialising with Russian Foreign Minister Sergey Lavrov at the G20, hosted by the US at President Donald Trump's Doral resort.",
+        "vi": "And last week, Musk was pictured socialising with Russian Foreign Minister Sergey Lavrov at the G20, hosted by the US at President Donald Trump's Doral resort."
+      },
+      {
+        "en": "In October, Musk said he restricted Ukraine's access to Starlink on grounds it violated the company's terms of service, which bans its use for military activity.",
+        "vi": "In October, Musk said he restricted Ukraine's access to Starlink on grounds it violated the company's terms of service, which bans its use for military activity."
+      },
+      {
+        "en": "Trump then said he told the Tesla and X owner to \"put it back\", after repeatedly denying that he had instructed Musk to limit the service.",
+        "vi": "Trump then said he told the Tesla and X owner to \"put it back\", after repeatedly denying that he had instructed Musk to limit the service."
+      },
+      {
+        "en": "SpaceX maintains that \"no corporation in the world has done more to support Ukraine.\"",
+        "vi": "SpaceX maintains that \"no corporation in the world has done more to support Ukraine.\""
+      },
+      {
+        "en": "Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.",
+        "vi": "Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-24",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
+    "titleEn": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
+    "titleVi": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
+    "summaryVi": "Anwar Ibrahim clings on to power after Barisan Nasional quits, but faces turbulent months and a tough election by 2028....",
+    "paragraphs": [
+      {
+        "en": "Anwar Ibrahim clings on to power after Barisan Nasional quits, but faces turbulent months and a tough election by 2028.",
+        "vi": "Anwar Ibrahim clings on to power after Barisan Nasional quits, but faces turbulent months and a tough election by 2028."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "economy",
+      "politics"
+    ],
+    "date": "2026-12-24",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
+    "titleEn": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+    "titleVi": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+    "summaryVi": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz....",
+    "paragraphs": [
+      {
+        "en": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.",
+        "vi": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
       "society"
     ],
     "date": "2026-12-23",
