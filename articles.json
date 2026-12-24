@@ -1,5 +1,265 @@
 [
   {
+    "id": "bot-npr-ebelow5dollars",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-24",
+    "readTime": "8 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
+    "titleEn": "Diesel falls below $5 a gallon for the first time in months",
+    "titleVi": "Diesel falls below $5 a gallon for the first time in months",
+    "summaryVi": "Nicholson Francios pumps diesel fuel into his tractor-trailer at a truck stop on September 11, 2026 in Miami, Florida. Joe Raedle//Getty Imageshide caption...",
+    "paragraphs": [
+      {
+        "en": "Nicholson Francios pumps diesel fuel into his tractor-trailer at a truck stop on September 11, 2026 in Miami, Florida. Joe Raedle//Getty Imageshide caption",
+        "vi": "Nicholson Francios pumps diesel fuel into his tractor-trailer at a truck stop on September 11, 2026 in Miami, Florida. Joe Raedle//Getty Imageshide caption"
+      },
+      {
+        "en": "_Stay up to date with our_ Up First _newsletter, sent every weekday morning._",
+        "vi": "_Stay up to date with our_ Up First _newsletter, sent every weekday morning._"
+      },
+      {
+        "en": "The price of diesel peaked this year at $6.52 a gallon in September, but it's been declining ever since — and falling rapidly in the past few weeks.",
+        "vi": "The price of diesel peaked this year at $6.52 a gallon in September, but it's been declining ever since — and falling rapidly in the past few weeks."
+      },
+      {
+        "en": "The national average today is $4.9881, and that's down about 20 cents in the past week, according to AAA. That's still high by historical standards — at this time last year, a gallon cost $3.5886.",
+        "vi": "The national average today is $4.9881, and that's down about 20 cents in the past week, according to AAA. That's still high by historical standards — at this time last year, a gallon cost $3.5886."
+      },
+      {
+        "en": "But it's a reprieve for American industry. Most of the nation's trucks, trains, and agricultural equipment rely on diesel.",
+        "vi": "But it's a reprieve for American industry. Most of the nation's trucks, trains, and agricultural equipment rely on diesel."
+      },
+      {
+        "en": "Why is the price falling now? \"This is largely supply driven,\" Claudio Galimberti, chief economist at Rystad Energy, wrote in an email to NPR.",
+        "vi": "Why is the price falling now? \"This is largely supply driven,\" Claudio Galimberti, chief economist at Rystad Energy, wrote in an email to NPR."
+      },
+      {
+        "en": "While the Strait of Hormuz still remains largely blocked, there's a lot more oil coming out of the Middle East, via pipelines. So much more, in fact, that crude oil exports from the Middle East have mostly recovered to their pre-war levels (except for around Iran), reported Kpler, which tracks cargo ships.",
+        "vi": "While the Strait of Hormuz still remains largely blocked, there's a lot more oil coming out of the Middle East, via pipelines. So much more, in fact, that crude oil exports from the Middle East have mostly recovered to their pre-war levels (except for around Iran), reported Kpler, which tracks cargo ships."
+      },
+      {
+        "en": "Also, more diesel is being made _._ Refineries have been running at record-high capacity for months; at times, they have tinkered with their own operations to produce more diesel to help ease the global supply crunch. Refineries also undergo annual fall maintenance, a period that ended in mid-November. Now, all of that is paying off in the form of more oil getting refined into diesel, which lowers prices.",
+        "vi": "Also, more diesel is being made _._ Refineries have been running at record-high capacity for months; at times, they have tinkered with their own operations to produce more diesel to help ease the global supply crunch. Refineries also undergo annual fall maintenance, a period that ended in mid-November. Now, all of that is paying off in the form of more oil getting refined into diesel, which lowers prices."
+      },
+      {
+        "en": "\"We are no longer seeing just an easing of the crude oil crisis but also an easing of the diesel crisis itself,\" Galimberti wrote.",
+        "vi": "\"We are no longer seeing just an easing of the crude oil crisis but also an easing of the diesel crisis itself,\" Galimberti wrote."
+      },
+      {
+        "en": "And finally, there's one more thing: \"Mother Nature,\" said Patrick De Haan, petroleum analyst at GasBuddy, a gas pricing app. \"Weather is probably the smallest role, but it's still a very active one.\"",
+        "vi": "And finally, there's one more thing: \"Mother Nature,\" said Patrick De Haan, petroleum analyst at GasBuddy, a gas pricing app. \"Weather is probably the smallest role, but it's still a very active one.\""
+      },
+      {
+        "en": "The past few months have been unseasonably warm in much of the country. That has meant less demand for heating oil, a close cousin of diesel, most notably in the northeast, where its use is common. \" We're seeing a considerable drop in consumption,\" De Haan said.",
+        "vi": "The past few months have been unseasonably warm in much of the country. That has meant less demand for heating oil, a close cousin of diesel, most notably in the northeast, where its use is common. \" We're seeing a considerable drop in consumption,\" De Haan said."
+      },
+      {
+        "en": "The price of diesel began climbing when the U.S. and Israel went to war with Iran in February. But it has also been affected by the war in Ukraine. This year, Ukraine stepped up its attacks on Russian oil refineries, seeking to cut off a source of Russia's war funding. That's taken about 50% of Russia's refining capacity offline, according to the International Energy Agency. And because Russia produces so much of the world's diesel, that's meant an even smaller supply, which contributed to rising prices.",
+        "vi": "The price of diesel began climbing when the U.S. and Israel went to war with Iran in February. But it has also been affected by the war in Ukraine. This year, Ukraine stepped up its attacks on Russian oil refineries, seeking to cut off a source of Russia's war funding. That's taken about 50% of Russia's refining capacity offline, according to the International Energy Agency. And because Russia produces so much of the world's diesel, that's meant an even smaller supply, which contributed to rising prices."
+      },
+      {
+        "en": "While those refinery strikes continue, De Haan said, \"U.S. refineries are operating at such high rates that it's partially obfuscating the refinery attacks on Russia.\"",
+        "vi": "While those refinery strikes continue, De Haan said, \"U.S. refineries are operating at such high rates that it's partially obfuscating the refinery attacks on Russia.\""
+      },
+      {
+        "en": "But of course, the price of diesel could always tick back up again. The conflict in the Middle East could escalate; for example, Iran could threaten the pipelines that have been carrying oil out of the region.",
+        "vi": "But of course, the price of diesel could always tick back up again. The conflict in the Middle East could escalate; for example, Iran could threaten the pipelines that have been carrying oil out of the region."
+      },
+      {
+        "en": "\"The coast is not clear. The geopolitical tensions are still ongoing,\" De Haan said. \"There's still a lot of risk there that is going to carry into 2027.\"",
+        "vi": "\"The coast is not clear. The geopolitical tensions are still ongoing,\" De Haan said. \"There's still a lot of risk there that is going to carry into 2027.\""
+      },
+      {
+        "en": "Global weather could also be a factor. As Jaime Brito, head of Dow Jones Energy said, there could be \"a sudden, hard and lasting freeze in the U.S. or Europe\" that would spike heating oil and diesel demand.",
+        "vi": "Global weather could also be a factor. As Jaime Brito, head of Dow Jones Energy said, there could be \"a sudden, hard and lasting freeze in the U.S. or Europe\" that would spike heating oil and diesel demand."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-24",
+    "readTime": "6 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria?traffic_source=rss",
+    "titleEn": "Church vandalised ahead of Christmas in Syria",
+    "titleVi": "Church vandalised ahead of Christmas in Syria",
+    "summaryVi": "Sign upEnrich your Al Jazeera experience by signing in or creating an account....",
+    "paragraphs": [
+      {
+        "en": "Sign upEnrich your Al Jazeera experience by signing in or creating an account.",
+        "vi": "Sign upEnrich your Al Jazeera experience by signing in or creating an account."
+      },
+      {
+        "en": "* Middle East * Africa * Asia * US & Canada * Latin America * Europe * Asia Pacific",
+        "vi": "* Middle East * Africa * Asia * US & Canada * Latin America * Europe * Asia Pacific"
+      },
+      {
+        "en": "* Explained * Sport * Opinion * Video * Interactives * More Show more sections",
+        "vi": "* Explained * Sport * Opinion * Video * Interactives * More Show more sections"
+      },
+      {
+        "en": "* Originals * Features * Economy * Human Rights * Climate Crisis * Investigations * In Pictures * Science & Technology * Podcasts * Travel * Sponsored Content",
+        "vi": "* Originals * Features * Economy * Human Rights * Climate Crisis * Investigations * In Pictures * Science & Technology * Podcasts * Travel * Sponsored Content"
+      },
+      {
+        "en": "* US-Israel war on Iran * Yemen conflict * Middle East * Africa * Asia * Asia Pacific * Europe * Latin America * US & Canada",
+        "vi": "* US-Israel war on Iran * Yemen conflict * Middle East * Africa * Asia * Asia Pacific * Europe * Latin America * US & Canada"
+      },
+      {
+        "en": "Sectarian slogans threatening Syria’s Christians were spray-painted inside the Greek Orthodox Church of Saint George in Jdeidet Artouz, Rural Damascus. The Nativity scene was vandalised and the Christmas tree set on fire ahead of the Christmas holidays.",
+        "vi": "Sectarian slogans threatening Syria’s Christians were spray-painted inside the Greek Orthodox Church of Saint George in Jdeidet Artouz, Rural Damascus. The Nativity scene was vandalised and the Christmas tree set on fire ahead of the Christmas holidays."
+      },
+      {
+        "en": "[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Faje.news%2Fw8a2ua)[](https://twitter.com/intent/tweet?text=Church%20vandalised%20ahead%20of%20Christmas%20in%20Syria&source=sharethiscom&related=sharethis&via=AJEnglish&url=https%3A%2F%2Faje.news%2Fw8a2ua)[](whatsapp://send?text=https%3A%2F%2Faje.news%2Fw8a2ua)[](https://aje.news/w8a2ua)",
+        "vi": "[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Faje.news%2Fw8a2ua)[](https://twitter.com/intent/tweet?text=Church%20vandalised%20ahead%20of%20Christmas%20in%20Syria&source=sharethiscom&related=sharethis&via=AJEnglish&url=https%3A%2F%2Faje.news%2Fw8a2ua)[](whatsapp://send?text=https%3A%2F%2Faje.news%2Fw8a2ua)[](https://aje.news/w8a2ua)"
+      },
+      {
+        "en": "* ### Chilean police clash with protestors over copper mine spill Video Duration 00 minutes 57 seconds 00:57 * ### Trump signs $1.4 trillion farm bill into law Video Duration 00 minutes 50 seconds 00:50 * ### Bolivia floods destroy homes as El Nino brings heavy rains Video Duration 01 minutes 06 seconds 01:06 * ### Catherine Pollard becomes first woman to lead UN on interim basis Video Duration 01 minutes 21 seconds 01:21 * ### Zelenskyy condemns Russian strikes ahead of Christmas ceasefire Video Duration 00 minutes 48 seconds 00:48 * ### Baby Jesus painted in a keffiyeh on Bethlehem separation wall Video Duration 01 minutes 48 seconds 01:48 * ### Why are Democrats calling out Trump’s $25m Red Cross building deal? Video Duration 02 minutes 34 seconds 02:34",
+        "vi": "* ### Chilean police clash with protestors over copper mine spill Video Duration 00 minutes 57 seconds 00:57 * ### Trump signs $1.4 trillion farm bill into law Video Duration 00 minutes 50 seconds 00:50 * ### Bolivia floods destroy homes as El Nino brings heavy rains Video Duration 01 minutes 06 seconds 01:06 * ### Catherine Pollard becomes first woman to lead UN on interim basis Video Duration 01 minutes 21 seconds 01:21 * ### Zelenskyy condemns Russian strikes ahead of Christmas ceasefire Video Duration 00 minutes 48 seconds 00:48 * ### Baby Jesus painted in a keffiyeh on Bethlehem separation wall Video Duration 01 minutes 48 seconds 01:48 * ### Why are Democrats calling out Trump’s $25m Red Cross building deal? Video Duration 02 minutes 34 seconds 02:34"
+      },
+      {
+        "en": "* About Us * Code of Ethics * Terms and Conditions * EU/EEA Regulatory Notice * Privacy Policy * Cookie Policy * Cookie Preferences * Accessibility Statement * Sitemap * Work for us",
+        "vi": "* About Us * Code of Ethics * Terms and Conditions * EU/EEA Regulatory Notice * Privacy Policy * Cookie Policy * Cookie Preferences * Accessibility Statement * Sitemap * Work for us"
+      },
+      {
+        "en": "* Contact Us * User Accounts Help * Advertise with us * Stay Connected * Newsletters * Channel Finder * TV Schedule * Podcasts * Submit a Tip * Paid Partner Content",
+        "vi": "* Contact Us * User Accounts Help * Advertise with us * Stay Connected * Newsletters * Channel Finder * TV Schedule * Podcasts * Submit a Tip * Paid Partner Content"
+      },
+      {
+        "en": "* Al Jazeera Arabic * Al Jazeera English * Al Jazeera Investigative Unit * Al Jazeera Mubasher * Al Jazeera Documentary * Al Jazeera Balkans * AJ+",
+        "vi": "* Al Jazeera Arabic * Al Jazeera English * Al Jazeera Investigative Unit * Al Jazeera Mubasher * Al Jazeera Documentary * Al Jazeera Balkans * AJ+"
+      },
+      {
+        "en": "* Al Jazeera Centre for Studies * Al Jazeera Media Institute * Learn Arabic * Al Jazeera Centre for Public Liberties & Human Rights * Al Jazeera Forum * Al Jazeera Hotel Partners",
+        "vi": "* Al Jazeera Centre for Studies * Al Jazeera Media Institute * Learn Arabic * Al Jazeera Centre for Public Liberties & Human Rights * Al Jazeera Forum * Al Jazeera Hotel Partners"
+      },
+      {
+        "en": "* [](https://www.facebook.com/aljazeera) * [](https://twitter.com/ajenglish) * [](https://www.youtube.com/aljazeeraenglish) * [](https://www.instagram.com/aljazeeraenglish/?hl=en) * [](https://www.aljazeera.com/xml/rss/all.xml) * [](https://bsky.app/profile/aljazeera.com) * [](https://www.tiktok.com/@aljazeeraenglish)",
+        "vi": "* [](https://www.facebook.com/aljazeera) * [](https://twitter.com/ajenglish) * [](https://www.youtube.com/aljazeeraenglish) * [](https://www.instagram.com/aljazeeraenglish/?hl=en) * [](https://www.aljazeera.com/xml/rss/all.xml) * [](https://bsky.app/profile/aljazeera.com) * [](https://www.tiktok.com/@aljazeeraenglish)"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-24",
+    "readTime": "10 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
+    "titleEn": "South Korean students protest against chief justice’s impeachment",
+    "titleVi": "South Korean students protest against chief justice’s impeachment",
+    "summaryVi": "Seoul, South Korea – The unprecedented impeachment of a South Korean Supreme Court chief justice has led to equally unprecedented student protests against the g...",
+    "paragraphs": [
+      {
+        "en": "Seoul, South Korea – The unprecedented impeachment of a South Korean Supreme Court chief justice has led to equally unprecedented student protests against the governing Democratic Party of Korea.",
+        "vi": "Seoul, South Korea – The unprecedented impeachment of a South Korean Supreme Court chief justice has led to equally unprecedented student protests against the governing Democratic Party of Korea."
+      },
+      {
+        "en": "Students who marched on the National Assembly on Wednesday night accused the party and President Lee Jae Myung of trying to intimidate the judiciary into submission by impeaching Chief Justice Cho Hee De.",
+        "vi": "Students who marched on the National Assembly on Wednesday night accused the party and President Lee Jae Myung of trying to intimidate the judiciary into submission by impeaching Chief Justice Cho Hee De."
+      },
+      {
+        "en": "“I think this breakdown of the separation of powers is what leads to dictatorship. That’s the threat,” said Kim Gun Woo of Kookmin University, one of the thousands of students to join the street protest.",
+        "vi": "“I think this breakdown of the separation of powers is what leads to dictatorship. That’s the threat,” said Kim Gun Woo of Kookmin University, one of the thousands of students to join the street protest."
+      },
+      {
+        "en": "“It might be presented as an act of justice. That’s how the Democratic Party might describe it. But in reality, it’s essentially a declaration they intend to take all that power for themselves,” said Yonsei University student Kim Eui Jin, adding, “When power is no longer divided and a one-party dictatorship takes hold, that’s when a country starts to become corrupt and gradually falls apart.”",
+        "vi": "“It might be presented as an act of justice. That’s how the Democratic Party might describe it. But in reality, it’s essentially a declaration they intend to take all that power for themselves,” said Yonsei University student Kim Eui Jin, adding, “When power is no longer divided and a one-party dictatorship takes hold, that’s when a country starts to become corrupt and gradually falls apart.”"
+      },
+      {
+        "en": "The impeachment motion passed by the National Assembly, which is dominated by the Democratic Party, centres on six charges.",
+        "vi": "The impeachment motion passed by the National Assembly, which is dominated by the Democratic Party, centres on six charges."
+      },
+      {
+        "en": "They include Cho’s alleged failure to protect judicial authority during the 2024 martial law crisis and alleged mishandling of an election law case under way against Lee Jae Myung before he became president, which gives him immunity from prosecution while in office.",
+        "vi": "They include Cho’s alleged failure to protect judicial authority during the 2024 martial law crisis and alleged mishandling of an election law case under way against Lee Jae Myung before he became president, which gives him immunity from prosecution while in office."
+      },
+      {
+        "en": "“I think it’s an attempt by President Lee Jae Myung to evade his trials,” said Kim Gun Woo, referring to the election law case, as well as four other criminal trials Lee was involved in that included allegations of perjury and corruption.",
+        "vi": "“I think it’s an attempt by President Lee Jae Myung to evade his trials,” said Kim Gun Woo, referring to the election law case, as well as four other criminal trials Lee was involved in that included allegations of perjury and corruption."
+      },
+      {
+        "en": "Students, who turned out to oppose martial law in 2024, were being cheered on by large crowds of conservative voters who supported martial law.",
+        "vi": "Students, who turned out to oppose martial law in 2024, were being cheered on by large crowds of conservative voters who supported martial law."
+      },
+      {
+        "en": "A number of students sang a song about the 1980 Gwangju Massacre, when pro-democracy demonstrators were violently suppressed by the military.",
+        "vi": "A number of students sang a song about the 1980 Gwangju Massacre, when pro-democracy demonstrators were violently suppressed by the military."
+      },
+      {
+        "en": "Get instant alerts and updates based on your interests. Be the first to know when big stories happen.",
+        "vi": "Get instant alerts and updates based on your interests. Be the first to know when big stories happen."
+      },
+      {
+        "en": "The song is seen as almost an anthem by the Democratic Party, so it was jarring, even to a number of the students, to hear it sung against the party.",
+        "vi": "The song is seen as almost an anthem by the Democratic Party, so it was jarring, even to a number of the students, to hear it sung against the party."
+      },
+      {
+        "en": "“This isn’t about political affiliation or which political side you support. It’s about South Korea’s constitutional order breaking down,” said Yonsei University student Kim.",
+        "vi": "“This isn’t about political affiliation or which political side you support. It’s about South Korea’s constitutional order breaking down,” said Yonsei University student Kim."
+      },
+      {
+        "en": "The Democratic Party first tried to paint the demonstrators as elitist urbanites.",
+        "vi": "The Democratic Party first tried to paint the demonstrators as elitist urbanites."
+      },
+      {
+        "en": "As the protests spread, it cast them as rural and therefore conservative, and more recently as male-dominated.",
+        "vi": "As the protests spread, it cast them as rural and therefore conservative, and more recently as male-dominated."
+      },
+      {
+        "en": "Each attempt appears to have backfired, spurring more students to condemn the impeachment in campus assemblies and take to the streets.",
+        "vi": "Each attempt appears to have backfired, spurring more students to condemn the impeachment in campus assemblies and take to the streets."
+      },
+      {
+        "en": "Even at Chonnam National University, in the party’s heartland, more than 90 percent of students who voted opposed the impeachment.",
+        "vi": "Even at Chonnam National University, in the party’s heartland, more than 90 percent of students who voted opposed the impeachment."
+      },
+      {
+        "en": "In the wake of the impeachment, President Lee’s approval rating fell below 30 percent for the first time. Wednesday’s marchers came from 24 universities, and some from abroad.",
+        "vi": "In the wake of the impeachment, President Lee’s approval rating fell below 30 percent for the first time. Wednesday’s marchers came from 24 universities, and some from abroad."
+      },
+      {
+        "en": "“South Korea is a country where the separation of powers should be a given. But now it’s moving towards a dictatorship. I think this makes no sense,” said Kim Yu Bin, a Korean national studying in the United States.",
+        "vi": "“South Korea is a country where the separation of powers should be a given. But now it’s moving towards a dictatorship. I think this makes no sense,” said Kim Yu Bin, a Korean national studying in the United States."
+      },
+      {
+        "en": "“My voice may not be a particularly loud one, but I wanted to take part and contribute in whatever small way I could,” he said.",
+        "vi": "“My voice may not be a particularly loud one, but I wanted to take part and contribute in whatever small way I could,” he said."
+      },
+      {
+        "en": "Turnout exceeded the expected 5,000 and looks set to grow, with student councils at more universities planning meetings.",
+        "vi": "Turnout exceeded the expected 5,000 and looks set to grow, with student councils at more universities planning meetings."
+      },
+      {
+        "en": "It has 180 days to rule on the impeachment and, if it takes that long, Cho will have retired before the verdict.",
+        "vi": "It has 180 days to rule on the impeachment and, if it takes that long, Cho will have retired before the verdict."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-bbc-Satcampaignrss",
     "source": "BBC News",
     "sourceKey": "bbc",
