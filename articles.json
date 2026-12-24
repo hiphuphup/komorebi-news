@@ -1,5 +1,53 @@
 [
   {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-24",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+    "titleEn": "Two Indian crew missing after tankers struck off Oman coast",
+    "titleVi": "Hai thủy thủ đoàn Ấn Độ mất tích sau khi tàu chở dầu tấn công ngoài khơi bờ biển Oman",
+    "summaryVi": "Các quan chức quân sự Iran cho biết ít nhất ba tàu chở dầu đã tấn công thủy lôi ở eo biển Hormuz hôm thứ Năm....",
+    "paragraphs": [
+      {
+        "en": "Iran's military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
+        "vi": "Các quan chức quân sự Iran cho biết ít nhất ba tàu chở dầu đã tấn công thủy lôi ở eo biển Hormuz hôm thứ Năm."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-24",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss",
+    "titleEn": "Jerusalem Cardinal delivers peace message on Christmas Eve",
+    "titleVi": "Đức Hồng Y Jerusalem đưa ra thông điệp hòa bình vào đêm Giáng sinh",
+    "summaryVi": "Đức Hồng Y Thượng phụ Latinh của Giêrusalem Pierbattista Pizzaballa kêu gọi hòa bình trước lễ Giáng sinh....",
+    "paragraphs": [
+      {
+        "en": "Jerusalem's Latin Patriarch Cardinal Pierbattista Pizzaballa called for peace ahead of Christmas celebrations.",
+        "vi": "Đức Hồng Y Thượng phụ Latinh của Giêrusalem Pierbattista Pizzaballa kêu gọi hòa bình trước lễ Giáng sinh."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-stmasceasefire",
     "source": "NPR News",
     "sourceKey": "npr",
