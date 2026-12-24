@@ -1,5 +1,258 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "economy",
+      "tech"
+    ],
+    "date": "2026-12-24",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+    "titleEn": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+    "titleVi": "'Chúng tôi luôn trong tình trạng cảnh giác chiến đấu': Giáng sinh khó chịu gần tiền tuyến Ukraine khi lệnh ngừng bắn bắt đầu",
+    "summaryVi": "* Trang chủ * Tin tức * Thể thao * Kinh doanh * Công nghệ * Sức khỏe * Văn hóa * Nghệ thuật * Du lịch * Trái đất * Âm thanh * Video * Trực tiếp * Phim tài liệu...",
+    "paragraphs": [
+      {
+        "en": "* Home * News * Sport * Business * Technology * Health * Culture * Arts * Travel * Earth * Audio * Video * Live * Documentaries",
+        "vi": "* Trang chủ * Tin tức * Thể thao * Kinh doanh * Công nghệ * Sức khỏe * Văn hóa * Nghệ thuật * Du lịch * Trái đất * Âm thanh * Video * Trực tiếp * Phim tài liệu"
+      },
+      {
+        "en": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+        "vi": "'Chúng tôi luôn trong tình trạng cảnh giác chiến đấu': Giáng sinh khó chịu gần tiền tuyến Ukraine khi lệnh ngừng bắn bắt đầu"
+      },
+      {
+        "en": "'The silence frightens us': Ceasefire calm unsettles residents of front-line Ukrainian city",
+        "vi": "'Sự im lặng làm chúng tôi sợ hãi': Lệnh ngừng bắn bình tĩnh khiến cư dân thành phố tiền tuyến Ukraine bất ổn"
+      },
+      {
+        "en": "It's the morning of Christmas Eve, hours after the start of a two-day ceasefire between Russia and Ukraine.",
+        "vi": "Đó là buổi sáng đêm Giáng sinh, vài giờ sau khi lệnh ngừng bắn kéo dài hai ngày giữa Nga và Ukraine bắt đầu."
+      },
+      {
+        "en": "In a cramped but tidy underground bunker in the forest outside the north-eastern Ukrainian city of Sumy, soldiers of the country's 68th Airmobile Brigade are hunched over computers and scanning wall-mounted screens for any ceasefire violations.",
+        "vi": "Trong một hầm ngầm chật chội nhưng gọn gàng trong khu rừng bên ngoài thành phố Sumy phía đông bắc Ukraine, các binh sĩ của Lữ đoàn không vận số 68 của nước này đang cúi xuống máy tính và quét màn hình treo tường để phát hiện bất kỳ hành vi vi phạm lệnh ngừng bắn nào."
+      },
+      {
+        "en": "Their Russian opponents are moving around in the so-called \"kill zone\" - 25-30km (16-19 miles) of contested ground where troops spend up to months living in small pits known as foxholes, in constant danger of being hunted down by drones.",
+        "vi": "Đối thủ Nga của họ đang di chuyển xung quanh cái gọi là \"vùng tiêu diệt\" - 25-30km (16-19 dặm) khu vực tranh chấp, nơi quân đội phải dành hàng tháng trời để sống trong những hố nhỏ được gọi là hố cáo, thường xuyên có nguy cơ bị máy bay không người lái truy lùng."
+      },
+      {
+        "en": "Any move towards Ukrainian positions may be interpreted as hostile and a breach of the ceasefire.",
+        "vi": "Bất kỳ động thái nào hướng tới các vị trí của Ukraine có thể bị hiểu là thù địch và vi phạm lệnh ngừng bắn."
+      },
+      {
+        "en": "Major Roman Farat, the 25-year-old battalion commander, says he won't hesitate to act if he feels the Russians are preparing to attack.",
+        "vi": "Thiếu tá Roman Farat, chỉ huy tiểu đoàn 25 tuổi, cho biết anh sẽ không ngần ngại hành động nếu cảm thấy quân Nga đang chuẩn bị tấn công."
+      },
+      {
+        "en": "\"It's silent,\" he tells me. \"At the moment, the enemy is not carrying out any activity on our positions. We haven't observed any significant movement either.\"",
+        "vi": "\"Nó im lặng,\" anh nói với tôi. \"Hiện tại, kẻ thù không thực hiện bất kỳ hoạt động nào trên vị trí của chúng tôi. Chúng tôi cũng không quan sát thấy bất kỳ chuyển động đáng kể nào.\""
+      },
+      {
+        "en": "The first of three short US-brokered truces until 7 January - the date of Orthodox Christmas - took effect at 23:00 on Wednesday (21:00 GMT). So far it has largely held, although both sides have accused each other of violations.",
+        "vi": "Thỏa thuận ngừng bắn ngắn hạn đầu tiên trong số ba thỏa thuận do Hoa Kỳ làm trung gian cho đến ngày 7 tháng 1 - ngày Giáng sinh của Chính thống giáo - có hiệu lực vào lúc 23:00 thứ Tư (21:00 GMT). Cho đến nay, phần lớn thỏa thuận này vẫn được giữ nguyên, mặc dù cả hai bên đều cáo buộc nhau vi phạm."
+      },
+      {
+        "en": "Ukrainian and several European leaders have called for the ceasefires to be extended into a \"full and continuous\" truce between the Christmases.",
+        "vi": "Các nhà lãnh đạo Ukraine và một số nhà lãnh đạo châu Âu đã kêu gọi kéo dài lệnh ngừng bắn thành một lệnh ngừng bắn \"đầy đủ và liên tục\" giữa dịp Giáng sinh."
+      },
+      {
+        "en": "Shortly before this one started, Russia launched more than 80 missiles and 200 drones, killing a 58-year-old woman in Dnipro and setting the Kyiv offices of the International Committee of the Red Cross (ICRC) on fire.",
+        "vi": "Ngay trước khi vụ việc này bắt đầu, Nga đã phóng hơn 80 tên lửa và 200 máy bay không người lái, giết chết một phụ nữ 58 tuổi ở Dnipro và đốt cháy các văn phòng của Ủy ban Chữ thập đỏ Quốc tế (ICRC) ở Kyiv."
+      },
+      {
+        "en": "Near Sumy, too, the forest was echoing to the sound of bombardment in recent days as Russian troops, some using snowmobiles, attempted to infiltrate through Ukrainian lines.",
+        "vi": "Gần Sumy cũng vậy, khu rừng vang vọng tiếng pháo kích trong những ngày gần đây khi quân đội Nga, một số sử dụng xe trượt tuyết, cố gắng xâm nhập qua phòng tuyến của Ukraine."
+      },
+      {
+        "en": "\"We remain on constant combat alert here,\" Maj Farat says. \"We carry out continuous surveillance and report any enemy build-up.\"",
+        "vi": "Thiếu tá Farat nói: “Chúng tôi vẫn luôn trong tình trạng cảnh giác chiến đấu ở đây”. \"Chúng tôi thực hiện giám sát liên tục và báo cáo bất kỳ sự gia tăng hoạt động nào của kẻ thù.\""
+      },
+      {
+        "en": "As he speaks, surveillance drones fly along tree lines and open fields, checking for movement.",
+        "vi": "Khi anh ấy nói, máy bay không người lái giám sát bay dọc theo hàng cây và cánh đồng trống, kiểm tra chuyển động."
+      },
+      {
+        "en": "The feed from one briefly zooms into a muddy pit where Russian soldiers are thought to be hiding.",
+        "vi": "Nguồn cấp dữ liệu từ một người nhanh chóng phóng to một hố bùn nơi binh lính Nga được cho là đang ẩn náu."
+      },
+      {
+        "en": "In the absence of a ceasefire, anyone rash enough to show himself for more than a few minutes runs the risk of being killed from above.",
+        "vi": "Trong trường hợp không có lệnh ngừng bắn, bất kỳ ai liều lĩnh xuất hiện trong hơn vài phút sẽ có nguy cơ bị giết từ trên cao."
+      },
+      {
+        "en": "Maj Farat smiles at the mention of US President Donald Trump's bold prediction on Truth Social that \"today marks an important step toward PEACE.\"",
+        "vi": "Thiếu tướng Farat mỉm cười khi đề cập đến dự đoán táo bạo của Tổng thống Mỹ Donald Trump về Truth Social rằng \"ngày hôm nay đánh dấu một bước quan trọng hướng tới HÒA BÌNH\"."
+      },
+      {
+        "en": "\"I am more than convinced that the fighting will continue,\" he says. \"We have no reason to trust the enemy.\"",
+        "vi": "“Tôi tin chắc rằng cuộc chiến sẽ tiếp tục,” ông nói. \"Chúng ta không có lý do gì để tin tưởng kẻ thù.\""
+      },
+      {
+        "en": "For troops fighting in this brutal, precarious environment, the pause brings relief, Maj Farat says; a chance to evacuate the wounded, recover dead bodies, send ammunition forward and, crucially, rotate soldiers in and out of the kill zone.",
+        "vi": "Thiếu tá Farat nói rằng đối với quân đội đang chiến đấu trong môi trường tàn bạo, bấp bênh này, việc tạm dừng mang lại sự nhẹ nhõm; một cơ hội để sơ tán những người bị thương, vớt xác chết, gửi đạn dược về phía trước và quan trọng là luân chuyển binh lính ra vào khu vực tiêu diệt."
+      },
+      {
+        "en": "In another screen in the bunker, the camera moves along a rutted forest track: an unmanned vehicle, tasked with delivering supplies.",
+        "vi": "Trong một màn hình khác trong hầm, camera di chuyển dọc theo con đường mòn trong rừng: một phương tiện không người lái, có nhiệm vụ vận chuyển vật tư."
+      },
+      {
+        "en": "Earlier in the day, Russia and Ukraine swapped soldiers' bodies at a Belarusian border crossing. Kyiv's prisoner-of-war agency said 251 presumed Ukrainian soldiers were returned to Ukraine, while Belarusian state media reported Russia receiving 22 bodies.",
+        "vi": "Trước đó cùng ngày, Nga và Ukraine đã trao đổi thi thể binh sĩ tại cửa khẩu biên giới Belarus. Cơ quan quản lý tù binh chiến tranh của Kyiv cho biết 251 binh sĩ Ukraine được cho là đã được trao trả cho Ukraine, trong khi truyền thông nhà nước Belarus đưa tin Nga đã tiếp nhận 22 thi thể."
+      },
+      {
+        "en": "There are glimmers of Christmas in Sumy, a Ukrainian city under constant threat - here, a drone is used as a festive food cart",
+        "vi": "Có những tia sáng Giáng sinh ở Sumy, một thành phố của Ukraina đang bị đe dọa thường xuyên - ở đây, một chiếc máy bay không người lái được sử dụng làm xe bán thức ăn cho lễ hội"
+      },
+      {
+        "en": "Away from the front line, in Sumy's city centre, there are glimmers of a Christmas spirit.",
+        "vi": "Cách xa tiền tuyến, ở trung tâm thành phố Sumy, đang le lói không khí Giáng sinh."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-tholidaytravel",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-24",
+    "readTime": "8 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
+    "titleEn": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+    "titleVi": "Lời chào mừng từ 'sân bay' Machakos của Nairobi, một trung tâm du lịch trong kỳ nghỉ",
+    "summaryVi": "Liên kết trợ năng * Chuyển đến nội dung chính * Phím tắt cho trình phát âm thanh...",
+    "paragraphs": [
+      {
+        "en": "Accessibility links * Skip to main content * Keyboard shortcuts for audio player",
+        "vi": "Liên kết trợ năng * Chuyển đến nội dung chính * Phím tắt cho trình phát âm thanh"
+      },
+      {
+        "en": "Close Navigation Menu * Home * NewsExpand/collapse submenu for News * National * World * Politics * Business * Health * Science * Climate * Race",
+        "vi": "Đóng Menu điều hướng * Trang chủ * Tin tứcMở rộng/thu gọn menu con cho Tin tức * Quốc gia * Thế giới * Chính trị * Kinh doanh * Sức khỏe * Khoa học * Khí hậu * Chủng tộc"
+      },
+      {
+        "en": "* CultureExpand/collapse submenu for Culture * Books * Movies * Television * Pop Culture * Food * Art & Design * Performing Arts * Life Kit * Gaming",
+        "vi": "* Văn hóaMở rộng/thu gọn menu con cho Văn hóa * Sách * Phim * Truyền hình * Văn hóa đại chúng * Ẩm thực * Nghệ thuật & Thiết kế * Nghệ thuật biểu diễn * Bộ đồ dùng cuộc sống * Chơi game"
+      },
+      {
+        "en": "* MusicExpand/collapse submenu for Music * The Best Music of 2026 * Tiny Desk * All Songs Considered * Music Features * Live Sessions",
+        "vi": "* Âm nhạcMở rộng/thu gọn menu con cho Âm nhạc * Âm nhạc hay nhất năm 2026 * Bàn nhỏ * Tất cả các bài hát được xem xét * Tính năng âm nhạc * Phiên trực tiếp"
+      },
+      {
+        "en": "Daily * Morning Edition * Weekend Edition Saturday * Weekend Edition Sunday * All Things Considered * Up First * Here & Now * NPR Politics Podcast",
+        "vi": "Hàng ngày * Phiên bản buổi sáng * Phiên bản cuối tuần Thứ bảy * Phiên bản cuối tuần Chủ nhật * Tất cả những điều được xem xét * Lên đầu tiên * Tại đây & Bây giờ * Podcast Chính trị NPR"
+      },
+      {
+        "en": "Featured * Wait Wait...Don't Tell Me! * Fresh Air * Wild Card with Rachel Martin * It's Been a Minute * Machine Gods",
+        "vi": "Nổi bật * Đợi đã Đợi đã...Đừng nói với tôi! * Không khí trong lành * Wild Card với Rachel Martin * Đã một phút trôi qua * Thần máy"
+      },
+      {
+        "en": "* [](https://www.npr.org/music/) * The Best Music of 2026 * Tiny Desk * All Songs Considered * Music Features * Live Sessions",
+        "vi": "* [](https://www.npr.org/music/) * Âm nhạc hay nhất năm 2026 * Bàn nhỏ * Tất cả các bài hát được xem xét * Tính năng âm nhạc * Phiên trực tiếp"
+      },
+      {
+        "en": "Nairobi's Machakos 'airport' is a bus hub for holiday travelIn Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\"",
+        "vi": "'Sân bay' Machakos của Nairobi là một trung tâm xe buýt phục vụ du lịch trong kỳ nghỉ Tại Nairobi, du lịch trong kỳ nghỉ xoay quanh sự hỗn loạn có tổ chức của Trạm xe buýt Quốc gia Machakos. Ở đây không có máy bay nhưng nhà ga lại đông đúc đến mức được mệnh danh là \"sân bay\" Machakos."
+      },
+      {
+        "en": "[](https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel)",
+        "vi": "[](https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel)"
+      },
+      {
+        "en": "New York has Grand Central and London has King's Cross, but in Kenya's capital, holiday travel revolves around the organized chaos of Machakos Country Bus Station.",
+        "vi": "New York có Grand Central và London có King's Cross, nhưng ở thủ đô của Kenya, du lịch trong kỳ nghỉ xoay quanh sự hỗn loạn có tổ chức của Trạm xe buýt quốc gia Machakos."
+      },
+      {
+        "en": "The station is so busy that people have nicknamed it the Machakos \"airport.\" But there are no planes here, just endless fleets of buses and minibuses.",
+        "vi": "Nhà ga đông đúc đến mức người ta đặt biệt danh cho nó là \"sân bay\" Machakos. Nhưng ở đây không có máy bay, chỉ có vô số đoàn xe buýt và xe buýt nhỏ."
+      },
+      {
+        "en": "In the days right before Christmas and New Year holidays, thousands head upcountry, and they take everything with them. I saw mattresses, sofas and live chickens on the roofs of buses, and two goats waiting on a rope.",
+        "vi": "Trong những ngày ngay trước kỳ nghỉ Giáng sinh và Năm mới, hàng ngàn người đã lên đường về nước và mang theo mọi thứ bên mình. Tôi nhìn thấy nệm, ghế sofa và gà sống trên nóc xe buýt và hai con dê đang đứng chờ trên dây."
+      },
+      {
+        "en": "I took this photo two days before Christmas, as conductors on the roofs of two buses tied down one more load for the journey home.",
+        "vi": "Tôi chụp bức ảnh này hai ngày trước Giáng sinh, khi những người soát vé trên nóc hai chiếc xe buýt buộc thêm một tải nữa cho hành trình về nhà."
+      },
+      {
+        "en": "Getting a seat doesn't come cheap. One ticketing agent's message is simple: Pay up to 4,000 shillings, about $30, or forget about traveling. That's more than double the usual fare. For some, that's too much.",
+        "vi": "Để có được một chỗ ngồi không hề rẻ. Thông điệp của một đại lý bán vé rất đơn giản: Trả tới 4.000 shilling, khoảng 30 USD, hoặc quên việc đi du lịch. Đó là nhiều hơn gấp đôi giá vé thông thường. Đối với một số người, điều đó là quá nhiều."
+      },
+      {
+        "en": "The station looked packed to me. But to Peter Otieno, an agent who has worked here for 20 years, this is a quiet Christmas, the slowest he has seen. He remembers years when people slept here overnight, waiting for a bus. The station also faces competition from newer and more organized bus lines that promise comfort, safety and reliability — usually at a higher fare.",
+        "vi": "Đối với tôi, nhà ga có vẻ chật cứng. Nhưng với Peter Otieno, một đặc vụ đã làm việc ở đây 20 năm, đây là một Giáng sinh yên tĩnh, chậm rãi nhất mà anh từng thấy. Anh nhớ những năm tháng người ta ngủ qua đêm ở đây chờ xe buýt. Nhà ga cũng phải đối mặt với sự cạnh tranh từ các tuyến xe buýt mới hơn và có tổ chức hơn hứa hẹn sự thoải mái, an toàn và đáng tin cậy - thường ở mức giá vé cao hơn."
+      },
+      {
+        "en": "NPR does not offer or accept money for coverage or interviews. Anyone who makes such an offer or request is not an NPR employee and does not represent NPR.",
+        "vi": "NPR không cung cấp hoặc nhận tiền cho việc đưa tin hoặc phỏng vấn. Bất kỳ ai đưa ra đề nghị hoặc yêu cầu như vậy đều không phải là nhân viên NPR và không đại diện cho NPR."
+      },
+      {
+        "en": "* Newsletters * Facebook * Instagram * Press * Public Editor * Corrections * Transcripts * Contact & Help",
+        "vi": "* Bản tin * Facebook * Instagram * Báo chí * Biên tập viên công khai * Chỉnh sửa * Bản ghi chép * Liên hệ & Trợ giúp"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-24",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss",
+    "titleEn": "The UN’s blue helmets: Who risks their lives to keep the peace?",
+    "titleVi": "Mũ bảo hiểm xanh của Liên hợp quốc: Ai liều mạng giữ hòa bình?",
+    "summaryVi": "Mười quốc gia đóng góp nhiều nhất cho các sứ mệnh gìn giữ hòa bình của Liên hợp quốc đều là các quốc gia từ Nam bán cầu....",
+    "paragraphs": [
+      {
+        "en": "The top ten contributors to UN peacekeeping missions are all countries from the Global South.",
+        "vi": "Mười quốc gia đóng góp nhiều nhất cho các sứ mệnh gìn giữ hòa bình của Liên hợp quốc đều là các quốc gia từ Nam bán cầu."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-24",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
+    "titleEn": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
+    "titleVi": "Nhật báo Jerusalem: Người Palestine đánh dấu một đêm Giáng sinh thầm lặng",
+    "summaryVi": "Người Palestine đánh dấu đêm Giáng sinh im lặng dưới sự chiếm đóng....",
+    "paragraphs": [
+      {
+        "en": "Palestinians mark a muted Christmas Eve under occupation.",
+        "vi": "Người Palestine đánh dấu đêm Giáng sinh im lặng dưới sự chiếm đóng."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-rainsandfloods",
     "source": "NPR News",
     "sourceKey": "npr",
