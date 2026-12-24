@@ -1,5 +1,53 @@
 [
   {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "environment"
+    ],
+    "date": "2026-12-24",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
+    "titleEn": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+    "titleVi": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+    "summaryVi": "Houthis claim attacks on three energy sites in Saudi Arabia after strikes hit Sanaa and as fighting rages in Taiz....",
+    "paragraphs": [
+      {
+        "en": "Houthis claim attacks on three energy sites in Saudi Arabia after strikes hit Sanaa and as fighting rages in Taiz.",
+        "vi": "Houthis claim attacks on three energy sites in Saudi Arabia after strikes hit Sanaa and as fighting rages in Taiz."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "tech"
+    ],
+    "date": "2026-12-24",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
+    "titleEn": "Finland shoots down flying object, probes suspected airspace violation",
+    "titleVi": "Finland shoots down flying object, probes suspected airspace violation",
+    "summaryVi": "Authorities launch probe into suspected territorial violation after shooting down a possible drone or missile....",
+    "paragraphs": [
+      {
+        "en": "Authorities launch probe into suspected territorial violation after shooting down a possible drone or missile.",
+        "vi": "Authorities launch probe into suspected territorial violation after shooting down a possible drone or missile."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-bbc-Satcampaignrss",
     "source": "BBC News",
     "sourceKey": "bbc",
