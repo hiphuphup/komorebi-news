@@ -4,6 +4,170 @@
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
     "topics": [
+      "tech"
+    ],
+    "date": "2026-12-25",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
+    "titleEn": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+    "titleVi": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+    "summaryVi": "Authorities investigate large data breach affecting names, birth dates, and passport details of travellers....",
+    "paragraphs": [
+      {
+        "en": "Authorities investigate large data breach affecting names, birth dates, and passport details of travellers.",
+        "vi": "Authorities investigate large data breach affecting names, birth dates, and passport details of travellers."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-25",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
+    "titleEn": "Europe’s far right says it is saving Christmas; but from whom?",
+    "titleVi": "Europe’s far right says it is saving Christmas; but from whom?",
+    "summaryVi": "From carols to nativity scenes, Christian symbols are being turned into a political badge, analysts say....",
+    "paragraphs": [
+      {
+        "en": "From carols to nativity scenes, Christian symbols are being turned into a political badge, analysts say.",
+        "vi": "From carols to nativity scenes, Christian symbols are being turned into a political badge, analysts say."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-ubbmissilehtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-25",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+    "titleEn": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+    "titleVi": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+    "summaryVi": "$1/week for your first yearLog in[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubs...",
+    "paragraphs": [
+      {
+        "en": "$1/week for your first yearLog in[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3FcampaignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F25%252Fworld%252Feurope%252Ffinland-russia-stubb-missile.html&asset=masthead)",
+        "vi": "$1/week for your first yearLog in[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3FcampaignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F25%252Fworld%252Feurope%252Ffinland-russia-stubb-missile.html&asset=masthead)"
+      },
+      {
+        "en": "* U.S. * Politics * New York * California * Education * Health * Obituaries * Science * Climate * Weather * Sports * Business * Tech * The Upshot * The Magazine",
+        "vi": "* U.S. * Politics * New York * California * Education * Health * Obituaries * Science * Climate * Weather * Sports * Business * Tech * The Upshot * The Magazine"
+      },
+      {
+        "en": "* Donald Trump * Supreme Court * Congress * Immigration * Abortion * Latest Polls",
+        "vi": "* Donald Trump * Supreme Court * Congress * Immigration * Abortion * Latest Polls"
+      },
+      {
+        "en": "* The Morning Make sense of the day’s news and ideas. * The Evening Catch up on big news, and wind down to end your day.",
+        "vi": "* The Morning Make sense of the day’s news and ideas. * The Evening Catch up on big news, and wind down to end your day."
+      },
+      {
+        "en": "* World * Africa * Americas * Asia * Australia * Canada * Europe * Middle East * Science * Climate * Weather * Health * Obituaries",
+        "vi": "* World * Africa * Americas * Asia * Australia * Canada * Europe * Middle East * Science * Climate * Weather * Health * Obituaries"
+      },
+      {
+        "en": "* Middle East Crisis * Russia-Ukraine War * China International Relations * The Global Profile * Leer en Español",
+        "vi": "* Middle East Crisis * Russia-Ukraine War * China International Relations * The Global Profile * Leer en Español"
+      },
+      {
+        "en": "* The World A guide to understanding the news, made for readers around the globe.",
+        "vi": "* The World A guide to understanding the news, made for readers around the globe."
+      },
+      {
+        "en": "* Your Places: Global Update The latest news for any part of the world you select. * Canada Letter Backstories and analysis from our Canadian correspondents.",
+        "vi": "* Your Places: Global Update The latest news for any part of the world you select. * Canada Letter Backstories and analysis from our Canadian correspondents."
+      },
+      {
+        "en": "* Business * Tech * Economy * Media * Finance and Markets * DealBook * Personal Tech * Energy Transition * Your Money",
+        "vi": "* Business * Tech * Economy * Media * Finance and Markets * DealBook * Personal Tech * Energy Transition * Your Money"
+      },
+      {
+        "en": "* DealBook The most crucial business and policy news you need to know. * On Tech Our best tech reporting from the week.",
+        "vi": "* DealBook The most crucial business and policy news you need to know. * On Tech Our best tech reporting from the week."
+      },
+      {
+        "en": "* Hard Fork Our tech journalists help you make sense of the rapidly changing tech world.",
+        "vi": "* Hard Fork Our tech journalists help you make sense of the rapidly changing tech world."
+      },
+      {
+        "en": "* Today's Arts * Book Review * Best Sellers * Dance * Movies * Music * Television * Theater * Pop Culture * T Magazine * Visual Arts",
+        "vi": "* Today's Arts * Book Review * Best Sellers * Dance * Movies * Music * Television * Theater * Pop Culture * T Magazine * Visual Arts"
+      },
+      {
+        "en": "* 100 Best Movies of the 21st Century * Critic’s Picks * What to Read * What to Watch * What to Listen To * 5 Minutes to Make You Love Music",
+        "vi": "* 100 Best Movies of the 21st Century * Critic’s Picks * What to Read * What to Watch * What to Listen To * 5 Minutes to Make You Love Music"
+      },
+      {
+        "en": "* Books Reviews, news and features to help you find your next read. * Watching Streaming TV and movie recommendations.",
+        "vi": "* Books Reviews, news and features to help you find your next read. * Watching Streaming TV and movie recommendations."
+      },
+      {
+        "en": "* Book Review The podcast that takes you inside the literary world. * Popcast Pop music news, new songs and albums, and artists of note.",
+        "vi": "* Book Review The podcast that takes you inside the literary world. * Popcast Pop music news, new songs and albums, and artists of note."
+      },
+      {
+        "en": "* All Lifestyle * Well * Travel * Style * Real Estate * Food * Love * Your Money * Personal Tech * T Magazine",
+        "vi": "* All Lifestyle * Well * Travel * Style * Real Estate * Food * Love * Your Money * Personal Tech * T Magazine"
+      },
+      {
+        "en": "* 36 Hours * Ask Well * The Hunt * Modern Love * Where to Eat * Vows * Social Q’s * The Ethicist * Ask the Therapist",
+        "vi": "* 36 Hours * Ask Well * The Hunt * Modern Love * Where to Eat * Vows * Social Q’s * The Ethicist * Ask the Therapist"
+      },
+      {
+        "en": "* The Weekender Unwind with stories about culture and the way we live. * Well Essential news and guidance to live your healthiest life.",
+        "vi": "* The Weekender Unwind with stories about culture and the way we live. * Well Essential news and guidance to live your healthiest life."
+      },
+      {
+        "en": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens",
+        "vi": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens"
+      },
+      {
+        "en": "* Interesting Times Mapping the new world order through interviews and conversations. * The Opinions You've heard the news, here's what to make of it. * The Ezra Klein Show Discussions of ideas that matter, plus book recommendations.",
+        "vi": "* Interesting Times Mapping the new world order through interviews and conversations. * The Opinions You've heard the news, here's what to make of it. * The Ezra Klein Show Discussions of ideas that matter, plus book recommendations."
+      },
+      {
+        "en": "* Today's Videos * U.S. * Politics * Immigration * NY Region * Science * Business * Culture * Books * Wellness * World * Africa * Americas * Asia * South Asia * Donald Trump * Middle East Crisis * Russia-Ukraine Crisis * Visual Investigations * Opinion Video",
+        "vi": "* Today's Videos * U.S. * Politics * Immigration * NY Region * Science * Business * Culture * Books * Wellness * World * Africa * Americas * Asia * South Asia * Donald Trump * Middle East Crisis * Russia-Ukraine Crisis * Visual Investigations * Opinion Video"
+      },
+      {
+        "en": "* The Headlines * The Daily * Hard Fork * The Ezra Klein Show * The Opinions * Serial Productions * The Book Review Podcast * Modern Love * Popcast * Cannonball * The Interview * The Wirecutter Show * Pablo Torre Finds Out",
+        "vi": "* The Headlines * The Daily * Hard Fork * The Ezra Klein Show * The Opinions * Serial Productions * The Book Review Podcast * Modern Love * Popcast * Cannonball * The Interview * The Wirecutter Show * Pablo Torre Finds Out"
+      },
+      {
+        "en": "* The Interview Conversations with the world’s most fascinating people. * The Headlines Your morning listen. Top stories, in 10 minutes. * The Last 12 Weeks A five-part series … on a deadline.",
+        "vi": "* The Interview Conversations with the world’s most fascinating people. * The Headlines Your morning listen. Top stories, in 10 minutes. * The Last 12 Weeks A five-part series … on a deadline."
+      },
+      {
+        "en": "* Shows Your guide to the best New York Times shows this week. * Serial Be the first to know about our new shows.",
+        "vi": "* Shows Your guide to the best New York Times shows this week. * Serial Be the first to know about our new shows."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
       "society"
     ],
     "date": "2026-12-25",
