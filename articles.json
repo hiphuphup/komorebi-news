@@ -1,5 +1,249 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-25",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+    "titleVi": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+    "summaryVi": "Pope Leo XIV has prayed for the \"peace of Christmas\" all over the world, as he led a Christmas Eve Mass in the Vatican....",
+    "paragraphs": [
+      {
+        "en": "Pope Leo XIV has prayed for the \"peace of Christmas\" all over the world, as he led a Christmas Eve Mass in the Vatican.",
+        "vi": "Pope Leo XIV has prayed for the \"peace of Christmas\" all over the world, as he led a Christmas Eve Mass in the Vatican."
+      },
+      {
+        "en": "\"May this peace of Christmas grow and spread throughout the world today,\" the pontiff said on Thursday, without mentioning any current wars and conflicts.",
+        "vi": "\"May this peace of Christmas grow and spread throughout the world today,\" the pontiff said on Thursday, without mentioning any current wars and conflicts."
+      },
+      {
+        "en": "This comes as a 48-hour Christmas ceasefire between Russia and Ukraine - now in its final day - appears to be largely holding.",
+        "vi": "This comes as a 48-hour Christmas ceasefire between Russia and Ukraine - now in its final day - appears to be largely holding."
+      },
+      {
+        "en": "Ukraine's President Volodymyr Zelensky said there had been no major aerial Russian strikes - but there were \"dead and injured\" from smaller drone attacks, shelling and gunfire. His Russian counterpart Vladimir Putin said there were \"some minor violations, but they are of no significant consequence\".",
+        "vi": "Ukraine's President Volodymyr Zelensky said there had been no major aerial Russian strikes - but there were \"dead and injured\" from smaller drone attacks, shelling and gunfire. His Russian counterpart Vladimir Putin said there were \"some minor violations, but they are of no significant consequence\"."
+      },
+      {
+        "en": "Three short ceasefires, timed to coincide with Christmas, New Year's Eve and Day and the Orthodox Christmas on 7 January, were brokered by the US earlier this month.",
+        "vi": "Three short ceasefires, timed to coincide with Christmas, New Year's Eve and Day and the Orthodox Christmas on 7 January, were brokered by the US earlier this month."
+      },
+      {
+        "en": "Russia launched a full-scale invasion of Ukraine in February 2022, and Moscow currently controls about 20% of Ukrainian territory.",
+        "vi": "Russia launched a full-scale invasion of Ukraine in February 2022, and Moscow currently controls about 20% of Ukrainian territory."
+      },
+      {
+        "en": "Millions of Ukrainians attended Christmas Eve church services around the country on Thursday",
+        "vi": "Millions of Ukrainians attended Christmas Eve church services around the country on Thursday"
+      },
+      {
+        "en": "In his sermon at St Peter's Basilica, the Pope spoke about \"the many moments when humanity has found itself powerless to heal the wounds caused by its own errors, injustices and deceptions\".",
+        "vi": "In his sermon at St Peter's Basilica, the Pope spoke about \"the many moments when humanity has found itself powerless to heal the wounds caused by its own errors, injustices and deceptions\"."
+      },
+      {
+        "en": "The US-born pontiff has repeatedly publicly pleaded for an end to wars in Ukraine, Gaza and Iran.",
+        "vi": "The US-born pontiff has repeatedly publicly pleaded for an end to wars in Ukraine, Gaza and Iran."
+      },
+      {
+        "en": "On Friday, he is due to celebrate a Christmas Day Mass with a traditional Urbi et Orbi (to the city and the world) message.",
+        "vi": "On Friday, he is due to celebrate a Christmas Day Mass with a traditional Urbi et Orbi (to the city and the world) message."
+      },
+      {
+        "en": "The current ceasefire between Russia and Ukraine began at 21:00 GMT on Wednesday and is due to expire at 21:01 GMT on Friday.",
+        "vi": "The current ceasefire between Russia and Ukraine began at 21:00 GMT on Wednesday and is due to expire at 21:01 GMT on Friday."
+      },
+      {
+        "en": "Zelensky on Thursday thanked the US for the truce agreement \"that makes a period of silence possible over Christmas and the New Year holidays\".",
+        "vi": "Zelensky on Thursday thanked the US for the truce agreement \"that makes a period of silence possible over Christmas and the New Year holidays\"."
+      },
+      {
+        "en": "He described the situation on the front line as largely \"calm\", but also said there were Russian \"drone strikes, shelling and the use of small arms\".",
+        "vi": "He described the situation on the front line as largely \"calm\", but also said there were Russian \"drone strikes, shelling and the use of small arms\"."
+      },
+      {
+        "en": "In its latest update on Thursday evening, Ukraine's military reported 99 Russian attacks in the past 24 hours.",
+        "vi": "In its latest update on Thursday evening, Ukraine's military reported 99 Russian attacks in the past 24 hours."
+      },
+      {
+        "en": "Meanwhile, Putin told Russia's state-run media on Thursday that \"there are no artillery strikes, missile attacks, or airstrikes being carried out - neither deep into Russian territory nor deep into Ukrainian territory.\"",
+        "vi": "Meanwhile, Putin told Russia's state-run media on Thursday that \"there are no artillery strikes, missile attacks, or airstrikes being carried out - neither deep into Russian territory nor deep into Ukrainian territory.\""
+      },
+      {
+        "en": "The Russian defence ministry said late on Thursday that the country's armed forces were \"strictly observing\" the ceasefire.",
+        "vi": "The Russian defence ministry said late on Thursday that the country's armed forces were \"strictly observing\" the ceasefire."
+      },
+      {
+        "en": "Earlier in the day, the governor of Russia's Rostov region said two people were killed in overnight Ukrainian drone attacks, while his counterpart in the Bryansk region reported one fatality.",
+        "vi": "Earlier in the day, the governor of Russia's Rostov region said two people were killed in overnight Ukrainian drone attacks, while his counterpart in the Bryansk region reported one fatality."
+      },
+      {
+        "en": "It is unclear whether the reported attacks in the two regions bordering Ukraine occurred before or after the ceasefire came into effect.",
+        "vi": "It is unclear whether the reported attacks in the two regions bordering Ukraine occurred before or after the ceasefire came into effect."
+      },
+      {
+        "en": "Moscow earlier accused Ukraine of breaking the truce, claiming to have recorded 346 violations overnight into Thursday.",
+        "vi": "Moscow earlier accused Ukraine of breaking the truce, claiming to have recorded 346 violations overnight into Thursday."
+      },
+      {
+        "en": "Ukraine's allies in Europe - including the UK, France, Germany, Italy and Poland - called for a \"full and continuous ceasefire, on land, in the sky and at sea\" between the Christmases.",
+        "vi": "Ukraine's allies in Europe - including the UK, France, Germany, Italy and Poland - called for a \"full and continuous ceasefire, on land, in the sky and at sea\" between the Christmases."
+      },
+      {
+        "en": "In Thursday's joint statement, they said they hoped the individual breaks in fighting \"bring an end to the appalling Russian strikes which have yet again, yesterday, killed civilians and targeted energy and water infrastructure in Ukraine\".",
+        "vi": "In Thursday's joint statement, they said they hoped the individual breaks in fighting \"bring an end to the appalling Russian strikes which have yet again, yesterday, killed civilians and targeted energy and water infrastructure in Ukraine\"."
+      },
+      {
+        "en": "The statement added that this moment \"represents a unique opportunity to move towards a more permanent peace\".",
+        "vi": "The statement added that this moment \"represents a unique opportunity to move towards a more permanent peace\"."
+      },
+      {
+        "en": "Ukrainians greeted the start of the first ceasefire with a mixture of relief and scepticism.",
+        "vi": "Ukrainians greeted the start of the first ceasefire with a mixture of relief and scepticism."
+      },
+      {
+        "en": "Victoria, who lives in the capital Kyiv, told the BBC on Thursday the truce would allow people to \"have some rest\" and celebrate \"peacefully\".",
+        "vi": "Victoria, who lives in the capital Kyiv, told the BBC on Thursday the truce would allow people to \"have some rest\" and celebrate \"peacefully\"."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-25",
+    "readTime": "6 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area?traffic_source=rss",
+    "titleEn": "Christmas Eve flooding hits California’s Bay Area",
+    "titleVi": "Christmas Eve flooding hits California’s Bay Area",
+    "summaryVi": "Sign upEnrich your Al Jazeera experience by signing in or creating an account....",
+    "paragraphs": [
+      {
+        "en": "Sign upEnrich your Al Jazeera experience by signing in or creating an account.",
+        "vi": "Sign upEnrich your Al Jazeera experience by signing in or creating an account."
+      },
+      {
+        "en": "* Middle East * Africa * Asia * US & Canada * Latin America * Europe * Asia Pacific",
+        "vi": "* Middle East * Africa * Asia * US & Canada * Latin America * Europe * Asia Pacific"
+      },
+      {
+        "en": "* Explained * Sport * Opinion * Video * Interactives * More Show more sections",
+        "vi": "* Explained * Sport * Opinion * Video * Interactives * More Show more sections"
+      },
+      {
+        "en": "* Originals * Features * Economy * Human Rights * Climate Crisis * Investigations * In Pictures * Science & Technology * Podcasts * Travel * Sponsored Content",
+        "vi": "* Originals * Features * Economy * Human Rights * Climate Crisis * Investigations * In Pictures * Science & Technology * Podcasts * Travel * Sponsored Content"
+      },
+      {
+        "en": "* US-Israel war on Iran * Yemen conflict * Middle East * Africa * Asia * Asia Pacific * Europe * Latin America * US & Canada",
+        "vi": "* US-Israel war on Iran * Yemen conflict * Middle East * Africa * Asia * Asia Pacific * Europe * Latin America * US & Canada"
+      },
+      {
+        "en": "Exceptionally high tides flooded streets across California’s Bay Area on Christmas Eve, prompting coastal flood warnings.",
+        "vi": "Exceptionally high tides flooded streets across California’s Bay Area on Christmas Eve, prompting coastal flood warnings."
+      },
+      {
+        "en": "[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Faje.news%2F0qbz2u)[](https://twitter.com/intent/tweet?text=Christmas%20Eve%20flooding%20hits%20California%E2%80%99s%20Bay%20Area&source=sharethiscom&related=sharethis&via=AJEnglish&url=https%3A%2F%2Faje.news%2F0qbz2u)[](whatsapp://send?text=https%3A%2F%2Faje.news%2F0qbz2u)[](https://aje.news/0qbz2u)",
+        "vi": "[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Faje.news%2F0qbz2u)[](https://twitter.com/intent/tweet?text=Christmas%20Eve%20flooding%20hits%20California%E2%80%99s%20Bay%20Area&source=sharethiscom&related=sharethis&via=AJEnglish&url=https%3A%2F%2Faje.news%2F0qbz2u)[](whatsapp://send?text=https%3A%2F%2Faje.news%2F0qbz2u)[](https://aje.news/0qbz2u)"
+      },
+      {
+        "en": "* ### Trump welcomes Russia-Ukraine Christmas ceasefire Video Duration 00 minutes 41 seconds 00:41 * ### Cars swept away by flash floods in DR Congo amid deadly torrential rains Video Duration 00 minutes 42 seconds 00:42 * ### Crowds block city entrances amid threat of protest at Arab lawmaker’s home Video Duration 01 minutes 30 seconds 01:30 * ### ‘You’ve arrested Santa,’ man dressed up as Santa Claus says after arrest Video Duration 00 minutes 27 seconds 00:27 * ### Gaza’s Christians mark fourth Christmas amid genocide Video Duration 00 minutes 56 seconds 00:56 * ### A Christmas message from the International Space Station Video Duration 00 minutes 38 seconds 00:38 * ### Libya’s eastern commander hands military command to son in succession move Video Duration 00 minutes 53 seconds 00:53",
+        "vi": "* ### Trump welcomes Russia-Ukraine Christmas ceasefire Video Duration 00 minutes 41 seconds 00:41 * ### Cars swept away by flash floods in DR Congo amid deadly torrential rains Video Duration 00 minutes 42 seconds 00:42 * ### Crowds block city entrances amid threat of protest at Arab lawmaker’s home Video Duration 01 minutes 30 seconds 01:30 * ### ‘You’ve arrested Santa,’ man dressed up as Santa Claus says after arrest Video Duration 00 minutes 27 seconds 00:27 * ### Gaza’s Christians mark fourth Christmas amid genocide Video Duration 00 minutes 56 seconds 00:56 * ### A Christmas message from the International Space Station Video Duration 00 minutes 38 seconds 00:38 * ### Libya’s eastern commander hands military command to son in succession move Video Duration 00 minutes 53 seconds 00:53"
+      },
+      {
+        "en": "* About Us * Code of Ethics * Terms and Conditions * EU/EEA Regulatory Notice * Privacy Policy * Cookie Policy * Cookie Preferences * Accessibility Statement * Sitemap * Work for us",
+        "vi": "* About Us * Code of Ethics * Terms and Conditions * EU/EEA Regulatory Notice * Privacy Policy * Cookie Policy * Cookie Preferences * Accessibility Statement * Sitemap * Work for us"
+      },
+      {
+        "en": "* Contact Us * User Accounts Help * Advertise with us * Stay Connected * Newsletters * Channel Finder * TV Schedule * Podcasts * Submit a Tip * Paid Partner Content",
+        "vi": "* Contact Us * User Accounts Help * Advertise with us * Stay Connected * Newsletters * Channel Finder * TV Schedule * Podcasts * Submit a Tip * Paid Partner Content"
+      },
+      {
+        "en": "* Al Jazeera Arabic * Al Jazeera English * Al Jazeera Investigative Unit * Al Jazeera Mubasher * Al Jazeera Documentary * Al Jazeera Balkans * AJ+",
+        "vi": "* Al Jazeera Arabic * Al Jazeera English * Al Jazeera Investigative Unit * Al Jazeera Mubasher * Al Jazeera Documentary * Al Jazeera Balkans * AJ+"
+      },
+      {
+        "en": "* Al Jazeera Centre for Studies * Al Jazeera Media Institute * Learn Arabic * Al Jazeera Centre for Public Liberties & Human Rights * Al Jazeera Forum * Al Jazeera Hotel Partners",
+        "vi": "* Al Jazeera Centre for Studies * Al Jazeera Media Institute * Learn Arabic * Al Jazeera Centre for Public Liberties & Human Rights * Al Jazeera Forum * Al Jazeera Hotel Partners"
+      },
+      {
+        "en": "* [](https://www.facebook.com/aljazeera) * [](https://twitter.com/ajenglish) * [](https://www.youtube.com/aljazeeraenglish) * [](https://www.instagram.com/aljazeeraenglish/?hl=en) * [](https://www.aljazeera.com/xml/rss/all.xml) * [](https://bsky.app/profile/aljazeera.com) * [](https://www.tiktok.com/@aljazeeraenglish)",
+        "vi": "* [](https://www.facebook.com/aljazeera) * [](https://twitter.com/ajenglish) * [](https://www.youtube.com/aljazeeraenglish) * [](https://www.instagram.com/aljazeeraenglish/?hl=en) * [](https://www.aljazeera.com/xml/rss/all.xml) * [](https://bsky.app/profile/aljazeera.com) * [](https://www.tiktok.com/@aljazeeraenglish)"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-25",
+    "readTime": "4 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss",
+    "titleEn": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
+    "titleVi": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
+    "summaryVi": "_Cuba denounces Trinidad’s decision to downgrade ties, calling it ‘total submission’ to US policy._...",
+    "paragraphs": [
+      {
+        "en": "_Cuba denounces Trinidad’s decision to downgrade ties, calling it ‘total submission’ to US policy._",
+        "vi": "_Cuba denounces Trinidad’s decision to downgrade ties, calling it ‘total submission’ to US policy._"
+      },
+      {
+        "en": "Cuba has condemned Trinidad and Tobago’s decision to downgrade diplomatic relations with Havana after the Port of Spain government announced it had made arrangements to withdraw diplomatic personnel from the communist island nation.",
+        "vi": "Cuba has condemned Trinidad and Tobago’s decision to downgrade diplomatic relations with Havana after the Port of Spain government announced it had made arrangements to withdraw diplomatic personnel from the communist island nation."
+      },
+      {
+        "en": "The Cuban Ministry of Foreign Affairs accused Trinidad and Tobago of aligning with the United States’ pressure campaign on Thursday as fears grow over possible military action following the US Southern Command’s announcement of military drills in the Caribbean, including near Cuba.",
+        "vi": "The Cuban Ministry of Foreign Affairs accused Trinidad and Tobago of aligning with the United States’ pressure campaign on Thursday as fears grow over possible military action following the US Southern Command’s announcement of military drills in the Caribbean, including near Cuba."
+      },
+      {
+        "en": "list of 3 items * list 1 of 3Q&A: Cuba’s top diplomat in Washington discusses US threats * list 2 of 3Is Trump planning to invade Cuba? What we know * list 3 of 3Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+        "vi": "list of 3 items * list 1 of 3Q&A: Cuba’s top diplomat in Washington discusses US threats * list 2 of 3Is Trump planning to invade Cuba? What we know * list 3 of 3Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’"
+      },
+      {
+        "en": "end of list Trinidad and Tobago’s Foreign Ministry said in a statement the country made the decision to downgrade diplomatic ties with Cuba “effective immediately” and would provide additional information on consular services in “due course”.",
+        "vi": "end of list Trinidad and Tobago’s Foreign Ministry said in a statement the country made the decision to downgrade diplomatic ties with Cuba “effective immediately” and would provide additional information on consular services in “due course”."
+      },
+      {
+        "en": "“The measure being adopted today relates exclusively to diplomatic relations between the two States and will be implemented in accordance with international law. This decision does not imply the breakdown of consular relations,” the statement said.",
+        "vi": "“The measure being adopted today relates exclusively to diplomatic relations between the two States and will be implemented in accordance with international law. This decision does not imply the breakdown of consular relations,” the statement said."
+      },
+      {
+        "en": "Cuba’s Foreign Ministry responded to the move, saying it reflects “total submission to the US policy that this government has adopted”.",
+        "vi": "Cuba’s Foreign Ministry responded to the move, saying it reflects “total submission to the US policy that this government has adopted”."
+      },
+      {
+        "en": "“By aligning itself with the policy of collective punishment and encirclement imposed by US imperialism against Cuba, the government of Trinidad and Tobago becomes complicit in the aggression against the Cuban people,” the ministry alleged.",
+        "vi": "“By aligning itself with the policy of collective punishment and encirclement imposed by US imperialism against Cuba, the government of Trinidad and Tobago becomes complicit in the aggression against the Cuban people,” the ministry alleged."
+      },
+      {
+        "en": "US President Donald Trump has declined to rule out regime change in Cuba, calling the country a “failed nation” while speaking to reporters at his Florida residence.",
+        "vi": "US President Donald Trump has declined to rule out regime change in Cuba, calling the country a “failed nation” while speaking to reporters at his Florida residence."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-aljazeera-afficsourcerss",
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
