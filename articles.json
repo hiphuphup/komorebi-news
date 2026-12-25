@@ -1,5 +1,53 @@
 [
   {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-25",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
+    "titleEn": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+    "titleVi": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+    "summaryVi": "US president does not rule out seeking regime change during remarks on Christmas Eve....",
+    "paragraphs": [
+      {
+        "en": "US president does not rule out seeking regime change during remarks on Christmas Eve.",
+        "vi": "US president does not rule out seeking regime change during remarks on Christmas Eve."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-25",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+    "titleEn": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+    "titleVi": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+    "summaryVi": "Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false....",
+    "paragraphs": [
+      {
+        "en": "Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.",
+        "vi": "Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-bbc-Satcampaignrss",
     "source": "BBC News",
     "sourceKey": "bbc",
