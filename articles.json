@@ -1,5 +1,333 @@
 [
   {
+    "id": "bot-npr-ristmasmessage",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "tech"
+    ],
+    "date": "2026-12-25",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+    "titleEn": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+    "titleVi": "Đức Giáo hoàng Leo XIV than thở về nỗi đau khổ của trẻ em ở Ukraine, Gaza và Sudan trong thông điệp Giáng sinh",
+    "summaryVi": "Đức Giáo Hoàng Leo XIV kêu gọi lương tâm thế giới thức tỉnh trong thông điệp Ngày Giáng Sinh truyền thống của ngài, than thở về “bóng tối và cái lạnh” mà trẻ em...",
+    "paragraphs": [
+      {
+        "en": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
+        "vi": "Đức Giáo Hoàng Leo XIV kêu gọi lương tâm thế giới thức tỉnh trong thông điệp Ngày Giáng Sinh truyền thống của ngài, than thở về “bóng tối và cái lạnh” mà trẻ em ở Ukraine, Gaza và Sudan phải chịu đựng."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-theirfairshare",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "tech"
+    ],
+    "date": "2026-12-25",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
+    "titleEn": "How AI companies can avoid paying their fair share",
+    "titleVi": "Làm thế nào các công ty AI có thể tránh phải trả phần công bằng của họ",
+    "summaryVi": "Ngành công nghiệp AI đang ở một vị trí đặc biệt để tránh phải trả phần thuế công bằng của họ ở Hoa Kỳ. Một bài báo mới nêu ra chín cách mà các công ty có thể tậ...",
+    "paragraphs": [
+      {
+        "en": "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.",
+        "vi": "Ngành công nghiệp AI đang ở một vị trí đặc biệt để tránh phải trả phần thuế công bằng của họ ở Hoa Kỳ. Một bài báo mới nêu ra chín cách mà các công ty có thể tận dụng hệ thống thuế để tạo lợi thế cho mình."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-25",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss",
+    "titleEn": "‘Somali refugees can seek other relief options against deportation,’ says U",
+    "titleVi": "U nói: “Người tị nạn Somali có thể tìm kiếm các lựa chọn cứu trợ khác để chống lại việc bị trục xuất”.",
+    "summaryVi": "Luật sư nhập cư Hoa Kỳ Afia Yunus nói với Al Jazeera rằng người tị nạn Somali vẫn có thể theo đuổi các hình thức trợ giúp pháp lý khác....",
+    "paragraphs": [
+      {
+        "en": "US immigration lawyer Afia Yunus told Al Jazeera that Somali refugees can still pursue other forms of legal relief.",
+        "vi": "Luật sư nhập cư Hoa Kỳ Afia Yunus nói với Al Jazeera rằng người tị nạn Somali vẫn có thể theo đuổi các hình thức trợ giúp pháp lý khác."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-25",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss",
+    "titleEn": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
+    "titleVi": "Những góa phụ ở Gaza: Giữa thiên chức làm mẹ, chấn thương và trách nhiệm vô tận",
+    "summaryVi": "Những phụ nữ Palestine sống sót sau các cuộc tấn công chết người của Israel đang phải vật lộn để nuôi con trong khi cũng phải đương đầu với chấn thương tâm lý....",
+    "paragraphs": [
+      {
+        "en": "Palestinian women who survived deadly Israeli attacks struggle to provide for children while also coping with trauma.",
+        "vi": "Những phụ nữ Palestine sống sót sau các cuộc tấn công chết người của Israel đang phải vật lộn để nuôi con trong khi cũng phải đương đầu với chấn thương tâm lý."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-niamoldovahtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-25",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
+    "titleEn": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
+    "titleVi": "Vụ nổ ở Serbia gửi thông điệp tới những người bạn một thời của Nga: Không ai được an toàn",
+    "summaryVi": "$1/tuần cho năm đầu tiên của bạnNhật ký trong[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytime...",
+    "paragraphs": [
+      {
+        "en": "$1/week for your first yearLog in[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3FcampaignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F25%252Fworld%252Feurope%252Fserbia-blasts-russia-armenia-moldova.html&asset=masthead)",
+        "vi": "$1/tuần cho năm đầu tiên của bạnNhật ký trong[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3Fcampaig nId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F25%252Fworld%252Feurope%252Fserbia-blasts-russia-armenia-moldova.html&asset=masthead)"
+      },
+      {
+        "en": "* U.S. * Politics * New York * California * Education * Health * Obituaries * Science * Climate * Weather * Sports * Business * Tech * The Upshot * The Magazine",
+        "vi": "* Hoa Kỳ * Chính trị * New York * California * Giáo dục * Y tế * Cáo phó * Khoa học * Khí hậu * Thời tiết * Thể thao * Kinh doanh * Công nghệ * Kết quả cuối cùng * Tạp chí"
+      },
+      {
+        "en": "* Donald Trump * Supreme Court * Congress * Immigration * Abortion * Latest Polls",
+        "vi": "* Donald Trump * Tòa án tối cao * Quốc hội * Nhập cư * Phá thai * Cuộc thăm dò mới nhất"
+      },
+      {
+        "en": "* The Morning Make sense of the day’s news and ideas. * The Evening Catch up on big news, and wind down to end your day.",
+        "vi": "* Buổi sáng Tìm hiểu tin tức và ý tưởng trong ngày. * Buổi tối Cập nhật những tin tức quan trọng và thư giãn để kết thúc một ngày của bạn."
+      },
+      {
+        "en": "* World * Africa * Americas * Asia * Australia * Canada * Europe * Middle East * Science * Climate * Weather * Health * Obituaries",
+        "vi": "* Thế giới * Châu Phi * Châu Mỹ * Châu Á * Úc * Canada * Châu Âu * Trung Đông * Khoa học * Khí hậu * Thời tiết * Sức khỏe * Cáo phó"
+      },
+      {
+        "en": "* Middle East Crisis * Russia-Ukraine War * China International Relations * The Global Profile * Leer en Español",
+        "vi": "* Khủng hoảng Trung Đông * Chiến tranh Nga-Ukraine * Quan hệ quốc tế Trung Quốc * Hồ sơ toàn cầu * Leer en Español"
+      },
+      {
+        "en": "* The World A guide to understanding the news, made for readers around the globe.",
+        "vi": "* Thế giới Hướng dẫn hiểu tin tức, dành cho độc giả trên toàn cầu."
+      },
+      {
+        "en": "* Your Places: Global Update The latest news for any part of the world you select. * Canada Letter Backstories and analysis from our Canadian correspondents.",
+        "vi": "* Địa điểm của bạn: Cập nhật toàn cầu Tin tức mới nhất về bất kỳ nơi nào trên thế giới mà bạn chọn. * Câu chuyện và phân tích về Thư Canada từ các phóng viên Canada của chúng tôi."
+      },
+      {
+        "en": "* Business * Tech * Economy * Media * Finance and Markets * DealBook * Personal Tech * Energy Transition * Your Money",
+        "vi": "* Kinh doanh * Công nghệ * Kinh tế * Truyền thông * Tài chính và Thị trường * Sổ giao dịch * Công nghệ cá nhân * Chuyển đổi năng lượng * Tiền của bạn"
+      },
+      {
+        "en": "* DealBook The most crucial business and policy news you need to know. * On Tech Our best tech reporting from the week.",
+        "vi": "* DealBook Những tin tức chính sách và kinh doanh quan trọng nhất mà bạn cần biết. * Về công nghệ Báo cáo công nghệ tốt nhất của chúng tôi trong tuần."
+      },
+      {
+        "en": "* Hard Fork Our tech journalists help you make sense of the rapidly changing tech world.",
+        "vi": "* Hard Fork Các nhà báo công nghệ của chúng tôi giúp bạn hiểu được thế giới công nghệ đang thay đổi nhanh chóng."
+      },
+      {
+        "en": "* Today's Arts * Book Review * Best Sellers * Dance * Movies * Music * Television * Theater * Pop Culture * T Magazine * Visual Arts",
+        "vi": "* Nghệ thuật ngày nay * Đánh giá sách * Sách bán chạy nhất * Khiêu vũ * Phim * Âm nhạc * Truyền hình * Sân khấu * Văn hóa đại chúng * Tạp chí T * Nghệ thuật tạo hình"
+      },
+      {
+        "en": "* 100 Best Movies of the 21st Century * Critic’s Picks * What to Read * What to Watch * What to Listen To * 5 Minutes to Make You Love Music",
+        "vi": "* 100 Phim Hay Nhất Thế Kỷ 21 * Lựa Chọn Của Nhà Phê Bình * Đọc Gì * Xem Gì * Nghe Gì * 5 Phút Khiến Bạn Yêu Âm Nhạc"
+      },
+      {
+        "en": "* Books Reviews, news and features to help you find your next read. * Watching Streaming TV and movie recommendations.",
+        "vi": "* Đánh giá sách, tin tức và tính năng để giúp bạn tìm lần đọc tiếp theo. * Xem khuyến nghị truyền hình trực tuyến và phim."
+      },
+      {
+        "en": "* Book Review The podcast that takes you inside the literary world. * Popcast Pop music news, new songs and albums, and artists of note.",
+        "vi": "* Đánh giá sách Podcast đưa bạn vào thế giới văn học. * Tin tức nhạc Popcast Popcast, các bài hát và album mới cũng như các nghệ sĩ nổi tiếng."
+      },
+      {
+        "en": "* All Lifestyle * Well * Travel * Style * Real Estate * Food * Love * Your Money * Personal Tech * T Magazine",
+        "vi": "* Tất cả phong cách sống * Vâng * Du lịch * Phong cách * Bất động sản * Thức ăn * Tình yêu * Tiền của bạn * Công nghệ cá nhân * Tạp chí T"
+      },
+      {
+        "en": "* 36 Hours * Ask Well * The Hunt * Modern Love * Where to Eat * Vows * Social Q’s * The Ethicist * Ask the Therapist",
+        "vi": "* 36 giờ * Hỏi kỹ * Cuộc đi săn * Tình yêu hiện đại * Ăn ở đâu * Lời thề * Câu hỏi xã hội * Nhà đạo đức * Hỏi nhà trị liệu"
+      },
+      {
+        "en": "* The Weekender Unwind with stories about culture and the way we live. * Well Essential news and guidance to live your healthiest life.",
+        "vi": "* The Weekender Thư giãn với những câu chuyện về văn hóa và cách sống của chúng ta. * Tin tức và hướng dẫn cần thiết để bạn có cuộc sống khỏe mạnh nhất."
+      },
+      {
+        "en": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens",
+        "vi": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens"
+      },
+      {
+        "en": "* Interesting Times Mapping the new world order through interviews and conversations. * The Opinions You've heard the news, here's what to make of it. * The Ezra Klein Show Discussions of ideas that matter, plus book recommendations.",
+        "vi": "* Thời điểm thú vị Lập bản đồ trật tự thế giới mới thông qua các cuộc phỏng vấn và trò chuyện. * Ý kiến ​​Bạn đã nghe tin tức, đây là những gì bạn có thể hiểu. * The Ezra Klein Show Thảo luận về những ý tưởng quan trọng, cùng với các đề xuất về sách."
+      },
+      {
+        "en": "* Today's Videos * U.S. * Politics * Immigration * NY Region * Science * Business * Culture * Books * Wellness * World * Africa * Americas * Asia * South Asia * Donald Trump * Middle East Crisis * Russia-Ukraine Crisis * Visual Investigations * Opinion Video",
+        "vi": "* Video hôm nay * Hoa Kỳ * Chính trị * Nhập cư * Vùng NY * Khoa học * Kinh doanh * Văn hóa * Sách * Sức khỏe * Thế giới * Châu Phi * Châu Mỹ * Châu Á * Nam Á * Donald Trump * Khủng hoảng Trung Đông * Khủng hoảng Nga-Ukraine * Điều tra trực quan * Video ý kiến"
+      },
+      {
+        "en": "* The Headlines * The Daily * Hard Fork * The Ezra Klein Show * The Opinions * Serial Productions * The Book Review Podcast * Modern Love * Popcast * Cannonball * The Interview * The Wirecutter Show * Pablo Torre Finds Out",
+        "vi": "* Tiêu đề * Hàng ngày * Hard Fork * Buổi biểu diễn của Ezra Klein * Ý kiến ​​* Sản xuất nối tiếp * Podcast đánh giá sách * Tình yêu hiện đại * Popcast * Cannonball * Cuộc phỏng vấn * The Wirecutter Show * Pablo Torre phát hiện ra"
+      },
+      {
+        "en": "* The Interview Conversations with the world’s most fascinating people. * The Headlines Your morning listen. Top stories, in 10 minutes. * The Last 12 Weeks A five-part series … on a deadline.",
+        "vi": "* Cuộc trò chuyện phỏng vấn với những người hấp dẫn nhất thế giới. * Các Tiêu Đề Buổi sáng của bạn hãy lắng nghe. Những câu chuyện hàng đầu, trong 10 phút. * 12 Tuần Qua Một loạt bài gồm năm phần… có thời hạn."
+      },
+      {
+        "en": "* Shows Your guide to the best New York Times shows this week. * Serial Be the first to know about our new shows.",
+        "vi": "* Hiển thị hướng dẫn của bạn về các chương trình hay nhất của New York Times trong tuần này. * Serial Hãy là người đầu tiên biết về các chương trình mới của chúng tôi."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-iesdefensehtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "economy"
+    ],
+    "date": "2026-12-25",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html",
+    "titleEn": "Russian Threats in Europe Are Rising. Companies Want to Defend Themselves.",
+    "titleVi": "Các mối đe dọa của Nga ở châu Âu đang gia tăng Các công ty muốn tự bảo vệ mình.",
+    "summaryVi": "$1/tuần cho năm đầu tiên của bạnNhật ký trong[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytime...",
+    "paragraphs": [
+      {
+        "en": "$1/week for your first yearLog in[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3FcampaignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F25%252Fbusiness%252Frussia-drones-europe-companies-defense.html&asset=masthead)",
+        "vi": "$1/tuần cho năm đầu tiên của bạnNhật ký trong[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3Fcamp aignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F25%252Fbusiness%252Frussia-drones-europe-companies-defense.html&asset=masthead)"
+      },
+      {
+        "en": "* U.S. * Politics * New York * California * Education * Health * Obituaries * Science * Climate * Weather * Sports * Business * Tech * The Upshot * The Magazine",
+        "vi": "* Hoa Kỳ * Chính trị * New York * California * Giáo dục * Y tế * Cáo phó * Khoa học * Khí hậu * Thời tiết * Thể thao * Kinh doanh * Công nghệ * Kết quả cuối cùng * Tạp chí"
+      },
+      {
+        "en": "* Donald Trump * Supreme Court * Congress * Immigration * Abortion * Latest Polls",
+        "vi": "* Donald Trump * Tòa án tối cao * Quốc hội * Nhập cư * Phá thai * Cuộc thăm dò mới nhất"
+      },
+      {
+        "en": "* The Morning Make sense of the day’s news and ideas. * The Evening Catch up on big news, and wind down to end your day.",
+        "vi": "* Buổi sáng Tìm hiểu tin tức và ý tưởng trong ngày. * Buổi tối Cập nhật những tin tức quan trọng và thư giãn để kết thúc một ngày của bạn."
+      },
+      {
+        "en": "* World * Africa * Americas * Asia * Australia * Canada * Europe * Middle East * Science * Climate * Weather * Health * Obituaries",
+        "vi": "* Thế giới * Châu Phi * Châu Mỹ * Châu Á * Úc * Canada * Châu Âu * Trung Đông * Khoa học * Khí hậu * Thời tiết * Sức khỏe * Cáo phó"
+      },
+      {
+        "en": "* Middle East Crisis * Russia-Ukraine War * China International Relations * The Global Profile * Leer en Español",
+        "vi": "* Khủng hoảng Trung Đông * Chiến tranh Nga-Ukraine * Quan hệ quốc tế Trung Quốc * Hồ sơ toàn cầu * Leer en Español"
+      },
+      {
+        "en": "* The World A guide to understanding the news, made for readers around the globe.",
+        "vi": "* Thế giới Hướng dẫn hiểu tin tức, dành cho độc giả trên toàn cầu."
+      },
+      {
+        "en": "* Your Places: Global Update The latest news for any part of the world you select. * Canada Letter Backstories and analysis from our Canadian correspondents.",
+        "vi": "* Địa điểm của bạn: Cập nhật toàn cầu Tin tức mới nhất về bất kỳ nơi nào trên thế giới mà bạn chọn. * Câu chuyện và phân tích về Thư Canada từ các phóng viên Canada của chúng tôi."
+      },
+      {
+        "en": "* Business * Tech * Economy * Media * Finance and Markets * DealBook * Personal Tech * Energy Transition * Your Money",
+        "vi": "* Kinh doanh * Công nghệ * Kinh tế * Truyền thông * Tài chính và Thị trường * Sổ giao dịch * Công nghệ cá nhân * Chuyển đổi năng lượng * Tiền của bạn"
+      },
+      {
+        "en": "* DealBook The most crucial business and policy news you need to know. * On Tech Our best tech reporting from the week.",
+        "vi": "* DealBook Những tin tức chính sách và kinh doanh quan trọng nhất mà bạn cần biết. * Về công nghệ Báo cáo công nghệ tốt nhất của chúng tôi trong tuần."
+      },
+      {
+        "en": "* Hard Fork Our tech journalists help you make sense of the rapidly changing tech world.",
+        "vi": "* Hard Fork Các nhà báo công nghệ của chúng tôi giúp bạn hiểu được thế giới công nghệ đang thay đổi nhanh chóng."
+      },
+      {
+        "en": "* Today's Arts * Book Review * Best Sellers * Dance * Movies * Music * Television * Theater * Pop Culture * T Magazine * Visual Arts",
+        "vi": "* Nghệ thuật ngày nay * Đánh giá sách * Sách bán chạy nhất * Khiêu vũ * Phim * Âm nhạc * Truyền hình * Sân khấu * Văn hóa đại chúng * Tạp chí T * Nghệ thuật tạo hình"
+      },
+      {
+        "en": "* 100 Best Movies of the 21st Century * Critic’s Picks * What to Read * What to Watch * What to Listen To * 5 Minutes to Make You Love Music",
+        "vi": "* 100 Phim Hay Nhất Thế Kỷ 21 * Lựa Chọn Của Nhà Phê Bình * Đọc Gì * Xem Gì * Nghe Gì * 5 Phút Khiến Bạn Yêu Âm Nhạc"
+      },
+      {
+        "en": "* Books Reviews, news and features to help you find your next read. * Watching Streaming TV and movie recommendations.",
+        "vi": "* Đánh giá sách, tin tức và tính năng để giúp bạn tìm lần đọc tiếp theo. * Xem khuyến nghị truyền hình trực tuyến và phim."
+      },
+      {
+        "en": "* Book Review The podcast that takes you inside the literary world. * Popcast Pop music news, new songs and albums, and artists of note.",
+        "vi": "* Đánh giá sách Podcast đưa bạn vào thế giới văn học. * Tin tức nhạc Popcast Popcast, các bài hát và album mới cũng như các nghệ sĩ nổi tiếng."
+      },
+      {
+        "en": "* All Lifestyle * Well * Travel * Style * Real Estate * Food * Love * Your Money * Personal Tech * T Magazine",
+        "vi": "* Tất cả phong cách sống * Vâng * Du lịch * Phong cách * Bất động sản * Thức ăn * Tình yêu * Tiền của bạn * Công nghệ cá nhân * Tạp chí T"
+      },
+      {
+        "en": "* 36 Hours * Ask Well * The Hunt * Modern Love * Where to Eat * Vows * Social Q’s * The Ethicist * Ask the Therapist",
+        "vi": "* 36 giờ * Hỏi kỹ * Cuộc đi săn * Tình yêu hiện đại * Ăn ở đâu * Lời thề * Câu hỏi xã hội * Nhà đạo đức * Hỏi nhà trị liệu"
+      },
+      {
+        "en": "* The Weekender Unwind with stories about culture and the way we live. * Well Essential news and guidance to live your healthiest life.",
+        "vi": "* The Weekender Thư giãn với những câu chuyện về văn hóa và cách sống của chúng ta. * Tin tức và hướng dẫn cần thiết để bạn có cuộc sống khỏe mạnh nhất."
+      },
+      {
+        "en": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens",
+        "vi": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens"
+      },
+      {
+        "en": "* Interesting Times Mapping the new world order through interviews and conversations. * The Opinions You've heard the news, here's what to make of it. * The Ezra Klein Show Discussions of ideas that matter, plus book recommendations.",
+        "vi": "* Thời điểm thú vị Lập bản đồ trật tự thế giới mới thông qua các cuộc phỏng vấn và trò chuyện. * Ý kiến ​​Bạn đã nghe tin tức, đây là những gì bạn có thể hiểu. * The Ezra Klein Show Thảo luận về những ý tưởng quan trọng, cùng với các đề xuất về sách."
+      },
+      {
+        "en": "* Today's Videos * U.S. * Politics * Immigration * NY Region * Science * Business * Culture * Books * Wellness * World * Africa * Americas * Asia * South Asia * Donald Trump * Middle East Crisis * Russia-Ukraine Crisis * Visual Investigations * Opinion Video",
+        "vi": "* Video hôm nay * Hoa Kỳ * Chính trị * Nhập cư * Vùng NY * Khoa học * Kinh doanh * Văn hóa * Sách * Sức khỏe * Thế giới * Châu Phi * Châu Mỹ * Châu Á * Nam Á * Donald Trump * Khủng hoảng Trung Đông * Khủng hoảng Nga-Ukraine * Điều tra trực quan * Video ý kiến"
+      },
+      {
+        "en": "* The Headlines * The Daily * Hard Fork * The Ezra Klein Show * The Opinions * Serial Productions * The Book Review Podcast * Modern Love * Popcast * Cannonball * The Interview * The Wirecutter Show * Pablo Torre Finds Out",
+        "vi": "* Tiêu đề * Hàng ngày * Hard Fork * Buổi biểu diễn của Ezra Klein * Ý kiến ​​* Sản xuất nối tiếp * Podcast đánh giá sách * Tình yêu hiện đại * Popcast * Cannonball * Cuộc phỏng vấn * The Wirecutter Show * Pablo Torre phát hiện ra"
+      },
+      {
+        "en": "* The Interview Conversations with the world’s most fascinating people. * The Headlines Your morning listen. Top stories, in 10 minutes. * The Last 12 Weeks A five-part series … on a deadline.",
+        "vi": "* Cuộc trò chuyện phỏng vấn với những người hấp dẫn nhất thế giới. * Các Tiêu Đề Buổi sáng của bạn hãy lắng nghe. Những câu chuyện hàng đầu, trong 10 phút. * 12 Tuần Qua Một loạt bài gồm năm phần… có thời hạn."
+      },
+      {
+        "en": "* Shows Your guide to the best New York Times shows this week. * Serial Be the first to know about our new shows.",
+        "vi": "* Hiển thị hướng dẫn của bạn về các chương trình hay nhất của New York Times trong tuần này. * Serial Hãy là người đầu tiên biết về các chương trình mới của chúng tôi."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-calrallyingcry",
     "source": "NPR News",
     "sourceKey": "npr",
