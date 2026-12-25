@@ -1,5 +1,53 @@
 [
   {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-25",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss",
+    "titleEn": "Where is Santa: How a wrong phone call started a Christmas tradition",
+    "titleVi": "Ông già Noel ở đâu: Một cuộc gọi nhầm đã bắt đầu một truyền thống Giáng sinh như thế nào",
+    "summaryVi": "Một cuộc gọi nhầm vào năm 1955 đã khơi dậy truyền thống theo dõi ông già Noel trong dịp Giáng sinh của NORAD và vẫn tiếp tục cho đến ngày nay....",
+    "paragraphs": [
+      {
+        "en": "A wrong phone call in 1955 sparked NORAD’s Christmas tradition of tracking Santa that continues to this day.",
+        "vi": "Một cuộc gọi nhầm vào năm 1955 đã khơi dậy truyền thống theo dõi ông già Noel trong dịp Giáng sinh của NORAD và vẫn tiếp tục cho đến ngày nay."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-25",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
+    "titleEn": "Russia says ceasefire holding as both sides report thousands of violations",
+    "titleVi": "Nga tuyên bố ngừng bắn khi cả hai bên báo cáo hàng ngàn vi phạm",
+    "summaryVi": "Ukraine báo cáo 4.000 máy bay không người lái kamikaze trong 24 giờ khi Nga cáo buộc Kyiv về hơn 3.000 vi phạm thỏa thuận ngừng bắn Giáng sinh....",
+    "paragraphs": [
+      {
+        "en": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
+        "vi": "Ukraine báo cáo 4.000 máy bay không người lái kamikaze trong 24 giờ khi Nga cáo buộc Kyiv về hơn 3.000 vi phạm thỏa thuận ngừng bắn Giáng sinh."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-ristmasmessage",
     "source": "NPR News",
     "sourceKey": "npr",
