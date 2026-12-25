@@ -1,5 +1,101 @@
 [
   {
+    "id": "bot-npr-adorivercrisis",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-25",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
+    "titleEn": "California encourages Colorado River states to follow its lead",
+    "titleVi": "California khuyến khích các bang sông Colorado đi theo sự dẫn dắt của mình",
+    "summaryVi": "California cho biết họ có thể bù đắp lượng nước thiếu hụt lớn cho bảy bang đang tranh giành sông Colorado – ít nhất là trong vài năm. Chiến lược dài hạn của nó ...",
+    "paragraphs": [
+      {
+        "en": "California says it can cover a huge water deficit for the seven states squabbling over the Colorado River – at least for a couple of years. Can its long-term strategy work upstream?",
+        "vi": "California cho biết họ có thể bù đắp lượng nước thiếu hụt lớn cho bảy bang đang tranh giành sông Colorado – ít nhất là trong vài năm. Chiến lược dài hạn của nó có thể hoạt động ngược dòng không?"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-25",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss",
+    "titleEn": "Iraq’s prime minister says army to be deployed across country",
+    "titleVi": "Thủ tướng Iraq cho biết quân đội sẽ được triển khai trên khắp đất nước",
+    "summaryVi": "Đây là một câu chuyện tin tức nóng hổi....",
+    "paragraphs": [
+      {
+        "en": "This is a breaking news story.",
+        "vi": "Đây là một câu chuyện tin tức nóng hổi."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-25",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/sports/2026/12/25/australia-cummins-hazelwood-boxing-day-test-new-zealand-melbourne-cricket?traffic_source=rss",
+    "titleEn": "Cummins, Hazelwood return for Australia’s Boxing Day Test vs New Zealand",
+    "titleVi": "Cummins, Hazelwood trở lại cho trận đấu trong Ngày tặng quà của Úc với New Zealand",
+    "summaryVi": "Úc, đội đang dẫn trước 1-0 trong loạt trận bốn trận, thực hiện bốn thay đổi về đội của họ cho Bài kiểm tra ở Melbourne....",
+    "paragraphs": [
+      {
+        "en": "Australia, who trail 1-0 in four-match series, make four changes to their team for the Test in Melbourne.",
+        "vi": "Úc, đội đang dẫn trước 1-0 trong loạt trận bốn trận, thực hiện bốn thay đổi về đội của họ cho Bài kiểm tra ở Melbourne."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-hinanvidiahtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "tech"
+    ],
+    "date": "2026-12-25",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
+    "titleEn": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips",
+    "titleVi": "Trung Quốc sử dụng gián điệp, công ty bình phong và những kẻ buôn lậu để săn chip của Đài Loan",
+    "summaryVi": "Để thu hút các kỹ sư của Đài Loan và đánh cắp chip của họ, Trung Quốc sử dụng chiêu trò săn trộm, buôn lậu và gián điệp....",
+    "paragraphs": [
+      {
+        "en": "To lure Taiwan’s engineers and steal its chips, China uses a playbook of poaching, smuggling and spying.",
+        "vi": "Để thu hút các kỹ sư của Đài Loan và đánh cắp chip của họ, Trung Quốc sử dụng chiêu trò săn trộm, buôn lậu và gián điệp."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-bbc-Satcampaignrss",
     "source": "BBC News",
     "sourceKey": "bbc",
