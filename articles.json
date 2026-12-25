@@ -1,5 +1,206 @@
 [
   {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "economy",
+      "politics"
+    ],
+    "date": "2026-12-25",
+    "readTime": "8 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
+    "titleEn": "In Argentina and beyond, IMF surcharges are undermining democracy",
+    "titleVi": "Ở Argentina và xa hơn nữa, các khoản phụ phí của IMF đang làm suy yếu nền dân chủ",
+    "summaryVi": "Argentina đã chứng kiến ​​làn sóng đình công và biểu tình trong những tháng gần đây khi người dân xuống đường phản đối chính phủ và tình trạng nền kinh tế. Xem ...",
+    "paragraphs": [
+      {
+        "en": "Argentina has seen a wave of strikes and protests in recent months as people take to the streets to speak out against the government and the state of the economy. Watching the demonstrators on the news, I feel a mix of pride and trepidation.",
+        "vi": "Argentina đã chứng kiến ​​làn sóng đình công và biểu tình trong những tháng gần đây khi người dân xuống đường phản đối chính phủ và tình trạng nền kinh tế. Xem tin tức về những người biểu tình, tôi cảm thấy vừa tự hào vừa lo lắng."
+      },
+      {
+        "en": "Last year, the United Nations Committee against Torture expressed concern about Argentina’s new rules governing how its security forces respond to public demonstrations. The committee noted “the absence of clear criteria for limiting the use of less lethal weapons” in the new regulations and called out the “allegations of serious injuries” linked to “the indiscriminate use of rubber bullets, tear gas and water cannons during recent demonstrations”.",
+        "vi": "Năm ngoái, Ủy ban chống tra tấn của Liên hợp quốc bày tỏ lo ngại về các quy định mới của Argentina về cách lực lượng an ninh nước này phản ứng trước các cuộc biểu tình của công chúng. Ủy ban lưu ý “sự thiếu tiêu chí rõ ràng để hạn chế sử dụng vũ khí ít gây chết người hơn” trong các quy định mới và nêu ra “các cáo buộc về thương tích nghiêm trọng” liên quan đến “việc sử dụng bừa bãi đạn cao su, hơi cay và vòi rồng trong các cuộc biểu tình gần đây”."
+      },
+      {
+        "en": "Over the past decade, major global democracy monitorshaverecorded a decline in democracy worldwide. Many forces are driving this shift from the growing gap between rich and poor to the algorithms driving our social media feeds. But there’s another important piece to this puzzle in Argentina and other countries like it: the punishing terms of the country’s public debt.",
+        "vi": "Trong thập kỷ qua, các nhà quan sát dân chủ toàn cầu lớn đã ghi nhận sự suy giảm dân chủ trên toàn thế giới. Nhiều động lực đang thúc đẩy sự thay đổi này từ khoảng cách giàu nghèo ngày càng tăng sang các thuật toán thúc đẩy nguồn cấp dữ liệu trên mạng xã hội của chúng ta. Nhưng có một phần quan trọng khác trong câu đố này ở Argentina và các quốc gia khác giống như vậy: các điều khoản trừng phạt về nợ công của đất nước."
+      },
+      {
+        "en": "Argentina – like many other countries, rich and poor alike – has high levels of public debt. In 2018, the country secured a $57bn loan agreement with the International Monetary Fund (IMF) to address a currency crisis and bring down inflation. At the time, it was the largest loan in IMF history.",
+        "vi": "Argentina – giống như nhiều quốc gia khác, giàu cũng như nghèo – có mức nợ công cao. Năm 2018, nước này đã đạt được thỏa thuận cho vay trị giá 57 tỷ USD với Quỹ Tiền tệ Quốc tế (IMF) để giải quyết cuộc khủng hoảng tiền tệ và giảm lạm phát. Vào thời điểm đó, đây là khoản vay lớn nhất trong lịch sử IMF."
+      },
+      {
+        "en": "Argentina’s arrangement with the IMF immediately triggered what the organisation calls “surcharges”, additional charges the IMF has imposed since 1997 on particularly large or longstanding loans. The institution says surcharges are meant to encourage countries to borrow prudently, repay their loans quickly and limit the need for IMF assistance. But that’s not the effect they’ve had. Since that loan was issued in 2018, Argentina has paid $6.85bn in surcharges.",
+        "vi": "Thỏa thuận của Argentina với IMF ngay lập tức gây ra cái mà tổ chức này gọi là “phụ phí”, các khoản phí bổ sung mà IMF đã áp đặt từ năm 1997 đối với các khoản vay đặc biệt lớn hoặc dài hạn. Tổ chức này cho biết các khoản phụ phí nhằm khuyến khích các quốc gia vay mượn một cách thận trọng, trả nợ nhanh chóng và hạn chế nhu cầu hỗ trợ của IMF. Nhưng đó không phải là hiệu quả mà họ đã có. Kể từ khi khoản vay đó được phát hành vào năm 2018, Argentina đã phải trả 6,85 tỷ USD phụ phí."
+      },
+      {
+        "en": "The enormity of those fees has forced some extreme cuts to Argentina’s public spending, including to budgets aimed at protecting citizens’ basic rights. The trend has accelerated since Javier Milei became president in 2023. To meet the austerity targets that were set and endorsed by the IMF, the Milei administration has openly flouted judicial rulings as well as laws passed by Congress.",
+        "vi": "Mức độ khổng lồ của những khoản phí đó đã buộc Argentina phải cắt giảm mạnh chi tiêu công, bao gồm cả ngân sách nhằm bảo vệ các quyền cơ bản của công dân. Xu hướng này càng gia tăng kể từ khi Javier Milei trở thành tổng thống vào năm 2023. Để đáp ứng các mục tiêu thắt lưng buộc bụng do IMF đặt ra và thông qua, chính quyền Milei đã công khai coi thường các phán quyết tư pháp cũng như luật được Quốc hội thông qua."
+      },
+      {
+        "en": "By June 2025, the government imposed a 76 percent budget cut on the agency responsible for responding to HIV, tuberculosis and other serious infections, in effect restricting access to essential medicines for people who are seriously ill. Last year, the opposition passed a law declaring a national emergency in disability support, but the Milei administration refused to implement it until a court intervened.",
+        "vi": "Đến tháng 6 năm 2025, chính phủ đã cắt giảm 76% ngân sách đối với cơ quan chịu trách nhiệm ứng phó với HIV, bệnh lao và các bệnh nhiễm trùng nghiêm trọng khác, qua đó hạn chế khả năng tiếp cận các loại thuốc thiết yếu cho những người bị bệnh nặng. Năm ngoái, phe đối lập đã thông qua luật tuyên bố tình trạng khẩn cấp quốc gia về hỗ trợ người khuyết tật, nhưng chính quyền Milei từ chối thực hiện luật này cho đến khi có tòa án can thiệp."
+      },
+      {
+        "en": "The austerity measures imposed by Milei’s government have been met with strong public resistance, particularly because Argentinians are facing deteriorating public services while the wealthiest are benefitting from tax cuts. The government, whose economic policies have been endorsed by the IMF, has responded with force and sometimes violence, as the UN Committee against Torture pointed out. No economic stability is worth achieving at the expense of civil and political rights.",
+        "vi": "Các biện pháp thắt lưng buộc bụng do chính phủ Milei áp đặt đã vấp phải sự phản đối mạnh mẽ của công chúng, đặc biệt là vì người Argentina đang phải đối mặt với tình trạng dịch vụ công ngày càng xuống cấp trong khi những người giàu nhất lại được hưởng lợi từ việc cắt giảm thuế. Chính phủ, với các chính sách kinh tế được IMF thông qua, đã phản ứng bằng vũ lực và đôi khi là bạo lực, như Ủy ban chống tra tấn của Liên hợp quốc đã chỉ ra. Không có sự ổn định kinh tế nào đáng đạt được nếu phải đánh đổi các quyền dân sự và chính trị."
+      },
+      {
+        "en": "In fact, on seven of the eight measures of the World Justice Project Rule of Law Index – from criminal and civil justice to fundamental rights and the absence of corruption – Argentina has seen declines in its scores since 2018 when it started paying surcharges. The situation doesn’t appear to be of concern to the IMF. Just a few months ago, IMF Managing Director Kristalina Georgieva publicly praised the Milei administration’s “determined policy actions”. Human rights are being sidelined in economic decision-making, even at the expense of democracy.",
+        "vi": "Trên thực tế, đối với bảy trong số tám thước đo của Chỉ số Pháp quyền của Dự án Công lý Thế giới – từ tư pháp hình sự và dân sự đến các quyền cơ bản và không có tham nhũng – Argentina đã chứng kiến ​​sự sụt giảm điểm số kể từ năm 2018 khi nước này bắt đầu trả phụ phí. Tình hình dường như không khiến IMF lo ngại. Chỉ vài tháng trước, Giám đốc điều hành IMF Kristalina Georgieva đã công khai ca ngợi “những hành động chính sách kiên quyết” của chính quyền Milei. Nhân quyền đang bị gạt sang một bên trong việc ra quyết định kinh tế, thậm chí gây thiệt hại cho nền dân chủ."
+      },
+      {
+        "en": "Get instant alerts and updates based on your interests. Be the first to know when big stories happen.",
+        "vi": "Nhận thông báo và cập nhật tức thì dựa trên sở thích của bạn. Hãy là người đầu tiên biết khi nào những câu chuyện lớn xảy ra."
+      },
+      {
+        "en": "This story isn’t just about Argentina. In a report published in October by the Center for Economic and Social Rights, I analysed the situation in countries paying IMF surcharges with a focus on five that carry particularly heavy burdens: Ecuador, Egypt, Jordan, Pakistan and Argentina.",
+        "vi": "Câu chuyện này không chỉ về Argentina. Trong một báo cáo được Trung tâm Quyền Kinh tế và Xã hội công bố vào tháng 10, tôi đã phân tích tình hình ở các quốc gia nộp phụ phí cho IMF, tập trung vào 5 quốc gia đang gánh gánh nặng đặc biệt nặng nề: Ecuador, Ai Cập, Jordan, Pakistan và Argentina."
+      },
+      {
+        "en": "This research examined the links between fiscal constraints, austerity, social grievances, coercive responses and limited public participation. A common pattern emerged: Higher debt costs squeezed resources for healthcare, education, pensions and social protection, eroding living standards and intensifying social pressures.",
+        "vi": "Nghiên cứu này xem xét mối liên hệ giữa các hạn chế tài chính, thắt lưng buộc bụng, bất bình xã hội, phản ứng cưỡng chế và sự tham gia hạn chế của công chúng. Một mô hình chung đã xuất hiện: Chi phí nợ cao hơn đã vắt kiệt các nguồn lực dành cho chăm sóc sức khỏe, giáo dục, lương hưu và bảo trợ xã hội, làm xói mòn mức sống và gia tăng áp lực xã hội."
+      },
+      {
+        "en": "At the same time, citizens’ ability to influence economic policies declined, as did their ability to protest against those policies without facing repression. And the research revealed that countries paying heavy surcharges tend to do so over prolonged periods: Pakistan has paid surcharges since 2009, Jordan since 2014 and both Argentina and Egypt since 2018.",
+        "vi": "Đồng thời, khả năng tác động đến các chính sách kinh tế của người dân cũng giảm sút, cũng như khả năng phản đối các chính sách đó mà không bị đàn áp của họ cũng giảm sút. Và nghiên cứu tiết lộ rằng các quốc gia trả phụ phí nặng có xu hướng thực hiện như vậy trong thời gian dài: Pakistan đã trả phụ phí kể từ năm 2009, Jordan kể từ năm 2014 và cả Argentina và Ai Cập kể từ năm 2018."
+      },
+      {
+        "en": "In 2022, a global campaign led by economists and civil society organisations called out IMF surcharges for what they are – unfair and ineffective. The IMF responded in 2024, raising the threshold above which surcharges are payable and reducing the associated fees. Those reforms meant that some countries were able to stop paying surcharges. But the perverse logic of their existence continues.",
+        "vi": "Vào năm 2022, một chiến dịch toàn cầu do các nhà kinh tế và tổ chức xã hội dân sự dẫn đầu đã lên án các khoản phụ phí của IMF là không công bằng và không hiệu quả. IMF đã phản hồi vào năm 2024, nâng ngưỡng trên mức phụ phí phải trả và giảm các khoản phí liên quan. Những cải cách đó có nghĩa là một số quốc gia đã có thể ngừng trả phụ phí. Nhưng logic sai lầm về sự tồn tại của họ vẫn tiếp tục."
+      },
+      {
+        "en": "One of the founding aims of the IMF, which was born as World War II drew to a close, was to prevent the kind of economic turmoil that helped authoritarianism take hold during the interwar years. Yet the IMF’s surcharges risk doing precisely the opposite. They are economically counterproductive penalties that foster the conditions under which democracy erodes. The IMF must not enable repression in the name of economic stability while ordinary people pay the price of fiscal adjustment and wealthy minorities benefit from it. The IMF should abolish surcharges with immediate effect. Doing so would honour its founding purpose and put both human rights and democratic accountability at the centre of its work.",
+        "vi": "Một trong những mục tiêu sáng lập của IMF, ra đời khi Thế chiến thứ hai sắp kết thúc, là ngăn chặn tình trạng hỗn loạn kinh tế đã giúp cho chế độ độc tài tồn tại trong những năm giữa hai cuộc chiến. Tuy nhiên, các khoản phụ phí của IMF có nguy cơ làm điều ngược lại. Chúng là những hình phạt phản tác dụng về mặt kinh tế, thúc đẩy các điều kiện khiến nền dân chủ bị xói mòn. IMF không được phép đàn áp nhân danh ổn định kinh tế trong khi người dân bình thường phải trả giá cho việc điều chỉnh tài chính và những nhóm thiểu số giàu có được hưởng lợi từ nó. IMF nên bãi bỏ các khoản phụ phí có hiệu lực ngay lập tức. Làm như vậy sẽ tôn vinh mục đích thành lập của tổ chức và đặt cả nhân quyền và trách nhiệm giải trình dân chủ vào trung tâm công việc của tổ chức."
+      },
+      {
+        "en": "_The views expressed in this article are the author’s own and do not necessarily reflect Al Jazeera’s editorial stance._",
+        "vi": "_Các quan điểm thể hiện trong bài viết này là của riêng tác giả và không nhất thiết phản ánh quan điểm biên tập của Al Jazeera._"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "economy"
+    ],
+    "date": "2026-12-25",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss",
+    "titleEn": "Christmas is becoming a luxury for too many Africans",
+    "titleVi": "Giáng sinh đang trở thành một thứ xa xỉ đối với quá nhiều người châu Phi",
+    "summaryVi": "Đối với tất cả các cuộc thảo luận về tăng trưởng kinh tế của Châu Phi, hàng triệu người Châu Phi đang kết thúc năm tự hỏi làm thế nào họ có đủ khả năng để ăn mừ...",
+    "paragraphs": [
+      {
+        "en": "For all the talk of Africa’s economic growth, millions of Africans are ending the year wondering how they will afford to celebrate Christmas.",
+        "vi": "Đối với tất cả các cuộc thảo luận về tăng trưởng kinh tế của Châu Phi, hàng triệu người Châu Phi đang kết thúc năm tự hỏi làm thế nào họ có đủ khả năng để ăn mừng Giáng sinh."
+      },
+      {
+        "en": "Growing up in Zimbabwe in the 1980s, I always looked forward to our family gatherings at Christmas. Every December, my mother would take my brother, my sister and me shopping in Harare. The city’s department stores and small bargain shops were packed with Christmas shoppers.",
+        "vi": "Lớn lên ở Zimbabwe vào những năm 1980, tôi luôn mong chờ những buổi họp mặt gia đình vào dịp Giáng sinh. Tháng 12 hàng năm, mẹ tôi lại đưa anh trai, chị gái và tôi đi mua sắm ở Harare. Các cửa hàng bách hóa và cửa hàng giá rẻ nhỏ của thành phố chật kín người mua sắm dịp Giáng sinh."
+      },
+      {
+        "en": "It was the only time of year I received new clothes and shoes, which I would proudly wear on Christmas Day.",
+        "vi": "Đó là lần duy nhất trong năm tôi nhận được quần áo và giày mới mà tôi sẽ tự hào mặc vào Ngày Giáng sinh."
+      },
+      {
+        "en": "We usually spent December 25 with my maternal grandparents in Seke Communal Lands or my paternal grandparents in Tsonzo, a village in Manicaland, some 290km (180 miles) from Harare. A plate of chicken, rice and vegetables, along with a cool drink, made up our Christmas feast.",
+        "vi": "Chúng tôi thường dành ngày 25 tháng 12 với ông bà ngoại của tôi ở Seke Communal Lands hoặc ông bà nội của tôi ở Tsonzo, một ngôi làng ở Manicaland, cách Harare khoảng 290km (180 dặm). Một đĩa thịt gà, cơm và rau cùng với đồ uống mát lạnh đã tạo nên bữa tiệc Giáng sinh của chúng tôi."
+      },
+      {
+        "en": "Today, many Zimbabwean parents are struggling to provide their children with the modest pleasures my siblings and I took for granted.",
+        "vi": "Ngày nay, nhiều bậc cha mẹ ở Zimbabwe đang phải vật lộn để mang lại cho con cái họ những niềm vui khiêm tốn mà anh chị em tôi và tôi coi là đương nhiên."
+      },
+      {
+        "en": "Consider what it would cost a Zimbabwean worker earning $270 a month to take a family of four from Harare to Mutare, some 260km (160 miles) away, for Christmas.",
+        "vi": "Hãy xem xét chi phí mà một công nhân Zimbabwe kiếm được 270 USD/tháng phải trả để đưa một gia đình bốn người từ Harare tới Mutare, cách đó khoảng 260 km (160 dặm) vào dịp Giáng sinh."
+      },
+      {
+        "en": "At $10 a seat, a return journey at the same fare would consume almost 30 percent of the worker’s monthly earnings.",
+        "vi": "Với giá 10 USD một chỗ, chuyến khứ hồi với cùng giá vé sẽ tiêu tốn gần 30% thu nhập hàng tháng của người lao động."
+      },
+      {
+        "en": "This December, even at discounted supermarket prices, 2kg (4.4lbs) of chicken portions cost$7.20 and 2kg of rice cost $2.09.",
+        "vi": "Tháng 12 này, ngay cả khi được giảm giá tại siêu thị, 2kg phần thịt gà có giá 7,20 USD và 2kg gạo có giá 2,09 USD."
+      },
+      {
+        "en": "A third of the worker’s salary would already be gone before the family bought vegetables, cooking oil, drinks, new clothes and shoes for the children, or paid any of its usual household bills.",
+        "vi": "Một phần ba tiền lương của người công nhân sẽ không còn trước khi gia đình mua rau, dầu ăn, đồ uống, quần áo và giày dép mới cho con cái hoặc thanh toán bất kỳ hóa đơn gia đình thông thường nào."
+      },
+      {
+        "en": "With school fees and uniforms to pay for in January, celebrating Christmas could prove prohibitively expensive.",
+        "vi": "Với việc phải trả học phí và đồng phục vào tháng 1, việc tổ chức lễ Giáng sinh có thể cực kỳ tốn kém."
+      },
+      {
+        "en": "Get instant alerts and updates based on your interests. Be the first to know when big stories happen.",
+        "vi": "Nhận thông báo và cập nhật tức thì dựa trên sở thích của bạn. Hãy là người đầu tiên biết khi nào những câu chuyện lớn xảy ra."
+      },
+      {
+        "en": "In Nigeria, the soaring cost of food is forcing families to reconsider longstanding festive traditions.",
+        "vi": "Ở Nigeria, giá thực phẩm tăng cao đang buộc các gia đình phải xem xét lại truyền thống lễ hội lâu đời."
+      },
+      {
+        "en": "Esther Oladapo’s family in Abuja used to buy about five chickens for Christmas and New Year and distribute rice, garri, tomatoes, poultry and money among grandparents and other relatives.",
+        "vi": "Gia đình Esther Oladapo ở Abuja thường mua khoảng 5 con gà vào dịp Giáng sinh và Năm mới và phân phát gạo, garri, cà chua, thịt gia cầm và tiền cho ông bà và những người thân khác."
+      },
+      {
+        "en": "This year, her family may have to settle for chicken portions instead of whole birds. Buying perishables in advance to avoid festive price increases is equally problematic, as erratic electricity supplies could leave the food spoiled.",
+        "vi": "Năm nay, gia đình cô có thể phải chọn thịt gà theo khẩu phần thay vì nguyên con. Mua trước những đồ dễ hỏng để tránh tăng giá dịp lễ cũng là vấn đề không kém, vì nguồn cung cấp điện thất thường có thể khiến thực phẩm bị hỏng."
+      },
+      {
+        "en": "Families are also finding it increasingly difficult to give to their relatives.",
+        "vi": "Các gia đình cũng ngày càng khó khăn hơn trong việc trao tặng cho người thân."
+      },
+      {
+        "en": "In Lagos, a chicken weighing between 2 and 3kg (4.4 and 6.6lbs) now costs 25,000 to 30,000 naira ($18 to $21), up from 15,000 to 20,000 naira ($11 to $14) last Christmas.",
+        "vi": "Ở Lagos, một con gà nặng từ 2 đến 3kg (4,4 đến 6,6 lbs) hiện có giá 25.000 đến 30.000 naira (18 đến 21 USD), tăng từ 15.000 đến 20.000 naira (11 đến 14 USD) vào Giáng sinh năm ngoái."
+      },
+      {
+        "en": "With Nigeria’s national minimum wage set at 70,000 naira ($50) a month, a single chicken can consume nearly 43 percent of that income.",
+        "vi": "Với mức lương tối thiểu quốc gia của Nigeria được đặt ở mức 70.000 naira (50 USD) một tháng, một con gà có thể tiêu thụ gần 43% thu nhập đó."
+      },
+      {
+        "en": "In Ghana, where annual inflation stood at 5.4 percent in November, even lower prices for some staple foods have brought little relief to families preparing for Christmas.",
+        "vi": "Tại Ghana, nơi lạm phát hàng năm ở mức 5,4% trong tháng 11, thậm chí giá thấp hơn đối với một số thực phẩm thiết yếu cũng không mang lại nhiều sự nhẹ nhõm cho các gia đình chuẩn bị đón Giáng sinh."
+      },
+      {
+        "en": "At Accra’s Makola Market, traders reported that despite cheaper rice, yams and tomatoes, customers accustomed to buying groceries in bags and baskets were buying smaller quantities.",
+        "vi": "Tại Chợ Makola của Accra, các thương nhân báo cáo rằng mặc dù gạo, khoai mỡ và cà chua rẻ hơn nhưng khách hàng vốn quen mua hàng tạp hóa trong túi và giỏ lại mua số lượng ít hơn."
+      },
+      {
+        "en": "One shopper in nearby Tudu had almost halved her Christmas food budget and was counting on relatives to make up the shortfall.",
+        "vi": "Một người mua sắm ở Tudu gần đó đã giảm gần một nửa ngân sách mua thực phẩm Giáng sinh của mình và đang trông cậy vào người thân để bù đắp phần thiếu hụt."
+      },
+      {
+        "en": "Slowing inflation offers little relief to families whose wages have not kept pace with rising prices over the years.",
+        "vi": "Lạm phát chậm lại không mang lại nhiều niềm an ủi cho những gia đình có mức lương không theo kịp tốc độ tăng giá trong những năm qua."
+      },
+      {
+        "en": "Bus fares from Nairobi to western Kenya, ordinarily no more than 1,500 Kenyan shillings ($11.50), have doubled on many services in the days preceding Christmas, reaching 3,000 shillings ($23).",
+        "vi": "Giá vé xe buýt từ Nairobi đến miền Tây Kenya, thường không quá 1.500 shilling Kenya (11,50 USD), đã tăng gấp đôi trên nhiều dịch vụ trong những ngày trước Giáng sinh, đạt 3.000 shilling (23 USD)."
+      },
+      {
+        "en": "Ghanaian businessman Alfred Addo has decided against returning to his village for Christmas.",
+        "vi": "Doanh nhân người Ghana Alfred Addo đã quyết định không trở về làng vào dịp Giáng sinh."
+      },
+      {
+        "en": "“I wouldn’t have to bear the extra cost of supplying the needs of a whole extended family at the village,” he explained.",
+        "vi": "Anh giải thích: “Tôi sẽ không phải chịu thêm chi phí để cung cấp nhu cầu cho cả đại gia đình ở làng."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-adorivercrisis",
     "source": "NPR News",
     "sourceKey": "npr",
