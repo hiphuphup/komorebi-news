@@ -1,5 +1,154 @@
 [
   {
+    "id": "bot-npr-omwintersgrasp",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-25",
+    "readTime": "7 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+    "titleEn": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+    "titleVi": "Bão tiếp tục làm gián đoạn việc đi lại vì những ngày nghỉ lễ không thể thoát khỏi mùa đông",
+    "summaryVi": "Một người mang ô chạy qua Công viên Cầu Brooklyn dưới trời mưa ở New York, Thứ Năm, ngày 24 tháng 12 năm 2026. Chú thích của Yuki Iwamura/APhide...",
+    "paragraphs": [
+      {
+        "en": "A person carrying an umbrella runs through Brooklyn Bridge Park in the rain in New York, Thursday, Dec. 24, 2026. Yuki Iwamura/APhide caption",
+        "vi": "Một người mang ô chạy qua Công viên Cầu Brooklyn dưới trời mưa ở New York, Thứ Năm, ngày 24 tháng 12 năm 2026. Chú thích của Yuki Iwamura/APhide"
+      },
+      {
+        "en": "Storms that forced hundreds of flight delays and cancellations and disrupted holiday travel plans for thousands of travelers continued into the long weekend, ensuring that the weather in the final week of 2026 would not go quietly into the new year.",
+        "vi": "Những cơn bão khiến hàng trăm chuyến bay bị hoãn và hủy cũng như làm gián đoạn kế hoạch du lịch trong kỳ nghỉ của hàng nghìn du khách tiếp tục kéo dài đến cuối tuần dài, đảm bảo rằng thời tiết trong tuần cuối cùng của năm 2026 sẽ không lặng lẽ bước sang năm mới."
+      },
+      {
+        "en": "The East and West coasts continued to be hit with the effects of storms that ravaged both coasts into the Christmas holiday, stranding travelers and forcing thousands of motorists to navigate around flooded roads even as new storms threatened to disrupt the year's final workweek.",
+        "vi": "Bờ biển phía Đông và phía Tây tiếp tục chịu ảnh hưởng của các cơn bão tàn phá cả hai bờ biển trong kỳ nghỉ lễ Giáng sinh, khiến du khách mắc kẹt và buộc hàng nghìn người lái xe ô tô phải di chuyển qua những con đường ngập nước ngay cả khi những cơn bão mới đe dọa làm gián đoạn tuần làm việc cuối cùng của năm."
+      },
+      {
+        "en": "The flight-tracking site FlightAware listed nearly 500 delays and about 80 cancellations during a single four-hour stretch in the United States by noon Friday.",
+        "vi": "Trang web theo dõi chuyến bay FlightAware đã liệt kê gần 500 chuyến bay bị hoãn và khoảng 80 chuyến bị hủy trong vòng bốn giờ đồng hồ ở Hoa Kỳ tính đến trưa thứ Sáu."
+      },
+      {
+        "en": "The National Weather Service reported that several days of unseasonably warm weather on the East Coast were being followed by a \"potent cold front\" sweeping across a multistate region, including New England, giving some their first dose of snow several days into winter amid gusty winds.",
+        "vi": "Cơ quan Thời tiết Quốc gia báo cáo rằng nhiều ngày thời tiết ấm áp trái mùa ở Bờ Đông, theo sau là một \"mặt trận lạnh mạnh\" quét qua nhiều khu vực, bao gồm cả New England, mang đến những đợt tuyết đầu tiên vài ngày vào mùa đông giữa những cơn gió giật."
+      },
+      {
+        "en": "Falling temperatures were being felt as far south as Florida, where they were expected to fall 20 to 25 degrees F below normal in central and northern parts of the state.",
+        "vi": "Nhiệt độ giảm được cảm nhận ở tận phía nam tới tận Florida, nơi dự kiến ​​sẽ giảm từ 20 đến 25 độ F dưới mức bình thường ở các khu vực miền trung và phía bắc của bang."
+      },
+      {
+        "en": "Meanwhile, some portions of the Great Lakes region were bracing for several inches of snow, including western New York. Suffolk County Executive Ed Romaine on Saturday declared a state of emergency for an area encompassing multimillion dollar coastal homes in the Hamptons, citing damage along an affluent section of Dune Road where houses historically have been threatened and even fallen into the sea after past storms.",
+        "vi": "Trong khi đó, một số khu vực ở vùng Great Lakes đang chuẩn bị đón tuyết dày vài inch, bao gồm cả phía tây New York. Giám đốc điều hành Quận Suffolk Ed Romaine hôm thứ Bảy đã tuyên bố tình trạng khẩn cấp đối với một khu vực bao gồm những ngôi nhà ven biển trị giá hàng triệu đô la ở Hamptons, với lý do thiệt hại dọc theo một khu vực giàu có của Đường Dune, nơi các ngôi nhà trong lịch sử đã bị đe dọa và thậm chí rơi xuống biển sau những cơn bão vừa qua."
+      },
+      {
+        "en": "Hundreds of thousands of homes and businesses remained without power after storms with high winds ravaged the East Coast on Thursday and into Friday. Even as a cleanup effort was underway in many communities, residents braced themselves for more storms expected by weekend's end.",
+        "vi": "Hàng trăm nghìn ngôi nhà và cơ sở kinh doanh vẫn không có điện sau khi những cơn bão có gió lớn tàn phá Bờ Đông vào thứ Năm và sang thứ Sáu. Ngay cả khi nỗ lực dọn dẹp đang được tiến hành ở nhiều cộng đồng, người dân vẫn chuẩn bị tinh thần cho những cơn bão dự kiến ​​sẽ xảy ra vào cuối tuần."
+      },
+      {
+        "en": "More than 130,000 customers in Maine were without power on Christmas morning after high winds swept across the state. The National Weather Service in Caribou said power lines and downed trees had made road travel dangerous in Washington, Hancock, Penobscot and Piscataquis counties.",
+        "vi": "Hơn 130.000 khách hàng ở Maine bị mất điện vào sáng Giáng sinh sau khi gió lớn quét qua bang này. Cơ quan Thời tiết Quốc gia ở Caribou cho biết đường dây điện và cây đổ đã khiến việc đi lại trên đường ở các quận Washington, Hancock, Penobscot và Piscataquis trở nên nguy hiểm."
+      },
+      {
+        "en": "\"Many roads are closed. Travel is very hazardous,\" the NWS said in a social media post, warning residents to stay away from downed power lines.",
+        "vi": "NWS cho biết trong một bài đăng trên mạng xã hội: “Nhiều con đường đã bị đóng. Việc đi lại rất nguy hiểm”, đồng thời cảnh báo người dân tránh xa các đường dây điện bị rơi."
+      },
+      {
+        "en": "Much of the state will remain soggy on Friday, with rainfall, high winds and near-record high temperatures in the forecast.",
+        "vi": "Phần lớn tiểu bang sẽ vẫn sũng nước vào thứ Sáu, với lượng mưa, gió lớn và nhiệt độ cao gần kỷ lục theo dự báo."
+      },
+      {
+        "en": "Meanwhile, large swaths of Northern California, Washington and Oregon, particularly along the coast, were expecting several inches of rain, with snow hitting elevated areas. Coastal flood warnings accompanied the forecasts.",
+        "vi": "Trong khi đó, những vùng rộng lớn ở Bắc California, Washington và Oregon, đặc biệt dọc theo bờ biển, dự kiến ​​sẽ có mưa vài inch, kèm theo tuyết rơi xuống các khu vực trên cao. Cảnh báo lũ lụt ven biển kèm theo dự báo."
+      },
+      {
+        "en": "Storms that might be taken in stride at any other time of the year hit particularly hard during the holiday travel season. AAA projected that over 120 million people would travel at least 50 miles (80 kilometers) from home between last Wednesday and Jan. 3.",
+        "vi": "Những cơn bão có thể xảy ra vào bất kỳ thời điểm nào khác trong năm, đặc biệt ảnh hưởng nặng nề trong mùa du lịch nghỉ lễ. AAA dự kiến ​​rằng hơn 120 triệu người sẽ đi du lịch ít nhất 50 dặm (80 km) từ nhà từ thứ Tư tuần trước đến ngày 3 tháng Giêng."
+      },
+      {
+        "en": "High winds were to blame for grounding planes at many airports a day after a plane carrying 196 people went off the paved surface of a runway at Minneapolis-St. Paul International Airport, forcing the closure of an adjacent runway.",
+        "vi": "Gió lớn là nguyên nhân khiến máy bay phải hạ cánh tại nhiều sân bay một ngày sau khi một chiếc máy bay chở 196 người lao khỏi bề mặt lát đá của đường băng ở Minneapolis-St. Sân bay quốc tế Paul, buộc phải đóng cửa đường băng liền kề."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-25",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+    "titleEn": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+    "titleVi": "Người Ukraine lo ngại các cuộc tấn công mới khi lệnh ngừng bắn Giáng sinh kết thúc",
+    "summaryVi": "Lễ Giáng sinh mang lại sự tạm dừng ngắn ngủi do Mỹ làm trung gian cho cuộc giao tranh ở các thành phố lớn của Ukraine....",
+    "paragraphs": [
+      {
+        "en": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
+        "vi": "Lễ Giáng sinh mang lại sự tạm dừng ngắn ngủi do Mỹ làm trung gian cho cuộc giao tranh ở các thành phố lớn của Ukraine."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "economy",
+      "politics"
+    ],
+    "date": "2026-12-25",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+    "titleEn": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+    "titleVi": "Khi Trump lại đe dọa Iran, triển vọng cuộc chiến năm 2027 là gì?",
+    "summaryVi": "Một số dự đoán có thể xảy ra đột phá trong ngoại giao và nhiều tác động tiêu cực hơn đến thương mại năng lượng toàn cầu....",
+    "paragraphs": [
+      {
+        "en": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
+        "vi": "Một số dự đoán có thể xảy ra đột phá trong ngoại giao và nhiều tác động tiêu cực hơn đến thương mại năng lượng toàn cầu."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-gresschinahtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "tech"
+    ],
+    "date": "2026-12-25",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
+    "titleEn": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
+    "titleVi": "Cuộc đàn áp chip của Hoa Kỳ có thể mua thời gian trong A.I. Chạy đua với Trung Quốc",
+    "summaryVi": "Theo các chuyên gia và phân tích của New York Times, sau vụ bê bối Nvidia, các biện pháp kiểm soát xuất khẩu mới và kiểm tra buôn lậu sẽ kéo dài vị trí dẫn đầu ...",
+    "paragraphs": [
+      {
+        "en": "After the Nvidia scandal, new export controls and a check on smuggling should extend the U.S. lead by nearly two months, according to experts and a New York Times analysis.",
+        "vi": "Theo các chuyên gia và phân tích của New York Times, sau vụ bê bối Nvidia, các biện pháp kiểm soát xuất khẩu mới và kiểm tra buôn lậu sẽ kéo dài vị trí dẫn đầu của Mỹ thêm gần hai tháng."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-needsacatapult",
     "source": "NPR News",
     "sourceKey": "npr",
