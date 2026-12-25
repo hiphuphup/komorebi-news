@@ -1,5 +1,419 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-25",
+    "readTime": "7 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+    "titleVi": "Thỏa thuận ngừng bắn Giáng sinh giữa Nga và Ukraine kết thúc mà không có báo cáo nào về cuộc đình công lớn",
+    "summaryVi": "Thỏa thuận ngừng bắn là thỏa thuận đầu tiên trong số ba thỏa thuận có hiệu lực trong hai tuần tới...",
+    "paragraphs": [
+      {
+        "en": "The truce was the first of three which are meant to take effect over the next two weeks",
+        "vi": "Thỏa thuận ngừng bắn là thỏa thuận đầu tiên trong số ba thỏa thuận có hiệu lực trong hai tuần tới"
+      },
+      {
+        "en": "A two-day Christmas ceasefire between Russia and Ukraine has ended, with neither side reporting major strikes - although both have accused the other of repeated violations.",
+        "vi": "Lệnh ngừng bắn kéo dài hai ngày vào dịp Giáng sinh giữa Nga và Ukraine đã kết thúc mà không bên nào báo cáo về các cuộc tấn công lớn - mặc dù cả hai đều cáo buộc bên kia nhiều lần vi phạm."
+      },
+      {
+        "en": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas on 7 January.",
+        "vi": "Lệnh ngừng bắn ngắn hạn là lệnh ngừng bắn đầu tiên trong ba lệnh do Mỹ làm trung gian hồi đầu tháng này bao gồm Giáng sinh, Năm mới và Giáng sinh Chính thống giáo vào ngày 7 tháng 1."
+      },
+      {
+        "en": "Kyiv and its allies had called for a \"full and continuous\" truce between the Christmases, but Moscow refused an extension.",
+        "vi": "Kiev và các đồng minh đã kêu gọi một thỏa thuận ngừng bắn \"đầy đủ và liên tục\" trong dịp Giáng sinh, nhưng Moscow từ chối gia hạn."
+      },
+      {
+        "en": "Russia launched a full-scale invasion of Ukraine in February 2022 and currently controls about 20% of Ukrainian territory.",
+        "vi": "Nga đã phát động cuộc xâm lược toàn diện vào Ukraine vào tháng 2 năm 2022 và hiện kiểm soát khoảng 20% ​​lãnh thổ Ukraine."
+      },
+      {
+        "en": "\"After nearly five years of war there have been no major long-range strikes reported by either side since the ceasefire began,\" US European Command, which oversees American military operations in Europe, wrote in a post on X earlier on Friday before the truce ended.",
+        "vi": "“Sau gần 5 năm chiến tranh, không có cuộc tấn công tầm xa lớn nào được cả hai bên báo cáo kể từ khi lệnh ngừng bắn bắt đầu”, Bộ Tư lệnh Châu Âu của Hoa Kỳ, cơ quan giám sát các hoạt động quân sự của Mỹ ở châu Âu, viết trong một bài đăng trên X trước đó vào thứ Sáu trước khi lệnh ngừng bắn kết thúc."
+      },
+      {
+        "en": "\"Families on both sides are spending Christmas with a little more peace,\" it added.",
+        "vi": "“Các gia đình ở cả hai bên đang đón Giáng sinh yên bình hơn một chút”, cơ quan này nói thêm."
+      },
+      {
+        "en": "Russia said Ukraine had broken the ceasefire 3,210 times, while claiming its own troops had observed it fully. Ukraine alleged over 500 violations by Russia.",
+        "vi": "Nga cho biết Ukraine đã vi phạm lệnh ngừng bắn 3.210 lần, đồng thời tuyên bố quân đội của họ đã tuân thủ đầy đủ lệnh ngừng bắn. Ukraina cáo buộc Nga có hơn 500 vi phạm"
+      },
+      {
+        "en": "On Friday morning, a senior official in Ukraine's southern Zaporizhzhia region, Ivan Fedorov, said four people had been injured in Russian attacks.",
+        "vi": "Sáng thứ Sáu, một quan chức cấp cao ở vùng Zaporizhzhia phía nam Ukraine, Ivan Fedorov, cho biết 4 người đã bị thương trong các cuộc tấn công của Nga."
+      },
+      {
+        "en": "He reported 516 Russian strikes on 47 regional settlements in the past 24 hours.",
+        "vi": "Ông cho biết đã có 516 cuộc tấn công của Nga vào 47 khu định cư trong khu vực trong 24 giờ qua."
+      },
+      {
+        "en": "Ukraine said at least 16 people were killed in Russian missile and drone attacks in the lead-up to the ceasefire: Nine, including a mother and her two daughters, in the city of Zaporizhzhia and six in Kyiv, where the offices of the International Committee of the Red Cross (ICRC) were set on fire.",
+        "vi": "Ukraine cho biết ít nhất 16 người đã thiệt mạng trong các cuộc tấn công bằng tên lửa và máy bay không người lái của Nga trước lệnh ngừng bắn: 9 người, trong đó có một bà mẹ và hai con gái, ở thành phố Zaporizhzhia và 6 người ở Kyiv, nơi các văn phòng của Ủy ban Chữ thập đỏ Quốc tế (ICRC) bị đốt cháy."
+      },
+      {
+        "en": "Russia also reported losses. On Thursday, the governor of the Rostov region said two people had been killed in overnight Ukrainian drone attacks, while his counterpart in the Bryansk region reported one fatality.",
+        "vi": "Nga cũng báo cáo thiệt hại. Hôm thứ Năm, thống đốc vùng Rostov cho biết hai người đã thiệt mạng trong các cuộc tấn công bằng máy bay không người lái của Ukraina trong đêm, trong khi người đồng cấp của ông ở vùng Bryansk báo cáo một trường hợp tử vong."
+      },
+      {
+        "en": "It was unclear whether the reported attacks in the two regions bordering Ukraine occurred before or after the ceasefire came into effect on Wednesday night.",
+        "vi": "Không rõ liệu các cuộc tấn công được báo cáo ở hai khu vực giáp biên giới Ukraine xảy ra trước hay sau khi lệnh ngừng bắn có hiệu lực vào tối thứ Tư."
+      },
+      {
+        "en": "In his annual Christmas Day blessing, Pope Leo XIV on Friday prayed for civilian victims of conflicts around the world, including Ukraine.",
+        "vi": "Trong phép lành Ngày Giáng sinh hàng năm, Đức Thánh Cha Leo XIV hôm thứ Sáu đã cầu nguyện cho các nạn nhân dân sự của các cuộc xung đột trên khắp thế giới, trong đó có Ukraine."
+      },
+      {
+        "en": "\"The baby Jesus is born in the gloom of the night to illumine the darkness of our world... Yet how resistant the darkness is, how much it still surrounds us,\" the Pope said from Saint Peter's Basilica in Vatican City.",
+        "vi": "“Chúa Hài Đồng Giêsu được sinh ra trong bóng tối của màn đêm để soi sáng bóng tối của thế giới chúng ta… Tuy nhiên, bóng tối thật dai dẳng biết bao, nó vẫn bao quanh chúng ta biết bao”, Đức Thánh Cha nói từ Vương cung thánh đường Thánh Phêrô ở Thành phố Vatican."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "economy",
+      "politics"
+    ],
+    "date": "2026-12-25",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+    "titleEn": "China warns of global economic chaos over US chip law",
+    "titleVi": "Trung Quốc cảnh báo kinh tế toàn cầu hỗn loạn vì luật chip của Mỹ",
+    "summaryVi": "Trung Quốc cảnh báo rằng các biện pháp kiểm soát mới của Mỹ đối với xuất khẩu chip sẽ dẫn đến \"sự gián đoạn và hỗn loạn lớn trong chuỗi cung ứng quốc tế\" nếu ch...",
+    "paragraphs": [
+      {
+        "en": "China has warned that new US controls on chip exports will lead to \"massive disruption and chaos in international supply chains\" if they become law.",
+        "vi": "Trung Quốc cảnh báo rằng các biện pháp kiểm soát mới của Mỹ đối với xuất khẩu chip sẽ dẫn đến \"sự gián đoạn và hỗn loạn lớn trong chuỗi cung ứng quốc tế\" nếu chúng trở thành luật."
+      },
+      {
+        "en": "Late on Thursday, President Trump said \"I'll sign it\" after Congress passed the legislation earlier in the week.",
+        "vi": "Cuối ngày thứ Năm, Tổng thống Trump nói “Tôi sẽ ký” sau khi Quốc hội thông qua đạo luật này vào đầu tuần."
+      },
+      {
+        "en": "It means chip exports face tighter licensing conditions, requirements to keep track of their locations and more controls on chipmaking equipment.",
+        "vi": "Điều đó có nghĩa là xuất khẩu chip phải đối mặt với các điều kiện cấp phép chặt chẽ hơn, yêu cầu theo dõi vị trí của họ và nhiều biện pháp kiểm soát hơn đối với thiết bị sản xuất chip."
+      },
+      {
+        "en": "The most advanced technology is crucial to the AI race, and scrutiny over it has increased because of the Nvidia scandal.",
+        "vi": "Công nghệ tiên tiến nhất rất quan trọng đối với cuộc đua AI và sự giám sát kỹ lưỡng về nó ngày càng tăng do vụ bê bối Nvidia."
+      },
+      {
+        "en": "In an unusually strong and direct statement on its website, the Chinese Commerce Ministry said the legislation \"seriously interferes with the sovereignty of other countries\" and \"severely undermines the international economic and trade order\".",
+        "vi": "Trong một tuyên bố mạnh mẽ và trực tiếp bất thường trên trang web của mình, Bộ Thương mại Trung Quốc cho biết luật này “can thiệp nghiêm trọng vào chủ quyền của các quốc gia khác” và “làm suy yếu nghiêm trọng trật tự kinh tế và thương mại quốc tế”."
+      },
+      {
+        "en": "It added that \"China will definitely take resolute countermeasures\" to protect its own interests.",
+        "vi": "Nó nói thêm rằng \"Trung Quốc chắc chắn sẽ có biện pháp đối phó kiên quyết\" để bảo vệ lợi ích của chính mình."
+      },
+      {
+        "en": "\"If the US legislation is implemented, it will inevitably trigger massive disruption and chaos in international supply chains, and the US should bear full responsibility for this,\" the statement said.",
+        "vi": "Tuyên bố nêu rõ: “Nếu luật pháp của Mỹ được thực thi, nó chắc chắn sẽ gây ra sự gián đoạn và hỗn loạn lớn trong chuỗi cung ứng quốc tế và Mỹ phải chịu hoàn toàn trách nhiệm về việc này”."
+      },
+      {
+        "en": "Trump acknowledged the potentially serious impact on the global economy Wednesday when he told the Wall Street Journal the new laws would \"likely cause a large-scale trade war, and worse\".",
+        "vi": "Trump thừa nhận tác động nghiêm trọng có thể xảy ra đối với nền kinh tế toàn cầu hôm thứ Tư khi ông nói với tờ Wall Street Journal rằng luật mới \"có thể sẽ gây ra một cuộc chiến thương mại quy mô lớn và tồi tệ hơn\"."
+      },
+      {
+        "en": "The strength of the language used in the Chinese statement calls into question the extension to the trade war truce that the world's two biggest economies announced earlier this week.",
+        "vi": "Sức mạnh của ngôn ngữ được sử dụng trong tuyên bố của Trung Quốc đặt ra câu hỏi về việc gia hạn thỏa thuận đình chiến chiến tranh thương mại mà hai nền kinh tế lớn nhất thế giới đã công bố vào đầu tuần này."
+      },
+      {
+        "en": "It was intended to remove uncertainty about tariffs and the flow of rare earths from China to the US. The raw materials are crucial to much technology manufacturing, including computer chips.",
+        "vi": "Nó nhằm mục đích loại bỏ sự không chắc chắn về thuế quan và dòng chảy đất hiếm từ Trung Quốc sang Mỹ. Nguyên liệu thô rất quan trọng đối với nhiều hoạt động sản xuất công nghệ, bao gồm cả chip máy tính."
+      },
+      {
+        "en": "Beijing controls global supplies with around 90% of refining capacity and has used them as leverage in trade talks in the past.",
+        "vi": "Bắc Kinh kiểm soát nguồn cung toàn cầu với khoảng 90% công suất lọc dầu và từng sử dụng chúng làm đòn bẩy trong các cuộc đàm phán thương mại trước đây."
+      },
+      {
+        "en": "The US government has been working to reduce that dependence and the six-month extension gave it more time to boost domestic production and find alternative sources.",
+        "vi": "Chính phủ Mỹ đang nỗ lực giảm bớt sự phụ thuộc đó và việc gia hạn thêm 6 tháng giúp nước này có thêm thời gian để thúc đẩy sản xuất trong nước và tìm nguồn thay thế."
+      },
+      {
+        "en": "In a hint that he may try to limit the damage caused by the new chip controls, Trump emphasised that \"a lot of the details are up to the president\", before adding that \"we want to guard our elite chips, but other chips, we want to sell\".",
+        "vi": "Trong một gợi ý rằng ông có thể cố gắng hạn chế thiệt hại do các biện pháp kiểm soát chip mới gây ra, Trump nhấn mạnh rằng \"rất nhiều chi tiết tùy thuộc vào tổng thống\", trước khi nói thêm rằng \"chúng tôi muốn bảo vệ những con chip ưu tú của mình, nhưng những con chip khác, chúng tôi muốn bán\"."
+      },
+      {
+        "en": "The details of how any US laws are applied are likely to draw close scrutiny from Congress given that issue was at the heart of the combative testimony Commerce Secretary Howard Lutnick gave last week.",
+        "vi": "Chi tiết về cách áp dụng bất kỳ luật nào của Hoa Kỳ có thể sẽ thu hút sự giám sát chặt chẽ từ Quốc hội vì vấn đề đó là trọng tâm của lời khai gây tranh cãi mà Bộ trưởng Thương mại Howard Lutnick đưa ra vào tuần trước."
+      },
+      {
+        "en": "He rejected accusations that he hadn't been strong enough in enforcing the rules but acknowledged that chip \"smuggling happens\".",
+        "vi": "Ông bác bỏ cáo buộc rằng ông chưa đủ mạnh mẽ trong việc thực thi các quy định nhưng thừa nhận rằng việc buôn lậu chip \"đã xảy ra\"."
+      },
+      {
+        "en": "Since 2022, the US has banned the most advanced chips from being sent to China over fears they could aid Beijing's military and technological capabilities.",
+        "vi": "Kể từ năm 2022, Mỹ đã cấm gửi những con chip tiên tiến nhất đến Trung Quốc vì lo ngại chúng có thể hỗ trợ năng lực quân sự và công nghệ của Bắc Kinh."
+      },
+      {
+        "en": "The chips have become crucial to the development of AI technology and related tools that both of the world's biggest economies want to dominate.",
+        "vi": "Các con chip đã trở nên quan trọng đối với sự phát triển của công nghệ AI và các công cụ liên quan mà cả hai nền kinh tế lớn nhất thế giới đều muốn thống trị."
+      },
+      {
+        "en": "When it comes to the chips that make AI possible \"the US plus its partners in Taiwan and Korea have a commanding lead\" over China, according to Chris Miller of Tufts University, author of Chip War.",
+        "vi": "Theo Chris Miller của Đại học Tufts, tác giả cuốn Chip War, khi nói đến những con chip giúp AI trở nên khả thi, “Mỹ cùng với các đối tác ở Đài Loan và Hàn Quốc đang dẫn đầu” so với Trung Quốc."
+      },
+      {
+        "en": "Trade in computer chips and other goods that enable AI reached nearly $4.2tn (£3.3tn) last year and is on course to grow again as the world uses more AI services.",
+        "vi": "Giao dịch chip máy tính và các hàng hóa khác hỗ trợ AI đạt gần 4,2 nghìn tỷ USD vào năm ngoái và đang trên đà tăng trưởng trở lại khi thế giới sử dụng nhiều dịch vụ AI hơn."
+      },
+      {
+        "en": "That growth has offset negative global economic effects from the war in the Middle East, but could now be in jeopardy.",
+        "vi": "Sự tăng trưởng đó đã bù đắp những tác động tiêu cực đến kinh tế toàn cầu từ cuộc chiến ở Trung Đông, nhưng giờ đây có thể gặp nguy hiểm."
+      },
+      {
+        "en": "US allies the European Union (EU) and Japan have criticised the new controls given they have companies that stand to lose out on sales to China.",
+        "vi": "Các đồng minh của Mỹ là Liên minh châu Âu (EU) và Nhật Bản đã chỉ trích các biện pháp kiểm soát mới vì họ có các công ty có nguy cơ mất doanh số bán hàng sang Trung Quốc."
+      },
+      {
+        "en": "Amongst those is Netherlands-based ASML, which is Europe's most valuable company and makes the most advanced chipmaking machines in the world.",
+        "vi": "Trong số đó có ASML có trụ sở tại Hà Lan, công ty có giá trị nhất châu Âu và sản xuất máy sản xuất chip tiên tiến nhất thế giới."
+      },
+      {
+        "en": "Those are already banned from China, but lower-level machines and maintenance services could be affected by the new laws which the company warned \"could further disrupt global semiconductor supply chains, exacerbating existing shortages\".",
+        "vi": "Những thứ này đã bị cấm ở Trung Quốc, nhưng các máy móc và dịch vụ bảo trì cấp thấp hơn có thể bị ảnh hưởng bởi luật mới mà công ty cảnh báo “có thể làm gián đoạn hơn nữa chuỗi cung ứng bán dẫn toàn cầu, làm trầm trọng thêm tình trạng thiếu hụt hiện có”."
+      },
+      {
+        "en": "The EU Chamber of Commerce in China said the legislation could leave its members facing US penalties for failing to comply, and Chinese retaliation for complying.",
+        "vi": "Phòng Thương mại EU tại Trung Quốc cho biết luật này có thể khiến các thành viên của họ phải đối mặt với các hình phạt của Mỹ nếu không tuân thủ và sự trả đũa của Trung Quốc nếu tuân thủ."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-alintelligence",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics",
+      "tech"
+    ],
+    "date": "2026-12-25",
+    "readTime": "7 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+    "titleEn": "Faith leaders warn AI personhood would harm society",
+    "titleVi": "Các nhà lãnh đạo tôn giáo cảnh báo AI sẽ gây hại cho xã hội",
+    "summaryVi": "TẬP TIN - Một cô gái sử dụng điện thoại thông minh của mình tại nhà ở Arizona vào thứ Sáu, ngày 16 tháng 6 năm 2023. (Ảnh AP / Darryl Webb, Tệp) Các nhà lãnh đạ...",
+    "paragraphs": [
+      {
+        "en": "FILE - A girl uses her smartphone at home in Arizona on Friday, June 16, 2023. (AP Photo/Darryl Webb, File) Faith leaders warn that AI chatbots that seem too human could harm young people. Darryl Webb/APhide caption",
+        "vi": "TẬP TIN - Một cô gái sử dụng điện thoại thông minh của mình tại nhà ở Arizona vào thứ Sáu, ngày 16 tháng 6 năm 2023. (Ảnh AP / Darryl Webb, Tệp) Các nhà lãnh đạo đức tin cảnh báo rằng các chatbot AI có vẻ quá giống con người có thể gây hại cho giới trẻ. Darryl Webb/APẩn chú thích"
+      },
+      {
+        "en": "Dozens of faith leaders across religions and the political spectrum are speaking out to oppose the concept of personhood for artificial intelligence. In an open letter this month, they say AI is not a living being and treating it as such would harm youth and society at large.",
+        "vi": "Hàng chục nhà lãnh đạo tôn giáo thuộc các tôn giáo và chính trị đang lên tiếng phản đối khái niệm nhân cách đối với trí tuệ nhân tạo. Trong một bức thư ngỏ tháng này, họ nói rằng AI không phải là một sinh vật sống và việc đối xử với nó như vậy sẽ gây tổn hại cho giới trẻ và xã hội nói chung."
+      },
+      {
+        "en": "\"AI should not be designed to imitate human personality and solicit human empathy,\" the letter said. \"If corporate design choices mislead millions of daily AI chatbot users into believing that AIs are persons with moral rights, it will open them up to mental and emotional manipulation.\"",
+        "vi": "Bức thư viết: “AI không nên được thiết kế để bắt chước tính cách con người và thu hút sự đồng cảm của con người”. “Nếu các lựa chọn thiết kế của công ty đánh lừa hàng triệu người dùng chatbot AI hàng ngày tin rằng AI là những người có quyền nhân thân, điều đó sẽ khiến họ dễ bị thao túng về tinh thần và cảm xúc.”"
+      },
+      {
+        "en": "The faith leaders also warn that such technology could undermine romantic relationships and family formation.",
+        "vi": "Các nhà lãnh đạo tôn giáo cũng cảnh báo rằng công nghệ như vậy có thể làm suy yếu các mối quan hệ lãng mạn và việc hình thành gia đình."
+      },
+      {
+        "en": "\"The foundational question we have to ask ourselves is, what does it mean to have an experience?\" said one of the signers, Catholic University of America moral theology professor Charles Camosy, in aninterview with NPR. \"What does it mean to be conscious? What does it mean to be alive, in fact?\"",
+        "vi": "\"Câu hỏi cơ bản mà chúng ta phải tự hỏi mình là, trải nghiệm có ý nghĩa gì?\" một trong những người ký tên, giáo sư thần học luân lý Charles Camosy của Đại học Công giáo Hoa Kỳ, cho biết trong một cuộc phỏng vấn với NPR. \"Ý thức có nghĩa là gì? Thực tế, sống có nghĩa là gì?\""
+      },
+      {
+        "en": "Camosy noted that several current and former employees with AI companies also signed the letter against personhood. That includes David Robinson, who quit OpenAI this year over safety concerns.",
+        "vi": "Camosy lưu ý rằng một số nhân viên hiện tại và cựu nhân viên của các công ty AI cũng đã ký vào lá thư phản đối tư cách con người. Điều đó bao gồm David Robinson, người đã rời OpenAI trong năm nay vì lo ngại về an toàn."
+      },
+      {
+        "en": "The open letter notes that the state of Delaware is considering allowing the creation of companies that would be run solely by AI agents. The faith leaders write that \"This would trigger revolutionary social effects, including AI companies being shielded from product liability for harms caused by their systems.\"",
+        "vi": "Bức thư ngỏ lưu ý rằng bang Delaware đang xem xét cho phép thành lập các công ty chỉ do các đại lý AI điều hành. Các nhà lãnh đạo tôn giáo viết rằng \"Điều này sẽ gây ra những tác động xã hội mang tính cách mạng, bao gồm cả việc các công ty AI được bảo vệ khỏi trách nhiệm pháp lý về sản phẩm đối với những tác hại do hệ thống của họ gây ra.\""
+      },
+      {
+        "en": "The Delaware proposal has \"no overarching regulatory plan here for dealing with the fallout that AI-governed companies could bring,\" University of Georgia law professor Christopher Brunertold WHYY.",
+        "vi": "Đề xuất của Delaware “không có kế hoạch quản lý tổng thể nào ở đây để đối phó với hậu quả mà các công ty do AI quản lý có thể mang lại”, giáo sư luật Christopher Brunertold của Đại học Georgia tại sao."
+      },
+      {
+        "en": "Other scholars arguesuch a legal status could actually help to hold AI companies accountable. And Lawrence Cunningham, director of the University of Delaware's John L. Weinberg Center for Corporate Governance, told WHYY that the state should be on the cutting edge of creating AI-run companies.",
+        "vi": "Các học giả khác cho rằng địa vị pháp lý như vậy thực sự có thể giúp buộc các công ty AI phải chịu trách nhiệm. Và Lawrence Cunningham, giám đốc Trung tâm Quản trị Doanh nghiệp John L. Weinberg của Đại học Delaware, đã nói với TẠI SAO rằng nhà nước nên đi đầu trong việc tạo ra các công ty do AI điều hành."
+      },
+      {
+        "en": "\"Delaware is the number one place where people form [limited liability companies], when they're thinking about forming a business and the number one place where larger companies are incorporated,\" he said.",
+        "vi": "Ông nói: “Delaware là nơi số một nơi mọi người thành lập [công ty trách nhiệm hữu hạn], khi họ nghĩ đến việc thành lập một doanh nghiệp và là nơi số một nơi các công ty lớn hơn được thành lập”."
+      },
+      {
+        "en": "In recent years several other states have banned AI personhood, and more are considering it. Among other things, a bill in Texas would bar artificial intelligence systems from marrying.",
+        "vi": "Trong những năm gần đây, một số bang khác đã cấm quyền làm người của AI và nhiều bang khác đang xem xét việc này. Trong số những điều khác, một dự luật ở Texas sẽ cấm các hệ thống trí tuệ nhân tạo kết hôn."
+      },
+      {
+        "en": "In May, Pope Leo XIV elevated concerns about artificial intelligence in his first encyclical, warning that it risks widening inequality, weakening democracy and undermining what it means to be human. He said in preparing that document he had listened deeply to scientists and engineers, as well as public officials, parents and teachers deeply concerned for future generations.",
+        "vi": "Vào tháng 5, Giáo hoàng Leo XIV đã nêu lên mối lo ngại về trí tuệ nhân tạo trong thông điệp đầu tiên của mình, cảnh báo rằng nó có nguy cơ làm gia tăng sự bất bình đẳng, làm suy yếu nền dân chủ và làm suy yếu ý nghĩa của con người. Ông cho biết khi chuẩn bị văn bản đó ông đã lắng nghe sâu sắc ý kiến ​​của các nhà khoa học, kỹ sư cũng như các quan chức, phụ huynh và giáo viên quan tâm sâu sắc đến thế hệ tương lai."
+      },
+      {
+        "en": "\"I feel entrusted to oversee another great transformation through the eyes of faith, with the clarity of reason, and with openness to the divine mystery, with the cry of the poor and earth resound in my heart,\" Leo said.",
+        "vi": "“Tôi cảm thấy được giao phó để giám sát một cuộc biến đổi vĩ đại khác qua con mắt đức tin, với sự sáng suốt của lý trí và với sự cởi mở đối với mầu nhiệm thần linh, với tiếng kêu của người nghèo và trái đất vang vọng trong trái tim tôi,” Leo nói."
+      },
+      {
+        "en": "This latest open letter from faith leaders comes amid mounting public concern over AI, and calls for Congress to regulate it.",
+        "vi": "Bức thư ngỏ mới nhất này của các nhà lãnh đạo tôn giáo được đưa ra trong bối cảnh công chúng ngày càng lo ngại về AI và kêu gọi Quốc hội điều chỉnh nó."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-25",
+    "readTime": "6 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
+    "titleEn": "Analyst criticises closure of Al Jazeera in Pakistan",
+    "titleVi": "Nhà phân tích chỉ trích việc đóng cửa Al Jazeera ở Pakistan",
+    "summaryVi": "* Trung Đông * Châu Phi * Châu Á * Mỹ & Canada * Châu Mỹ Latinh * Châu Âu * Châu Á Thái Bình Dương...",
+    "paragraphs": [
+      {
+        "en": "* Middle East * Africa * Asia * US & Canada * Latin America * Europe * Asia Pacific",
+        "vi": "* Trung Đông * Châu Phi * Châu Á * Mỹ & Canada * Châu Mỹ Latinh * Châu Âu * Châu Á Thái Bình Dương"
+      },
+      {
+        "en": "* Explained * Sport * Opinion * Video * Interactives * More Show more sections",
+        "vi": "* Giải thích * Thể thao * Ý kiến ​​* Video * Tương tác * Thêm Hiển thị nhiều phần hơn"
+      },
+      {
+        "en": "* Originals * Features * Economy * Human Rights * Climate Crisis * Investigations * In Pictures * Science & Technology * Podcasts * Travel * Sponsored Content",
+        "vi": "* Bản gốc * Tính năng * Kinh tế * Nhân quyền * Khủng hoảng khí hậu * Điều tra * Bằng ảnh * Khoa học & Công nghệ * Podcast * Du lịch * Nội dung được tài trợ"
+      },
+      {
+        "en": "* US-Israel war on Iran * Yemen conflict * Middle East * Africa * Asia * Asia Pacific * Europe * Latin America * US & Canada",
+        "vi": "* Chiến tranh Mỹ-Israel với Iran * Xung đột Yemen * Trung Đông * Châu Phi * Châu Á * Châu Á Thái Bình Dương * Châu Âu * Châu Mỹ Latinh * Hoa Kỳ và Canada"
+      },
+      {
+        "en": "Imtiaz Gul of the Center for Research and Security Studies says Pakistan shutting down Al Jazeera’s Islamabad bureau ‘raises questions about how it deals with foreign media’.",
+        "vi": "Imtiaz Gul thuộc Trung tâm Nghiên cứu và Nghiên cứu An ninh cho biết việc Pakistan đóng cửa văn phòng Islamabad của Al Jazeera 'đặt ra câu hỏi về cách nước này đối phó với truyền thông nước ngoài'."
+      },
+      {
+        "en": "[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Faje.news%2Ff2e0by)[](https://twitter.com/intent/tweet?text=Analyst%20criticises%20closure%20of%20Al%20Jazeera%20in%20Pakistan&source=sharethiscom&related=sharethis&via=AJEnglish&url=https%3A%2F%2Faje.news%2Ff2e0by)[](whatsapp://send?text=https%3A%2F%2Faje.news%2Ff2e0by)[](https://aje.news/f2e0by)",
+        "vi": "[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Faje.news%2Ff2e0by)[](https://twitter.com/intent/tweet?text=Analyst%20criticises%20closure%20of%20Al%20Jazeera%20in%20 Pakistan&source=sharethiscom& Concern=sharethis&via=AJEnglish&url=https%3A%2F%2Faje.news%2Ff2e0by)[](whatsapp://send?text=https%3A%2F%2Faje.news%2Ff2e0by)[](https://aje.news/f2e0by)"
+      },
+      {
+        "en": "* ### UK homeless remain on streets despite PM’s festive pledge Video Duration 02 minutes 20 seconds 02:20 * ### Christmas gifts bring cheer to children with Ebola in DR Congo Video Duration 01 minutes 24 seconds 01:24 * ### Ukrainians fear renewed attacks as Christmas ceasefire ends Video Duration 01 minutes 09 seconds 01:09 * ### Pakistan shuts Al Jazeera bureau in Islamabad Video Duration 00 minutes 45 seconds 00:45 * ### Israeli strikes leave widespread destruction across Gaza Video Duration 01 minutes 59 seconds 01:59 * ### Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base Video Duration 02 minutes 59 seconds 02:59 * ### China launches remote-sensing satellites Video Duration 00 minutes 34 seconds 00:34",
+        "vi": "* ### Người vô gia cư ở Vương quốc Anh vẫn còn trên đường phố bất chấp cam kết lễ hội của Thủ tướng Thời lượng video 02 phút 20 giây 02:20 * ### Quà Giáng sinh mang lại niềm vui cho trẻ em mắc bệnh Ebola ở CHDC Congo Thời lượng video 01 phút 24 giây 01:24 * ### Người Ukraine lo sợ các cuộc tấn công mới khi lệnh ngừng bắn Giáng sinh kết thúc Thời lượng video 01 phút 09 giây 01:09 * ### Pakistan đóng cửa văn phòng Al Jazeera ở Islamabad Thời lượng video 00 phút 45 giây 00:45 * ### Cuộc tấn công của Israel để lại sự tàn phá trên diện rộng khắp Gaza Thời lượng video 01 phút 59 giây 01:59 * ### Jerusalem Nhật báo: Người phụ nữ Palestine 74 tuổi bị hành hung tại căn cứ của Israel Thời lượng video 02 phút 59 giây 02:59 * ### Trung Quốc phóng vệ tinh viễn thám Thời lượng video 00 phút 34 giây 00:34"
+      },
+      {
+        "en": "* About Us * Code of Ethics * Terms and Conditions * EU/EEA Regulatory Notice * Privacy Policy * Cookie Policy * Cookie Preferences Your Privacy Rights * Accessibility Statement * Sitemap * Work for us",
+        "vi": "* Giới thiệu về chúng tôi * Quy tắc đạo đức * Điều khoản và điều kiện * Thông báo quy định của EU/EEA * Chính sách quyền riêng tư * Chính sách cookie * Tùy chọn cookie Quyền riêng tư của bạn * Tuyên bố về khả năng truy cập * Sơ đồ trang web * Làm việc cho chúng tôi"
+      },
+      {
+        "en": "* Contact Us * User Accounts Help * Advertise with us * Stay Connected * Newsletters * Channel Finder * TV Schedule * Podcasts * Submit a Tip * Paid Partner Content",
+        "vi": "* Liên hệ với chúng tôi * Trợ giúp tài khoản người dùng * Quảng cáo với chúng tôi * Luôn kết nối * Bản tin * Công cụ tìm kênh * Lịch truyền hình * Podcast * Gửi mẹo * Nội dung đối tác trả phí"
+      },
+      {
+        "en": "* Al Jazeera Arabic * Al Jazeera English * Al Jazeera Investigative Unit * Al Jazeera Mubasher * Al Jazeera Documentary * Al Jazeera Balkans * AJ+",
+        "vi": "* Tiếng Ả Rập Al Jazeera * Tiếng Anh Al Jazeera * Đơn vị Điều tra Al Jazeera * Al Jazeera Mubasher * Phim tài liệu Al Jazeera * Al Jazeera Balkans * AJ+"
+      },
+      {
+        "en": "* Al Jazeera Centre for Studies * Al Jazeera Media Institute * Learn Arabic * Al Jazeera Centre for Public Liberties & Human Rights * Al Jazeera Forum * Al Jazeera Hotel Partners",
+        "vi": "* Trung tâm Nghiên cứu Al Jazeera * Viện Truyền thông Al Jazeera * Học tiếng Ả Rập * Trung tâm Tự do Công cộng và Nhân quyền Al Jazeera * Diễn đàn Al Jazeera * Đối tác Khách sạn Al Jazeera"
+      },
+      {
+        "en": "* [](https://www.facebook.com/aljazeera) * [](https://twitter.com/ajenglish) * [](https://www.youtube.com/aljazeeraenglish) * [](https://www.instagram.com/aljazeeraenglish/?hl=en) * [](https://www.aljazeera.com/xml/rss/all.xml) * [](https://bsky.app/profile/aljazeera.com) * [](https://www.tiktok.com/@aljazeeraenglish)",
+        "vi": "* [](https://www.facebook.com/aljazeera) * [](https://twitter.com/ajenglish) * [](https://www.youtube.com/aljazeeraenglish) * [](https://www.instagram.com/aljazeeraenglish/?hl=en) * [](https://www.aljazeera.com/xml/rss/all.xml) * [](https://bsky.app/profile/aljazeera.com) * [](https://www.tiktok.com/@aljazeeraenglish)"
+      },
+      {
+        "en": "We process your personal information to measure and improve our sites and service, to assist our marketing campaigns and to provide personalised content and advertising. By clicking the button on the right, you can exercise your privacy rights. For more information see our privacy noticeLearn more about our Cookie Policy.",
+        "vi": "Chúng tôi xử lý thông tin cá nhân của bạn để đo lường và cải thiện trang web và dịch vụ của chúng tôi, nhằm hỗ trợ các chiến dịch tiếp thị của chúng tôi cũng như cung cấp nội dung và quảng cáo được cá nhân hóa. Bằng cách nhấp vào nút bên phải, bạn có thể thực hiện quyền riêng tư của mình. Để biết thêm thông tin, hãy xem thông báo về quyền riêng tư của chúng tôiTìm hiểu thêm về Chính sách Cookie của chúng tôi."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-25",
+    "readTime": "6 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
+    "titleEn": "UK homeless remain on streets despite PM’s festive pledge",
+    "titleVi": "Người vô gia cư ở Anh vẫn còn trên đường phố bất chấp cam kết lễ hội của Thủ tướng",
+    "summaryVi": "* Trung Đông * Châu Phi * Châu Á * Mỹ & Canada * Châu Mỹ Latinh * Châu Âu * Châu Á Thái Bình Dương...",
+    "paragraphs": [
+      {
+        "en": "* Middle East * Africa * Asia * US & Canada * Latin America * Europe * Asia Pacific",
+        "vi": "* Trung Đông * Châu Phi * Châu Á * Mỹ & Canada * Châu Mỹ Latinh * Châu Âu * Châu Á Thái Bình Dương"
+      },
+      {
+        "en": "* Explained * Sport * Opinion * Video * Interactives * More Show more sections",
+        "vi": "* Giải thích * Thể thao * Ý kiến ​​* Video * Tương tác * Thêm Hiển thị nhiều phần hơn"
+      },
+      {
+        "en": "* Originals * Features * Economy * Human Rights * Climate Crisis * Investigations * In Pictures * Science & Technology * Podcasts * Travel * Sponsored Content",
+        "vi": "* Bản gốc * Tính năng * Kinh tế * Nhân quyền * Khủng hoảng khí hậu * Điều tra * Bằng ảnh * Khoa học & Công nghệ * Podcast * Du lịch * Nội dung được tài trợ"
+      },
+      {
+        "en": "* US-Israel war on Iran * Yemen conflict * Middle East * Africa * Asia * Asia Pacific * Europe * Latin America * US & Canada",
+        "vi": "* Chiến tranh Mỹ-Israel với Iran * Xung đột Yemen * Trung Đông * Châu Phi * Châu Á * Châu Á Thái Bình Dương * Châu Âu * Châu Mỹ Latinh * Hoa Kỳ và Canada"
+      },
+      {
+        "en": "People are still sleeping rough in central Manchester despite Prime Minister Andy Burnham’s pledge to offer everyone on the streets in England a route off them by Christmas Day.",
+        "vi": "Người dân vẫn đang ngủ ngoài đường ở trung tâm Manchester bất chấp cam kết của Thủ tướng Andy Burnham sẽ cung cấp cho người dân trên đường phố ở Anh một lộ trình tránh xa họ trước ngày Giáng sinh."
+      },
+      {
+        "en": "[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Faje.news%2Fshrywf)[](https://twitter.com/intent/tweet?text=UK%20homeless%20remain%20on%20streets%20despite%20PM%E2%80%99s%20festive%20pledge&source=sharethiscom&related=sharethis&via=AJEnglish&url=https%3A%2F%2Faje.news%2Fshrywf)[](whatsapp://send?text=https%3A%2F%2Faje.news%2Fshrywf)[](https://aje.news/shrywf)",
+        "vi": "[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Faje.news%2Fshrywf)[](https://twitter.com/intent/tweet?text=UK%20homeless%20remain%20on%20streets%20despite%20PM%E2%80%99s%20f estive%20pledge&source=sharethiscom&similar=sharethis&via=AJEnglish&url=https%3A%2F%2Faje.news%2Fshrywf)[](whatsapp://send?text=https%3A%2F%2Faje.news%2Fshrywf)[](https://aje.news/shrywf)"
+      },
+      {
+        "en": "* ### Analyst criticises closure of Al Jazeera in Pakistan Video Duration 01 minutes 16 seconds 01:16 * ### Christmas gifts bring cheer to children with Ebola in DR Congo Video Duration 01 minutes 24 seconds 01:24 * ### Ukrainians fear renewed attacks as Christmas ceasefire ends Video Duration 01 minutes 09 seconds 01:09 * ### Pakistan shuts Al Jazeera bureau in Islamabad Video Duration 00 minutes 45 seconds 00:45 * ### Israeli strikes leave widespread destruction across Gaza Video Duration 01 minutes 59 seconds 01:59 * ### Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base Video Duration 02 minutes 59 seconds 02:59 * ### China launches remote-sensing satellites Video Duration 00 minutes 34 seconds 00:34",
+        "vi": "* ### Nhà phân tích chỉ trích việc đóng cửa Al Jazeera ở Pakistan Thời lượng video 01 phút 16 giây 01:16 * ### Quà Giáng sinh mang lại niềm vui cho trẻ em mắc bệnh Ebola ở CHDC Congo Thời lượng video 01 phút 24 giây 01:24 * ### Người Ukraine lo sợ các cuộc tấn công mới khi lệnh ngừng bắn Giáng sinh kết thúc Thời lượng video 01 phút 09 giây 01:09 * ### Pakistan đóng cửa văn phòng Al Jazeera ở Islamabad Thời lượng video 00 phút 45 giây 00:45 * ### Cuộc tấn công của Israel để lại sự tàn phá trên diện rộng khắp Gaza Thời lượng video 01 phút 59 giây 01:59 * ### Jerusalem Nhật báo: Người phụ nữ Palestine 74 tuổi bị hành hung tại căn cứ của Israel Thời lượng video 02 phút 59 giây 02:59 * ### Trung Quốc phóng vệ tinh viễn thám Thời lượng video 00 phút 34 giây 00:34"
+      },
+      {
+        "en": "* About Us * Code of Ethics * Terms and Conditions * EU/EEA Regulatory Notice * Privacy Policy * Cookie Policy * Cookie Preferences * Accessibility Statement * Sitemap * Work for us",
+        "vi": "* Giới thiệu về chúng tôi * Quy tắc đạo đức * Điều khoản và điều kiện * Thông báo quy định của EU/EEA * Chính sách quyền riêng tư * Chính sách cookie * Tùy chọn cookie * Tuyên bố về khả năng truy cập * Sơ đồ trang web * Làm việc cho chúng tôi"
+      },
+      {
+        "en": "* Contact Us * User Accounts Help * Advertise with us * Stay Connected * Newsletters * Channel Finder * TV Schedule * Podcasts * Submit a Tip * Paid Partner Content",
+        "vi": "* Liên hệ với chúng tôi * Trợ giúp tài khoản người dùng * Quảng cáo với chúng tôi * Luôn kết nối * Bản tin * Công cụ tìm kênh * Lịch truyền hình * Podcast * Gửi mẹo * Nội dung đối tác trả phí"
+      },
+      {
+        "en": "* Al Jazeera Arabic * Al Jazeera English * Al Jazeera Investigative Unit * Al Jazeera Mubasher * Al Jazeera Documentary * Al Jazeera Balkans * AJ+",
+        "vi": "* Tiếng Ả Rập Al Jazeera * Tiếng Anh Al Jazeera * Đơn vị Điều tra Al Jazeera * Al Jazeera Mubasher * Phim tài liệu Al Jazeera * Al Jazeera Balkans * AJ+"
+      },
+      {
+        "en": "* Al Jazeera Centre for Studies * Al Jazeera Media Institute * Learn Arabic * Al Jazeera Centre for Public Liberties & Human Rights * Al Jazeera Forum * Al Jazeera Hotel Partners",
+        "vi": "* Trung tâm Nghiên cứu Al Jazeera * Viện Truyền thông Al Jazeera * Học tiếng Ả Rập * Trung tâm Tự do Công cộng và Nhân quyền Al Jazeera * Diễn đàn Al Jazeera * Đối tác Khách sạn Al Jazeera"
+      },
+      {
+        "en": "* [](https://www.facebook.com/aljazeera) * [](https://twitter.com/ajenglish) * [](https://www.youtube.com/aljazeeraenglish) * [](https://www.instagram.com/aljazeeraenglish/?hl=en) * [](https://www.aljazeera.com/xml/rss/all.xml) * [](https://bsky.app/profile/aljazeera.com) * [](https://www.tiktok.com/@aljazeeraenglish)",
+        "vi": "* [](https://www.facebook.com/aljazeera) * [](https://twitter.com/ajenglish) * [](https://www.youtube.com/aljazeeraenglish) * [](https://www.instagram.com/aljazeeraenglish/?hl=en) * [](https://www.aljazeera.com/xml/rss/all.xml) * [](https://bsky.app/profile/aljazeera.com) * [](https://www.tiktok.com/@aljazeeraenglish)"
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-omwintersgrasp",
     "source": "NPR News",
     "sourceKey": "npr",
