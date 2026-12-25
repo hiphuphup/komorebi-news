@@ -1,5 +1,201 @@
 [
   {
+    "id": "bot-npr-calrallyingcry",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-25",
+    "readTime": "8 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
+    "titleEn": "How 'love thy neighbor' became a political rallying cry",
+    "titleVi": "Làm thế nào 'yêu hàng xóm của bạn' đã trở thành một lời kêu gọi chính trị",
+    "summaryVi": "Liên kết trợ năng * Chuyển đến nội dung chính * Phím tắt cho trình phát âm thanh...",
+    "paragraphs": [
+      {
+        "en": "Accessibility links * Skip to main content * Keyboard shortcuts for audio player",
+        "vi": "Liên kết trợ năng * Chuyển đến nội dung chính * Phím tắt cho trình phát âm thanh"
+      },
+      {
+        "en": "Close Navigation Menu * Home * NewsExpand/collapse submenu for News * National * World * Politics * Business * Health * Science * Climate * Race",
+        "vi": "Đóng Menu điều hướng * Trang chủ * Tin tứcMở rộng/thu gọn menu con cho Tin tức * Quốc gia * Thế giới * Chính trị * Kinh doanh * Sức khỏe * Khoa học * Khí hậu * Chủng tộc"
+      },
+      {
+        "en": "* CultureExpand/collapse submenu for Culture * Books * Movies * Television * Pop Culture * Food * Art & Design * Performing Arts * Life Kit * Gaming",
+        "vi": "* Văn hóaMở rộng/thu gọn menu con cho Văn hóa * Sách * Phim * Truyền hình * Văn hóa đại chúng * Ẩm thực * Nghệ thuật & Thiết kế * Nghệ thuật biểu diễn * Bộ đồ dùng cuộc sống * Chơi game"
+      },
+      {
+        "en": "* MusicExpand/collapse submenu for Music * The Best Music of 2026 * Tiny Desk * All Songs Considered * Music Features * Live Sessions",
+        "vi": "* MusicExpand/collapse submenu for Music * The Best Music of 2026 * Tiny Desk * All Songs Considered * Music Features * Live Sessions"
+      },
+      {
+        "en": "Daily * Morning Edition * Weekend Edition Saturday * Weekend Edition Sunday * All Things Considered * Up First * Here & Now * NPR Politics Podcast",
+        "vi": "Hàng ngày * Phiên bản buổi sáng * Phiên bản cuối tuần Thứ bảy * Phiên bản cuối tuần Chủ nhật * Tất cả những điều được xem xét * Lên đầu tiên * Tại đây & Bây giờ * Podcast Chính trị NPR"
+      },
+      {
+        "en": "Featured * Wait Wait...Don't Tell Me! * Fresh Air * Wild Card with Rachel Martin * It's Been a Minute * Machine Gods",
+        "vi": "Nổi bật * Đợi đã Đợi đã...Đừng nói với tôi! * Không khí trong lành * Wild Card với Rachel Martin * Đã một phút trôi qua * Thần máy"
+      },
+      {
+        "en": "* [](https://www.npr.org/music/) * The Best Music of 2026 * Tiny Desk * All Songs Considered * Music Features * Live Sessions",
+        "vi": "* [](https://www.npr.org/music/) * Âm nhạc hay nhất năm 2026 * Bàn nhỏ * Tất cả các bài hát được xem xét * Tính năng âm nhạc * Phiên trực tiếp"
+      },
+      {
+        "en": "[](https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry)",
+        "vi": "[](https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry)"
+      },
+      {
+        "en": "NPR does not offer or accept money for coverage or interviews. Anyone who makes such an offer or request is not an NPR employee and does not represent NPR.",
+        "vi": "NPR không cung cấp hoặc nhận tiền cho việc đưa tin hoặc phỏng vấn. Bất kỳ ai đưa ra đề nghị hoặc yêu cầu như vậy đều không phải là nhân viên NPR và không đại diện cho NPR."
+      },
+      {
+        "en": "* Newsletters * Facebook * Instagram * Press * Public Editor * Corrections * Transcripts * Contact & Help",
+        "vi": "* Bản tin * Facebook * Instagram * Báo chí * Biên tập viên công khai * Chỉnh sửa * Bản ghi chép * Liên hệ & Trợ giúp"
+      },
+      {
+        "en": "When you visit our website or app, we store cookies on your browser, use similar tracking and storage technologies such as software development kits, and use information about the device you use to access our site or app (together \"cookies\"). The information these cookies collect might relate to you, your preferences or your device, and is mostly used to make the site or app work as you expect them to and to provide a more personalized web or app experience. However, you can choose not to allow certain types of cookies, which may impact your experience of the site, app, and the services we are able to offer. Click on the different category headings to find out more and change our default settings according to your preference. You may opt out of the sharing of your information with our sponsorship vendors for delivery of personalized sponsorship credits and marketing messages on our website or third-party sites by turning off \"Share Data for Targeted Sponsorship\" below. If you opt out, our service providers or vendors may continue to serve you non-personalized, non-\"interest-based\" sponsorship credits and marketing messages on our website or app or third-party sites or apps, and those sponsorship credits and marketing message may come with cookies that are used to control how often you encounter those credits and messages, to prevent fraud, and to do aggregate reporting. You cannot opt-out of our First Party Strictly Necessary Cookies as they are deployed in order to ensure the proper functioning of our website or app (such as prompting the cookie banner and remembering your settings, to log into your account, to redirect you when you log out, etc.). For more information about the First and Third Party Cookies used please follow this link.",
+        "vi": "Khi bạn truy cập trang web hoặc ứng dụng của chúng tôi, chúng tôi lưu trữ cookie trên trình duyệt của bạn, sử dụng các công nghệ theo dõi và lưu trữ tương tự như bộ công cụ phát triển phần mềm và sử dụng thông tin về thiết bị bạn sử dụng để truy cập trang web hoặc ứng dụng của chúng tôi (gọi chung là \"cookie\"). Thông tin mà các cookie này thu thập có thể liên quan đến bạn, tùy chọn hoặc thiết bị của bạn và chủ yếu được sử dụng để làm cho trang web hoặc ứng dụng hoạt động như bạn mong đợi và để cung cấp trải nghiệm ứng dụng hoặc web được cá nhân hóa hơn. Tuy nhiên, bạn có thể chọn không cho phép một số loại cookie nhất định, điều này có thể ảnh hưởng đến trải nghiệm của bạn về trang web, ứng dụng và các dịch vụ mà chúng tôi có thể cung cấp. Nhấp vào các tiêu đề danh mục khác nhau để tìm hiểu thêm và thay đổi cài đặt mặc định của chúng tôi theo sở thích của bạn. Bạn có thể từ chối chia sẻ thông tin của mình với các nhà cung cấp tài trợ của chúng tôi để gửi tín dụng tài trợ được cá nhân hóa và thông điệp tiếp thị trên trang web của chúng tôi hoặc trang web của bên thứ ba bằng cách tắt \"Chia sẻ dữ liệu cho tài trợ được nhắm mục tiêu\" bên dưới. Nếu bạn chọn không tham gia, các nhà cung cấp dịch vụ của chúng tôi có thể tiếp tục cung cấp cho bạn các khoản tín dụng tài trợ và thông báo tiếp thị không được cá nhân hóa, không \"dựa trên sở thích\" trên trang web hoặc ứng dụng của chúng tôi hoặc các trang web hoặc ứng dụng của bên thứ ba và các khoản tín dụng tài trợ và thông báo tiếp thị đó có thể đi kèm với các cookie được sử dụng để kiểm soát tần suất bạn gặp phải các khoản tín dụng và thông báo đó, nhằm ngăn chặn gian lận và thực hiện báo cáo tổng hợp. Bạn không thể từ chối sử dụng Cookie cực kỳ cần thiết của bên thứ nhất khi chúng được triển khai để đảm bảo trang web hoặc ứng dụng của chúng tôi hoạt động bình thường (chẳng hạn như nhắc biểu ngữ cookie và ghi nhớ cài đặt của bạn, đăng nhập vào tài khoản của bạn, chuyển hướng bạn khi bạn đăng xuất, v.v.). Để biết thêm thông tin về Cookie của bên thứ nhất và bên thứ ba được sử dụng, vui lòng nhấp vào liên kết này."
+      },
+      {
+        "en": "These cookies are essential to provide you with services available through the NPR Services and to enable you to use some of their features. For example, these cookies allow NPR to remember your registration information while you are logged in. Local station customization, the NPR Shop, and other interactive features also use cookies. Without these cookies, the services that you have asked for cannot be provided, and we only use these cookies to provide you with those services.",
+        "vi": "Những cookie này rất cần thiết để cung cấp cho bạn các dịch vụ có sẵn thông qua Dịch vụ NPR và cho phép bạn sử dụng một số tính năng của chúng. Ví dụ: những cookie này cho phép NPR ghi nhớ thông tin đăng ký của bạn khi bạn đăng nhập. Tùy chỉnh đài địa phương, Cửa hàng NPR và các tính năng tương tác khác cũng sử dụng cookie. Nếu không có những cookie này, các dịch vụ mà bạn yêu cầu sẽ không thể được cung cấp và chúng tôi chỉ sử dụng những cookie này để cung cấp cho bạn những dịch vụ đó."
+      },
+      {
+        "en": "You may opt out of the sharing of your information with our sponsorship vendors for delivery of personalized sponsorship credits and marketing messages on our website or third-party sites by turning off \"Share Data for Targeted Sponsorship.\" If you opt out, our service providers or vendors may continue to serve you non-personalized, non-\"interest-based\" sponsorship credits and marketing messages on our website or third-party sites, and those sponsorship credits and marketing message may come with cookies that are used to control how often you encounter those credits and messages, to prevent fraud, and to do aggregate reporting.",
+        "vi": "Bạn có thể từ chối chia sẻ thông tin của mình với các nhà cung cấp tài trợ của chúng tôi để phân phối các khoản tín dụng tài trợ được cá nhân hóa và các thông điệp tiếp thị trên trang web của chúng tôi hoặc các trang web của bên thứ ba bằng cách tắt \"Chia sẻ dữ liệu cho tài trợ được nhắm mục tiêu\". Nếu bạn chọn không tham gia, các nhà cung cấp dịch vụ của chúng tôi có thể tiếp tục cung cấp cho bạn các khoản tín dụng tài trợ và thông báo tiếp thị không được cá nhân hóa, không \"dựa trên sở thích\" trên trang web của chúng tôi hoặc các trang web của bên thứ ba và các khoản tín dụng tài trợ và thông báo tiếp thị đó có thể đi kèm với các cookie được sử dụng để kiểm soát tần suất bạn gặp phải các khoản tín dụng và thông báo đó, nhằm ngăn chặn gian lận và thực hiện báo cáo tổng hợp."
+      },
+      {
+        "en": "- [x] Switch Label These cookies are used to collect information about traffic to our Services and how users interact with the NPR Services. The information collected includes the number of visitors to the NPR Services, the websites that referred visitors to the NPR Services, the pages that they visited on the NPR Services, what time of day they visited the NPR Services, whether they have visited the NPR Services before, and other similar information. We use this information to help operate the NPR Services more efficiently, to gather broad demographic information and to monitor the level of activity on the NPR Services.",
+        "vi": "- [x] Switch Label Những cookie này được sử dụng để thu thập thông tin về lưu lượng truy cập vào Dịch vụ của chúng tôi và cách người dùng tương tác với Dịch vụ NPR. Thông tin được thu thập bao gồm số lượng khách truy cập Dịch vụ NPR, các trang web đã giới thiệu khách truy cập đến Dịch vụ NPR, các trang họ đã truy cập trên Dịch vụ NPR, thời gian trong ngày họ truy cập Dịch vụ NPR, liệu họ đã truy cập Dịch vụ NPR trước đây hay chưa và các thông tin tương tự khác. Chúng tôi sử dụng thông tin này để giúp vận hành Dịch vụ NPR hiệu quả hơn, thu thập thông tin nhân khẩu học rộng rãi và theo dõi mức độ hoạt động trên Dịch vụ NPR."
+      },
+      {
+        "en": "- [x] Switch Label These cookies allow our Services to remember choices you make when you use them, such as remembering your Member station preferences and remembering your account details. The purpose of these cookies is to provide you with a more personal experience and to prevent you from having to re-enter your preferences every time you visit the NPR Services.",
+        "vi": "- [x] Switch Label Những cookie này cho phép Dịch vụ của chúng tôi ghi nhớ các lựa chọn bạn thực hiện khi sử dụng chúng, chẳng hạn như ghi nhớ tùy chọn trạm Thành viên và ghi nhớ chi tiết tài khoản của bạn. Mục đích của những cookie này là cung cấp cho bạn trải nghiệm cá nhân hơn và giúp bạn không phải nhập lại tùy chọn của mình mỗi khi truy cập Dịch vụ NPR."
+      },
+      {
+        "en": "- [x] Switch Label These cookies track your browsing habits or other information, such as location, to enable us to show sponsorship credits which are more likely to be of interest to you. These cookies use information about your browsing history to group you with other users who have similar interests. Based on that information, and with our permission, we and our sponsors can place cookies to enable us or our sponsors to show sponsorship credits and other messages that we think will be relevant to your interests while you are using third-party services.",
+        "vi": "- [x] Chuyển nhãn Những cookie này theo dõi thói quen duyệt web của bạn hoặc thông tin khác, chẳng hạn như vị trí, để cho phép chúng tôi hiển thị các khoản tín dụng tài trợ mà bạn có nhiều khả năng quan tâm hơn. Những cookie này sử dụng thông tin về lịch sử duyệt web của bạn để nhóm bạn với những người dùng khác có cùng sở thích. Dựa trên thông tin đó và với sự cho phép của chúng tôi, chúng tôi và các nhà tài trợ của chúng tôi có thể đặt cookie để cho phép chúng tôi hoặc các nhà tài trợ của chúng tôi hiển thị tín dụng tài trợ và các thông báo khác mà chúng tôi cho rằng sẽ phù hợp với sở thích của bạn khi bạn đang sử dụng dịch vụ của bên thứ ba."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-rningnewsbrief",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-25",
+    "readTime": "5 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
+    "titleEn": "Morning news brief",
+    "titleVi": "Bản tin buổi sáng ngắn gọn",
+    "summaryVi": "Liên kết trợ năng * Chuyển đến nội dung chính * Phím tắt cho trình phát âm thanh...",
+    "paragraphs": [
+      {
+        "en": "Accessibility links * Skip to main content * Keyboard shortcuts for audio player",
+        "vi": "Liên kết trợ năng * Chuyển đến nội dung chính * Phím tắt cho trình phát âm thanh"
+      },
+      {
+        "en": "Close Navigation Menu * Home * NewsExpand/collapse submenu for News * National * World * Politics * Business * Health * Science * Climate * Race",
+        "vi": "Đóng Menu điều hướng * Trang chủ * Tin tứcMở rộng/thu gọn menu con cho Tin tức * Quốc gia * Thế giới * Chính trị * Kinh doanh * Sức khỏe * Khoa học * Khí hậu * Chủng tộc"
+      },
+      {
+        "en": "* CultureExpand/collapse submenu for Culture * Books * Movies * Television * Pop Culture * Food * Art & Design * Performing Arts * Life Kit * Gaming",
+        "vi": "* Văn hóaMở rộng/thu gọn menu con cho Văn hóa * Sách * Phim * Truyền hình * Văn hóa đại chúng * Ẩm thực * Nghệ thuật & Thiết kế * Nghệ thuật biểu diễn * Bộ đồ dùng cuộc sống * Chơi game"
+      },
+      {
+        "en": "* MusicExpand/collapse submenu for Music * The Best Music of 2026 * Tiny Desk * All Songs Considered * Music Features * Live Sessions",
+        "vi": "* Âm nhạcMở rộng/thu gọn menu con cho Âm nhạc * Âm nhạc hay nhất năm 2026 * Bàn nhỏ * Tất cả các bài hát được xem xét * Tính năng âm nhạc * Phiên trực tiếp"
+      },
+      {
+        "en": "Daily * Morning Edition * Weekend Edition Saturday * Weekend Edition Sunday * All Things Considered * Up First * Here & Now * NPR Politics Podcast",
+        "vi": "Hàng ngày * Phiên bản buổi sáng * Phiên bản cuối tuần Thứ bảy * Phiên bản cuối tuần Chủ nhật * Tất cả những điều được xem xét * Lên đầu tiên * Tại đây & Bây giờ * Podcast Chính trị NPR"
+      },
+      {
+        "en": "Featured * Wait Wait...Don't Tell Me! * Fresh Air * Wild Card with Rachel Martin * It's Been a Minute * Machine Gods",
+        "vi": "Nổi bật * Đợi đã Đợi đã...Đừng nói với tôi! * Không khí trong lành * Wild Card với Rachel Martin * Đã một phút trôi qua * Thần máy"
+      },
+      {
+        "en": "* [](https://www.npr.org/music/) * The Best Music of 2026 * Tiny Desk * All Songs Considered * Music Features * Live Sessions",
+        "vi": "* [](https://www.npr.org/music/) * Âm nhạc hay nhất năm 2026 * Bàn nhỏ * Tất cả các bài hát được xem xét * Tính năng âm nhạc * Phiên trực tiếp"
+      },
+      {
+        "en": "Morning news briefStorms disrupt holiday travel in parts of the country, U.S. and China extend trade truce for six months, a trio of winter viruses are on the rise.",
+        "vi": "Bản tin buổi sáng Bão làm gián đoạn việc đi lại trong kỳ nghỉ ở nhiều nơi trên đất nước, Mỹ và Trung Quốc gia hạn đình chiến thương mại thêm sáu tháng, bộ ba loại virus mùa đông đang gia tăng."
+      },
+      {
+        "en": "Storms disrupt holiday travel in parts of the country, U.S. and China extend trade truce for six months, a trio of winter viruses are on the rise.",
+        "vi": "Bão làm gián đoạn hoạt động du lịch trong kỳ nghỉ ở nhiều nơi trên đất nước, Mỹ và Trung Quốc gia hạn đình chiến thương mại thêm sáu tháng, bộ ba loại virus mùa đông đang gia tăng."
+      },
+      {
+        "en": "NPR does not offer or accept money for coverage or interviews. Anyone who makes such an offer or request is not an NPR employee and does not represent NPR.",
+        "vi": "NPR không cung cấp hoặc nhận tiền cho việc đưa tin hoặc phỏng vấn. Bất kỳ ai đưa ra đề nghị hoặc yêu cầu như vậy đều không phải là nhân viên NPR và không đại diện cho NPR."
+      },
+      {
+        "en": "* Newsletters * Facebook * Instagram * Press * Public Editor * Corrections * Transcripts * Contact & Help",
+        "vi": "* Bản tin * Facebook * Instagram * Báo chí * Biên tập viên công khai * Chỉnh sửa * Bản ghi chép * Liên hệ & Trợ giúp"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-25",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
+    "titleEn": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+    "titleVi": "Sudan cho biết quân đội đã đụng độ với các chiến binh RSF vượt biên giới từ Ethiopia",
+    "summaryVi": "Quân đội Sudan cho biết họ đã ngăn chặn một cuộc tấn công xuyên biên giới của RSF gần biên giới Ethiopia, làm gia tăng căng thẳng trong khu vực....",
+    "paragraphs": [
+      {
+        "en": "Sudan's army says it thwarted an RSF cross-border attack near the Ethiopian border, escalating tensions in the region.",
+        "vi": "Quân đội Sudan cho biết họ đã ngăn chặn một cuộc tấn công xuyên biên giới của RSF gần biên giới Ethiopia, làm gia tăng căng thẳng trong khu vực."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-25",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
+    "titleEn": "Israeli army probe finds it killed its own soldier in Gaza",
+    "titleVi": "Quân đội Israel điều tra phát hiện binh sĩ của mình thiệt mạng ở Gaza",
+    "summaryVi": "Trung sĩ Tamir Nimrodi thiệt mạng vào ngày 9 tháng 10 năm 2023, trong vụ ném bom bừa bãi vào Gaza của lực lượng Israel....",
+    "paragraphs": [
+      {
+        "en": "Sergeant Tamir Nimrodi was killed on October 9, 2023, during indiscriminate bombing of Gaza by Israeli forces.",
+        "vi": "Trung sĩ Tamir Nimrodi thiệt mạng vào ngày 9 tháng 10 năm 2023, trong vụ ném bom bừa bãi vào Gaza của lực lượng Israel."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-aljazeera-afficsourcerss",
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
