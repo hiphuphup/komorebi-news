@@ -1,5 +1,77 @@
 [
   {
+    "id": "bot-npr-needsacatapult",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-25",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
+    "titleEn": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
+    "titleVi": "Trọng lực là không đủ. Hệ thống xử lý chất thải của ruồi đèn đốm cần có máy phóng",
+    "summaryVi": "Nghiên cứu mới khám phá giải pháp sáng tạo của ruồi đèn lồng để thải chất thải dính của nó....",
+    "paragraphs": [
+      {
+        "en": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste.",
+        "vi": "Nghiên cứu mới khám phá giải pháp sáng tạo của ruồi đèn lồng để thải chất thải dính của nó."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-25",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
+    "titleEn": "Al Jazeera ‘condemns’ Pakistan decision to close its Islamabad bureau",
+    "titleVi": "Al Jazeera 'lên án' quyết định của Pakistan đóng cửa văn phòng Islamabad",
+    "summaryVi": "Đây là một câu chuyện tin tức nóng hổi....",
+    "paragraphs": [
+      {
+        "en": "This is a breaking news story.",
+        "vi": "Đây là một câu chuyện tin tức nóng hổi."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "economy"
+    ],
+    "date": "2026-12-25",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
+    "titleEn": "How is Iran exporting oil despite the US naval blockade?",
+    "titleVi": "Iran xuất khẩu dầu thế nào bất chấp lệnh phong tỏa của hải quân Mỹ?",
+    "summaryVi": "Mỹ khẳng định phong tỏa hải quân làm dừng hoạt động xuất khẩu dầu thô của Iran, trong khi Tehran khám phá các tuyến đường không chính thức và đa dạng hóa xuất k...",
+    "paragraphs": [
+      {
+        "en": "US asserts naval blockade halts Iran's crude exports, while Tehran explores unofficial routes and diversifies exports.",
+        "vi": "Mỹ khẳng định phong tỏa hải quân làm dừng hoạt động xuất khẩu dầu thô của Iran, trong khi Tehran khám phá các tuyến đường không chính thức và đa dạng hóa xuất khẩu."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-aljazeera-afficsourcerss",
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
