@@ -4,6 +4,54 @@
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
     "topics": [
+      "society"
+    ],
+    "date": "2026-12-26",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+    "titleEn": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+    "titleVi": "Thị trưởng cho biết cuộc tấn công tên lửa của Nga tấn công Kyiv sau khi thỏa thuận ngừng bắn Giáng sinh kết thúc",
+    "summaryVi": "Thị trưởng Vitali Klitschko cho biết cuộc tấn công tên lửa đạn đạo tấn công cơ sở hạ tầng sau khi lệnh ngừng bắn 48 giờ hết hạn....",
+    "paragraphs": [
+      {
+        "en": "Ballistic missile attack hits infrastructure facility, Mayor Vitali Klitschko says after 48-hour ceasefire expires.",
+        "vi": "Thị trưởng Vitali Klitschko cho biết cuộc tấn công tên lửa đạn đạo tấn công cơ sở hạ tầng sau khi lệnh ngừng bắn 48 giờ hết hạn."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-26",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
+    "titleEn": "Israeli military officer tells class to shoot four-year-old children",
+    "titleVi": "Sĩ quan quân đội Israel ra lệnh cho cả lớp bắn trẻ em bốn tuổi",
+    "summaryVi": "Một sĩ quan dự bị của quân đội Israel được quay phim khi nói với cả lớp rằng họ phải chuẩn bị bắn trẻ em chỉ mới bốn tuổi....",
+    "paragraphs": [
+      {
+        "en": "An Israeli military reserve officer was filmed telling a class they must be prepared to shoot children as young as four.",
+        "vi": "Một sĩ quan dự bị của quân đội Israel được quay phim khi nói với cả lớp rằng họ phải chuẩn bị bắn trẻ em chỉ mới bốn tuổi."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
       "politics"
     ],
     "date": "2026-12-26",
