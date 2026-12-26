@@ -1,5 +1,166 @@
 [
   {
+    "id": "bot-npr-hermideastnews",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics",
+      "society"
+    ],
+    "date": "2026-12-26",
+    "readTime": "11 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+    "titleEn": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+    "titleVi": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+    "summaryVi": "A masked Hezbollah supporter gestures as passengers pull their luggage past burning tires on their way to Beirut International Airport during ongoing protests a...",
+    "paragraphs": [
+      {
+        "en": "A masked Hezbollah supporter gestures as passengers pull their luggage past burning tires on their way to Beirut International Airport during ongoing protests against the Lebanese government in Beirut, Lebanon, Saturday, Dec. 26, 2026. Hassan Ammar/APhide caption",
+        "vi": "A masked Hezbollah supporter gestures as passengers pull their luggage past burning tires on their way to Beirut International Airport during ongoing protests against the Lebanese government in Beirut, Lebanon, Saturday, Dec. 26, 2026. Hassan Ammar/APhide caption"
+      },
+      {
+        "en": "At least four Palestinians were killed by Israeli gunfire and strikes in Gaza, according to health officials.",
+        "vi": "At least four Palestinians were killed by Israeli gunfire and strikes in Gaza, according to health officials."
+      },
+      {
+        "en": "Two men, aged 19 and 21, were shot and killed in Beit Lahiya in northern Gaza, and a 12-year-old girl was wounded, officials at Shifa Hospital said. Two other Palestinians were killed in a strike on the al-Shati refugee camp in western Gaza City, health officials said.",
+        "vi": "Two men, aged 19 and 21, were shot and killed in Beit Lahiya in northern Gaza, and a 12-year-old girl was wounded, officials at Shifa Hospital said. Two other Palestinians were killed in a strike on the al-Shati refugee camp in western Gaza City, health officials said."
+      },
+      {
+        "en": "Israel's military said it struck a militant in Beit Lahiya and killed two others who crossed the so-called yellow line and approached its troops in a manner that posed an \"immediate threat.\" It did not mention the fourth person.",
+        "vi": "Israel's military said it struck a militant in Beit Lahiya and killed two others who crossed the so-called yellow line and approached its troops in a manner that posed an \"immediate threat.\" It did not mention the fourth person."
+      },
+      {
+        "en": "The army identified one of the people killed as Alaa' Rafat Ghaban, saying he was a fighter in the rocket unit of the Islamic Jihad militant group.",
+        "vi": "The army identified one of the people killed as Alaa' Rafat Ghaban, saying he was a fighter in the rocket unit of the Islamic Jihad militant group."
+      },
+      {
+        "en": "At least 1,820 Palestinians have been killed in Gaza since a ceasefire was reached between Israel and the Hamas militant group in October 2025, according to Gaza's Health Ministry.",
+        "vi": "At least 1,820 Palestinians have been killed in Gaza since a ceasefire was reached between Israel and the Hamas militant group in October 2025, according to Gaza's Health Ministry."
+      },
+      {
+        "en": "The Iran-backed Iraqi militia Kataib Hezbollah issued an apparent threat to the U.S. Embassy in Baghdad after the group said several members were arrested by Iraqi authorities.",
+        "vi": "The Iran-backed Iraqi militia Kataib Hezbollah issued an apparent threat to the U.S. Embassy in Baghdad after the group said several members were arrested by Iraqi authorities."
+      },
+      {
+        "en": "The group urged residents within 250 meters (820 feet) of the embassy to leave the area. Kataib Hezbollah has accused the U.S. of carrying out airstrikes targeting its officials in recent days. The U.S. has not claimed responsibility.",
+        "vi": "The group urged residents within 250 meters (820 feet) of the embassy to leave the area. Kataib Hezbollah has accused the U.S. of carrying out airstrikes targeting its officials in recent days. The U.S. has not claimed responsibility."
+      },
+      {
+        "en": "Iraq's Interior Ministry ordered security forces to deploy across Baghdad, while the Defense Ministry and Counterterrorism Service said they would respond firmly to threats.",
+        "vi": "Iraq's Interior Ministry ordered security forces to deploy across Baghdad, while the Defense Ministry and Counterterrorism Service said they would respond firmly to threats."
+      },
+      {
+        "en": "The government has cracked down on Kataib Hezbollah, ordering three affiliated brigades to disband and bring their weapons and facilities under state control.",
+        "vi": "The government has cracked down on Kataib Hezbollah, ordering three affiliated brigades to disband and bring their weapons and facilities under state control."
+      },
+      {
+        "en": "Palestinian mourners sit inside a vehicle with the shrouded bodies of cousins Mujahed Ghaban, 19, right, and Allam Ghaban, 23, who were killed by Israeli fire, during their funeral outside Al-Shifa Hospital in Gaza City, Saturday, Dec. 26, 2026. Abdel Kareem Hana/APhide caption",
+        "vi": "Palestinian mourners sit inside a vehicle with the shrouded bodies of cousins Mujahed Ghaban, 19, right, and Allam Ghaban, 23, who were killed by Israeli fire, during their funeral outside Al-Shifa Hospital in Gaza City, Saturday, Dec. 26, 2026. Abdel Kareem Hana/APhide caption"
+      },
+      {
+        "en": "Iran's top diplomat, Abbas Araghchi, said he expressed concern and called for restraint by all parties in Iraq during a call with his Iraqi counterpart.",
+        "vi": "Iran's top diplomat, Abbas Araghchi, said he expressed concern and called for restraint by all parties in Iraq during a call with his Iraqi counterpart."
+      },
+      {
+        "en": "Saudi Arabia said two women were killed in Riyadh by debris from an intercepted missile that the kingdom blamed on the Houthis.",
+        "vi": "Saudi Arabia said two women were killed in Riyadh by debris from an intercepted missile that the kingdom blamed on the Houthis."
+      },
+      {
+        "en": "The Saudi Civil Defense said the dead were an Egyptian and a Syrian national. It said 24 other people of several nationalities were hurt and civilian facilities in Riyadh were damaged.",
+        "vi": "The Saudi Civil Defense said the dead were an Egyptian and a Syrian national. It said 24 other people of several nationalities were hurt and civilian facilities in Riyadh were damaged."
+      },
+      {
+        "en": "The Houthis earlier said they struck two power stations in Riyadh, damaging one and starting a fire at the other. The Saudi capital has come under repeated attacks since hostilities escalated over the summer.",
+        "vi": "The Houthis earlier said they struck two power stations in Riyadh, damaging one and starting a fire at the other. The Saudi capital has come under repeated attacks since hostilities escalated over the summer."
+      },
+      {
+        "en": "The latest strikes in Yemen killed at least six people, the Houthi-run Health Ministry said. It blamed Saudi Arabia, which did not immediately respond to a request for comment. The Associated Press could not independently verify the claims.",
+        "vi": "The latest strikes in Yemen killed at least six people, the Houthi-run Health Ministry said. It blamed Saudi Arabia, which did not immediately respond to a request for comment. The Associated Press could not independently verify the claims."
+      },
+      {
+        "en": "The deadliest strike hit a home in the Sabir al-Mawadim district of Taiz province, killing two women and a child, the ministry said.",
+        "vi": "The deadliest strike hit a home in the Sabir al-Mawadim district of Taiz province, killing two women and a child, the ministry said."
+      },
+      {
+        "en": "A girl was killed in Taiz's Salah district, ministry spokesman Anees al-Asbahi said. And outside the capital of Sanaa, an airstrike hit a storage tank factory and a residential building in Bani Hushaysh district, killing a child, the ministry said.",
+        "vi": "A girl was killed in Taiz's Salah district, ministry spokesman Anees al-Asbahi said. And outside the capital of Sanaa, an airstrike hit a storage tank factory and a residential building in Bani Hushaysh district, killing a child, the ministry said."
+      },
+      {
+        "en": "A strike Friday night hit a residential area in the Salah district of Taiz, killing one person, according to al-Asbahi. Another struck a power station in Amran city, north of the rebel-held capital, Sanaa, killing one person, he said.",
+        "vi": "A strike Friday night hit a residential area in the Salah district of Taiz, killing one person, according to al-Asbahi. Another struck a power station in Amran city, north of the rebel-held capital, Sanaa, killing one person, he said."
+      },
+      {
+        "en": "Hezbollah supporters erected roadblocks in Beirut after a two-day pause for Christmas, blocking roads leading to the capital's international airport with piles of sand and stones and disrupting holiday travel.",
+        "vi": "Hezbollah supporters erected roadblocks in Beirut after a two-day pause for Christmas, blocking roads leading to the capital's international airport with piles of sand and stones and disrupting holiday travel."
+      },
+      {
+        "en": "People arriving in Beirut were forced to walk along the highway with their luggage to reach relatives waiting to pick them up.",
+        "vi": "People arriving in Beirut were forced to walk along the highway with their luggage to reach relatives waiting to pick them up."
+      },
+      {
+        "en": "The protests began earlier this month over a government decision to refer a case involving a shipment of explosives belonging to Hezbollah to Lebanon's highest national security court. The Iran-backed group has rejected government attempts to bring its weapons under state control, accusing authorities of bowing to U.S. and Israeli pressure.",
+        "vi": "The protests began earlier this month over a government decision to refer a case involving a shipment of explosives belonging to Hezbollah to Lebanon's highest national security court. The Iran-backed group has rejected government attempts to bring its weapons under state control, accusing authorities of bowing to U.S. and Israeli pressure."
+      },
+      {
+        "en": "The protests drew outrage earlier this week after a large Christmas tree in central Beirut's Martyrs' Square was set ablaze. Hezbollah's protest committee denied responsibility for the fire.",
+        "vi": "The protests drew outrage earlier this week after a large Christmas tree in central Beirut's Martyrs' Square was set ablaze. Hezbollah's protest committee denied responsibility for the fire."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-26",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+    "titleEn": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+    "titleVi": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+    "summaryVi": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis....",
+    "paragraphs": [
+      {
+        "en": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
+        "vi": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-26",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
+    "titleEn": "Peruvians fight on Christmas Day to settle disputes",
+    "titleVi": "Peruvians fight on Christmas Day to settle disputes",
+    "summaryVi": "Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes....",
+    "paragraphs": [
+      {
+        "en": "Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.",
+        "vi": "Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-lobalebolanuns",
     "source": "NPR News",
     "sourceKey": "npr",
