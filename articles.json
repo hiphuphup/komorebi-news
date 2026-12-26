@@ -1,5 +1,77 @@
 [
   {
+    "id": "bot-npr-lobalebolanuns",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-26",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
+    "titleEn": "The stirring stories behind 12 of our favorite Global South photos from 2026",
+    "titleVi": "Những câu chuyện gây xôn xao đằng sau 12 bức ảnh Miền Nam toàn cầu được yêu thích của chúng ta từ năm 2026",
+    "summaryVi": "Trong thời đại video này, bức ảnh tĩnh vẫn có sức mạnh to lớn. Dưới đây là những điểm nổi bật trong phạm vi ảnh năm 2026 từ nhóm phát triển và y tế toàn cầu của...",
+    "paragraphs": [
+      {
+        "en": "In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team.",
+        "vi": "Trong thời đại video này, bức ảnh tĩnh vẫn có sức mạnh to lớn. Dưới đây là những điểm nổi bật trong phạm vi ảnh năm 2026 từ nhóm phát triển và y tế toàn cầu của chúng tôi."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-26",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
+    "titleEn": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+    "titleVi": "Al Jazeera phản ứng trước việc Pakistan đóng cửa văn phòng Islamabad",
+    "summaryVi": "Al Jazeera phản ứng trước việc Pakistan đóng cửa văn phòng Islamabad...",
+    "paragraphs": [
+      {
+        "en": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+        "vi": "Al Jazeera phản ứng trước việc Pakistan đóng cửa văn phòng Islamabad"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-26",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+    "titleEn": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+    "titleVi": "Ít nhất 20 người chết khi Nigeria hứng chịu đợt Giáng sinh thứ hai trong hai ngày",
+    "summaryVi": "Đám đông tràn qua cổng tại một sự kiện ở bang Bauchi, một ngày sau khi 19 người thiệt mạng trong vụ xô xát ở Calabar....",
+    "paragraphs": [
+      {
+        "en": "A crowd surged through a gate at an event in Bauchi state, a day after 19 people are killed in a crush in Calabar.",
+        "vi": "Đám đông tràn qua cổng tại một sự kiện ở bang Bauchi, một ngày sau khi 19 người thiệt mạng trong vụ xô xát ở Calabar."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-bbc-Satcampaignrss",
     "source": "BBC News",
     "sourceKey": "bbc",
