@@ -1,5 +1,431 @@
 [
   {
+    "id": "bot-npr-hadiansoldiers",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-26",
+    "readTime": "4 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+    "titleEn": "Boko Haram attack kills dozens of Chadian soldiers",
+    "titleVi": "Cuộc tấn công của Boko Haram giết chết hàng chục binh sĩ Chadian",
+    "summaryVi": "Binh lính Chad tuần tra tại ngôi làng ven hồ Chad của N'Gouboua, Chad, ngày 5 tháng 3 năm 2015. Chú thích của Jerome Delay/APhide...",
+    "paragraphs": [
+      {
+        "en": "Chadian soldiers patrol in the Lake Chad shore village of N'Gouboua, Chad, March 5, 2015. Jerome Delay/APhide caption",
+        "vi": "Binh lính Chad tuần tra tại ngôi làng ven hồ Chad của N'Gouboua, Chad, ngày 5 tháng 3 năm 2015. Chú thích của Jerome Delay/APhide"
+      },
+      {
+        "en": "An attack by Boko Haram killed 56 Chadian soldiers and wounded 145 others, an army spokesperson said in a late Friday broadcast.",
+        "vi": "Một cuộc tấn công của Boko Haram đã giết chết 56 binh sĩ Chadian và làm bị thương 145 người khác, một phát ngôn viên của quân đội cho biết trong một chương trình phát sóng cuối ngày thứ Sáu."
+      },
+      {
+        "en": "The attack happened on Thursday in the Lake Chad region when the armed group stormed a military patrol in one of the deadliest attacks against the military of the central African country.",
+        "vi": "Vụ tấn công xảy ra hôm thứ Năm tại vùng Hồ Chad khi nhóm vũ trang xông vào một cuộc tuần tra quân sự trong một trong những cuộc tấn công nguy hiểm nhất nhằm vào quân đội của quốc gia Trung Phi này."
+      },
+      {
+        "en": "\"The General Staff of the Armed Forces bows to the memory of the martyrs and wishes the wounded a speedy recovery,\" Gen. Chanane Issakha Acheikh, spokesperson for the Chadian army, said in a statement read on national television. Three of the 145 Chadian soldiers are critically hurt, according to the army.",
+        "vi": "Trong một tuyên bố được đọc trên truyền hình quốc gia, Tướng Chanane Issakha Acheikh, người phát ngôn của quân đội Chadian, cho biết: “Bộ Tổng tham mưu các lực lượng vũ trang cúi đầu tưởng nhớ các liệt sĩ và cầu mong những người bị thương nhanh chóng bình phục”. Theo quân đội, ba trong số 145 binh sĩ Chadian bị thương nặng."
+      },
+      {
+        "en": "He said more than 200 Boko Haram fighters were killed in the clash, including four senior officers, and dozens were wounded.",
+        "vi": "Ông cho biết hơn 200 chiến binh Boko Haram đã thiệt mạng trong cuộc đụng độ, trong đó có 4 sĩ quan cấp cao và hàng chục người bị thương."
+      },
+      {
+        "en": "\"Terrorism strikes Chad once again. Solidarity with the bereaved families and the injured. France strongly condemns this Boko Haram attack and stands with the Chadian people,\" French President Emmanuel Macron said in a statement posted on X.",
+        "vi": "Tổng thống Pháp Emmanuel Macron cho biết trong một tuyên bố đăng trên X."
+      },
+      {
+        "en": "Chad is one of the countries in the region around Lake Chad, a shallow freshwater lake shared by Nigeria, Chad, Cameroon and Niger, facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks. In October 2024, a similar attack on a military base in the region killed at least 40 Chadian soldiers.",
+        "vi": "Chad là một trong những quốc gia trong khu vực xung quanh Hồ Chad, một hồ nước ngọt nông được chia sẻ bởi Nigeria, Chad, Cameroon và Niger, đang phải đối mặt với mối đe dọa nặng nề từ các nhóm vũ trang có trụ sở tại Nigeria thực hiện các cuộc tấn công xuyên biên giới. Vào tháng 10 năm 2024, một cuộc tấn công tương tự vào một căn cứ quân sự trong khu vực đã giết chết ít nhất 40 binh sĩ Chadian."
+      },
+      {
+        "en": "In the past decade, the region has been a hotspot for insurgent groups including Boko Haram and its splinter group, the Islamic State West Africa Province, which operate there. The four countries created a multinational joint task force to fight the groups in 2015, but Niger announced it was quitting the task force last year.",
+        "vi": "Trong thập kỷ qua, khu vực này đã trở thành điểm nóng của các nhóm nổi dậy bao gồm Boko Haram và nhóm nhỏ của nó, Tỉnh Tây Phi của Nhà nước Hồi giáo, hoạt động ở đó. Bốn quốc gia đã thành lập một lực lượng đặc nhiệm chung đa quốc gia để chống lại các nhóm này vào năm 2015, nhưng Niger tuyên bố sẽ rút khỏi lực lượng đặc nhiệm này vào năm ngoái."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-26",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss",
+    "titleEn": "As the US threatens Cuba, what are the possible scenarios?",
+    "titleVi": "Khi Mỹ đe dọa Cuba, các kịch bản có thể xảy ra là gì?",
+    "summaryVi": "Cuba đang lo ngại về khả năng Mỹ sẽ thực hiện hành động quân sự trong bối cảnh có nhiều thông tin truyền thông chỉ ra rằng Washington đang cân nhắc các phương á...",
+    "paragraphs": [
+      {
+        "en": "Cuba has been on edge about the possibility of impending military action by the United States amid a flurry of media reports pointing to Washington weighing options to topple its Communist Party government.",
+        "vi": "Cuba đang lo ngại về khả năng Mỹ sẽ thực hiện hành động quân sự trong bối cảnh có nhiều thông tin truyền thông chỉ ra rằng Washington đang cân nhắc các phương án nhằm lật đổ chính quyền Đảng Cộng sản của nước này."
+      },
+      {
+        "en": "While US officials have yet to confirm their plans, President Donald Trump this year has been ramping up a long-running pressure campaign on Cuba, claiming the island – which at its closest point is 145km (90miles) from Key West, Florida – poses an “extraordinary threat” to US national security.",
+        "vi": "Trong khi các quan chức Mỹ vẫn chưa xác nhận kế hoạch của họ, Tổng thống Donald Trump năm nay đã tăng cường một chiến dịch gây áp lực kéo dài đối với Cuba, tuyên bố rằng hòn đảo này – điểm gần nhất cách Key West, Florida 145 km (90 dặm) – đặt ra một “mối đe dọa đặc biệt” đối với an ninh quốc gia Hoa Kỳ."
+      },
+      {
+        "en": "list of 4 items * list 1 of 4US warship seen near Cuba after Trump’s latest threat: What we know so far * list 2 of 4China says US must ‘stop threatening Cuba’ * list 3 of 4Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’ * list 4 of 4Q&A: Cuba’s top diplomat in Washington discusses US threats",
+        "vi": "danh sách 4 mục * danh sách 1 trong số 4 tàu chiến Mỹ được nhìn thấy gần Cuba sau lời đe dọa mới nhất của Trump: Những gì chúng ta biết cho đến nay * danh sách 2 trên 4Trung Quốc nói Mỹ phải 'ngưng đe dọa Cuba' * danh sách 3 trong số 4Trump nói Rubio nói chuyện với Cuba 'rất nhiều', gọi hòn đảo này là một 'quốc gia thất bại' * danh sách 4 trong 4Q&A: Nhà ngoại giao hàng đầu của Cuba tại Washington thảo luận về các mối đe dọa của Mỹ"
+      },
+      {
+        "en": "end of list Analysts said a US military build-up, which includes the movement of a US naval warship towards the Caribbean island, suggests a military strike is in the cards.",
+        "vi": "Cuối danh sách Các nhà phân tích cho biết việc tăng cường quân đội của Hoa Kỳ, bao gồm việc di chuyển một tàu chiến hải quân Hoa Kỳ tới hòn đảo Caribe, cho thấy một cuộc tấn công quân sự có thể xảy ra."
+      },
+      {
+        "en": "Rodrigo Acuna, an independent Latin America political analyst, told Al Jazeera the possibility was “very real”.",
+        "vi": "Rodrigo Acuna, một nhà phân tích chính trị độc lập ở Mỹ Latinh, nói với Al Jazeera rằng khả năng này là “rất thực tế”."
+      },
+      {
+        "en": "“The US military has been conducting espionage flights with aircraft and drones near Cuba’s coastline for months now, and hundreds of US Marines are being sent to Guantanamo Bay,” he said, referring to the US military base on Cuban soil.",
+        "vi": "Ông nói: “Quân đội Hoa Kỳ đã tiến hành các chuyến bay do thám bằng máy bay và máy bay không người lái gần bờ biển Cuba trong nhiều tháng nay và hàng trăm Thủy quân lục chiến Hoa Kỳ đang được gửi đến Vịnh Guantanamo”."
+      },
+      {
+        "en": "In January, his administration abductedVenezuelan President Nicolas Maduro from Caracas. It also started military strikes on boats in the Caribbean Sea and Pacific Ocean last year, which havekilled more than 200 people in what it says are operations targeting drug traffickers.",
+        "vi": "Vào tháng 1, chính quyền của ông đã bắt cóc Tổng thống Venezuela Nicolas Maduro từ Caracas. Nước này cũng bắt đầu các cuộc tấn công quân sự nhằm vào các tàu thuyền ở vùng biển Caribe và Thái Bình Dương vào năm ngoái, khiến hơn 200 người thiệt mạng trong những hoạt động mà nước này cho là nhắm vào những kẻ buôn bán ma túy."
+      },
+      {
+        "en": "As tensions mount, here’s a look at four possible scenarios that may play out:",
+        "vi": "Khi căng thẳng gia tăng, dưới đây là bốn tình huống có thể xảy ra:"
+      },
+      {
+        "en": "The ramping-up of a US military presence around Cuba could possibly be a show of force rather than the final preparations for an attack.",
+        "vi": "Việc tăng cường hiện diện quân sự của Mỹ quanh Cuba có thể là một màn phô trương sức mạnh hơn là sự chuẩn bị cuối cùng cho một cuộc tấn công."
+      },
+      {
+        "en": "Trump has insisted Cuba cannot have any offensive weapons that threaten the US and has been pushing for its government to leave power. To gain leverage over Cuba, the US ramped up pressure in January after the capture of Maduro by cutting off Cuba’s fuel imports from Venezuela, its main supplier, and threatening tariffs on any country that stepped in to fill the gap.",
+        "vi": "Trump khẳng định Cuba không thể có bất kỳ loại vũ khí tấn công nào đe dọa Mỹ và đang thúc đẩy chính phủ nước này từ bỏ quyền lực. Để đạt được đòn bẩy đối với Cuba, Mỹ đã tăng áp lực vào tháng 1 sau khi bắt giữ Maduro bằng cách cắt giảm nhập khẩu nhiên liệu của Cuba từ Venezuela, nhà cung cấp chính của nước này và đe dọa áp thuế đối với bất kỳ quốc gia nào bước vào để lấp đầy khoảng trống."
+      },
+      {
+        "en": "Get instant alerts and updates based on your interests. Be the first to know when big stories happen.",
+        "vi": "Nhận thông báo và cập nhật tức thì dựa trên sở thích của bạn. Hãy là người đầu tiên biết khi nào những câu chuyện lớn xảy ra."
+      },
+      {
+        "en": "Cuba’s government said this month that the country’s gross domestic product (GDP) was set to shrink by 12 percent this year amid the escalating US pressure campaign, which has brought the economy to the brink of collapse.",
+        "vi": "Chính phủ Cuba trong tháng này cho biết tổng sản phẩm quốc nội (GDP) của nước này có thể giảm 12% trong năm nay trong bối cảnh chiến dịch gây sức ép ngày càng gia tăng của Mỹ, khiến nền kinh tế đến bờ vực sụp đổ."
+      },
+      {
+        "en": "US Secretary of State Marco Rubio announced more sanctions last week, targeting five individuals and 11 entities tied to Cuba’s financial services, manufacturing and energy sectors.",
+        "vi": "Ngoại trưởng Mỹ Marco Rubio đã công bố thêm các biện pháp trừng phạt vào tuần trước, nhắm vào 5 cá nhân và 11 thực thể có liên quan đến các lĩnh vực dịch vụ tài chính, sản xuất và năng lượng của Cuba."
+      },
+      {
+        "en": "Vinicius Mariano de Carvalho, lecturer in Latin America studies at King’s College London, said the military build-up was coherent with Trump’s national security strategy, which sees the Americas as being in the US area of influence. “This presence should be interpreted as a coherent strategy, even if one does not agree with [it],” he said.",
+        "vi": "Vinicius Mariano de Carvalho, giảng viên nghiên cứu về Mỹ Latinh tại King's College London, cho biết việc xây dựng quân đội phù hợp với chiến lược an ninh quốc gia của Trump, trong đó coi châu Mỹ nằm trong khu vực ảnh hưởng của Mỹ. Ông nói: “Sự hiện diện này nên được hiểu là một chiến lược mạch lạc, ngay cả khi người ta không đồng ý với nó”."
+      },
+      {
+        "en": "Under Trump’s aggressive reinterpretation of the 1823 Monroe Doctrine – restyled as the “Donroe Doctrine” – the US has the right to use military, economic and diplomatic leverage to enforce alignment of Latin American nations.",
+        "vi": "Dưới sự diễn giải mạnh mẽ của Trump đối với Học thuyết Monroe năm 1823 – được đổi tên thành “Học thuyết Donroe” – Hoa Kỳ có quyền sử dụng đòn bẩy quân sự, kinh tế và ngoại giao để thực thi sự liên kết của các quốc gia Mỹ Latinh."
+      },
+      {
+        "en": "Yet economic pressure alone may not yield a satisfactory enough result to the US if its aim is government collapse.",
+        "vi": "Tuy nhiên, chỉ riêng áp lực kinh tế có thể không mang lại kết quả đủ khả quan cho Mỹ nếu mục tiêu của nước này là làm sụp đổ chính phủ."
+      },
+      {
+        "en": "In a 2026 assessment by the geopolitical risk firm CES Intelligence, analysts noted that months of economic siege had degraded every state system – power generation, food logistics and healthcare – without producing “the one variable maximum pressure requires: a fracture inside the ruling apparatus”.",
+        "vi": "Trong một đánh giá năm 2026 của công ty rủi ro địa chính trị CES Intelligence, các nhà phân tích lưu ý rằng nhiều tháng bị bao vây kinh tế đã làm suy thoái mọi hệ thống nhà nước – sản xuất điện, hậu cần thực phẩm và chăm sóc sức khỏe – mà không tạo ra “áp lực tối đa có thể thay đổi đòi hỏi: sự rạn nứt bên trong bộ máy cầm quyền”."
+      },
+      {
+        "en": "Another option would be for the US to launch limited air strikes on key Cuban military sites.",
+        "vi": "Một lựa chọn khác là Mỹ tiến hành các cuộc không kích hạn chế vào các địa điểm quân sự quan trọng của Cuba."
+      },
+      {
+        "en": "An analysis by the Centre for Strategic and International Studies (CSIS) this year found air strikes would likely focus on drone and intelligence facilities and expand to include Cuban air defences in the event of a longer campaign.",
+        "vi": "Một phân tích của Trung tâm Nghiên cứu Chiến lược và Quốc tế (CSIS) trong năm nay cho thấy các cuộc không kích có thể sẽ tập trung vào các cơ sở máy bay không người lái và tình báo, đồng thời mở rộng sang lực lượng phòng không Cuba trong trường hợp chiến dịch kéo dài hơn."
+      },
+      {
+        "en": "Weakening Cuban air defences would allow the US to fly over Cuban territory and use less expensive munitions, degrading Cuba’s ability to oppose future US military action and increasing pressure on the government to accept major changes. This option would not guarantee the collapse of the Cuban government, the CSIS analysis noted, just as similar action did not yield this result in Iran.",
+        "vi": "Việc làm suy yếu hệ thống phòng không của Cuba sẽ cho phép Mỹ bay qua lãnh thổ Cuba và sử dụng các loại đạn dược ít tốn kém hơn, làm suy giảm khả năng của Cuba trong việc phản đối hành động quân sự của Mỹ trong tương lai và gia tăng áp lực buộc chính phủ phải chấp nhận những thay đổi lớn. Phân tích của CSIS lưu ý rằng lựa chọn này sẽ không đảm bảo sự sụp đổ của chính phủ Cuba, cũng như hành động tương tự không mang lại kết quả này ở Iran."
+      },
+      {
+        "en": "Mariano de Carvalho at King’s College London said such action would be illegal under international law without a clear legal mandate or United Nations support.",
+        "vi": "Mariano de Carvalho tại King's College London cho biết hành động như vậy sẽ là bất hợp pháp theo luật pháp quốc tế nếu không có sự ủy quyền pháp lý rõ ràng hoặc sự hỗ trợ của Liên hợp quốc."
+      },
+      {
+        "en": "“No state or group of states has the right to intervene directly or indirectly in another American state’s internal or external affairs, and inter-American arrangements do not create a general licence for unilateral intervention,” he said.",
+        "vi": "Ông nói: “Không có tiểu bang hay nhóm quốc gia nào có quyền can thiệp trực tiếp hoặc gián tiếp vào công việc nội bộ hoặc đối ngoại của một quốc gia Mỹ khác và các thỏa thuận giữa các nước Mỹ không tạo ra giấy phép chung cho sự can thiệp đơn phương”."
+      },
+      {
+        "en": "Trump has hinted at the possibility of launching military action aimed at toppling the Cuban government while not confirming the administration’s intentions.",
+        "vi": "Trump đã bóng gió về khả năng tiến hành hành động quân sự nhằm lật đổ chính phủ Cuba trong khi không xác nhận ý định của chính quyền."
+      },
+      {
+        "en": "“I don’t want to be talking about toppling a regime or anybody else right now, but there are some that are going to topple. They’re not going to have a choice but to topple,” Trump told reporters last week.",
+        "vi": "\"Tôi không muốn nói về việc lật đổ một chế độ hay bất kỳ ai khác vào lúc này, nhưng có một số chế độ sẽ bị lật đổ. Họ sẽ không có lựa chọn nào khác ngoài việc lật đổ\", ông Trump nói với các phóng viên vào tuần trước."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "economy"
+    ],
+    "date": "2026-12-26",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans?traffic_source=rss",
+    "titleEn": "PSL’s overseas spending spree driven by market reality, says Sultans owner",
+    "titleVi": "Chủ sở hữu của Sultans cho biết việc chi tiêu ở nước ngoài của PSL được thúc đẩy bởi thực tế thị trường",
+    "summaryVi": "_Có sự cạnh tranh gay gắt giữa Pakistan Super League và Indian Premier League dành cho các cầu thủ quốc tế hàng đầu._...",
+    "paragraphs": [
+      {
+        "en": "_There is heated rivalry between the Pakistan Super League and the Indian Premier League for top international players._",
+        "vi": "_Có sự cạnh tranh gay gắt giữa Pakistan Super League và Indian Premier League dành cho các cầu thủ quốc tế hàng đầu._"
+      },
+      {
+        "en": "The Pakistan Super League’s splurge ‌on top overseas players is driven by market realities, and local players have no reason to feel slighted, Multan ⁠Sultans owner and chief executive ⁠Gohar Shah said.",
+        "vi": "Chủ sở hữu kiêm giám đốc điều hành Multan ⁠Sultans ⁠Gohar Shah cho biết, việc vung tiền vào các cầu thủ nước ngoài hàng đầu của Pakistan Super League được thúc đẩy bởi thực tế thị trường và các cầu thủ địa phương không có lý do gì để cảm thấy bị coi thường."
+      },
+      {
+        "en": "The PSL has rocked franchise cricket with a recent buying spree that includes poaching Australia’s Twenty20 captain Mitchell Marsh from the Indian Premier League (IPL).",
+        "vi": "PSL đã làm rung chuyển môn cricket nhượng quyền với một đợt mua sắm rầm rộ gần đây, bao gồm cả việc săn trộm đội trưởng Twenty20 của Australia, Mitchell Marsh từ Giải Ngoại hạng Ấn Độ (IPL)."
+      },
+      {
+        "en": "list of 3 items * list 1 of 3Jansen’s IPL exit left Punjab Kings ‘in the lurch’, says coach Ponting * list 2 of 3Why are cricketers leaving IPL for PSL, and why is the move controversial? * list 3 of 3Australia’s Marsh quits IPL citing family reasons, opts for PSL instead",
+        "vi": "danh sách 3 mục * danh sách 1 trong số 3Jansen rời IPL khiến Punjab Kings ‘trong tình trạng chao đảo’, huấn luyện viên Ponting nói * danh sách 2 trên 3Tại sao các vận động viên cricket lại rời IPL để đến PSL, và tại sao động thái này lại gây tranh cãi? * danh sách 3 trong số 3 Marsh của Úc bỏ IPL vì lý do gia đình, thay vào đó chọn PSL"
+      },
+      {
+        "en": "end of list Reflecting that bullish mood, the Sultans have lured Jake ⁠Fraser-McGurk out of the IPL auction and retained fellow Australian Steve Smith.",
+        "vi": "cuối danh sách Phản ánh tâm trạng lạc quan đó, các Sultan đã dụ Jake ⁠Fraser-McGurk ra khỏi cuộc đấu giá IPL và giữ chân đồng nghiệp người Úc Steve Smith."
+      },
+      {
+        "en": "Marsh’s $2.8m per-season contract with the Hyderabad Kingsmen is more than six times the $450,000 Pakistan’s Saim Ayub earns at the same franchise, a PSL record for a local player.",
+        "vi": "Hợp đồng trị giá 2,8 triệu đô la mỗi mùa của Marsh với Hyderabad Kingsmen cao hơn sáu lần so với mức 450.000 đô la mà Saim Ayub của Pakistan kiếm được từ cùng một nhượng quyền thương mại, một kỷ lục PSL đối với một cầu thủ địa phương."
+      },
+      {
+        "en": "With the IPL and PSL overlapping, ⁠a combined 18 franchises are vying to fill four overseas slots on each side.",
+        "vi": "Với sự chồng chéo giữa IPL và PSL, ⁠a tổng cộng 18 thương hiệu đang cạnh tranh để lấp đầy bốn vị trí ở nước ngoài cho mỗi bên."
+      },
+      {
+        "en": "“Purely based on supply-demand mechanisms, an overseas player has to be valued more than a Pakistani player,” Shah said in a Reuters interview published on Saturday.",
+        "vi": "Shah cho biết trong một cuộc phỏng vấn với Reuters công bố hôm thứ Bảy: “Hoàn toàn dựa trên cơ chế cung-cầu, một cầu thủ nước ngoài phải được định giá cao hơn một cầu thủ Pakistan”."
+      },
+      {
+        "en": "“If we were not clashing with the IPL or another league, the overseas players’ valuation would have dropped and aligned to the Pakistani players.",
+        "vi": "“Nếu chúng tôi không đụng độ với IPL hoặc giải đấu khác, định giá của các cầu thủ nước ngoài sẽ giảm xuống và phù hợp với các cầu thủ Pakistan."
+      },
+      {
+        "en": "“Because the clash happens, and because there’s a significant demand from the IPL for ‌these players as well, the valuations of these overseas players go up and above the level of Pakistani players.”",
+        "vi": "“Bởi vì cuộc xung đột xảy ra và vì IPL cũng có nhu cầu đáng kể đối với ‌những người chơi này, nên định giá của những người chơi ở nước ngoài này sẽ tăng lên và cao hơn mức của những người chơi Pakistan.”"
+      },
+      {
+        "en": "Local players, in effect banned from the IPL, have only the PSL to look forward to in the March-to-May window.",
+        "vi": "Những người chơi địa phương, trên thực tế đã bị cấm tham gia IPL, chỉ có PSL để mong đợi trong khoảng thời gian từ tháng 3 đến tháng 5."
+      },
+      {
+        "en": "Shah said Pakistani players were earning four or five times more than they were two years ago.",
+        "vi": "Shah cho biết các cầu thủ Pakistan kiếm được gấp bốn hoặc năm lần so với hai năm trước."
+      },
+      {
+        "en": "“The better your national team performs, the more interested your people are in cricket, right?” said Shah.",
+        "vi": "“Đội tuyển quốc gia của bạn càng thi đấu tốt thì mọi người càng quan tâm đến môn cricket, phải không?” Shah nói."
+      },
+      {
+        "en": "Get instant alerts and updates based on your interests. Be the first to know when big stories happen.",
+        "vi": "Nhận thông báo và cập nhật tức thì dựa trên sở thích của bạn. Hãy là người đầu tiên biết khi nào những câu chuyện lớn xảy ra."
+      },
+      {
+        "en": "“When your national team is in regression, and you’re the sixth or seventh-ranked team in the world, it is unfair to demand the same valuations as a player from the team that is ⁠first or second.”",
+        "vi": "“Khi đội tuyển quốc gia của bạn đang sa sút và bạn là đội xếp thứ sáu hoặc thứ bảy trên thế giới, thật không công bằng khi yêu cầu mức định giá tương tự như một cầu thủ của đội xếp thứ nhất hoặc thứ hai.”"
+      },
+      {
+        "en": "The Sultans have secured Fraser-McGurk for a reported $275,000-300,000 and retained Smith on a two-year ⁠deal worth $700,000 per season, which could rise to $1m with bonuses if they win the PSL.",
+        "vi": "Người Sultan đã bảo đảm cho Fraser-McGurk với số tiền được báo cáo là 275.000-300.000 đô la và giữ lại Smith theo hợp đồng hai năm ⁠ trị giá 700.000 đô la mỗi mùa, có thể tăng lên 1 triệu đô la kèm theo tiền thưởng nếu họ giành được PSL."
+      },
+      {
+        "en": "Australian media reported Multan Sultans have offered Australian opener Travis Head a three-year $15m contract from 2028, which would be the richest deal in franchise cricket history.",
+        "vi": "Truyền thông Úc đưa tin Multan Sultans đã đề nghị với người mở màn Australia Travis Head một hợp đồng ba năm trị giá 15 triệu đô la từ năm 2028, đây sẽ là thương vụ giàu nhất trong lịch sử nhượng quyền thương mại môn cricket."
+      },
+      {
+        "en": "Shah did not confirm those reports but said the Sultans were ⁠in the market for the best available players.",
+        "vi": "Shah không xác nhận những báo cáo đó nhưng cho biết Sultans đang tìm kiếm những cầu thủ tốt nhất hiện có trên thị trường."
+      },
+      {
+        "en": "“In terms of direct signings, we won’t be making any more signings this season. What happens in the future, no one knows.",
+        "vi": "“Về vấn đề ký hợp đồng trực tiếp, chúng tôi sẽ không ký thêm bất kỳ bản hợp đồng nào trong mùa giải này. Điều gì sẽ xảy ra trong tương lai, không ai biết được."
+      },
+      {
+        "en": "“But I hope it’s ⁠been established now that Multan Sultans will go above and beyond to procure ⁠the best players out there.”",
+        "vi": "“Nhưng tôi hy vọng rằng bây giờ Multan Sultans sẽ nỗ lực hết mình để thu hút những cầu thủ giỏi nhất hiện có.”"
+      },
+      {
+        "en": "Travis Head in action for Australia during the 2026 T20 World Cup [File: Robert Cianflone/Getty Images]",
+        "vi": "Travis Head thi đấu cho Australia trong World Cup T20 2026 [Tập tin: Robert Cianflone/Getty Images]"
+      },
+      {
+        "en": "Shorter duration, higher pay per match and less travel are not the only reasons certain players have picked the PSL over its Indian rival, Shah said.",
+        "vi": "Shah nói: Thời gian ngắn hơn, trả lương cao hơn cho mỗi trận đấu và ít di chuyển hơn không phải là những lý do duy nhất khiến một số người chơi chọn PSL thay vì đối thủ Ấn Độ."
+      },
+      {
+        "en": "“Nobody mentions the pressure in the IPL. As a player, if I were ever playing in Ahmedabad in front of 100,000 people, I would be ‌nervous,” said the former first-class cricketer.",
+        "vi": "\"Không ai đề cập đến áp lực ở IPL. Là một cầu thủ, nếu tôi từng thi đấu ở Ahmedabad trước 100.000 người, tôi sẽ rất lo lắng\", cựu vận động viên cricket hạng nhất nói."
+      },
+      {
+        "en": "He attributed the eight-team league’s extravagance to high-net-worth franchise owners, who put passion over profitability.",
+        "vi": "Ông cho rằng sự xa hoa của giải đấu gồm tám đội là do các chủ sở hữu nhượng quyền thương mại có giá trị ròng cao, những người đặt niềm đam mê lên trên lợi nhuận."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-crossroadshtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "economy",
+      "politics"
+    ],
+    "date": "2026-12-26",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html",
+    "titleEn": "G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push",
+    "titleVi": "G.O.P. Đến một ngã tư kinh tế khi Vance thực hiện một cú hích theo chủ nghĩa dân túy",
+    "summaryVi": "$1/tuần cho năm đầu tiên của bạnNhật ký trong[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytime...",
+    "paragraphs": [
+      {
+        "en": "$1/week for your first yearLog in[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3FcampaignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F26%252Fus%252Fpolitics%252Fvance-gop-economic-crossroads.html&asset=masthead)",
+        "vi": "$1/tuần cho năm đầu tiên của bạnNhật ký trong[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3Fcam paignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F26%252Fus%252Fpolitics%252Fvance-gop-kinh tế-crossroads.html&asset=masthead)"
+      },
+      {
+        "en": "* U.S. * Politics * New York * California * Education * Health * Obituaries * Science * Climate * Weather * Sports * Business * Tech * The Upshot * The Magazine",
+        "vi": "* Hoa Kỳ * Chính trị * New York * California * Giáo dục * Y tế * Cáo phó * Khoa học * Khí hậu * Thời tiết * Thể thao * Kinh doanh * Công nghệ * Kết quả cuối cùng * Tạp chí"
+      },
+      {
+        "en": "* Donald Trump * Supreme Court * Congress * Immigration * Abortion * Latest Polls",
+        "vi": "* Donald Trump * Tòa án tối cao * Quốc hội * Nhập cư * Phá thai * Cuộc thăm dò mới nhất"
+      },
+      {
+        "en": "* The Morning Make sense of the day’s news and ideas. * The Evening Catch up on big news, and wind down to end your day.",
+        "vi": "* Buổi sáng Tìm hiểu tin tức và ý tưởng trong ngày. * Buổi tối Cập nhật những tin tức quan trọng và thư giãn để kết thúc một ngày của bạn."
+      },
+      {
+        "en": "* World * Africa * Americas * Asia * Australia * Canada * Europe * Middle East * Science * Climate * Weather * Health * Obituaries",
+        "vi": "* Thế giới * Châu Phi * Châu Mỹ * Châu Á * Úc * Canada * Châu Âu * Trung Đông * Khoa học * Khí hậu * Thời tiết * Sức khỏe * Cáo phó"
+      },
+      {
+        "en": "* Middle East Crisis * Russia-Ukraine War * China International Relations * The Global Profile * Leer en Español",
+        "vi": "* Khủng hoảng Trung Đông * Chiến tranh Nga-Ukraine * Quan hệ quốc tế Trung Quốc * Hồ sơ toàn cầu * Leer en Español"
+      },
+      {
+        "en": "* The World A guide to understanding the news, made for readers around the globe.",
+        "vi": "* Thế giới Hướng dẫn hiểu tin tức, dành cho độc giả trên toàn cầu."
+      },
+      {
+        "en": "* Your Places: Global Update The latest news for any part of the world you select. * Canada Letter Backstories and analysis from our Canadian correspondents.",
+        "vi": "* Địa điểm của bạn: Cập nhật toàn cầu Tin tức mới nhất về bất kỳ nơi nào trên thế giới mà bạn chọn. * Câu chuyện và phân tích về Thư Canada từ các phóng viên Canada của chúng tôi."
+      },
+      {
+        "en": "* Business * Tech * Economy * Media * Finance and Markets * DealBook * Personal Tech * Energy Transition * Your Money",
+        "vi": "* Kinh doanh * Công nghệ * Kinh tế * Truyền thông * Tài chính và Thị trường * Sổ giao dịch * Công nghệ cá nhân * Chuyển đổi năng lượng * Tiền của bạn"
+      },
+      {
+        "en": "* DealBook The most crucial business and policy news you need to know. * On Tech Our best tech reporting from the week.",
+        "vi": "* DealBook Những tin tức chính sách và kinh doanh quan trọng nhất mà bạn cần biết. * Về công nghệ Báo cáo công nghệ tốt nhất của chúng tôi trong tuần."
+      },
+      {
+        "en": "* Hard Fork Our tech journalists help you make sense of the rapidly changing tech world.",
+        "vi": "* Hard Fork Các nhà báo công nghệ của chúng tôi giúp bạn hiểu được thế giới công nghệ đang thay đổi nhanh chóng."
+      },
+      {
+        "en": "* Today's Arts * Book Review * Best Sellers * Dance * Movies * Music * Television * Theater * Pop Culture * T Magazine * Visual Arts",
+        "vi": "* Nghệ thuật ngày nay * Đánh giá sách * Sách bán chạy nhất * Khiêu vũ * Phim * Âm nhạc * Truyền hình * Sân khấu * Văn hóa đại chúng * Tạp chí T * Nghệ thuật tạo hình"
+      },
+      {
+        "en": "* 100 Best Movies of the 21st Century * Critic’s Picks * What to Read * What to Watch * What to Listen To * 5 Minutes to Make You Love Music",
+        "vi": "* 100 Phim Hay Nhất Thế Kỷ 21 * Lựa Chọn Của Nhà Phê Bình * Đọc Gì * Xem Gì * Nghe Gì * 5 Phút Khiến Bạn Yêu Âm Nhạc"
+      },
+      {
+        "en": "* Books Reviews, news and features to help you find your next read. * Watching Streaming TV and movie recommendations.",
+        "vi": "* Đánh giá sách, tin tức và tính năng để giúp bạn tìm lần đọc tiếp theo. * Xem khuyến nghị truyền hình trực tuyến và phim."
+      },
+      {
+        "en": "* Book Review The podcast that takes you inside the literary world. * Popcast Pop music news, new songs and albums, and artists of note.",
+        "vi": "* Đánh giá sách Podcast đưa bạn vào thế giới văn học. * Tin tức nhạc Popcast Popcast, các bài hát và album mới cũng như các nghệ sĩ nổi tiếng."
+      },
+      {
+        "en": "* All Lifestyle * Well * Travel * Style * Real Estate * Food * Love * Your Money * Personal Tech * T Magazine",
+        "vi": "* Tất cả phong cách sống * Vâng * Du lịch * Phong cách * Bất động sản * Thức ăn * Tình yêu * Tiền của bạn * Công nghệ cá nhân * Tạp chí T"
+      },
+      {
+        "en": "* 36 Hours * Ask Well * The Hunt * Modern Love * Where to Eat * Vows * Social Q’s * The Ethicist * Ask the Therapist",
+        "vi": "* 36 giờ * Hỏi kỹ * Cuộc đi săn * Tình yêu hiện đại * Ăn ở đâu * Lời thề * Câu hỏi xã hội * Nhà đạo đức * Hỏi nhà trị liệu"
+      },
+      {
+        "en": "* The Weekender Unwind with stories about culture and the way we live. * Well Essential news and guidance to live your healthiest life.",
+        "vi": "* The Weekender Thư giãn với những câu chuyện về văn hóa và cách sống của chúng ta. * Tin tức và hướng dẫn cần thiết để bạn có cuộc sống khỏe mạnh nhất."
+      },
+      {
+        "en": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens",
+        "vi": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens"
+      },
+      {
+        "en": "* Interesting Times Mapping the new world order through interviews and conversations. * The Opinions You've heard the news, here's what to make of it. * The Ezra Klein Show Discussions of ideas that matter, plus book recommendations.",
+        "vi": "* Thời điểm thú vị Lập bản đồ trật tự thế giới mới thông qua các cuộc phỏng vấn và trò chuyện. * Ý kiến ​​Bạn đã nghe tin tức, đây là những gì bạn có thể hiểu. * The Ezra Klein Show Thảo luận về những ý tưởng quan trọng, cùng với các đề xuất về sách."
+      },
+      {
+        "en": "* Today's Videos * U.S. * Politics * Immigration * NY Region * Science * Business * Culture * Books * Wellness * World * Africa * Americas * Asia * South Asia * Donald Trump * Middle East Crisis * Russia-Ukraine Crisis * Visual Investigations * Opinion Video",
+        "vi": "* Video hôm nay * Hoa Kỳ * Chính trị * Nhập cư * Vùng NY * Khoa học * Kinh doanh * Văn hóa * Sách * Sức khỏe * Thế giới * Châu Phi * Châu Mỹ * Châu Á * Nam Á * Donald Trump * Khủng hoảng Trung Đông * Khủng hoảng Nga-Ukraine * Điều tra trực quan * Video ý kiến"
+      },
+      {
+        "en": "* The Headlines * The Daily * Hard Fork * The Ezra Klein Show * The Opinions * Serial Productions * The Book Review Podcast * Modern Love * Popcast * Cannonball * The Interview * The Wirecutter Show * Pablo Torre Finds Out",
+        "vi": "* Tiêu đề * Hàng ngày * Hard Fork * Buổi biểu diễn của Ezra Klein * Ý kiến ​​* Sản xuất nối tiếp * Podcast đánh giá sách * Tình yêu hiện đại * Popcast * Cannonball * Cuộc phỏng vấn * The Wirecutter Show * Pablo Torre phát hiện ra"
+      },
+      {
+        "en": "* The Interview Conversations with the world’s most fascinating people. * The Headlines Your morning listen. Top stories, in 10 minutes. * The Last 12 Weeks A five-part series … on a deadline.",
+        "vi": "* Cuộc trò chuyện phỏng vấn với những người hấp dẫn nhất thế giới. * Các Tiêu Đề Buổi sáng của bạn hãy lắng nghe. Những câu chuyện hàng đầu, trong 10 phút. * 12 Tuần Qua Một loạt bài gồm năm phần… có thời hạn."
+      },
+      {
+        "en": "* Shows Your guide to the best New York Times shows this week. * Serial Be the first to know about our new shows.",
+        "vi": "* Hiển thị hướng dẫn của bạn về các chương trình hay nhất của New York Times trong tuần này. * Serial Hãy là người đầu tiên biết về các chương trình mới của chúng tôi."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-iedtoavoidhtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "politics",
+      "society"
+    ],
+    "date": "2026-12-26",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html",
+    "titleEn": "Here’s How Lawmakers Forced Votes the G.O.P. Tried to Avoid",
+    "titleVi": "Đây là cách các nhà lập pháp buộc bỏ phiếu G.O.P. Đã cố gắng tránh",
+    "summaryVi": "Sử dụng một chiến thuật mà trước đây ít mang lại thành công, những đảng viên Cộng hòa bất hảo và những đảng viên Đảng Dân chủ kiên quyết đã chiếm quyền điều hàn...",
+    "paragraphs": [
+      {
+        "en": "Using a tactic that had previously yielded little success, rogue Republicans and determined Democrats commandeered the House floor a record number of times this Congress.",
+        "vi": "Sử dụng một chiến thuật mà trước đây ít mang lại thành công, những đảng viên Cộng hòa bất hảo và những đảng viên Đảng Dân chủ kiên quyết đã chiếm quyền điều hành Hạ viện với số lần kỷ lục tại Quốc hội này."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-bbc-Satcampaignrss",
     "source": "BBC News",
     "sourceKey": "bbc",
