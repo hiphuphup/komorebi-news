@@ -11,6 +11,54 @@
     "featured": false,
     "isFullText": false,
     "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
+    "titleEn": "Halal butchery in France faces online Islamophobic attacks",
+    "titleVi": "Lò mổ Halal ở Pháp đối mặt với các cuộc tấn công bài Hồi giáo trực tuyến",
+    "summaryVi": "Một lò mổ halal ở Bordeaux, Pháp, là mục tiêu của các cuộc tấn công chống Hồi giáo trực tuyến....",
+    "paragraphs": [
+      {
+        "en": "A halal butchery in Bordeaux, France, has been the target of online anti-Muslim attacks.",
+        "vi": "Một lò mổ halal ở Bordeaux, Pháp, là mục tiêu của các cuộc tấn công chống Hồi giáo trực tuyến."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-26",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+    "titleEn": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+    "titleVi": "Israel cho biết họ nhắm mục tiêu vào tham mưu trưởng của Hezbollah ở Lebanon",
+    "summaryVi": "Israel cho biết họ nhắm mục tiêu vào tham mưu trưởng của Hezbollah ở Lebanon...",
+    "paragraphs": [
+      {
+        "en": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+        "vi": "Israel cho biết họ nhắm mục tiêu vào tham mưu trưởng của Hezbollah ở Lebanon"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-26",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
     "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
     "titleEn": "Paraguay announces evacuation of town before anticipated El Nino flooding",
     "titleVi": "Paraguay announces evacuation of town before anticipated El Nino flooding",
