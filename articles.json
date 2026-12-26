@@ -1,5 +1,150 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "politics",
+      "tech"
+    ],
+    "date": "2026-12-26",
+    "readTime": "6 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+    "titleVi": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+    "summaryVi": "Finland's Defence Minister Antti Hakkanen said an investigation has been launched...",
+    "paragraphs": [
+      {
+        "en": "Finland's Defence Minister Antti Hakkanen said an investigation has been launched",
+        "vi": "Finland's Defence Minister Antti Hakkanen said an investigation has been launched"
+      },
+      {
+        "en": "Finland has accused a Russian military plane of violating its airspace, just hours after announcing that an object shot down earlier in the week was most likely a Russian missile.",
+        "vi": "Finland has accused a Russian military plane of violating its airspace, just hours after announcing that an object shot down earlier in the week was most likely a Russian missile."
+      },
+      {
+        "en": "The Finnish Defence Ministry said the incursion happened over the Gulf of Finland, near the southern city of Porvoo.",
+        "vi": "The Finnish Defence Ministry said the incursion happened over the Gulf of Finland, near the southern city of Porvoo."
+      },
+      {
+        "en": "Defence minister Antti Hakkanen said Finland took the \"suspected territorial violation seriously and an investigation has been initiated immediately\".",
+        "vi": "Defence minister Antti Hakkanen said Finland took the \"suspected territorial violation seriously and an investigation has been initiated immediately\"."
+      },
+      {
+        "en": "Perhaps the more serious incident happened on 23 December, when what is now thought to be a Russian Kh-101 cruise missile entered Finnish airspace.",
+        "vi": "Perhaps the more serious incident happened on 23 December, when what is now thought to be a Russian Kh-101 cruise missile entered Finnish airspace."
+      },
+      {
+        "en": "F/A-18 Hornet fighters scrambled to follow it, shooting it down over open countryside in Havukkamäki.",
+        "vi": "F/A-18 Hornet fighters scrambled to follow it, shooting it down over open countryside in Havukkamäki."
+      },
+      {
+        "en": "An image provided by the Finnish Air Force shows the unmanned object after it was intercepted in Havukkamäki",
+        "vi": "An image provided by the Finnish Air Force shows the unmanned object after it was intercepted in Havukkamäki"
+      },
+      {
+        "en": "It was thought to be the first time an unidentified object has been shot down over Finnish airspace since World War Two.",
+        "vi": "It was thought to be the first time an unidentified object has been shot down over Finnish airspace since World War Two."
+      },
+      {
+        "en": "According to air force commander Maj Gen Timo Herranen, it was flying on a path that would have taken it over one of the country's most important ammunition depots.",
+        "vi": "According to air force commander Maj Gen Timo Herranen, it was flying on a path that would have taken it over one of the country's most important ammunition depots."
+      },
+      {
+        "en": "Speaking at a press conference, he also said that Russian air traffic control had warned their Finnish counterparts before the object entered Finnish airspace.",
+        "vi": "Speaking at a press conference, he also said that Russian air traffic control had warned their Finnish counterparts before the object entered Finnish airspace."
+      },
+      {
+        "en": "Writing on social media, President Alexander Stubb said it was \"extremely serious and exceptional\". He did, however, say that his assessment was that \"Finland is not facing a military threat.\"",
+        "vi": "Writing on social media, President Alexander Stubb said it was \"extremely serious and exceptional\". He did, however, say that his assessment was that \"Finland is not facing a military threat.\""
+      },
+      {
+        "en": "Finland's allies quickly condemned the violation. Nato Secretary General Mark Rutte said it was \"yet another dangerous incident\" caused by Russia's invasion of Ukraine. The EU's top diplomat, Kaja Kallas, called it the latest in \"an ever-growing series of reckless provocations by Moscow.\"",
+        "vi": "Finland's allies quickly condemned the violation. Nato Secretary General Mark Rutte said it was \"yet another dangerous incident\" caused by Russia's invasion of Ukraine. The EU's top diplomat, Kaja Kallas, called it the latest in \"an ever-growing series of reckless provocations by Moscow.\""
+      },
+      {
+        "en": "Russia is yet to comment on either incident, but their ambassador has been summoned by authorities in Helsinki.",
+        "vi": "Russia is yet to comment on either incident, but their ambassador has been summoned by authorities in Helsinki."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-nthebigredsuit",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "economy"
+    ],
+    "date": "2026-12-26",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit",
+    "titleEn": "Perspective: Another year, another chat with the man in the big red suit",
+    "titleVi": "Perspective: Another year, another chat with the man in the big red suit",
+    "summaryVi": "Santa comes in to Scott Simon's home like Frank Costanza, late to Festivus with the Airing of Grievances. What did Scott do wrong this year, and what's his Chri...",
+    "paragraphs": [
+      {
+        "en": "Santa comes in to Scott Simon's home like Frank Costanza, late to Festivus with the Airing of Grievances. What did Scott do wrong this year, and what's his Christmas wish?",
+        "vi": "Santa comes in to Scott Simon's home like Frank Costanza, late to Festivus with the Airing of Grievances. What did Scott do wrong this year, and what's his Christmas wish?"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-26",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss",
+    "titleEn": "South African fitness influencer Sbahle Mpisane found stabbed to death",
+    "titleVi": "South African fitness influencer Sbahle Mpisane found stabbed to death",
+    "summaryVi": "South African fitness influencer Sbahle Mpisane, known as ‘FitnessBunnie’ on social media, was found stabbed to death....",
+    "paragraphs": [
+      {
+        "en": "South African fitness influencer Sbahle Mpisane, known as ‘FitnessBunnie’ on social media, was found stabbed to death.",
+        "vi": "South African fitness influencer Sbahle Mpisane, known as ‘FitnessBunnie’ on social media, was found stabbed to death."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-26",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+    "titleEn": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+    "titleVi": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+    "summaryVi": "The number of people killed in Israeli attacks across Gaza since last year's 'ceasefire' has exceeded 1,830....",
+    "paragraphs": [
+      {
+        "en": "The number of people killed in Israeli attacks across Gaza since last year's 'ceasefire' has exceeded 1,830.",
+        "vi": "The number of people killed in Israeli attacks across Gaza since last year's 'ceasefire' has exceeded 1,830."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-hadiansoldiers",
     "source": "NPR News",
     "sourceKey": "npr",
