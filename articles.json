@@ -1,5 +1,374 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-26",
+    "readTime": "8 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+    "titleVi": "Boko Haram giết chết 56 binh sĩ Chad gần biên giới Niger, quân đội cho biết",
+    "summaryVi": "Theo quân đội nước này, Boko Haram đã giết chết 56 binh sĩ Chadian và làm bị thương hơn 100 người khác trong các cuộc tấn công xuyên biên giới mới nhất của nhóm...",
+    "paragraphs": [
+      {
+        "en": "Boko Haram has killed 56 Chadian soldiers and injured more than 100 others in the militant group's latest cross-border attacks in the Lake Chad area, according to the country's army.",
+        "vi": "Theo quân đội nước này, Boko Haram đã giết chết 56 binh sĩ Chadian và làm bị thương hơn 100 người khác trong các cuộc tấn công xuyên biên giới mới nhất của nhóm chiến binh này ở khu vực Hồ Chad."
+      },
+      {
+        "en": "More than 200 Boko Haram members were killed including four senior leaders, Chad's military spokesman Gen Chanane Issakha Acheikha said, adding that a further 79 had been injured.",
+        "vi": "Người phát ngôn quân đội Chad, tướng Chanane Issakha Aceikha cho biết, hơn 200 thành viên Boko Haram đã thiệt mạng, trong đó có 4 thủ lĩnh cấp cao, đồng thời cho biết thêm 79 người khác đã bị thương."
+      },
+      {
+        "en": "Chadian soldiers are frequently targeted by the Nigeria-based group in the Lake Chad region, a water source for millions in West Africa that borders Nigeria, Chad, Niger and Cameroon. Thursday's clash took place near Niger's border.",
+        "vi": "Binh lính Chad thường xuyên là mục tiêu của nhóm có trụ sở tại Nigeria ở vùng Hồ Chad, nguồn nước cho hàng triệu người ở Tây Phi giáp biên giới Nigeria, Chad, Niger và Cameroon. Cuộc đụng độ hôm thứ Năm diễn ra gần biên giới Niger."
+      },
+      {
+        "en": "France - of which Chad was once a colony - has condemned the attack and pledged solidarity with its people.",
+        "vi": "Pháp - nơi Chad từng là thuộc địa - đã lên án vụ tấn công và cam kết đoàn kết với người dân nước này."
+      },
+      {
+        "en": "\"We mourn 56 martyrs who fell in the field of honour and 145 wounded, three of them seriously,\" Acheikha said.",
+        "vi": "Ông Aceikha nói: “Chúng tôi thương tiếc 56 liệt sĩ đã hy sinh tại chiến trường danh dự và 145 người bị thương, trong đó có 3 người bị thương nặng”."
+      },
+      {
+        "en": "He wished a \"speedy recovery to the wounded\", who included the area commander.",
+        "vi": "Ông cầu mong \"những người bị thương nhanh chóng bình phục\", trong đó có chỉ huy khu vực."
+      },
+      {
+        "en": "Acheikha's statement on state television came the day after the attack, which he said occurred on Thursday.",
+        "vi": "Tuyên bố của Aceikha trên truyền hình nhà nước được đưa ra một ngày sau vụ tấn công mà ông cho biết xảy ra hôm thứ Năm."
+      },
+      {
+        "en": "An earlier statement reported the deadly attack without giving figures. It said the fighting lasted for five hours.",
+        "vi": "Một tuyên bố trước đó đã đưa tin về vụ tấn công chết người mà không đưa ra con số. Nó cho biết cuộc giao tranh kéo dài trong năm giờ."
+      },
+      {
+        "en": "For more than a decade, the Lake Chad region has become an stronghold for jihadist groups, including Boko Haram, and has played host to a resurgence of attacks recently.",
+        "vi": "Trong hơn một thập kỷ, khu vực Hồ Chad đã trở thành thành trì của các nhóm thánh chiến, bao gồm cả Boko Haram, và là nơi bùng phát các cuộc tấn công gần đây."
+      },
+      {
+        "en": "In May, Boko Haram fighters attacked a military base at Barka Tolorom. The Chadian army said 23 soldiers were killed and 26 others injured.",
+        "vi": "Vào tháng 5, các chiến binh Boko Haram đã tấn công một căn cứ quân sự ở Barka Tolorom. Quân đội Chadian cho biết 23 binh sĩ thiệt mạng và 26 người khác bị thương."
+      },
+      {
+        "en": "Boko Haram and a breakaway faction, Islamic State West Africa Province (Iswap), have waged a long-running insurgency in Nigeria's north-east, with attacks also affecting other nations that border Lake Chad.",
+        "vi": "Boko Haram và một phe ly khai, Tỉnh Tây Phi của Nhà nước Hồi giáo (Iswap), đã tiến hành một cuộc nổi dậy kéo dài ở phía đông bắc Nigeria, với các cuộc tấn công cũng ảnh hưởng đến các quốc gia khác giáp Hồ Chad."
+      },
+      {
+        "en": "The Multinational Joint Task Force (MNJTF), which includes troops from Nigeria, Chad and Cameroon, was established in 2015 to fight the armed groups operating there.",
+        "vi": "Lực lượng đặc nhiệm chung đa quốc gia (MNJTF), bao gồm quân đội từ Nigeria, Chad và Cameroon, được thành lập vào năm 2015 để chống lại các nhóm vũ trang hoạt động ở đó."
+      },
+      {
+        "en": "Niger announced in March 2025 that it was withdrawing from the force. Its military-led government said it wanted to focus on protecting oil facilities and other security interests within its borders.",
+        "vi": "Niger tuyên bố vào tháng 3 năm 2025 rằng họ sẽ rút khỏi lực lượng. Chính phủ do quân đội lãnh đạo cho biết họ muốn tập trung vào việc bảo vệ các cơ sở dầu mỏ và các lợi ích an ninh khác trong biên giới của mình."
+      },
+      {
+        "en": "African Union Commission chair Mahmoud Ali Youssouf condemned the latest attack and called for a stronger regional response and greater international support.",
+        "vi": "Chủ tịch Ủy ban Liên minh châu Phi Mahmoud Ali Youssouf đã lên án vụ tấn công mới nhất và kêu gọi phản ứng mạnh mẽ hơn trong khu vực và sự hỗ trợ quốc tế lớn hơn."
+      },
+      {
+        "en": "\"Terrorism strikes Chad once again,\" French President Emmanuel Macron said on Friday, as he condemned the attack. \"[France] stands with the Chadian people.\"",
+        "vi": "Tổng thống Pháp Emmanuel Macron hôm thứ Sáu lên án vụ tấn công: “Chủ nghĩa khủng bố lại tấn công Chad một lần nữa”. \"[Pháp] đứng về phía người Chadian.\""
+      },
+      {
+        "en": "Diplomatic ties between the two countries had soured since Chad ended its military partnership with France in 2024, but recently saw some improvements after they revised their agreement.",
+        "vi": "Quan hệ ngoại giao giữa hai nước đã trở nên xấu đi kể từ khi Chad chấm dứt quan hệ đối tác quân sự với Pháp vào năm 2024, nhưng gần đây đã có một số cải thiện sau khi họ sửa đổi thỏa thuận."
+      },
+      {
+        "en": "Earlier this month, French forces took part in miliary exercises in the West African nation.",
+        "vi": "Đầu tháng này, lực lượng Pháp đã tham gia cuộc tập trận quân sự ở quốc gia Tây Phi này."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-captureclimate",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "economy",
+      "environment"
+    ],
+    "date": "2026-12-26",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
+    "titleEn": "How one family went from auto shop owners to environmental campaigners",
+    "titleVi": "Làm thế nào một gia đình từ chủ cửa hàng ô tô trở thành nhà vận động môi trường",
+    "summaryVi": "Tyrone và Leslie Jarvis đứng cạnh hệ thống thu gom nước mưa của họ tại Go Green Auto Care ở Newport News, Va., vào tháng 5 năm 2026. Một vụ rò rỉ nước tại doanh...",
+    "paragraphs": [
+      {
+        "en": "Tyrone and Leslie Jarvis stand with their rainwater harvesting system at Go Green Auto Care in Newport News, Va., in May 2026. A water leak at the business sent the family on a years-long quest to expand the practice of rainwater capture – eventually changing Virginia state law. Katherine Hafner/WHROhide caption",
+        "vi": "Tyrone và Leslie Jarvis đứng cạnh hệ thống thu gom nước mưa của họ tại Go Green Auto Care ở Newport News, Va., vào tháng 5 năm 2026. Một vụ rò rỉ nước tại doanh nghiệp đã khiến gia đình phải thực hiện nhiệm vụ kéo dài nhiều năm nhằm mở rộng hoạt động thu giữ nước mưa – cuối cùng đã thay đổi luật của bang Virginia. Chú thích của Katherine Hafner/WHROhide"
+      },
+      {
+        "en": "When Tyrone and Leslie Jarvis opened their auto shop in Newport News, Virginia more than 15 years ago, they named it Go Green Auto Care.",
+        "vi": "Khi Tyrone và Leslie Jarvis mở cửa hàng ô tô của họ ở Newport News, Virginia hơn 15 năm trước, họ đã đặt tên nó là Go Green Auto Care."
+      },
+      {
+        "en": "The couple has always cared about protecting the environment: \"We kind of had it in our hearts that there was a way that we could transform the way we do things inside the shop, to lessen our impact outside our garage doors,\" Tyrone says.",
+        "vi": "Cặp đôi này luôn quan tâm đến việc bảo vệ môi trường: \"Chúng tôi luôn nghĩ rằng sẽ có cách để thay đổi cách chúng tôi làm mọi việc bên trong cửa hàng, nhằm giảm bớt tác động bên ngoài cửa gara\", Tyrone nói."
+      },
+      {
+        "en": "A few years in, they received an envelope in the mail that changed everything. The auto shop's monthly water bill had skyrocketed from the average $50 to about $5,000.",
+        "vi": "Vài năm sau, họ nhận được một phong bì trong thư đã thay đổi mọi thứ. Hóa đơn tiền nước hàng tháng của cửa hàng ô tô đã tăng vọt từ mức trung bình 50 USD lên khoảng 5.000 USD."
+      },
+      {
+        "en": "They discovered a pipe had cracked under the parking lot and caused a big leak. Jarvis felt the sticker shock. But he was just as concerned by the waste of water.",
+        "vi": "Họ phát hiện một đường ống bị nứt dưới bãi đậu xe và gây rò rỉ lớn. Jarvis cảm thấy sốc. Nhưng anh cũng lo ngại về việc lãng phí nước."
+      },
+      {
+        "en": "\"He was like, 'Well, what are you going to do, catch rain?'\" Jarvis recalls. \"And I thought, 'Wow, that sounds like it might be an idea.'\"",
+        "vi": "“Anh ấy nói, 'Chà, bạn định làm gì vậy, hứng mưa à?'\" Jarvis nhớ lại. \"Và tôi nghĩ, 'Chà, có vẻ đó là một ý tưởng đấy.'\""
+      },
+      {
+        "en": "The comment sparked Jarvis to look into rainwater harvesting, the simple concept of capturing rain for later use, instead of letting it wash down storm drains.",
+        "vi": "Nhận xét này đã thôi thúc Jarvis xem xét việc thu gom nước mưa, một khái niệm đơn giản là thu nước mưa để sử dụng sau này, thay vì để nước mưa trôi xuống cống thoát nước mưa."
+      },
+      {
+        "en": "It set him and his family on a years-long quest to expand the practice – eventually changing Virginia state law.",
+        "vi": "Nó đặt anh và gia đình vào một nỗ lực kéo dài nhiều năm để mở rộng hoạt động này - cuối cùng đã thay đổi luật của bang Virginia."
+      },
+      {
+        "en": "The family has now become some of rainwater harvesting's fiercest advocates. They say it's a cheap and easy way to conserve water in the face of diminishing groundwater and climate change, which is fueling unpredictable cycles of intense rainfall and drought in Virginia.",
+        "vi": "Gia đình giờ đây đã trở thành những người ủng hộ quyết liệt nhất cho việc thu hoạch nước mưa. Họ nói rằng đây là một cách rẻ tiền và dễ dàng để bảo tồn nước trước tình trạng suy giảm nguồn nước ngầm và biến đổi khí hậu, vốn đang gây ra những chu kỳ khó lường về lượng mưa và hạn hán dữ dội ở Virginia."
+      },
+      {
+        "en": "Heavy rains wash pollutants down storm drains and into the Chesapeake Bay, causing bursts of algae that harm humans and marine life. Preventing rainwater from reaching those drains could help.",
+        "vi": "Mưa lớn cuốn trôi các chất ô nhiễm xuống cống thoát nước mưa và vào Vịnh Chesapeake, gây ra các đợt bùng phát tảo gây hại cho con người và sinh vật biển. Ngăn chặn nước mưa chảy vào những cống rãnh đó có thể hữu ích."
+      },
+      {
+        "en": "Meanwhile, the region is sinking, in large part because communities are pumping so much water from underground aquifers.",
+        "vi": "Trong khi đó, khu vực này đang chìm dần, phần lớn là do cộng đồng đang bơm quá nhiều nước từ các tầng ngậm nước ngầm."
+      },
+      {
+        "en": "\"Once you learn what the situation is, as far as our water circumstances are concerned, you can't unlearn it,\" says Leslie Jarvis. \"Now you know, and you have to do something.\"",
+        "vi": "Leslie Jarvis nói: “Một khi bạn biết được tình hình là gì, liên quan đến hoàn cảnh nước của chúng ta, bạn không thể quên được nó”. \"Bây giờ bạn đã biết, và bạn phải làm gì đó.\""
+      },
+      {
+        "en": "A sign at Go Green Auto Care in Newport News, Virginia, celebrating the business' commitment to rainwater harvesting. Katherine Hafner/WHROhide caption",
+        "vi": "Một tấm biển tại Go Green Auto Care ở Newport News, Virginia, kỷ niệm cam kết của doanh nghiệp trong việc thu gom nước mưa. Chú thích của Katherine Hafner/WHROhide"
+      },
+      {
+        "en": "After the surprise water leak, Jarvis built his own system to divert rain from the shop's roof into a big indoor tank. They set up filters, such as UV radiation, to disinfect the water.",
+        "vi": "Sau vụ rò rỉ nước bất ngờ, Jarvis đã xây dựng hệ thống của riêng mình để chuyển mưa từ mái cửa hàng vào một bể chứa lớn trong nhà. Họ thiết lập các bộ lọc, chẳng hạn như bức xạ tia cực tím, để khử trùng nước."
+      },
+      {
+        "en": "\"Boom, there was water coming out. And we couldn't believe it,\" he says. It was like \"we had just created fire or something. It was mind-blowing.\"",
+        "vi": "\"Bùm, nước chảy ra. Chúng tôi không thể tin được\", anh nói. Nó giống như \"chúng tôi vừa tạo ra lửa hay gì đó. Thật là choáng váng.\""
+      },
+      {
+        "en": "They were so excited, they even put out a press release, inviting local leaders to visit.",
+        "vi": "Họ phấn khởi đến mức còn ra thông cáo báo chí, mời lãnh đạo địa phương đến thăm."
+      },
+      {
+        "en": "The city of Newport News briefly shut down Go Green Auto Care until it reconnected to the municipal water system, citing public health concerns.",
+        "vi": "Thành phố Newport News đã nhanh chóng đóng cửa Go Green Auto Care cho đến khi kết nối lại với hệ thống nước của thành phố, với lý do lo ngại về sức khỏe cộng đồng."
+      },
+      {
+        "en": "\"I thought I was doing something that was going to be applauded, but that wasn't the case,\" Jarvis recalls.",
+        "vi": "Jarvis nhớ lại: “Tôi nghĩ mình đang làm điều gì đó sẽ được hoan nghênh nhưng thực tế không phải vậy."
+      },
+      {
+        "en": "Each state has its own rules about rainwater harvesting, especially when it comes to drinking rainwater, which has to be treated to be potable.",
+        "vi": "Mỗi bang có những quy định riêng về thu gom nước mưa, đặc biệt là khi nói đến nước mưa để uống, nước này phải được xử lý để có thể uống được."
+      },
+      {
+        "en": "At the time, Virginia offered guidelines on rainwater capture but did not regulate it, according to the state health department. That gray area allowed cities to decide for themselves.",
+        "vi": "Theo bộ y tế bang, vào thời điểm đó, Virginia đã đưa ra hướng dẫn về việc thu giữ nước mưa nhưng không quản lý việc này. Vùng xám đó cho phép các thành phố tự quyết định."
+      },
+      {
+        "en": "Tyrone, Leslie and Alex Jarvis work to install a rain capture system at a campus greenhouse at Virginia's George Mason University in July 2026. Alex Jarvis was in high school when his parents first got obsessed with rainwater capture. Now, he runs the family's nonprofit. Katherine Hafner/WHROhide caption",
+        "vi": "Tyrone, Leslie và Alex Jarvis làm việc để lắp đặt hệ thống thu nước mưa tại nhà kính trong khuôn viên trường Đại học George Mason ở Virginia vào tháng 7 năm 2026. Alex Jarvis đang học trung học khi cha mẹ anh lần đầu tiên bị ám ảnh bởi việc thu nước mưa. Bây giờ, anh ấy điều hành tổ chức phi lợi nhuận của gia đình. Chú thích của Katherine Hafner/WHROhide"
+      },
+      {
+        "en": "Jarvis helped change that. He teamed up with a state lawmaker, who brought a bill to formalize rules for rainwater harvesting in Virginia.",
+        "vi": "Jarvis đã giúp thay đổi điều đó. Ông hợp tác với một nhà lập pháp tiểu bang, người đã đưa ra một dự luật nhằm chính thức hóa các quy định về thu hoạch nước mưa ở Virginia."
+      },
+      {
+        "en": "The law passed unanimously in 2018. It took six years for the state to write and approve the regulations, which Jarvis also helped draft.",
+        "vi": "Luật đã được nhất trí thông qua vào năm 2018. Phải mất sáu năm để tiểu bang soạn thảo và phê duyệt các quy định, Jarvis cũng đã giúp soạn thảo."
+      },
+      {
+        "en": "Now, he's putting the law into action – with help from his whole family. Leslie Jarvis went back to school to study environmental science. They even got their son on board: Alex Jarvis runs the family's new nonprofit, the Society for a Secure and Sustainable Water Future, to raise awareness about rainwater capture across the state.",
+        "vi": "Bây giờ, anh ấy đang thực hiện luật pháp – với sự giúp đỡ của cả gia đình anh ấy. Leslie Jarvis quay lại trường học để nghiên cứu khoa học môi trường. Họ thậm chí còn đưa con trai mình vào cuộc: Alex Jarvis điều hành tổ chức phi lợi nhuận mới của gia đình, Hiệp hội vì Tương lai Nước An toàn và Bền vững, để nâng cao nhận thức về việc thu giữ nước mưa trên toàn tiểu bang."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-gatesthevptrap",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-26",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
+    "titleEn": "Ahead of 2028, Vance navigates the VP trap",
+    "titleVi": "Trước năm 2028, Vance điều hướng bẫy VP",
+    "summaryVi": "Phó Tổng thống Vance phát biểu trong AmericaFest 2026 của Turning Point USA tại Trung tâm Hội nghị Phoenix vào ngày 19 tháng 12 ở Arizona. Mark Schiefelbein/Ảnh...",
+    "paragraphs": [
+      {
+        "en": "Vice President Vance speaks during Turning Point USA's AmericaFest 2026 at the Phoenix Convention Center on Dec. 19 in Arizona. Mark Schiefelbein/Pool photo/Getty Imageshide caption",
+        "vi": "Phó Tổng thống Vance phát biểu trong AmericaFest 2026 của Turning Point USA tại Trung tâm Hội nghị Phoenix vào ngày 19 tháng 12 ở Arizona. Mark Schiefelbein/Ảnh bể bơi/Hình ảnh Gettyẩn chú thích"
+      },
+      {
+        "en": "If you pay close attention to JD Vance's recent speeches, you know that the vice president has been working on his comedy bits.",
+        "vi": "Nếu bạn chú ý đến những bài phát biểu gần đây của JD Vance, bạn sẽ biết rằng phó tổng thống đang thực hiện những pha hài hước của mình."
+      },
+      {
+        "en": "Just after the midterm elections, for example, he tried to find the laughs in the party's massive losses.",
+        "vi": "Chẳng hạn, ngay sau cuộc bầu cử giữa nhiệm kỳ, ông đã cố gắng tìm kiếm tiếng cười trước những thất bại nặng nề của đảng."
+      },
+      {
+        "en": "\"Despite leading us to a great victory two years ago, a lot of people are criticizing unfairly the leader of the team,\" Vance told a group of veterans in November. \"There's a lot of staff infighting and questions about reshuffling. And, of course, there's a conversation about whether the No. 2 has what it takes to ultimately lead the team.\"",
+        "vi": "“Mặc dù đã dẫn dắt chúng tôi đến chiến thắng vang dội cách đây hai năm nhưng rất nhiều người đang chỉ trích không công bằng người lãnh đạo của đội”, Vance nói với một nhóm cựu binh vào tháng 11. \"Có rất nhiều nhân viên đấu đá nội bộ và đặt câu hỏi về việc cải tổ. Và tất nhiên, có một cuộc trò chuyện về việc liệu số 2 có đủ khả năng để dẫn dắt đội hay không.\""
+      },
+      {
+        "en": "\"I'm talking, of course, about the Ohio State Buckeyes,\" he added, to laughter.",
+        "vi": "“Tất nhiên, tôi đang nói về Ohio State Buckeyes,” anh ấy nói thêm và cười lớn."
+      },
+      {
+        "en": "Then, at a gathering of business leaders at the G20 summit, he gently poked fun at President Trump's penchant for renaming things.",
+        "vi": "Sau đó, tại cuộc họp mặt các lãnh đạo doanh nghiệp tại hội nghị thượng đỉnh G20, ông nhẹ nhàng chế nhạo thiên hướng đổi tên mọi thứ của Tổng thống Trump."
+      },
+      {
+        "en": "\"I gotta say the main reason that I decided to come to the Business Roundtable event here at the G20 — and I'd ask security to lock the doors — is none of you are allowed to leave unless you sign in blood oath a commitment that you will refer to it as superintelligence and not artificial intelligence,\" he said.",
+        "vi": "“Tôi phải nói lý do chính khiến tôi quyết định tham dự sự kiện Hội nghị bàn tròn kinh doanh tại G20 - và tôi yêu cầu an ninh khóa cửa - là không ai trong số các bạn được phép rời đi trừ khi các bạn ký vào lời thề máu cam kết rằng các bạn sẽ gọi nó là siêu trí tuệ chứ không phải trí tuệ nhân tạo,” ông nói."
+      },
+      {
+        "en": "Vance's new comedy routines could serve as a way to gingerly test the waters — of seeing what slivers of daylight he can create between himself and Trump. And that matters, should Vance want to be a candidate for the Republican nomination in 2028.",
+        "vi": "Các chương trình hài kịch mới của Vance có thể đóng vai trò như một cách để thử thách tình hình một cách thận trọng — để xem anh ấy có thể tạo ra những tia sáng ban ngày nào giữa mình và Trump. Và điều đó quan trọng, nếu Vance muốn trở thành ứng cử viên cho sự đề cử của Đảng Cộng hòa vào năm 2028."
+      },
+      {
+        "en": "And jokes are only part of it. The day after Election Day, Vance wrote a lengthy social media post blaming the widespread GOP losses on the unpopular Trump-initiated war in Iran. He was immediately called out by some on the right.",
+        "vi": "Và những trò đùa chỉ là một phần trong đó. Một ngày sau Ngày bầu cử, Vance đã viết một bài đăng dài trên mạng xã hội đổ lỗi cho những tổn thất lan rộng của Đảng Cộng hòa là do cuộc chiến không được lòng dân do Trump khởi xướng ở Iran. Anh ta ngay lập tức được một số người ở bên phải gọi ra."
+      },
+      {
+        "en": "Fox News personality Brian Kilmeade blasted Vance's post on his radio show.",
+        "vi": "Nhân vật Fox News Brian Kilmeade đã chỉ trích bài đăng của Vance trên chương trình radio của anh ấy."
+      },
+      {
+        "en": "\"[Vance] quickly wrote — I thought was one of the most borderline treasonous letters after the midterm elections, basically saying any honest conversation about what went wrong has got to be all about Iran,\" Kilmeade said. \"And if you don't — I guess you're not being honest if we disagree.\"",
+        "vi": "Kilmeade nói: “[Vance] đã nhanh chóng viết - tôi nghĩ đây là một trong những lá thư mang tính phản quốc nhất sau cuộc bầu cử giữa nhiệm kỳ, về cơ bản nói rằng bất kỳ cuộc trò chuyện trung thực nào về những gì đã xảy ra đều phải xoay quanh Iran”. \"Và nếu bạn không - tôi đoán bạn không thành thật nếu chúng tôi không đồng ý.\""
+      },
+      {
+        "en": "Vance has also been introducing his own economic populist message — one that doesn't exactly run counter to President Trump, but that is decidedly distinct from the boss's agenda.",
+        "vi": "Vance cũng đã giới thiệu thông điệp dân túy kinh tế của riêng mình - một thông điệp không hẳn đi ngược lại với Tổng thống Trump, nhưng nó hoàn toàn khác biệt với chương trình nghị sự của ông chủ."
+      },
+      {
+        "en": "At that G20 event, for example, Vance pressured business leaders to be more generous to workers.",
+        "vi": "Ví dụ, tại sự kiện G20 đó, Vance đã gây áp lực buộc các lãnh đạo doanh nghiệp phải rộng lượng hơn với người lao động."
+      },
+      {
+        "en": "\"Either industry leaders, like all of you, will allow your countrymen to share in the prosperity they helped you create, or we're going to get socialism,\" Vance said.",
+        "vi": "Vance nói: “Hoặc những người lãnh đạo ngành, giống như tất cả các bạn, sẽ cho phép những người đồng hương của bạn chia sẻ sự thịnh vượng mà họ đã giúp bạn tạo ra, hoặc chúng ta sẽ có được chủ nghĩa xã hội”."
+      },
+      {
+        "en": "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance — he was even booed and heckled recently by a faction of far-right young conservatives.",
+        "vi": "Rõ ràng là việc giữ chức vụ số 2 của Tổng thống Trump không hề dọn đường cho Vance vào năm 2028 - gần đây ông ấy thậm chí còn bị một nhóm thanh niên cực hữu bảo thủ la ó và chỉ trích."
+      },
+      {
+        "en": "It all illustrates the delicate balance a candidate Vance would have to strike, according to Republican strategist Doug Heye.",
+        "vi": "Theo chiến lược gia Đảng Cộng hòa Doug Heye, tất cả đều minh họa cho sự cân bằng mong manh mà ứng cử viên Vance sẽ phải đạt được."
+      },
+      {
+        "en": "\"The reality is — and this is true of Vance and anybody who runs for president on the Republican side — they all have to figure out how to answer the question that Kamala Harris wouldn't: What would you do differently?\" he said.",
+        "vi": "\"Thực tế là - và điều này đúng với Vance và bất kỳ ai tranh cử tổng thống theo phe Cộng hòa - tất cả họ đều phải tìm ra cách trả lời câu hỏi mà Kamala Harris sẽ không trả lời: Bạn sẽ làm gì khác đi?\" anh ấy nói."
+      },
+      {
+        "en": "Vice President Kamala Harris memorably wouldn't separate herself from the unpopular Joe Biden in an appearance on ABC's _The View_ in October 2024. When host Sunny Hostin asked Harris what she would have done differently from Biden during his term, Harris responded: \"There is not a thing that comes to mind.\"",
+        "vi": "Đáng nhớ là Phó Tổng thống Kamala Harris đã không tách mình ra khỏi Joe Biden không được ưa chuộng trong lần xuất hiện trên _The View_ của ABC vào tháng 10 năm 2024. Khi người dẫn chương trình Sunny Hostin hỏi Harris rằng cô ấy sẽ làm gì khác với Biden trong nhiệm kỳ của ông ấy, Harris trả lời: \"Không có điều gì khiến tôi nghĩ đến.\""
+      },
+      {
+        "en": "At that time, Biden's approval was low — around 36% with all voters, though he was broadly popular among Democrats, according to polling from Ipsos.",
+        "vi": "Vào thời điểm đó, tỷ lệ tán thành của Biden rất thấp - khoảng 36% với tất cả cử tri, mặc dù ông rất được lòng các đảng viên Đảng Dân chủ, theo cuộc thăm dò từ Ipsos."
+      },
+      {
+        "en": "Trump has similarly low approval — perhaps even more so, according to recent Ipsos polling — but is also generally popular within his own party.",
+        "vi": "Trump cũng có mức độ chấp thuận thấp tương tự - thậm chí có thể còn cao hơn, theo cuộc thăm dò gần đây của Ipsos - nhưng nhìn chung cũng được yêu thích trong chính đảng của ông."
+      },
+      {
+        "en": "That means a candidate Vance would have the same challenge that Harris did as vice president, of calibrating how tightly to hug the president.",
+        "vi": "Điều đó có nghĩa là ứng cử viên Vance sẽ gặp thách thức tương tự như Harris đã gặp khi còn là phó tổng thống, đó là điều chỉnh mức độ ôm tổng thống."
+      },
+      {
+        "en": "But beyond that, any Republican candidate has two other big hurdles. One is Trump's volatility.",
+        "vi": "Nhưng ngoài điều đó ra, bất kỳ ứng cử viên Đảng Cộng hòa nào cũng còn có hai trở ngại lớn khác. Một là sự bất ổn của Trump."
+      },
+      {
+        "en": "\"Kamala Harris at least had the security of knowledge that Joe Biden wasn't going to tweet out that she's always been a disloyal loser,\" said Heye. \"And any one of these candidates knows that that's a possibility.\"",
+        "vi": "“Ít nhất Kamala Harris cũng biết chắc rằng Joe Biden sẽ không tweet rằng cô ấy luôn là kẻ thua cuộc không trung thành,” Heye nói. \"Và bất kỳ ai trong số những ứng cử viên này đều biết rằng đó là một khả năng.\""
+      },
+      {
+        "en": "A Republican candidate who strays too far from Trump — let alone criticizes him — would risk losing Trump's many followers.",
+        "vi": "Một ứng cử viên Đảng Cộng hòa đi quá xa Trump - chứ đừng nói đến việc chỉ trích ông ấy - sẽ có nguy cơ mất đi nhiều người theo dõi Trump."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-26",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
+    "titleEn": "What’s happening along the Sudan-Ethiopia border?",
+    "titleVi": "Chuyện gì đang xảy ra dọc biên giới Sudan-Ethiopia?",
+    "summaryVi": "Sudan cáo buộc Ethiopia nhắm vào lãnh thổ của mình thông qua RSF. Addis Ababa bác bỏ yêu sách này, kêu gọi ngừng bắn....",
+    "paragraphs": [
+      {
+        "en": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
+        "vi": "Sudan cáo buộc Ethiopia nhắm vào lãnh thổ của mình thông qua RSF. Addis Ababa bác bỏ yêu sách này, kêu gọi ngừng bắn."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-26",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
+    "titleEn": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
+    "titleVi": "Tàu chiến Mỹ được nhìn thấy gần Cuba sau mối đe dọa mới nhất của Trump: Những gì chúng ta biết cho đến nay",
+    "summaryVi": "USS Hershel 'Woody' Williams được nhìn thấy gần vùng biển Cuba, vài ngày sau khi có báo cáo về cuộc tập trận quân sự của Mỹ gần Vịnh Guantanamo....",
+    "paragraphs": [
+      {
+        "en": "USS Hershel 'Woody' Williams seen near Cuban waters, days after reports of US military drills close to Guantanamo Bay.",
+        "vi": "USS Hershel 'Woody' Williams được nhìn thấy gần vùng biển Cuba, vài ngày sau khi có báo cáo về cuộc tập trận quân sự của Mỹ gần Vịnh Guantanamo."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-aljazeera-afficsourcerss",
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
