@@ -1,5 +1,53 @@
 [
   {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-26",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+    "titleEn": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+    "titleVi": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+    "summaryVi": "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America....",
+    "paragraphs": [
+      {
+        "en": "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America.",
+        "vi": "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "tech"
+    ],
+    "date": "2026-12-26",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+    "titleEn": "Can the US block China’s access to AI chips?",
+    "titleVi": "Can the US block China’s access to AI chips?",
+    "summaryVi": "Trump says he will sign a bill tightening export controls....",
+    "paragraphs": [
+      {
+        "en": "Trump says he will sign a bill tightening export controls.",
+        "vi": "Trump says he will sign a bill tightening export controls."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-hermideastnews",
     "source": "NPR News",
     "sourceKey": "npr",
