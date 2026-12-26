@@ -1,5 +1,53 @@
 [
   {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-26",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+    "titleEn": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+    "titleVi": "Trực tiếp chiến tranh Iran: Cuộc không kích tấn công tàu tại cảng Ras Isa do Houthi điều hành của Yemen",
+    "summaryVi": "Một cuộc không kích nhằm vào cảng nhiên liệu của Yemen do Houthi điều hành khi hải quân Iran cho biết mìn đã khiến hai tàu chở dầu bốc cháy gần Hormuz....",
+    "paragraphs": [
+      {
+        "en": "An air attack hits a Houthi-run Yemen fuel port as Iran's navy says mines set two tankers ablaze near Hormuz.",
+        "vi": "Một cuộc không kích nhằm vào cảng nhiên liệu của Yemen do Houthi điều hành khi hải quân Iran cho biết mìn đã khiến hai tàu chở dầu bốc cháy gần Hormuz."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-26",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
+    "titleEn": "Pro-unification parties agree to form Northern Cyprus government",
+    "titleVi": "Các đảng ủng hộ thống nhất đồng ý thành lập chính phủ Bắc Síp",
+    "summaryVi": "Đây là lần đầu tiên kể từ năm 2019, tổng thống và thủ tướng của vùng đất Thổ Nhĩ Kỳ nhất trí về việc thống nhất....",
+    "paragraphs": [
+      {
+        "en": "This is the first time since 2019 that the Turkish enclave's president and prime minister are aligned on reunification.",
+        "vi": "Đây là lần đầu tiên kể từ năm 2019, tổng thống và thủ tướng của vùng đất Thổ Nhĩ Kỳ nhất trí về việc thống nhất."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-bbc-Satcampaignrss",
     "source": "BBC News",
     "sourceKey": "bbc",
