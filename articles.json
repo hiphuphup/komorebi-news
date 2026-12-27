@@ -1,5 +1,302 @@
 [
   {
+    "id": "bot-npr-nfactoryblasts",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-27",
+    "readTime": "7 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+    "titleEn": "Serbia votes in presidential election in the wake of deadly factory blasts",
+    "titleVi": "Serbia bầu cử tổng thống sau vụ nổ nhà máy chết người",
+    "summaryVi": "Một bảng quảng cáo trên một tòa nhà có hình ứng cử viên tổng thống Ivica Dacic, lãnh đạo Đảng Xã hội và là đối tác liên minh của cựu tổng thống Aleksandar Vucic...",
+    "paragraphs": [
+      {
+        "en": "A billboard on a building shows presidential candidate Ivica Dacic, the Socialist Party leader and former president Aleksandar Vucic's coalition partner of 14 years, in Belgrade, Serbia, Wednesday, Dec. 23, 2026. Darko Vojinovic/APhide caption",
+        "vi": "Một bảng quảng cáo trên một tòa nhà có hình ứng cử viên tổng thống Ivica Dacic, lãnh đạo Đảng Xã hội và là đối tác liên minh của cựu tổng thống Aleksandar Vucic trong 14 năm, tại Belgrade, Serbia, Thứ Tư, ngày 23 tháng 12 năm 2026. Chú thích Darko Vojinovic / APhide"
+      },
+      {
+        "en": "BELGRADE, Serbia — Voting was underway in Serbia 's presidential election Sunday that is expected to hand another victory to a student movement as authorities probe deadly blasts at an explosives factory that triggered speculation about possible Russian sabotage.",
+        "vi": "BELGRADE, Serbia – Cuộc bỏ phiếu đang được tiến hành trong cuộc bầu cử tổng thống Serbia vào Chủ nhật, dự kiến ​​​​sẽ mang lại một chiến thắng khác cho phong trào sinh viên khi chính quyền điều tra các vụ nổ chết người tại một nhà máy sản xuất chất nổ gây ra suy đoán về khả năng Nga phá hoại."
+      },
+      {
+        "en": "Successive explosions on Dec. 12 at the Prva Iskra factory in Baric — one of Europe's few producers of TNT — killed 20 people, injured more than 1,700 and caused widespread destruction, shaking the Balkan nation at a sensitive moment in its political transition. Moscow has denied any involvement.",
+        "vi": "Các vụ nổ liên tiếp vào ngày 12 tháng 12 tại nhà máy Prva Iskra ở Baric - một trong số ít nhà sản xuất TNT của châu Âu - đã giết chết 20 người, hơn 1.700 người bị thương và gây ra sự tàn phá trên diện rộng, làm rung chuyển quốc gia Balkan vào thời điểm nhạy cảm trong quá trình chuyển đổi chính trị. Moscow đã phủ nhận bất kỳ sự liên quan nào."
+      },
+      {
+        "en": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule.",
+        "vi": "Cuộc bầu cử tổng thống được coi là quan trọng đối với phong trào sinh viên Serbia vì phong trào này nắm quyền kiểm soát chính quyền đất nước sau khi lật đổ chính phủ của nhà độc tài Aleksandar Vucic sau 14 năm đảng của ông này nắm quyền."
+      },
+      {
+        "en": "The Students List last week picked a former central bank governor, Dejan Soskic, as prime minister-designate, but his government is not expected to take office before mid-January, leaving Vucic's Serbian Progressive Party in charge until then.",
+        "vi": "Danh sách sinh viên tuần trước đã chọn cựu thống đốc ngân hàng trung ương, Dejan Soskic, làm thủ tướng được chỉ định, nhưng chính phủ của ông dự kiến ​​​​sẽ không nhậm chức trước giữa tháng 1, khiến Đảng Tiến bộ Serbia của Vucic nắm quyền cho đến lúc đó."
+      },
+      {
+        "en": "Radomir Saicic, a 65-year-old chemistry academic running for the Students List, is seen as the front-runner in the presidential race against outgoing interior minister and Socialist Party leader Ivica Dacic and businessperson Bogoljub Karic.",
+        "vi": "Radomir Saicic, một học giả hóa học 65 tuổi đang tranh cử cho Danh sách Sinh viên, được coi là người dẫn đầu trong cuộc đua tổng thống với Bộ trưởng Nội vụ sắp mãn nhiệm và lãnh đạo Đảng Xã hội Ivica Dacic và doanh nhân Bogoljub Karic."
+      },
+      {
+        "en": "A scientist who describes himself as religious, Saicic is a member of the Serbian Academy of Sciences and Arts and has supported the students during two years of anti-government protests. A conservative, Saicic wants Serbia to pursue reforms needed for membership in the European Union, but opposes sanctions on Russia over its war in Ukraine.",
+        "vi": "Là một nhà khoa học tự nhận mình là người có đạo, Saicic là thành viên của Viện Hàn lâm Khoa học và Nghệ thuật Serbia và đã hỗ trợ các sinh viên trong suốt hai năm biểu tình chống chính phủ. Là một người bảo thủ, Saicic muốn Serbia theo đuổi những cải cách cần thiết để trở thành thành viên của Liên minh châu Âu, nhưng phản đối các biện pháp trừng phạt đối với Nga vì cuộc chiến của nước này ở Ukraine."
+      },
+      {
+        "en": "Vucic had maintained close relations with both Russia and China. The student movement has said it wants to focus on restoring democracy and the rule of law at home while retaining the foreign policy status quo.",
+        "vi": "Vucic đã duy trì mối quan hệ chặt chẽ với cả Nga và Trung Quốc. Phong trào sinh viên cho biết họ muốn tập trung vào việc khôi phục nền dân chủ và pháp quyền trong nước trong khi vẫn giữ nguyên hiện trạng chính sách đối ngoại."
+      },
+      {
+        "en": "Vucic's party is boycotting Sunday's election following a spate of detentions and investigations into alleged abuses of power. Vucic was accused of abusing the largely ceremonial presidency to consolidate his grip on power in Serbia.",
+        "vi": "Đảng của Vucic đang tẩy chay cuộc bầu cử vào Chủ nhật sau một loạt vụ bắt giữ và điều tra về cáo buộc lạm dụng quyền lực. Vucic bị buộc tội lạm dụng chức vụ tổng thống mang tính nghi lễ để củng cố quyền lực của mình ở Serbia."
+      },
+      {
+        "en": "The series of blasts razed the factory in Baric and almost flattened the town, also drawing attention to Serbia's teetering position between Russia and the West. The explosions dealt a serious blow to both the country's defense industry and European efforts to replenish ammunition stocks depleted by the war in Ukraine.",
+        "vi": "Hàng loạt vụ nổ đã san bằng nhà máy ở Baric và gần như san phẳng thị trấn, đồng thời thu hút sự chú ý đến vị thế bấp bênh của Serbia giữa Nga và phương Tây. Vụ nổ đã giáng một đòn nặng nề vào ngành công nghiệp quốc phòng của nước này cũng như những nỗ lực của châu Âu nhằm bổ sung kho đạn dược đã cạn kiệt do cuộc chiến ở Ukraine."
+      },
+      {
+        "en": "A billboard on the building showing presidential candidate Bogoljub Karic, a Serbian businessman and politician, in Belgrade, Serbia, Wednesday, Dec. 23, 2026. Darko Vojinovic/APhide caption",
+        "vi": "Một bảng quảng cáo trên tòa nhà có hình ứng cử viên tổng thống Bogoljub Karic, một doanh nhân và chính trị gia người Serbia, ở Belgrade, Serbia, Thứ Tư, ngày 23 tháng 12 năm 2026. Chú thích của Darko Vojinovic/APhide"
+      },
+      {
+        "en": "On Wednesday, a Western government official and a second person familiar with the matter told The Associated Press that U.S. and allied intelligence agencies suspect the blasts were the result of Russian sabotage. A day earlier, Kremlin spokesperson Dmitry Peskov described similar reports as \"entirely empty accusations that have no connection to reality whatsoever.\"",
+        "vi": "Hôm thứ Tư, một quan chức chính phủ phương Tây và một người thứ hai quen thuộc với vấn đề này đã nói với hãng tin AP rằng các cơ quan tình báo Mỹ và đồng minh nghi ngờ vụ nổ là kết quả của sự phá hoại của Nga. Một ngày trước đó, người phát ngôn Điện Kremlin Dmitry Peskov đã mô tả các báo cáo tương tự là \"những lời cáo buộc hoàn toàn trống rỗng, không có mối liên hệ nào với thực tế\"."
+      },
+      {
+        "en": "Serbia's organized crime prosecutors are in charge of the investigation. They have sought assistance from experts from the European Union's judicial cooperation agency, or Eurojust, but no findings have been made public.",
+        "vi": "Các công tố viên tội phạm có tổ chức của Serbia chịu trách nhiệm điều tra. Họ đã tìm kiếm sự hỗ trợ từ các chuyên gia từ cơ quan hợp tác tư pháp của Liên minh châu Âu, hay Eurojust, nhưng không có kết quả nào được công bố."
+      },
+      {
+        "en": "Officials in several European countries also say Russia is waging a hybrid war against Ukraine's allies that ranges from disinformation to sabotage, vandalism and arson.",
+        "vi": "Các quan chức ở một số nước châu Âu cũng cho biết Nga đang tiến hành một cuộc chiến tranh hỗn hợp chống lại các đồng minh của Ukraine, từ thông tin sai lệch đến phá hoại, phá hoại và đốt phá."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-27",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss",
+    "titleEn": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
+    "titleVi": "Tại sao Sheikh Hasina muốn trở lại Bangladesh bất chấp án tử hình",
+    "summaryVi": "Không nản lòng trước lệnh tử hình, cựu Thủ tướng Sheikh Hasina bị lật đổ và lưu vong của Bangladesh có kế hoạch trở lại, trong khi chính phủ bác bỏ kế hoạch của...",
+    "paragraphs": [
+      {
+        "en": "Undeterred by a death warrant, Bangladesh’s ousted and exiled former Prime Minister Sheikh Hasina plans to return, while the government has dismissed her plan as political theatre and tightened security along a border town.",
+        "vi": "Không nản lòng trước lệnh tử hình, cựu Thủ tướng Sheikh Hasina bị lật đổ và lưu vong của Bangladesh có kế hoạch trở lại, trong khi chính phủ bác bỏ kế hoạch của bà, coi đó là một màn kịch chính trị và thắt chặt an ninh dọc theo một thị trấn biên giới."
+      },
+      {
+        "en": "Hasina’s party, the Awami League, said the 79-year-old leader will attempt to enter Bangladesh on Monday through the Benapole crossing on the border with India, where she had been in exile since fleeing a student-led mass uprising in 2024 that toppled her 15-year rule.",
+        "vi": "Đảng của Hasina, Liên đoàn Awami, cho biết nhà lãnh đạo 79 tuổi sẽ cố gắng vào Bangladesh vào thứ Hai thông qua cửa khẩu Benapole ở biên giới với Ấn Độ, nơi bà đã sống lưu vong kể từ khi chạy trốn một cuộc nổi dậy quần chúng do sinh viên lãnh đạo vào năm 2024 đã lật đổ sự cai trị 15 năm của bà."
+      },
+      {
+        "en": "list of 4 items * list 1 of 4Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests * list 2 of 4Sandbags and diplomacy: Bangladesh on alert for possible Hasina return * list 3 of 4Bangladesh’s BNP is fighting the old regime with a self-inflicted handicap * list 4 of 4What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
+        "vi": "danh sách 4 mục * danh sách 1 trong số 4 Thủ tướng bị lật đổ Sheikh Hasina thề sẽ trở lại Bangladesh trong bối cảnh các cuộc biểu tình chết người * danh sách 2 trong số 4 Bao cát và ngoại giao: Bangladesh cảnh giác về khả năng Hasina trở lại * danh sách 3 trong số 4 BNP của Bangladesh đang chống lại chế độ cũ với một khuyết tật tự gây ra * danh sách 4 trên 4 Điều gì đằng sau cái chết của các công nhân Nga tại nhà máy điện hạt nhân của Bangladesh?"
+      },
+      {
+        "en": "end of list Hasina was sentenced to death in absentia last year for crimes against humanity over a deadly crackdown on protesters during the uprising, which killed an estimated 1,400 people, according to the United Nations.",
+        "vi": "Cuối danh sách, Hasina đã bị kết án tử hình vắng mặt vào năm ngoái vì tội ác chống lại loài người trong vụ đàn áp chết người những người biểu tình trong cuộc nổi dậy khiến khoảng 1.400 người thiệt mạng, theo Liên Hợp Quốc."
+      },
+      {
+        "en": "Bangladesh’s chief prosecutor Aminul Islam warned on Sunday that Hasina faces immediate arrest if she returns.",
+        "vi": "Công tố viên trưởng Bangladesh Aminul Islam cảnh báo hôm Chủ nhật rằng Hasina sẽ bị bắt ngay lập tức nếu cô quay trở lại."
+      },
+      {
+        "en": "Authorities have tightened security around the Benapole border crossing amid fears of new unrest after recent deadly clashes between Hasina’s supporters ⁠and security forces.",
+        "vi": "Các nhà chức trách đã thắt chặt an ninh xung quanh cửa khẩu biên giới Benapole trong bối cảnh lo ngại về tình trạng bất ổn mới sau các cuộc đụng độ chết người gần đây giữa những người ủng hộ Hasina và lực lượng an ninh."
+      },
+      {
+        "en": "So, from fleeing her palatial residence in the capital Dhaka in August 2024 to staging a potential return after more than two years, how did Hasina get here?",
+        "vi": "Vì vậy, từ việc trốn khỏi dinh thự nguy nga của mình ở thủ đô Dhaka vào tháng 8 năm 2024 cho đến việc chuẩn bị quay trở lại sau hơn hai năm, Hasina đã đến được đây bằng cách nào?"
+      },
+      {
+        "en": "Antigovernment protesters display Bangladesh’s national flag as they storm Hasina’s residence in Dhaka on August 5, 2024 [K M Asad/AFP]",
+        "vi": "Những người biểu tình chống chính phủ treo quốc kỳ Bangladesh khi họ xông vào nơi ở của Hasina ở Dhaka vào ngày 5 tháng 8 năm 2024 [K M Asad / AFP]"
+      },
+      {
+        "en": "Hasina is the daughter of Bangladesh’s founding father, Sheikh Mujibur Rahman. She was first elected as prime minister in 1996 and again in 2009, serving a total of 20 years in office and making her the world’s longest-serving female head of government.",
+        "vi": "Hasina là con gái của người sáng lập Bangladesh, Sheikh Mujibur Rahman. Bà được bầu làm thủ tướng lần đầu tiên vào năm 1996 và một lần nữa vào năm 2009, tại vị tổng cộng 20 năm và trở thành nữ lãnh đạo chính phủ tại vị lâu nhất thế giới."
+      },
+      {
+        "en": "But she was accused of muzzling opposition forces and other forms of dissent, orchestrating disappearances, and arranging extrajudicial killings during her years in power. She and several other ministers in her government have also been accused of corruption. Hasina rejects the allegations.",
+        "vi": "Nhưng bà bị buộc tội ngăn chặn các lực lượng đối lập và các hình thức bất đồng chính kiến ​​khác, dàn dựng các vụ mất tích và dàn xếp các vụ giết người phi pháp trong những năm bà nắm quyền. Bà và một số bộ trưởng khác trong chính phủ của mình cũng bị cáo buộc tham nhũng. Hasina bác bỏ các cáo buộc."
+      },
+      {
+        "en": "Hasina resigned after weeks of protests against quotas for government jobs flared into nationwide unrest in mid-2024. At least 280 people were killed and thousands injured as the government cracked down on the demonstrations.",
+        "vi": "Hasina từ chức sau nhiều tuần biểu tình phản đối hạn ngạch việc làm trong chính phủ bùng phát thành tình trạng bất ổn trên toàn quốc vào giữa năm 2024. Ít nhất 280 người thiệt mạng và hàng nghìn người bị thương khi chính phủ đàn áp các cuộc biểu tình."
+      },
+      {
+        "en": "Hasina fled the country in a military helicopter to India, a strong ally of the former leader. Thousands of people stormed her residence, chanting and singing in celebration as they ransacked it.",
+        "vi": "Hasina trốn khỏi đất nước trên trực thăng quân sự tới Ấn Độ, đồng minh đắc lực của cựu lãnh đạo. Hàng nghìn người đã xông vào nơi ở của cô, tụng kinh và ca hát ăn mừng khi họ lục soát nơi này."
+      },
+      {
+        "en": "After Hasina fled, the student protesters who drove her out rejected a military takeover – and instead backed Nobel Peace Prize laureate Muhammad Yunus to lead a transitional government.",
+        "vi": "Sau khi Hasina bỏ trốn, những sinh viên biểu tình đã đuổi cô ra ngoài đã từ chối sự tiếp quản của quân đội - và thay vào đó ủng hộ người đoạt giải Nobel Hòa bình Muhammad Yunus lãnh đạo một chính phủ chuyển tiếp."
+      },
+      {
+        "en": "Get instant alerts and updates based on your interests. Be the first to know when big stories happen.",
+        "vi": "Nhận thông báo và cập nhật tức thì dựa trên sở thích của bạn. Hãy là người đầu tiên biết khi nào những câu chuyện lớn xảy ra."
+      },
+      {
+        "en": "The special International Crimes Tribunal 1 (ICT) in Dhaka tried Hasina in absentia on the charges of crimes against humanity, found her guilty, and sentenced her to death.",
+        "vi": "Tòa án Tội phạm Quốc tế đặc biệt 1 (ICT) ở Dhaka đã xét xử vắng mặt Hasina về tội ác chống lại loài người, kết tội cô và kết án tử hình."
+      },
+      {
+        "en": "Former Bangladesh Prime Minister Sheikh Hasina [File: Daniel Leal-Olivas/Pool Photo via AP]",
+        "vi": "Cựu Thủ tướng Bangladesh Sheikh Hasina [Tập tin: Daniel Leal-Olivas/Pool Photo via AP]"
+      },
+      {
+        "en": "The ICT was originally set up by Hasina herself in 2010 to investigate crimes against humanity committed during the 1971 war that resulted in Bangladesh’s independence from Pakistan.",
+        "vi": "Ban đầu, ICT được chính Hasina thành lập vào năm 2010 để điều tra các tội ác chống lại loài người trong cuộc chiến năm 1971 dẫn đến sự độc lập của Bangladesh khỏi Pakistan."
+      },
+      {
+        "en": "The tribunal imposed three categories of punishment on Hasina across five charges. Two counts resulted in the death penalty, and one count led to imprisonment until natural death.",
+        "vi": "Tòa án đã áp đặt ba loại hình phạt đối với Hasina với năm tội danh. Hai tội danh dẫn đến án tử hình, và một tội danh dẫn đến án tù cho đến khi chết tự nhiên."
+      },
+      {
+        "en": "“A death warrant does not frighten me,” Hasina said in a recent statement, rejecting her conviction.",
+        "vi": "Hasina nói trong một tuyên bố gần đây, bác bỏ lời kết tội của mình: “Lệnh tử hình không làm tôi sợ hãi."
+      },
+      {
+        "en": "“There have been numerous attempts ‌on my life. Each time, the grace of the Almighty and your love have sustained me. No force has ever been able to keep me apart from my people.”",
+        "vi": "\"Đã có rất nhiều nỗ lực trong cuộc đời tôi. Mỗi lần như vậy, ân sủng của Đấng toàn năng và tình yêu của bạn đã nâng đỡ tôi. Không một thế lực nào có thể tách tôi ra khỏi dân tộc của mình.\""
+      },
+      {
+        "en": "The Awami League’s rival, the Bangladesh Nationalist Party (BNP), was voted to power earlier this year while Hasina’s party was banned in the country.",
+        "vi": "Đối thủ của Liên đoàn Awami, Đảng Quốc gia Bangladesh (BNP), đã được bầu lên nắm quyền vào đầu năm nay trong khi đảng của Hasina bị cấm ở nước này."
+      },
+      {
+        "en": "Last month, Hasina said she wanted a new passport to return to the country in December, but the BNP-led government rejected the request.",
+        "vi": "Tháng trước, Hasina cho biết cô muốn có hộ chiếu mới để về nước vào tháng 12, nhưng chính phủ do BNP lãnh đạo đã từ chối yêu cầu này."
+      },
+      {
+        "en": "Humaiun Kobir, ⁠Bangladesh’s state minister for foreign affairs, has said: “She can only return home by extradition treaty, in handcuffs, and under strict surveillance.”",
+        "vi": "Humaiun Kobir, Bộ trưởng Ngoại giao bang Bangladesh, cho biết: “Cô ấy chỉ có thể trở về nhà theo hiệp ước dẫn độ, bị còng tay và bị giám sát chặt chẽ.”"
+      },
+      {
+        "en": "Benapole Port Workers Union members protest as Hasina plans to return home, in Benapole, Jashore district, Bangladesh, December 26, 2026 [Mohammad Ponir Hossain/Reuters]",
+        "vi": "Các thành viên Liên minh Công nhân Cảng Benapole biểu tình khi Hasina dự định trở về nhà, tại Benapole, quận Jashore, Bangladesh, ngày 26 tháng 12 năm 2026 [Mohammad Ponir Hossain / Reuters]"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "economy",
+      "politics"
+    ],
+    "date": "2026-12-27",
+    "readTime": "10 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/opinions/2026/12/27/trump-has-not-lost-his-power-to-shape-us-politics?traffic_source=rss",
+    "titleEn": "Trump has not lost his power to shape US politics",
+    "titleVi": "Trump vẫn chưa mất quyền định hình nền chính trị Mỹ",
+    "summaryVi": "Trong thời gian một tuần nữa, Quốc hội mới của Hoa Kỳ sẽ tuyên thệ nhậm chức, đánh dấu sự khởi đầu cho hai năm làm tổng thống vịt què của Donald Trump. Đảng Dân...",
+    "paragraphs": [
+      {
+        "en": "In a week’s time, the new US Congress will be sworn in, marking the start of Donald Trump’s two years as lame-duck president. The Democratic Party is expected to use its majority in the House and Senate to block the Trump administration’s agenda, limit the reach of its executive powers and embroil it in a series of investigations and potential political scandals.",
+        "vi": "Trong thời gian một tuần nữa, Quốc hội mới của Hoa Kỳ sẽ tuyên thệ nhậm chức, đánh dấu sự khởi đầu cho hai năm làm tổng thống vịt què của Donald Trump. Đảng Dân chủ dự kiến ​​sẽ sử dụng thế đa số của mình tại Hạ viện và Thượng viện để ngăn chặn chương trình nghị sự của chính quyền Trump, hạn chế phạm vi quyền lực hành pháp của chính quyền này và lôi kéo họ vào một loạt cuộc điều tra cũng như các vụ bê bối chính trị tiềm ẩn."
+      },
+      {
+        "en": "Some observers have already written the president off, particularly after the House Republicans mobilised to override his veto of a major bill on the Epstein files last week. The move was seen as a “revolt”, a sign of the president’s “collapsing power”.",
+        "vi": "Một số nhà quan sát đã loại bỏ tổng thống, đặc biệt là sau khi Đảng Cộng hòa tại Hạ viện được huy động để bác bỏ quyền phủ quyết của ông đối với một dự luật lớn trong hồ sơ Epstein vào tuần trước. Động thái này được coi là một “cuộc nổi dậy”, dấu hiệu cho thấy “quyền lực đang sụp đổ” của tổng thống."
+      },
+      {
+        "en": "But has Trump really become irrelevant? His political power may be curbed by a Democratic-dominated Congress, but that does not mean that his grip over the Republican Party has weakened. According to recent polling, the president still retains the approval of some 74 percent of Republicans.",
+        "vi": "Nhưng liệu Trump có thực sự trở nên không còn phù hợp? Quyền lực chính trị của ông có thể bị kiềm chế bởi Quốc hội do đảng Dân chủ thống trị, nhưng điều đó không có nghĩa là sự kiểm soát của ông đối với Đảng Cộng hòa đã suy yếu. Theo cuộc thăm dò gần đây, tổng thống vẫn nhận được sự tán thành của khoảng 74% đảng viên Cộng hòa."
+      },
+      {
+        "en": "Republican leaders know this. So the decision of House representatives to override Trump’s vote on the Epstein files bill did not demonstrate that they are moving on and preparing for a Trump-free party. Rather, it was a cost-free rebuke of an unpopular Trump decision – a rebuke that Republican House representatives thought they could get away with.",
+        "vi": "Các nhà lãnh đạo đảng Cộng hòa biết điều này. Vì vậy, quyết định của các đại diện Hạ viện bác bỏ phiếu bầu của Trump đối với dự luật hồ sơ Epstein không chứng tỏ rằng họ đang tiếp tục và chuẩn bị cho một đảng không có Trump. Đúng hơn, đó là một lời khiển trách miễn phí đối với một quyết định không được lòng dân của Trump - một lời khiển trách mà các đại diện Hạ viện của Đảng Cộng hòa nghĩ rằng họ có thể thoát khỏi."
+      },
+      {
+        "en": "Polling shows that 32 percent of all Republicans, 51 percent of “non-MAGA” Republicans and 71 percent of independents disapprove of how Trump has handled the Epstein files. Therefore, Republican members of Congress who stand for re-election may benefit from supporting the veto override; those who are leaving office have nothing to fear.",
+        "vi": "Cuộc thăm dò cho thấy 32% tổng số đảng viên Cộng hòa, 51% đảng viên Cộng hòa “không MAGA” và 71% đảng viên độc lập không tán thành cách Trump xử lý hồ sơ Epstein. Do đó, các thành viên Đảng Cộng hòa trong Quốc hội tái tranh cử có thể được hưởng lợi từ việc ủng hộ việc ghi đè quyền phủ quyết; những người sắp rời nhiệm sở không có gì phải sợ hãi."
+      },
+      {
+        "en": "There is also strength in numbers. Trump cannot go after all 204 Republicans who voted against his veto.",
+        "vi": "Ngoài ra còn có sức mạnh về số lượng. Trump không thể theo đuổi tất cả 204 thành viên Đảng Cộng hòa đã bỏ phiếu chống lại quyền phủ quyết của ông."
+      },
+      {
+        "en": "However, he cannot let this open challenge to his power go without a response. The president will have to demonstrate strength and authority and come after perceived opponents as he has done in the past, with vocal critics like outgoing Representative Thomas Massie and former Representative Marjorie Taylor Greene.",
+        "vi": "Tuy nhiên, anh ta không thể để thách thức mở này đối với quyền lực của mình mà không có phản hồi. Tổng thống sẽ phải thể hiện sức mạnh và quyền lực cũng như truy đuổi những đối thủ được cho là như ông đã từng làm trước đây, với những lời chỉ trích gay gắt như Dân biểu sắp mãn nhiệm Thomas Massie và cựu Dân biểu Marjorie Taylor Greene."
+      },
+      {
+        "en": "He is likely to come after one of the factions currently struggling over the direction and future of the GOP. The key question is which one.",
+        "vi": "Anh ta có thể sẽ truy lùng một trong những phe phái hiện đang đấu tranh về phương hướng và tương lai của GOP. Câu hỏi quan trọng là cái nào."
+      },
+      {
+        "en": "Over the past few years, the Republican Party and the conservative movement have split along various fault lines, with the establishment, MAGA, and America First group constituting the three main blocs.",
+        "vi": "Trong vài năm qua, Đảng Cộng hòa và phong trào bảo thủ đã chia rẽ theo nhiều đường đứt gãy khác nhau, trong đó nhóm thành lập, MAGA và nhóm Nước Mỹ trên hết tạo thành ba khối chính."
+      },
+      {
+        "en": "Which one Trump targets first, how he retaliates, and how much resistance each faction shows will determine the future of the Republican Party and of American politics in general. It could also determine Trump’s successor.",
+        "vi": "Trump nhắm đến ai trước, cách ông trả đũa và mức độ phản kháng của mỗi phe sẽ quyết định tương lai của Đảng Cộng hòa và nền chính trị Mỹ nói chung. Nó cũng có thể xác định người kế nhiệm Trump."
+      },
+      {
+        "en": "Get instant alerts and updates based on your interests. Be the first to know when big stories happen.",
+        "vi": "Nhận thông báo và cập nhật tức thì dựa trên sở thích của bạn. Hãy là người đầu tiên biết khi nào những câu chuyện lớn xảy ra."
+      },
+      {
+        "en": "If the establishment wins and Trump does not retaliate against it, that could improve the chances of Marco Rubio or even Ron DeSantis in running for the 2028 Republican presidential nomination. If Trump gives the America First crowd a pass, that may strengthen that wing and his vice president, JD Vance. He may also decide to throw his weight behind a newcomer who can inherit the support of the MAGA crowd.",
+        "vi": "Nếu cơ sở thắng và Trump không trả đũa, điều đó có thể cải thiện cơ hội của Marco Rubio hoặc thậm chí Ron DeSantis trong việc tranh cử đề cử tổng thống của Đảng Cộng hòa năm 2028. Nếu Trump cho phép đám đông ủng hộ Nước Mỹ trên hết, điều đó có thể củng cố cánh đó và phó tổng thống của ông, JD Vance. Anh ta cũng có thể quyết định hỗ trợ một người mới có thể kế thừa sự ủng hộ của đám đông MAGA."
+      },
+      {
+        "en": "Some on the conservative right have realised how crucial the present moment is for the future of the Republican Party and are moving to create new coalitions. Nick Fuentes, a far-right online commentator whose young followers sit roughly on the edge of the America First wing, has publicly called for unity on the right.",
+        "vi": "Một số người thuộc phe cánh hữu đã nhận ra rằng thời điểm hiện tại quan trọng như thế nào đối với tương lai của Đảng Cộng hòa và đang tiến tới thành lập các liên minh mới. Nick Fuentes, một nhà bình luận trực tuyến cực hữu có những người theo dõi trẻ tuổi ngồi gần rìa của phe America First, đã công khai kêu gọi sự đoàn kết ở phe cánh hữu."
+      },
+      {
+        "en": "He has argued that no faction can win without the young conservatives, who are currently discontent and unwilling to mobilise for the GOP. “Why do you think that is? It’s because of the Epstein files, it’s because of the Iran war, it’s because of the gas prices, it’s because of the corruption, the oligarchy, it’s because of the real and perceived failures of the administration,” he said recently on his online show.",
+        "vi": "Ông lập luận rằng không phe phái nào có thể giành chiến thắng nếu không có giới trẻ bảo thủ, những người hiện đang bất mãn và không muốn vận động cho Đảng Cộng hòa. \"Tại sao bạn nghĩ như vậy? Đó là vì hồ sơ của Epstein, vì chiến tranh Iran, vì giá xăng, vì tham nhũng, đầu sỏ, vì những thất bại thực sự và được cho là của chính quyền,\" ông nói gần đây trên chương trình trực tuyến của mình."
+      },
+      {
+        "en": "The solution, in his opinion, is a united front: an America First coalition that accommodates conservative youth and unites to “take over the Republican Party”. This is the only way to defeat “the left” in 2028.",
+        "vi": "Theo ông, giải pháp là một mặt trận thống nhất: một liên minh Nước Mỹ trên hết bao gồm giới trẻ bảo thủ và đoàn kết để “tiếp quản Đảng Cộng hòa”. Đây là cách duy nhất để đánh bại “cánh tả” vào năm 2028."
+      },
+      {
+        "en": "Fuentes is counting on Trump to go after the establishment and let the America First crowd rebuild a grassroots movement similar to the one that brought him to power. While critical of the president, he still sees Trumpism as a foundation to build on.",
+        "vi": "Fuentes đang trông cậy vào Trump sẽ theo đuổi việc thành lập và để đám đông Nước Mỹ trên hết xây dựng lại một phong trào cấp cơ sở tương tự như phong trào đã đưa ông lên nắm quyền. Trong khi chỉ trích tổng thống, ông vẫn coi Chủ nghĩa Trump là nền tảng để xây dựng."
+      },
+      {
+        "en": "Thus, even from the fringes of the conservative movement in the US, the call for change does not eliminate Trump completely from the picture. It envisions building on his legacy.",
+        "vi": "Vì vậy, ngay cả ở bên lề phong trào bảo thủ ở Mỹ, lời kêu gọi thay đổi cũng không loại bỏ hoàn toàn Trump khỏi bức tranh. Nó hình dung việc xây dựng dựa trên di sản của ông."
+      },
+      {
+        "en": "Trump may no longer command the absolute power to make Republicans vote with him, or pay the price. But he has not become irrelevant. His power has shifted from commanding the party to choosing its future.",
+        "vi": "Trump có thể không còn nắm quyền lực tuyệt đối để khiến đảng Cộng hòa bỏ phiếu theo ông hoặc phải trả giá. Nhưng anh ấy đã không trở nên không liên quan. Quyền lực của ông đã chuyển từ chỉ huy đảng sang lựa chọn tương lai của đảng."
+      },
+      {
+        "en": "He can no longer stop Republicans from defying him, but he can still decide which defiance to punish and which to forgive. Every threat, every Truth Social post, and every endorsement over the next two years will be read as a signal of which faction he wants to survive him: the establishment of Rubio and DeSantis, the America First wing around Vance, the insurgents waiting on the margins, or a new face.",
+        "vi": "Anh ta không còn có thể ngăn cản những người Cộng hòa thách thức anh ta, nhưng anh ta vẫn có thể quyết định trừng phạt hành vi nào và tha thứ cho hành vi nào. Mọi mối đe dọa, mọi bài đăng của Truth Social và mọi sự chứng thực trong hai năm tới sẽ được coi là tín hiệu cho thấy phe nào mà anh ấy muốn tồn tại: việc thành lập Rubio và DeSantis, cánh America First xung quanh Vance, quân nổi dậy đang chờ đợi bên lề hoặc một gương mặt mới."
+      },
+      {
+        "en": "That is the paradox of this moment. The weaker Trump becomes in Washington, the more his choices matter inside his own party. He is no longer the party’s commander. He is its kingmaker. The post-Trump era will be shaped less by the moment Republicans stopped obeying him than by whom he decides to crown.",
+        "vi": "Đó chính là nghịch lý của thời điểm này. Trump càng trở nên yếu thế ở Washington thì những lựa chọn của ông trong nội bộ đảng của ông càng quan trọng hơn. Ông không còn là người chỉ huy đảng nữa. Anh ấy là người tạo ra vua của nó. Kỷ nguyên hậu Trump sẽ ít được định hình hơn vào thời điểm đảng Cộng hòa không còn tuân theo ông nữa mà là thời điểm ông quyết định trao vương miện cho ai."
+      },
+      {
+        "en": "_The views expressed in this article are the author’s own and do not necessarily reflect Al Jazeera’s editorial stance._",
+        "vi": "_Các quan điểm thể hiện trong bài viết này là của riêng tác giả và không nhất thiết phản ánh quan điểm biên tập của Al Jazeera._"
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-aljazeera-afficsourcerss",
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
