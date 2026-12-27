@@ -1,5 +1,77 @@
 [
   {
+    "id": "bot-npr-nkotincitement",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-27",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+    "titleEn": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+    "titleVi": "Cuộc biểu tình của Israel chống lại chính phủ mới trở nên bạo lực khi Eisenkot cảnh báo chống lại sự kích động",
+    "summaryVi": "Các cuộc biểu tình chống lại chính phủ của Thủ tướng Gadi Eisenkot bao gồm tình cảm chống người Ả Rập mạnh mẽ khi ông Netanyahu và các đồng minh của ông tìm các...",
+    "paragraphs": [
+      {
+        "en": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat",
+        "vi": "Các cuộc biểu tình chống lại chính phủ của Thủ tướng Gadi Eisenkot bao gồm tình cảm chống người Ả Rập mạnh mẽ khi ông Netanyahu và các đồng minh của ông tìm cách miêu tả các công dân Palestine của Israel là một mối đe dọa."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-27",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
+    "titleEn": "Israel releases footage of deadly airstrike in southern Syria",
+    "titleVi": "Israel công bố video về cuộc không kích chết người ở miền nam Syria",
+    "summaryVi": "Quân đội Israel hôm Chủ nhật công bố đoạn phim về một cuộc không kích mà nước này cho rằng đã giết chết một cá nhân ở miền nam Syria....",
+    "paragraphs": [
+      {
+        "en": "Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria.",
+        "vi": "Quân đội Israel hôm Chủ nhật công bố đoạn phim về một cuộc không kích mà nước này cho rằng đã giết chết một cá nhân ở miền nam Syria."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-27",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
+    "titleEn": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+    "titleVi": "Serbia tiến hành bầu cử tổng thống sau vụ nổ nhà máy chết người",
+    "summaryVi": "Ứng cử viên được sinh viên hậu thuẫn dẫn đầu cuộc đua tổng thống Serbia sau vụ nổ nhà máy chết người làm gián đoạn chiến dịch tranh cử....",
+    "paragraphs": [
+      {
+        "en": "Student-backed candidate leads Serbia’s presidential race after deadly factory blasts disrupted campaigning.",
+        "vi": "Ứng cử viên được sinh viên hậu thuẫn dẫn đầu cuộc đua tổng thống Serbia sau vụ nổ nhà máy chết người làm gián đoạn chiến dịch tranh cử."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-bbc-Satcampaignrss",
     "source": "BBC News",
     "sourceKey": "bbc",
