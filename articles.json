@@ -1,5 +1,286 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "politics",
+      "society"
+    ],
+    "date": "2026-12-27",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Polls close in Serbia's election for new president weeks after Vučić ousted",
+    "titleVi": "Các cuộc thăm dò kết thúc trong cuộc bầu cử tổng thống mới ở Serbia vài tuần sau khi Vučić bị lật đổ",
+    "summaryVi": "* Trang chủ * Tin tức * Thể thao * Trái đất * Câu chuyện * Cuộc sống công việc * Du lịch * Văn hóa * Tương lai * Âm nhạc * TV * Thời tiết * Âm thanh...",
+    "paragraphs": [
+      {
+        "en": "* Home * News * Sport * Earth * Reel * Worklife * Travel * Culture * Future * Music * TV * Weather * Sounds",
+        "vi": "* Trang chủ * Tin tức * Thể thao * Trái đất * Câu chuyện * Cuộc sống công việc * Du lịch * Văn hóa * Tương lai * Âm nhạc * TV * Thời tiết * Âm thanh"
+      },
+      {
+        "en": "* Home * Climate * World * US & Canada * UK * Business * Tech * Science * Entertainment & Arts * Health",
+        "vi": "* Trang chủ * Khí hậu * Thế giới * Hoa Kỳ & Canada * Vương quốc Anh * Kinh doanh * Công nghệ * Khoa học * Giải trí & Nghệ thuật * Sức khỏe"
+      },
+      {
+        "en": "Polls close in Serbia's election for new president weeks after Vučić ousted",
+        "vi": "Các cuộc thăm dò kết thúc trong cuộc bầu cử tổng thống mới ở Serbia vài tuần sau khi Vučić bị lật đổ"
+      },
+      {
+        "en": "The frontrunner is Radomir Saičić, a 65-year-old chemistry professor with no political experience",
+        "vi": "Người dẫn đầu là Radomir Saičić, một giáo sư hóa học 65 tuổi không có kinh nghiệm chính trị"
+      },
+      {
+        "en": "Polls have closed in Serbia's presidential election to replace long-time nationalist leader Aleksandar Vučić, who quit the post to stand in October's parliamentary vote in which he was ousted by a student-led movement.",
+        "vi": "Các cuộc thăm dò đã kết thúc trong cuộc bầu cử tổng thống ở Serbia để thay thế nhà lãnh đạo theo chủ nghĩa dân tộc lâu năm Aleksandar Vučić, người đã từ chức để tham gia cuộc bỏ phiếu quốc hội vào tháng 10, trong đó ông bị lật đổ bởi một phong trào do sinh viên lãnh đạo."
+      },
+      {
+        "en": "The frontrunner in Sunday's vote is Radomir Saičić, a 65-year-old chemistry professor with no experience of politics, who was chosen as the Student List candidate.",
+        "vi": "Người dẫn đầu trong cuộc bỏ phiếu hôm Chủ nhật là Radomir Saičić, một giáo sư hóa học 65 tuổi, không có kinh nghiệm về chính trị, người được chọn làm ứng cử viên trong Danh sách Sinh viên."
+      },
+      {
+        "en": "Turnout has been considerably lower than in October's parliamentary elections, officials said.",
+        "vi": "Các quan chức cho biết tỷ lệ cử tri đi bỏ phiếu đã thấp hơn đáng kể so với cuộc bầu cử quốc hội vào tháng 10."
+      },
+      {
+        "en": "Campaigning has been overshadowed by the devastating blast earlier this month at Serbia's Prva Iskra explosives factory at Barič in which 20 people were killed and 1,800 were injured.",
+        "vi": "Hoạt động vận động đã bị lu mờ bởi vụ nổ kinh hoàng hồi đầu tháng này tại nhà máy thuốc nổ Prva Iskra của Serbia ở Barič khiến 20 người thiệt mạng và 1.800 người bị thương."
+      },
+      {
+        "en": "Outgoing interior minister Ivica Dačić, who has played a high-profile role in the caretaker government's response to the blast, is among those vying with Saičić for the role.",
+        "vi": "Bộ trưởng Nội vụ sắp mãn nhiệm Ivica Dačić, người đã đóng một vai trò quan trọng trong phản ứng của chính phủ chăm sóc đối với vụ nổ, nằm trong số những người cạnh tranh với Saičić cho vai trò này."
+      },
+      {
+        "en": "Dačić, the Socialist Party leader and a long-time coalition partner of Vučić, is standing without his backing.",
+        "vi": "Dačić, lãnh đạo Đảng Xã hội và là đối tác liên minh lâu năm của Vučić, đang đứng vững mà không có sự ủng hộ của ông."
+      },
+      {
+        "en": "Vučić's SNS has not fielded a candidate in protest against what he complained was the political persecution the party has faced since losing power.",
+        "vi": "SNS của Vučić đã không đưa ra ứng cử viên nào để phản đối điều mà ông phàn nàn là cuộc đàn áp chính trị mà đảng phải đối mặt kể từ khi mất quyền lực."
+      },
+      {
+        "en": "Boguljub Karić, a wealthy businessman and former telecoms chief, is also standing in the presidential election.",
+        "vi": "Boguljub Karić, một doanh nhân giàu có và cựu giám đốc viễn thông, cũng tham gia tranh cử tổng thống."
+      },
+      {
+        "en": "Serbia's president serves a five-year term in a largely ceremonial role but nominates prime ministers and commands the armed forces.",
+        "vi": "Tổng thống Serbia có nhiệm kỳ 5 năm với vai trò chủ yếu mang tính nghi lễ nhưng đề cử thủ tướng và chỉ huy các lực lượng vũ trang."
+      },
+      {
+        "en": "Twenty were killed and about 1,800 were hurt in an explosion at the Prva Iskra explosives factory earlier this month",
+        "vi": "Hai mươi người thiệt mạng và khoảng 1.800 người bị thương trong vụ nổ tại nhà máy thuốc nổ Prva Iskra hồi đầu tháng này"
+      },
+      {
+        "en": "The munitions factory at the centre of the 12 December explosion was one of the few in Europe that still produces TNT and Serbian officials have not ruled out sabotage.",
+        "vi": "Nhà máy sản xuất đạn dược ở trung tâm vụ nổ ngày 12 tháng 12 là một trong số ít nhà máy ở châu Âu vẫn sản xuất thuốc nổ TNT và các quan chức Serbia không loại trừ khả năng có hành vi phá hoại."
+      },
+      {
+        "en": "Russia has categorically denied involvement, contradicting a US media report that suggested US intelligence believed Russia's GRU military intelligence was behind it.",
+        "vi": "Nga đã dứt khoát phủ nhận sự liên quan, mâu thuẫn với một báo cáo của phương tiện truyền thông Mỹ cho rằng tình báo Mỹ tin rằng tình báo quân sự GRU của Nga đứng đằng sau vụ việc này."
+      },
+      {
+        "en": "Ensuring a full and transparent investigation into the Barič blast will be one of the next government's biggest challenges.",
+        "vi": "Đảm bảo một cuộc điều tra đầy đủ và minh bạch về vụ nổ Barič sẽ là một trong những thách thức lớn nhất tiếp theo của chính phủ."
+      },
+      {
+        "en": "Saičić, who wants to speed up Serbia's accession towards the EU, said on Friday it was wrong to speculate too soon about who may be to blame for the blast, and that he wanted to wait for the preliminary results of an investigation.",
+        "vi": "Saičić, người muốn đẩy nhanh việc Serbia gia nhập EU, cho biết hôm thứ Sáu rằng thật sai lầm khi suy đoán quá sớm về việc ai có thể chịu trách nhiệm cho vụ nổ và ông muốn chờ kết quả điều tra sơ bộ."
+      },
+      {
+        "en": "If the tragedy is confirmed as anything more than a terrible accident, Serbia's new leaders will be plunged straight into a period of geopolitical uncertainty.",
+        "vi": "Nếu thảm kịch được xác nhận không chỉ là một vụ tai nạn khủng khiếp, các nhà lãnh đạo mới của Serbia sẽ rơi thẳng vào thời kỳ bất ổn địa chính trị."
+      },
+      {
+        "en": "The student movement that toppled Vučić and his party's 14 years of political dominance began as a wave of protests demanding accountability for another disaster, the Novi Sad railway station canopy collapse in November 2024 that claimed 16 lives.",
+        "vi": "Phong trào sinh viên lật đổ Vučić và đảng của ông thống trị chính trị 14 năm bắt đầu khi làn sóng biểu tình đòi trách nhiệm giải trình cho một thảm họa khác, vụ sập mái vòm nhà ga Novi Sad vào tháng 11 năm 2024 khiến 16 người thiệt mạng."
+      },
+      {
+        "en": "After two years of investigations, 13 people have been accused of criminal responsibility, but no trial date has yet been set.",
+        "vi": "Sau hai năm điều tra, 13 người đã bị buộc tội hình sự nhưng chưa ấn định ngày xét xử."
+      },
+      {
+        "en": "Dejan Šoškić, whom Student List members voted to become their prime minister-elect earlier this week following their victory in the recent parliamentary elections, was among those casting his vote on Sunday.",
+        "vi": "Dejan Šoškić, người mà các thành viên Danh sách Sinh viên đã bỏ phiếu để trở thành thủ tướng đắc cử của họ vào đầu tuần này sau chiến thắng của họ trong cuộc bầu cử quốc hội gần đây, nằm trong số những người bỏ phiếu vào Chủ nhật."
+      },
+      {
+        "en": "\"I am glad to see that democracy is returning to our country,\" Šoškić told reporters afterwards.",
+        "vi": "“Tôi vui mừng khi thấy nền dân chủ đang quay trở lại đất nước chúng tôi,” Šoškić nói với các phóng viên sau đó."
+      },
+      {
+        "en": "\"Today, Serbia is confirming its democratic path. We have a chance to organise our country as it deserves.\"",
+        "vi": "\"Hôm nay, Serbia đang khẳng định con đường dân chủ của mình. Chúng tôi có cơ hội tổ chức đất nước của mình theo cách xứng đáng.\""
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-governmentsays",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-27",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+    "titleEn": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+    "titleVi": "Chính phủ cho biết số ca mắc Ebola được xác nhận ở Congo lên tới 14.000",
+    "summaryVi": "Liên kết trợ năng * Chuyển đến nội dung chính * Phím tắt cho trình phát âm thanh...",
+    "paragraphs": [
+      {
+        "en": "Accessibility links * Skip to main content * Keyboard shortcuts for audio player",
+        "vi": "Liên kết trợ năng * Chuyển đến nội dung chính * Phím tắt cho trình phát âm thanh"
+      },
+      {
+        "en": "* Newsletters * Sign InPersonalize Your Experience * NPR Shop * Get NPR+ * Donate * Local Station * NPR Network",
+        "vi": "* Bản tin * Đăng nhậpCá nhân hóa trải nghiệm của bạn * Cửa hàng NPR * Nhận NPR+ * Quyên góp * Trạm địa phương * Mạng NPR"
+      },
+      {
+        "en": "Close Navigation Menu * Home * NewsExpand/collapse submenu for News * National * World * Politics * Business * Health * Science * Climate * Race",
+        "vi": "Đóng Menu điều hướng * Trang chủ * Tin tứcMở rộng/thu gọn menu con cho Tin tức * Quốc gia * Thế giới * Chính trị * Kinh doanh * Sức khỏe * Khoa học * Khí hậu * Chủng tộc"
+      },
+      {
+        "en": "* CultureExpand/collapse submenu for Culture * Books * Movies * Television * Pop Culture * Food * Art & Design * Performing Arts * Life Kit * Gaming",
+        "vi": "* Văn hóaMở rộng/thu gọn menu con cho Văn hóa * Sách * Phim * Truyền hình * Văn hóa đại chúng * Ẩm thực * Nghệ thuật & Thiết kế * Nghệ thuật biểu diễn * Bộ đồ dùng cuộc sống * Chơi game"
+      },
+      {
+        "en": "* MusicExpand/collapse submenu for Music * The Best Music of 2026 * Tiny Desk * All Songs Considered * Music Features * Live Sessions",
+        "vi": "* Âm nhạcMở rộng/thu gọn menu con cho Âm nhạc * Âm nhạc hay nhất năm 2026 * Bàn nhỏ * Tất cả các bài hát được xem xét * Tính năng âm nhạc * Phiên trực tiếp"
+      },
+      {
+        "en": "Daily * Morning Edition * Weekend Edition Saturday * Weekend Edition Sunday * All Things Considered * Up First * Here & Now * NPR Politics Podcast",
+        "vi": "Hàng ngày * Phiên bản buổi sáng * Phiên bản cuối tuần Thứ bảy * Phiên bản cuối tuần Chủ nhật * Tất cả những điều được xem xét * Lên đầu tiên * Tại đây & Bây giờ * Podcast Chính trị NPR"
+      },
+      {
+        "en": "Featured * Wait Wait...Don't Tell Me! * Fresh Air * Wild Card with Rachel Martin * It's Been a Minute * Machine Gods",
+        "vi": "Nổi bật * Đợi đã Đợi đã...Đừng nói với tôi! * Không khí trong lành * Wild Card với Rachel Martin * Đã một phút trôi qua * Thần máy"
+      },
+      {
+        "en": "* Search * Newsletters * NPR Shop * Get NPR+ * Sign InPersonalize Your Experience",
+        "vi": "* Tìm kiếm * Bản tin * Cửa hàng NPR * Nhận NPR+ * Đăng nhậpCá nhân hóa trải nghiệm của bạn"
+      },
+      {
+        "en": "* [](https://www.npr.org/music/) * The Best Music of 2026 * Tiny Desk * All Songs Considered * Music Features * Live Sessions",
+        "vi": "* [](https://www.npr.org/music/) * Âm nhạc hay nhất năm 2026 * Bàn nhỏ * Tất cả các bài hát được xem xét * Tính năng âm nhạc * Phiên trực tiếp"
+      },
+      {
+        "en": "The number of confirmed Ebola cases in Congo tops 14,000, government saysOn Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+        "vi": "Hôm Chủ nhật, Bộ Y tế Congo cho biết 14.001 trường hợp đã được ghi nhận kể từ khi dịch bệnh được công bố vào tháng 5, trong đó có 7.066 trường hợp tử vong."
+      },
+      {
+        "en": "[](https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says)",
+        "vi": "[](https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000- Government-says)"
+      },
+      {
+        "en": "A doctor collects an participant's to test during clinical trials attempting to stop the rare Bundibugyo virus, amidst a deadly Ebola outbreak, in Rwampara Hospital in Ituri, Congo, Oct. 1, 2026. Dieudonne Dirole/APhide caption",
+        "vi": "Một bác sĩ thu thập kết quả xét nghiệm của một người tham gia trong các thử nghiệm lâm sàng nhằm ngăn chặn loại vi rút Bundibugyo hiếm gặp, trong bối cảnh một đợt bùng phát Ebola chết người, tại Bệnh viện Rwampara ở Ituri, Congo, ngày 1 tháng 10 năm 2026. Chú thích của Dieudonne Dirole/APhide"
+      },
+      {
+        "en": "BENI, Congo — The number of confirmed cases in Congo's Ebola outbreak has exceeded 14,000, government data showed Sunday. The outbreak is caused by the rare Bundibugyo virus, for which there is no approved vaccine or specific treatment, but trials are underway.",
+        "vi": "BENI, Congo – Số trường hợp được xác nhận trong vụ dịch Ebola ở Congo đã vượt quá 14.000, dữ liệu của chính phủ cho thấy hôm Chủ nhật. Vụ dịch bùng phát do loại virus Bundibugyo hiếm gặp gây ra, hiện chưa có vắc xin hoặc phương pháp điều trị cụ thể nào được phê duyệt nhưng các thử nghiệm đang được tiến hành."
+      },
+      {
+        "en": "Efforts to contain the virus have been hampered by violence in the country's mineral-rich east, where government forces have been fighting rebel groups, and civilians and health workers have come under attack. Mistrust and resistance within communities also have obstructed efforts.",
+        "vi": "Những nỗ lực ngăn chặn virus đã bị cản trở bởi bạo lực ở khu vực phía đông giàu khoáng sản của đất nước, nơi lực lượng chính phủ đang chiến đấu với các nhóm nổi dậy và dân thường cũng như nhân viên y tế bị tấn công. Sự ngờ vực và phản kháng trong cộng đồng cũng đã cản trở những nỗ lực."
+      },
+      {
+        "en": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths. Eight of the country's 26 provinces have been affected.",
+        "vi": "Hôm Chủ nhật, Bộ Y tế Congo cho biết 14.001 trường hợp đã được ghi nhận kể từ khi dịch bệnh được công bố vào tháng 5, trong đó có 7.066 trường hợp tử vong. Tám trong số 26 tỉnh của cả nước đã bị ảnh hưởng."
+      },
+      {
+        "en": "The northeastern province of Ituri remains the epicenter, with more than 8,800 confirmed cases and a 48% fatality rate. Fewer cases have been recorded in North Kivu province, almost reaching 4,400, although it has a fatality rate of 57%, above the national average of 50%.",
+        "vi": "Tỉnh Ituri phía đông bắc vẫn là tâm chấn, với hơn 8.800 trường hợp được xác nhận và tỷ lệ tử vong 48%. Tỉnh Bắc Kivu ít ca nhiễm hơn, gần đạt 4.400, mặc dù tỷ lệ tử vong là 57%, cao hơn mức trung bình toàn quốc là 50%."
+      },
+      {
+        "en": "The World Health Organization said last week that insecurity — particularly in Ituri and North Kivu — was hindering response efforts. More than 130 attacks on health facilities have been reported since May.",
+        "vi": "Tổ chức Y tế Thế giới cho biết tuần trước rằng tình trạng bất an – đặc biệt là ở Ituri và Bắc Kivu – đang cản trở các nỗ lực ứng phó. Hơn 130 vụ tấn công vào các cơ sở y tế đã được báo cáo kể từ tháng Năm."
+      },
+      {
+        "en": "Congolese state news agency ACP reported on Saturday that seven young people were arrested for attempting to torch the Sainte Joséphine Batika medical center in Beni, a city in North Kivu province, and destroying medical equipment.",
+        "vi": "Hãng thông tấn nhà nước Congo ACP hôm thứ Bảy đưa tin bảy thanh niên đã bị bắt vì cố gắng đốt trung tâm y tế Sainte Joséphine Batika ở Beni, một thành phố thuộc tỉnh Bắc Kivu và phá hủy thiết bị y tế."
+      },
+      {
+        "en": "Salama Masali, one of the nurses, said she greeted some people who had come to the health center, thinking they were patients.",
+        "vi": "Salama Masali, một trong những y tá, cho biết cô chào đón một số người đến trung tâm y tế vì nghĩ rằng họ là bệnh nhân."
+      },
+      {
+        "en": "\"As soon as they arrived, they poured gasoline on me, asking, 'Have you ever seen a healthcare worker get burned?' When I looked at my body, I saw that it was covered in gasoline,\" she told The Associated Press on Saturday.",
+        "vi": "“Ngay khi đến nơi, họ đổ xăng vào người tôi và hỏi: 'Bạn đã bao giờ thấy nhân viên y tế bị bỏng chưa?' Khi tôi nhìn vào cơ thể mình, tôi thấy nó dính đầy xăng\", cô nói với hãng tin AP hôm thứ Bảy."
+      },
+      {
+        "en": "\"One of them then took out a box of matches and tried to set me on fire,\" she said. \"When I saw him take out a match to light it, I immediately ran outside.\"",
+        "vi": "“Một người trong số họ sau đó lấy hộp diêm ra và định châm lửa đốt tôi”, cô nói. “Khi thấy anh ấy lấy diêm ra thắp, tôi lập tức chạy ra ngoài”."
+      },
+      {
+        "en": "The outbreak is the second-deadliest on record. The deadliest killed more than 11,000 people out of the more than 28,000 cases across West Africa between 2014 and 2016.",
+        "vi": "Đây là đợt bùng phát nguy hiểm thứ hai được ghi nhận. Vụ nguy hiểm nhất đã giết chết hơn 11.000 người trong số hơn 28.000 trường hợp trên khắp Tây Phi từ năm 2014 đến năm 2016."
+      },
+      {
+        "en": "NPR does not offer or accept money for coverage or interviews. Anyone who makes such an offer or request is not an NPR employee and does not represent NPR.",
+        "vi": "NPR không cung cấp hoặc nhận tiền cho việc đưa tin hoặc phỏng vấn. Bất kỳ ai đưa ra đề nghị hoặc yêu cầu như vậy đều không phải là nhân viên NPR và không đại diện cho NPR."
+      },
+      {
+        "en": "[](https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm \"Nor'easter could disrupt travel as millions head home after Christmas\")",
+        "vi": "[](https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm \"Nor'easter có thể làm gián đoạn việc đi lại khi hàng triệu người về nhà sau Giáng sinh\")"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-27",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
+    "titleEn": "Can Iraq’s PM bring armed factions under government control?",
+    "titleVi": "Thủ tướng Iraq có thể đưa các phe phái vũ trang dưới sự kiểm soát của chính phủ?",
+    "summaryVi": "Ông đã cam kết sẽ chấm dứt hoạt động của họ trong vòng sáu tháng....",
+    "paragraphs": [
+      {
+        "en": "He has pledged to end their activities within six months.",
+        "vi": "Ông đã cam kết sẽ chấm dứt hoạt động của họ trong vòng sáu tháng."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-27",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
+    "titleEn": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+    "titleVi": "Sudan tuyên bố Ethiopia là quốc gia xâm lược sau các cuộc tấn công bị cáo buộc",
+    "summaryVi": "Sudan đã tuyên bố Ethiopia là một quốc gia xâm lược, cáo buộc nước này tiến hành các cuộc tấn công từ lãnh thổ của mình vào ngày 25 tháng 12....",
+    "paragraphs": [
+      {
+        "en": "Sudan’s has declared Ethiopia an aggressor state, accusing it of launching attacks from its territory on December 25.",
+        "vi": "Sudan đã tuyên bố Ethiopia là một quốc gia xâm lược, cáo buộc nước này tiến hành các cuộc tấn công từ lãnh thổ của mình vào ngày 25 tháng 12."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-aljazeera-afficsourcerss",
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
