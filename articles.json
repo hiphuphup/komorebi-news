@@ -1,5 +1,142 @@
 [
   {
+    "id": "bot-npr-ildingstrength",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "tech",
+      "society"
+    ],
+    "date": "2026-12-27",
+    "readTime": "3 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength",
+    "titleEn": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
+    "titleVi": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
+    "summaryVi": "The science is clear that resistance training has massive benefits for your health and well-being. It's about putting your muscles to work by using weights, ela...",
+    "paragraphs": [
+      {
+        "en": "The science is clear that resistance training has massive benefits for your health and well-being. It's about putting your muscles to work by using weights, elastic bands, your own body weight, and so on. And just about everyone can make progress.",
+        "vi": "The science is clear that resistance training has massive benefits for your health and well-being. It's about putting your muscles to work by using weights, elastic bands, your own body weight, and so on. And just about everyone can make progress."
+      },
+      {
+        "en": "But starting a routine and sticking to it can be tough. That's why we created Life Kit's Guide to Building Strength. It's a free, limited-run newsletter series that offers guidance on how to create a workout routine that gets results. You can do this anywhere, with minimal equipment. No experience required!",
+        "vi": "But starting a routine and sticking to it can be tough. That's why we created Life Kit's Guide to Building Strength. It's a free, limited-run newsletter series that offers guidance on how to create a workout routine that gets results. You can do this anywhere, with minimal equipment. No experience required!"
+      },
+      {
+        "en": "To sign up for this five-day newsletter series, click here and enter your email address. Over the course of a week, we'll send you the essentials of gaining muscle and strength, based on the latest research and interviews with some of the leading experts in the world. Sign up at any time to start.",
+        "vi": "To sign up for this five-day newsletter series, click here and enter your email address. Over the course of a week, we'll send you the essentials of gaining muscle and strength, based on the latest research and interviews with some of the leading experts in the world. Sign up at any time to start."
+      },
+      {
+        "en": "[](https://www.npr.org/newsletter/strength-training?utm_source=digitalstory)",
+        "vi": "[](https://www.npr.org/newsletter/strength-training?utm_source=digitalstory)"
+      },
+      {
+        "en": "Maybe you've got some dusty dumbbells in the closet, a crisp new gym membership, or none of the above. Whatever your starting point, Life Kit is here to help you. Bottom line? Resistance training doesn't have to eat up endless hours or be all that complex.",
+        "vi": "Maybe you've got some dusty dumbbells in the closet, a crisp new gym membership, or none of the above. Whatever your starting point, Life Kit is here to help you. Bottom line? Resistance training doesn't have to eat up endless hours or be all that complex."
+      },
+      {
+        "en": "* Expert advice for beginners on getting started * Strength exercises to practice at the gym or at home * Assumptions that may hold us back but shouldn't * When to expect results — and how to make progress",
+        "vi": "* Expert advice for beginners on getting started * Strength exercises to practice at the gym or at home * Assumptions that may hold us back but shouldn't * When to expect results — and how to make progress"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-opyrightoffice",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-27",
+    "readTime": "3 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
+    "titleEn": "The president is now in charge of picking the head of the Copyright Office",
+    "titleVi": "The president is now in charge of picking the head of the Copyright Office",
+    "summaryVi": "President Trump attempted to fire Shira Perlmutter, the current Register of Copyrights and Director, U.S. Copyright Office, in 2025. She sued and got her job ba...",
+    "paragraphs": [
+      {
+        "en": "President Trump attempted to fire Shira Perlmutter, the current Register of Copyrights and Director, U.S. Copyright Office, in 2025. She sued and got her job back. Now, the president officially has the power to pick who sits in that position. Mariam Zuhaib/APhide caption",
+        "vi": "President Trump attempted to fire Shira Perlmutter, the current Register of Copyrights and Director, U.S. Copyright Office, in 2025. She sued and got her job back. Now, the president officially has the power to pick who sits in that position. Mariam Zuhaib/APhide caption"
+      },
+      {
+        "en": "Buried in that stopgap funding bill, which averted a government shutdown a few weeks back, was a small, but significant, tweak to the U.S. copyright system. The president will now directly pick who will lead the Copyright Office.",
+        "vi": "Buried in that stopgap funding bill, which averted a government shutdown a few weeks back, was a small, but significant, tweak to the U.S. copyright system. The president will now directly pick who will lead the Copyright Office."
+      },
+      {
+        "en": "The change actually stems from a shift in the leadership of the Library of Congress, which houses the U.S. Copyright Office. Back in 2025, President Trump fired then-Librarian of Congress, Carla Hayden. The move worried members of Congress enough that now, the Librarian of Congress will be appointed by members of Congress. This means the Register of Copyrights, which performs some executive branch functions, such as registering copyright claims, is now directly tied to the president.",
+        "vi": "The change actually stems from a shift in the leadership of the Library of Congress, which houses the U.S. Copyright Office. Back in 2025, President Trump fired then-Librarian of Congress, Carla Hayden. The move worried members of Congress enough that now, the Librarian of Congress will be appointed by members of Congress. This means the Register of Copyrights, which performs some executive branch functions, such as registering copyright claims, is now directly tied to the president."
+      },
+      {
+        "en": "An important bit of background – a few days after Trump fired Hayden, he also fired Shira Perlmutter, the Register of Copyrights. This happened on the heels of the office releasing a massive report on generative AI and Fair Use, which suggested that the way some generative AI training processes could constitute an infringement of copyrights. Perlmutter sued and got her job back, for now. This back-and-forth is why some copyright experts worry the change will alter the normally even-handed office.",
+        "vi": "An important bit of background – a few days after Trump fired Hayden, he also fired Shira Perlmutter, the Register of Copyrights. This happened on the heels of the office releasing a massive report on generative AI and Fair Use, which suggested that the way some generative AI training processes could constitute an infringement of copyrights. Perlmutter sued and got her job back, for now. This back-and-forth is why some copyright experts worry the change will alter the normally even-handed office."
+      },
+      {
+        "en": "There are a number of legal issues surrounding copyright and AI. One of the functions of the Copyright Office is to provide objective legal analysis on copyright law to lawmakers. \"Given the firing of the Librarian and the Register, the concern is that [the office] will be politicized and could lose its objectivity in the current administration,\" said copyright lawyer Eric Schwartz, who previously worked at the Copyright Office as acting general counsel.",
+        "vi": "There are a number of legal issues surrounding copyright and AI. One of the functions of the Copyright Office is to provide objective legal analysis on copyright law to lawmakers. \"Given the firing of the Librarian and the Register, the concern is that [the office] will be politicized and could lose its objectivity in the current administration,\" said copyright lawyer Eric Schwartz, who previously worked at the Copyright Office as acting general counsel."
+      },
+      {
+        "en": "The position will have to be confirmed by the Senate, according to the Copyright Office. Keith Kupferschmid is the president and CEO of the Copyright Alliance, which represents copyright holders such as authors and music publishers. He said the Senate provides a check on who the president nominates for the position, and should calm any worries of a blatantly pro-AI insider taking over the office. \"If those checks and balances work as they should, that shouldn't happen,\" he said. \"Honestly, this is new territory for all of us.\"",
+        "vi": "The position will have to be confirmed by the Senate, according to the Copyright Office. Keith Kupferschmid is the president and CEO of the Copyright Alliance, which represents copyright holders such as authors and music publishers. He said the Senate provides a check on who the president nominates for the position, and should calm any worries of a blatantly pro-AI insider taking over the office. \"If those checks and balances work as they should, that shouldn't happen,\" he said. \"Honestly, this is new territory for all of us.\""
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-27",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss",
+    "titleEn": "Cuba approves homegrown Alzheimer’s drug",
+    "titleVi": "Cuba approves homegrown Alzheimer’s drug",
+    "summaryVi": "NeuralCIM is approved as health system struggles under US fuel blockade....",
+    "paragraphs": [
+      {
+        "en": "NeuralCIM is approved as health system struggles under US fuel blockade.",
+        "vi": "NeuralCIM is approved as health system struggles under US fuel blockade."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-27",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
+    "titleEn": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
+    "titleVi": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
+    "summaryVi": "Yemeni forces, backed by the Saudi coalition, claim a series of attacks on Houthi targets....",
+    "paragraphs": [
+      {
+        "en": "Yemeni forces, backed by the Saudi coalition, claim a series of attacks on Houthi targets.",
+        "vi": "Yemeni forces, backed by the Saudi coalition, claim a series of attacks on Houthi targets."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-nfactoryblasts",
     "source": "NPR News",
     "sourceKey": "npr",
