@@ -1,5 +1,310 @@
 [
   {
+    "id": "bot-npr-lexesitsmuscle",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-27",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+    "titleEn": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+    "titleVi": "Các nhà lập pháp cảnh báo Trump không tấn công Cuba khi Mỹ phô trương sức mạnh",
+    "summaryVi": "Trẻ em chơi đùa qua một cửa hàng được trang trí bằng ông già Noel bơm hơi ở Havana, Cuba, Thứ Tư, ngày 23 tháng 12 năm 2026. Chú thích của Ramon Espinosa/APhide...",
+    "paragraphs": [
+      {
+        "en": "Children play past a store decorated with an inflatable Santa Claus in Havana, Cuba, Wednesday, Dec. 23, 2026. Ramon Espinosa/APhide caption",
+        "vi": "Trẻ em chơi đùa qua một cửa hàng được trang trí bằng ông già Noel bơm hơi ở Havana, Cuba, Thứ Tư, ngày 23 tháng 12 năm 2026. Chú thích của Ramon Espinosa/APhide"
+      },
+      {
+        "en": "WEST PALM BEACH, Fla. — As questions mount about a possible U.S. military intervention in Cuba, President Donald Trump has continued his extended holiday trip in Florida while repeating what he's said for months: \"We'll see what happens.\"",
+        "vi": "WEST PALM BEACH, Florida – Khi có nhiều câu hỏi về khả năng Mỹ can thiệp quân sự vào Cuba, Tổng thống Donald Trump đã tiếp tục chuyến đi nghỉ lễ kéo dài ở Florida trong khi lặp lại những gì ông đã nói trong nhiều tháng: “Chúng ta sẽ xem điều gì sẽ xảy ra”."
+      },
+      {
+        "en": "Scheduled to be away from the White House for 23 straight days — the longest stretch of either of his terms — Trump spent part of Christmas Day at his golf club in West Palm Beach. He was then spotted on its links on Saturday and returned to the club for hours on Sunday.",
+        "vi": "Theo lịch trình sẽ rời Nhà Trắng trong 23 ngày liên tiếp - khoảng thời gian dài nhất trong một trong hai nhiệm kỳ của ông - Trump đã dành một phần Ngày Giáng sinh tại câu lạc bộ chơi gôn của mình ở West Palm Beach. Sau đó, anh ấy được phát hiện trên các liên kết của nó vào thứ Bảy và quay trở lại câu lạc bộ hàng giờ vào Chủ nhật."
+      },
+      {
+        "en": "The president has stayed mostly out of sight as Democratic lawmakers — who take over majorities in both congressional chambers in days following sweeping midterm-election wins — have begun publicly warning the administration against military action.",
+        "vi": "Tổng thống hầu như không được chú ý khi các nhà lập pháp Đảng Dân chủ - những người chiếm đa số ở cả hai viện quốc hội trong những ngày sau chiến thắng vang dội trong cuộc bầu cử giữa nhiệm kỳ - đã bắt đầu công khai cảnh báo chính quyền không nên hành động quân sự."
+      },
+      {
+        "en": "\"The humanitarian crisis in Cuba must be addressed,\" New York Democratic Rep. Hakeem Jeffries, who is expected to become speaker when Democrats take over the House in January, posted on X. \"A war of aggression is not the answer.\"",
+        "vi": "“Cuộc khủng hoảng nhân đạo ở Cuba phải được giải quyết”, Hạ nghị sĩ đảng Dân chủ New York Hakeem Jeffries, người dự kiến ​​​​sẽ trở thành diễn giả khi đảng Dân chủ tiếp quản Hạ viện vào tháng 1, đăng trên X. “Một cuộc chiến tranh xâm lược không phải là câu trả lời”."
+      },
+      {
+        "en": "The U.S. military is conducting maritime and amphibious training exercises in the Caribbean Sea and has announced plans to send additional personnel and resources to the U.S. naval base at Guantanamo Bay.",
+        "vi": "Quân đội Hoa Kỳ đang tiến hành các cuộc tập trận huấn luyện hàng hải và đổ bộ ở Biển Caribe và đã công bố kế hoạch gửi thêm nhân sự và nguồn lực tới căn cứ hải quân Hoa Kỳ tại Vịnh Guantanamo."
+      },
+      {
+        "en": "Cuban President Miguel Díaz-Canel insists his country won't surrender, a less frightening threat since U.S. special operations forces killed 32 elite Cuban bodyguards while seizing Venezuelan President Nicolás Maduro in January — an operation Trump oversaw while at his Mar-a-Lago estate in Florida, like he is now.",
+        "vi": "Chủ tịch Cuba Miguel Díaz-Canel khẳng định đất nước của ông sẽ không đầu hàng, một mối đe dọa ít đáng sợ hơn kể từ khi lực lượng đặc nhiệm của Mỹ giết chết 32 vệ sĩ ưu tú của Cuba trong khi bắt giữ Tổng thống Venezuela Nicolás Maduro vào tháng 1 - một chiến dịch mà Trump giám sát khi ở khu bất động sản Mar-a-Lago của ông ở Florida, giống như hiện tại."
+      },
+      {
+        "en": "\"We are fully aware of the challenges we are facing and the latent danger of aggression against the country — a scenario for which we have been preparing — because there will be no surrender and no surprises here,\" Díaz-Canel said Saturday, according to the Communist Party newspaper Granma.",
+        "vi": "Theo tờ báo Granma của Đảng Cộng sản, Díaz-Canel cho biết hôm thứ Bảy: “Chúng tôi hoàn toàn nhận thức được những thách thức mà chúng tôi đang phải đối mặt và nguy cơ xâm lược đất nước tiềm ẩn – một kịch bản mà chúng tôi đã chuẩn bị – bởi vì sẽ không có sự đầu hàng và không có bất ngờ nào ở đây”."
+      },
+      {
+        "en": "Relations between the countries have reached their lowest point in decades since the Trump administration added sanctions to a decades-old commercial embargo and imposed sweeping energy and financial restrictions that have blocked nearly all oil imports to Cuba.",
+        "vi": "Mối quan hệ giữa hai nước đã đạt đến điểm thấp nhất trong nhiều thập kỷ kể từ khi chính quyền Trump bổ sung các biện pháp trừng phạt vào lệnh cấm vận thương mại kéo dài hàng thập kỷ và áp đặt các hạn chế tài chính và năng lượng sâu rộng nhằm ngăn chặn gần như toàn bộ hoạt động nhập khẩu dầu vào Cuba."
+      },
+      {
+        "en": "A man walks in front of the Capitol building while a newlywed couple has their photo taken in front of it in Havana, Friday, Dec. 4, 2026, after leaflets calling for free elections and free speech were dropped from the air. Ramon Espinosa/APhide caption",
+        "vi": "Một người đàn ông đi trước tòa nhà Capitol trong khi một cặp vợ chồng mới cưới chụp ảnh trước tòa nhà ở Havana, Thứ Sáu, ngày 4 tháng 12 năm 2026, sau khi tờ rơi kêu gọi bầu cử tự do và tự do ngôn luận được thả xuống từ trên không. Chú thích của Ramon Espinosa/APhide"
+      },
+      {
+        "en": "Authorities in the Dominican Republic on Saturday seized 70,000 gallons of diesel from a ship headed to Cuba — heeding the Trump administration threats on other countries not allowing fuel onto the island.",
+        "vi": "Các nhà chức trách ở Cộng hòa Dominica hôm thứ Bảy đã thu giữ 70.000 gallon dầu diesel từ một con tàu hướng tới Cuba - bất chấp lời đe dọa của chính quyền Trump đối với các quốc gia khác không cho phép nhiên liệu vào đảo."
+      },
+      {
+        "en": "Any military action would be the most direct confrontation between the U.S. and Cuba since the failed Bay of Pigs invasion in 1961. That saw 1,400 CIA-trained Cuban exiles attempt to topple Fidel Castro, whose forces crushed the incursion within three days.",
+        "vi": "Bất kỳ hành động quân sự nào cũng sẽ là cuộc đối đầu trực tiếp nhất giữa Mỹ và Cuba kể từ cuộc xâm lược Vịnh Con lợn thất bại năm 1961. Điều đó chứng kiến ​​1.400 người Cuba lưu vong do CIA huấn luyện cố gắng lật đổ Fidel Castro, lực lượng của ông đã đè bẹp cuộc tấn công trong vòng ba ngày."
+      },
+      {
+        "en": "U.S. and Cuban personnel also clashed on the Caribbean island of Grenada when American forces invaded in 1983. Dozens on both sides were killed.",
+        "vi": "Quân nhân Hoa Kỳ và Cuba cũng đụng độ trên đảo Grenada thuộc vùng Caribe khi lực lượng Mỹ xâm chiếm vào năm 1983. Hàng chục người của cả hai bên đã thiệt mạng."
+      },
+      {
+        "en": "Trump said Thursday that Cuba was \"a failed nation,\" repeating a similar line he's used for most of the year, and said again that Secretary of State Marco Rubio was speaking to Cuban leaders.",
+        "vi": "Trump hôm thứ Năm nói rằng Cuba là \"một quốc gia thất bại\", lặp lại một câu nói tương tự mà ông đã sử dụng trong hầu hết năm qua và nói lại rằng Ngoại trưởng Marco Rubio đang nói chuyện với các nhà lãnh đạo Cuba."
+      },
+      {
+        "en": "Rubio is the son of Cuban immigrants and hails from South Florida, the epicenter of the island's anti-communist exile community in the U.S.",
+        "vi": "Rubio là con trai của một người nhập cư Cuba và đến từ Nam Florida, trung tâm của cộng đồng lưu vong chống cộng trên đảo ở Hoa Kỳ."
+      },
+      {
+        "en": "President Donald Trump accompanied by Secretary of State Marco Rubio, right, speaks during a news conference at the G20 Summit in Doral, Fla., Tuesday, Dec. 15, 2026. Marta Lavandier/APhide caption",
+        "vi": "Tổng thống Donald Trump cùng với Ngoại trưởng Marco Rubio, phải, phát biểu trong cuộc họp báo tại Hội nghị thượng đỉnh G20 ở Doral, Fla., Thứ Ba, ngày 15 tháng 12 năm 2026. Marta Lavandier / APhide chú thích"
+      },
+      {
+        "en": "\"He speaks the language and he speaks the language in two ways — both language and attitude,\" Trump said. He also appeared to offer a new wrinkle, saying the U.S. doesn't want Cuba \"to have weapons.\"",
+        "vi": "Trump nói: “Ông ấy nói ngôn ngữ này và ông ấy nói ngôn ngữ đó theo hai cách – cả ngôn ngữ và thái độ”. Ông dường như cũng đưa ra một quan điểm mới, nói rằng Mỹ không muốn Cuba “có vũ khí”."
+      },
+      {
+        "en": "\"We don't want them to have military where there's any threat — even a small threat to the United States,\" he said, and that, \"They can't have anything that's even potentially offensive.\"",
+        "vi": "Ông nói: “Chúng tôi không muốn họ có quân đội ở nơi có bất kỳ mối đe dọa nào - ngay cả một mối đe dọa nhỏ đối với Hoa Kỳ,” và rằng, “Họ không thể có bất cứ thứ gì thậm chí có khả năng gây khó chịu.”"
+      },
+      {
+        "en": "\"We'll be seeing what happens with Cuba over the next period of time,\" Trump added.",
+        "vi": "Ông Trump nói thêm: “Chúng ta sẽ xem điều gì xảy ra với Cuba trong thời gian tới”."
+      },
+      {
+        "en": "He's frequently toggled between suggestions that Cuba's government is weak enough to fall on its own and openly musing that he may finally be the U.S. president to settle Washington's problems dating to Castro's 1959 revolution.",
+        "vi": "Ông thường xuyên chuyển đổi giữa các ý kiến ​​cho rằng chính phủ Cuba đủ yếu để tự sụp đổ và công khai suy nghĩ rằng cuối cùng ông có thể trở thành tổng thống Mỹ để giải quyết các vấn đề của Washington kể từ cuộc cách mạng năm 1959 của Castro."
+      },
+      {
+        "en": "The day before the U.S. war in Iran began in February, Trump praised the possibility of a \"friendly takeover of Cuba\" amid talks with Havana.",
+        "vi": "Một ngày trước khi cuộc chiến của Mỹ ở Iran bắt đầu vào tháng 2, ông Trump đã ca ngợi khả năng \"tiếp quản Cuba một cách thân thiện\" trong bối cảnh đàm phán với Havana."
+      },
+      {
+        "en": "By May, however, U.S. officials said the U.S. wasn't looking at imminent military action despite Trump's threats that \"Cuba is next.\" Subsequently, U.S. and Cuban officials said CIA Director John Ratcliffe met with Cuban officials including the grandson of the island's former president, Raúl Castro, during a high-level visit to the island.",
+        "vi": "Tuy nhiên, đến tháng 5, các quan chức Mỹ cho biết Mỹ không xem xét hành động quân sự sắp xảy ra bất chấp lời đe dọa của Trump rằng \"Cuba là đối tượng tiếp theo\". Sau đó, các quan chức Mỹ và Cuba cho biết Giám đốc CIA John Ratcliffe đã gặp các quan chức Cuba, trong đó có cháu trai của cựu chủ tịch hòn đảo, Raúl Castro, trong chuyến thăm cấp cao tới hòn đảo."
+      },
+      {
+        "en": "Fidel Castro ceded power to his younger brother Raúl Castro years before dying in 2016. Díaz-Canel succeeded the younger Castro as president in 2018.",
+        "vi": "Fidel Castro đã nhường lại quyền lực cho em trai Raúl Castro nhiều năm trước khi qua đời vào năm 2016. Díaz-Canel kế nhiệm Castro làm chủ tịch vào năm 2018."
+      },
+      {
+        "en": "Raúl Castro, 95, has been charged in a U.S. indictment with murder and other crimes for his alleged role in the downing of two civilian aircraft operated by Miami-based exiles in 1996 off the Cuban coast, charges seen by some as precursors to Maduro-style action against him.",
+        "vi": "Raúl Castro, 95 tuổi, đã bị buộc tội trong một bản cáo trạng của Hoa Kỳ về tội giết người và các tội danh khác vì vai trò bị cáo buộc của ông trong vụ bắn hạ hai máy bay dân sự do những người lưu vong có trụ sở tại Miami điều hành ngoài khơi bờ biển Cuba vào năm 1996, những cáo buộc được một số người coi là báo trước cho hành động kiểu Maduro chống lại ông."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-27",
+    "readTime": "6 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+    "titleEn": "Serbia’s student-backed Saicic projected to win presidential election",
+    "titleVi": "Saicic được sinh viên ủng hộ của Serbia dự kiến ​​​​sẽ giành chiến thắng trong cuộc bầu cử tổng thống",
+    "summaryVi": "_Chiến thắng sẽ củng cố lợi ích của phong trào do sinh viên lãnh đạo ở Serbia, phong trào đã đánh bại đảng của Aleksandar Vucic vào tháng 10._...",
+    "paragraphs": [
+      {
+        "en": "_Victory would cement gains by Serbia’s student-led movement, which defeated Aleksandar Vucic’s party in October._",
+        "vi": "_Chiến thắng sẽ củng cố lợi ích của phong trào do sinh viên lãnh đạo ở Serbia, phong trào đã đánh bại đảng của Aleksandar Vucic vào tháng 10._"
+      },
+      {
+        "en": "Radomir Saicic, a chemistry professor backed by Serbia’s student-led political movement, is on course to win the country’s presidential election with 83.7 percent of the vote, pollster Crta said on Sunday.",
+        "vi": "Radomir Saicic, một giáo sư hóa học được phong trào chính trị do sinh viên lãnh đạo ở Serbia ủng hộ, đang trên đường giành chiến thắng trong cuộc bầu cử tổng thống nước này với 83,7% phiếu bầu, nhà thăm dò Crta cho biết hôm Chủ nhật."
+      },
+      {
+        "en": "The result would mean Saicic comfortably exceeds the 50 percent threshold needed to avoid a run-off.",
+        "vi": "Kết quả có nghĩa là Saicic thoải mái vượt quá ngưỡng 50% cần thiết để tránh bị loại."
+      },
+      {
+        "en": "list of 2 items * list 1 of 2What to expect as Serbia heads to key presidential election? * list 2 of 2Serbia heads to presidential polls in shadow of deadly factory blasts",
+        "vi": "danh sách 2 mục * danh sách 1 trên 2 Điều gì sẽ xảy ra khi Serbia tiến tới cuộc bầu cử tổng thống quan trọng? * danh sách 2 trong số 2Serbia tiến hành bầu cử tổng thống sau vụ nổ nhà máy chết người"
+      },
+      {
+        "en": "end of list Saicic, 65, faced outgoing Interior Minister Ivica Dacic, whose Socialist Party was a longtime coalition partner of former President Aleksandar Vucic, and businessman Bogoljub Karic, another former ally of Vucic.",
+        "vi": "Cuối danh sách Saicic, 65 tuổi, phải đối mặt với Bộ trưởng Nội vụ sắp mãn nhiệm Ivica Dacic, người có Đảng Xã hội là đối tác liên minh lâu năm của cựu Tổng thống Aleksandar Vucic và doanh nhân Bogoljub Karic, một đồng minh cũ khác của Vucic."
+      },
+      {
+        "en": "Vucic resigned in September to pursue a return to the premiership, but his Serbian Progressive Party (SNS) suffered a heavy defeat in October’s parliamentary elections and boycotted Sunday’s election.",
+        "vi": "Vucic từ chức vào tháng 9 để theo đuổi việc trở lại vị trí thủ tướng, nhưng Đảng Tiến bộ Serbia (SNS) của ông đã thất bại nặng nề trong cuộc bầu cử quốc hội vào tháng 10 và tẩy chay cuộc bầu cử hôm Chủ nhật."
+      },
+      {
+        "en": "Nearly 25 percent of eligible voters had cast ballots by 4pm (15:00 GMT), according to election authorities cited by The Associated Press (AP) news agency.",
+        "vi": "Theo cơ quan bầu cử được hãng tin AP trích dẫn, gần 25% cử tri đủ điều kiện đã bỏ phiếu trước 4 giờ chiều (15:00 GMT)."
+      },
+      {
+        "en": "Serbia’s president commands the armed forces and nominates prime ministers, although executive power rests largely with the government.",
+        "vi": "Tổng thống Serbia chỉ huy các lực lượng vũ trang và đề cử thủ tướng, mặc dù quyền hành pháp phần lớn nằm trong tay chính phủ."
+      },
+      {
+        "en": "A new administration led by former central bank governor Dejan Soskic is expected to take office in January.",
+        "vi": "Chính quyền mới do cựu thống đốc ngân hàng trung ương Dejan Soskic lãnh đạo dự kiến ​​sẽ nhậm chức vào tháng 1."
+      },
+      {
+        "en": "All three presidential candidates suspended campaigning after explosions at a munitions factory in Baric, near the capital, Belgrade, killed at least 20 people and left hundreds homeless on December 12.",
+        "vi": "Cả ba ứng cử viên tổng thống đều đình chỉ vận động tranh cử sau vụ nổ tại nhà máy sản xuất đạn dược ở Baric, gần thủ đô Belgrade, khiến ít nhất 20 người thiệt mạng và hàng trăm người mất nhà cửa hôm 12/12."
+      },
+      {
+        "en": "The AP reported on Wednesday, citing a Western government official and another person familiar with the matter, that the United States and allied intelligence agencies suspected Russian sabotage.",
+        "vi": "AP đưa tin hôm thứ Tư, trích dẫn một quan chức chính phủ phương Tây và một người khác quen thuộc với vấn đề này, rằng Hoa Kỳ và các cơ quan tình báo đồng minh nghi ngờ Nga phá hoại."
+      },
+      {
+        "en": "Moscow has denied involvement, and Serbian authorities have yet to establish the cause of the explosions.",
+        "vi": "Moscow đã phủ nhận sự liên quan và chính quyền Serbia vẫn chưa xác định được nguyên nhân gây ra vụ nổ."
+      },
+      {
+        "en": "Serbia, a candidate for European Union membership, has maintained close ties with Russia and resisted imposing sanctions on Moscow over its war in Ukraine.",
+        "vi": "Serbia, một ứng cử viên trở thành thành viên Liên minh châu Âu, đã duy trì mối quan hệ chặt chẽ với Nga và chống lại việc áp đặt các biện pháp trừng phạt đối với Moscow vì cuộc chiến ở Ukraine."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics",
+      "society"
+    ],
+    "date": "2026-12-27",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
+    "titleEn": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
+    "titleVi": "Trump đe dọa lệnh cấm chuyển tiền của Mỹ để ngăn chặn những kẻ lừa đảo Somali bị cáo buộc",
+    "summaryVi": "Tổng thống Hoa Kỳ Donald Trump đã đe dọa cấm chuyển tiền tới Somalia, đẩy mạnh chiến dịch của chính quyền ông chống lại cộng đồng người Mỹ gốc Somalia....",
+    "paragraphs": [
+      {
+        "en": "United States President Donald Trump has threatened to ban money transfers to Somalia, ratcheting up his administration’s campaign against the Somali American community.",
+        "vi": "Tổng thống Hoa Kỳ Donald Trump đã đe dọa cấm chuyển tiền tới Somalia, đẩy mạnh chiến dịch của chính quyền ông chống lại cộng đồng người Mỹ gốc Somalia."
+      },
+      {
+        "en": "In a Truth Social post on Sunday, Trump signalled he would soon issue an executive order to restrict funds sent to Somalia. He also renewed his attacks against members of the Somali American community, whom he previously characterised as “fraudsters” predisposed to crime.",
+        "vi": "Trong một bài đăng trên Truth Social vào Chủ nhật, Trump báo hiệu rằng ông sẽ sớm ban hành lệnh hành pháp nhằm hạn chế số tiền gửi đến Somalia. Anh ta cũng tiếp tục tấn công các thành viên của cộng đồng người Mỹ gốc Somali, những người mà trước đây anh ta mô tả là “những kẻ lừa đảo” có xu hướng phạm tội."
+      },
+      {
+        "en": "list of 4 items * list 1 of 4Rubio clears way to deport Somali refugees without permanent residence * list 2 of 4Trump admin moves to deport Somali refugees: Why has it raised alarm? * list 3 of 4US says all Somali refugees must leave by February 15 or face deportation * list 4 of 4US judge halts Trump administration’s bid to expel Somali refugees",
+        "vi": "danh sách 4 mục * danh sách 1 trong số 4Rubio dọn đường để trục xuất những người tị nạn Somali không có hộ khẩu thường trú * danh sách 2 trong số 4 mục do chính quyền Trump chuyển sang trục xuất những người tị nạn Somali: Tại sao nó lại gây ra cảnh báo? * danh sách 3 trong số 4US nói rằng tất cả người tị nạn Somali phải rời đi trước ngày 15 tháng 2 nếu không sẽ bị trục xuất * danh sách 4 trong số 4 thẩm phán Hoa Kỳ ngăn chặn nỗ lực trục xuất người tị nạn Somali của chính quyền Trump"
+      },
+      {
+        "en": "end of list “To stop these scammers, and protect American National Security, I am directing my Administration to institute a BAN on these money transfers from the United States to Somalia known as ‘remittances’,” the president wrote.",
+        "vi": "cuối danh sách “Để ngăn chặn những kẻ lừa đảo này và bảo vệ An ninh Quốc gia Hoa Kỳ, tôi đang chỉ đạo Chính quyền của mình ban hành lệnh cấm đối với các khoản chuyển tiền này từ Hoa Kỳ đến Somalia được gọi là ‘chuyển tiền’,” tổng thống viết."
+      },
+      {
+        "en": "The post also named Trump’s predecessor, former US President Joe Biden, as being responsible for allowing Somali immigrants to steal billions of dollars in welfare funds.",
+        "vi": "Bài viết cũng nêu tên người tiền nhiệm của Trump, cựu Tổng thống Mỹ Joe Biden, là người chịu trách nhiệm cho việc cho phép người nhập cư Somali ăn cắp hàng tỷ USD quỹ phúc lợi."
+      },
+      {
+        "en": "In the past, Trump has repeatedly cited a welfare fraud scandal in Minnesota, the state with the largest Somali population, as evidence of wrongdoing among the entire community.",
+        "vi": "Trong quá khứ, Trump đã nhiều lần viện dẫn vụ bê bối gian lận phúc lợi ở Minnesota, bang có dân số Somali đông nhất, làm bằng chứng về hành vi sai trái của toàn thể cộng đồng."
+      },
+      {
+        "en": "“Biden and the Democrats imported hundreds of thousands of Somali SCAMMERS into our Country who have looted BILLIONS in Welfare Dollars from the American People, and who are sending this money back to Somalia where it routinely winds up in the hands of criminals, terrorists, and radical jihadists,” Trump wrote on Sunday.",
+        "vi": "“Biden và Đảng Dân chủ đã nhập hàng trăm nghìn KẺ LỪA ĐẢO Somali vào Đất nước chúng ta, những kẻ đã cướp đi HÀNG TỶ đô la phúc lợi từ Người dân Mỹ và đang gửi số tiền này trở lại Somalia, nơi số tiền này thường xuyên rơi vào tay bọn tội phạm, khủng bố và thánh chiến cực đoan,” Trump viết hôm Chủ nhật."
+      },
+      {
+        "en": "The proposed ban on remittances — the funds immigrants send abroad, often to families and loved ones — is part of a wider broadside under Trump against Somali people in the US.",
+        "vi": "Đề xuất cấm chuyển tiền - số tiền mà người nhập cư gửi ra nước ngoài, thường là cho gia đình và người thân - là một phần trong chiến dịch rộng rãi hơn dưới thời Trump chống lại người Somali ở Mỹ."
+      },
+      {
+        "en": "Over the course of his second presidency, Trump has repeatedly smeared Somalis as “garbage” who “contribute nothing” to the US.",
+        "vi": "Trong suốt nhiệm kỳ tổng thống thứ hai của mình, Trump đã nhiều lần bôi nhọ người Somalia là “rác rưởi”, những người “không đóng góp được gì” cho Mỹ."
+      },
+      {
+        "en": "“I don’t want them in our country, I’ll be honest with you,” Trump said in December 2025. “We don’t want them in our country. Let them go back to where they came from.”",
+        "vi": "\"Tôi không muốn họ ở đất nước của chúng tôi, tôi thành thật mà nói với bạn\", Trump nói vào tháng 12 năm 2025. \"Chúng tôi không muốn họ ở đất nước của chúng tôi. Hãy để họ quay trở lại nơi họ đã xuất phát.\""
+      },
+      {
+        "en": "His attacks on the Somali American community have been coupled with a push to increase immigrant expulsions from the US. Trump, who took office for a second term last year, has pledged to conduct the largest domestic deportation operation in US history.",
+        "vi": "Các cuộc tấn công của ông nhằm vào cộng đồng người Mỹ gốc Somali đi đôi với nỗ lực gia tăng trục xuất người nhập cư khỏi Mỹ. Trump, người nhậm chức nhiệm kỳ thứ hai vào năm ngoái, đã cam kết tiến hành hoạt động trục xuất nội địa lớn nhất trong lịch sử Hoa Kỳ."
+      },
+      {
+        "en": "Get instant alerts and updates based on your interests. Be the first to know when big stories happen.",
+        "vi": "Nhận thông báo và cập nhật tức thì dựa trên sở thích của bạn. Hãy là người đầu tiên biết khi nào những câu chuyện lớn xảy ra."
+      },
+      {
+        "en": "On December 18, his administration issued a directive to revoke the refugee status of more than 4,400 Somalis without permanent residency, paving the way for their mass expulsion.",
+        "vi": "Vào ngày 18 tháng 12, chính quyền của ông đã ban hành chỉ thị thu hồi quy chế tị nạn của hơn 4.400 người Somali không có nơi thường trú, mở đường cho việc trục xuất hàng loạt họ."
+      },
+      {
+        "en": "To justify the refugees’ removal, Secretary of State Marco Rubio referenced a seldom-used section of the Immigration and Nationality Act (INA) that allows his office to remove immigrants who pose “serious adverse foreign policy consequences” to the US.",
+        "vi": "Để biện minh cho việc trục xuất người tị nạn, Ngoại trưởng Marco Rubio đã đề cập đến một phần hiếm khi được sử dụng trong Đạo luật Nhập cư và Quốc tịch (INA) cho phép văn phòng của ông trục xuất những người nhập cư gây ra “hậu quả chính sách đối ngoại bất lợi nghiêm trọng” đối với Hoa Kỳ."
+      },
+      {
+        "en": "He did not cite any supporting intelligence or data to illustrate the alleged foreign policy consequences.",
+        "vi": "Ông không trích dẫn bất kỳ thông tin tình báo hoặc dữ liệu hỗ trợ nào để minh họa những hậu quả chính sách đối ngoại bị cáo buộc."
+      },
+      {
+        "en": "The US State Department, however, has framed the deportations as necessary in order to “preserve limited public benefits for those who have established their entitlement to them”. It also argued that Somalia posed a “persistent terrorist threat” to the US.",
+        "vi": "Tuy nhiên, Bộ Ngoại giao Hoa Kỳ đã coi việc trục xuất là cần thiết nhằm “duy trì các lợi ích công cộng hạn chế cho những người đã xác lập quyền được hưởng chúng”. Họ cũng lập luận rằng Somalia gây ra “mối đe dọa khủng bố dai dẳng” đối với Mỹ."
+      },
+      {
+        "en": "On Wednesday, Homeland Security Secretary Markwayne Mullin gave Somali nationals with refugee status until February 15 to leave the US voluntarily.",
+        "vi": "Hôm thứ Tư, Bộ trưởng An ninh Nội địa Markwayne Mullin đã cho phép các công dân Somalia có quy chế tị nạn đến ngày 15 tháng 2 để tự nguyện rời khỏi Hoa Kỳ."
+      },
+      {
+        "en": "He offered them $3,000 and a free flight home, or else they would face the prospect of “immediate deportation and removal” after the cut-off date.",
+        "vi": "Anh ta đề nghị cho họ 3.000 đô la và một chuyến bay về nhà miễn phí, nếu không họ sẽ phải đối mặt với viễn cảnh “trục xuất và trục xuất ngay lập tức” sau ngày giới hạn."
+      },
+      {
+        "en": "On Thursday, a federal judge in Massachusetts temporarily blocked the expulsion bid through January 8, in order to give the court time to consider an emergency lawsuit.",
+        "vi": "Hôm thứ Năm, một thẩm phán liên bang ở Massachusetts đã tạm thời chặn đề nghị trục xuất cho đến ngày 8 tháng 1, để cho tòa án có thời gian xem xét một vụ kiện khẩn cấp."
+      },
+      {
+        "en": "Three advocacy groups — African Communities Together, the International Institute of New England and Church World Service — brought the lawsuit, calling the effort to deport refugees “brazen, cruel, and patently unlawful”.",
+        "vi": "Ba nhóm vận động – Cộng đồng Châu Phi cùng nhau, Viện Quốc tế New England và Dịch vụ Giáo hội Thế giới – đã khởi kiện, gọi nỗ lực trục xuất người tị nạn là “trơ trẽn, tàn nhẫn và rõ ràng là bất hợp pháp”."
+      },
+      {
+        "en": "They also argued that the Somali refugees were lawfully admitted after exhaustive security screenings.",
+        "vi": "Họ cũng lập luận rằng những người tị nạn Somali đã được tiếp nhận hợp pháp sau khi kiểm tra an ninh toàn diện."
+      },
+      {
+        "en": "Any attempt to expel them based on their nationality would run afoul of the 1980 Refugee Act, as well as the equal protection clause of the US Constitution, according to the lawsuit.",
+        "vi": "Theo vụ kiện, mọi nỗ lực trục xuất họ dựa trên quốc tịch của họ sẽ vi phạm Đạo luật Tị nạn năm 1980, cũng như điều khoản bảo vệ bình đẳng của Hiến pháp Hoa Kỳ."
+      },
+      {
+        "en": "Somalia has been mired in overlapping conflicts since the collapse of its central government in 1991. Since 2007, al-Shabab, an al-Qaeda offshoot, has waged a protracted armed campaign against the Somali government.",
+        "vi": "Somalia đã sa lầy trong các cuộc xung đột chồng chéo kể từ khi chính quyền trung ương sụp đổ vào năm 1991. Kể từ năm 2007, al-Shabab, một nhánh của al-Qaeda, đã tiến hành một chiến dịch vũ trang kéo dài chống lại chính phủ Somali."
+      },
+      {
+        "en": "As a result of the instability and fighting, Somalia has been gripped by a series of humanitarian crises, including famine.",
+        "vi": "Do tình trạng bất ổn và giao tranh, Somalia đã phải hứng chịu một loạt cuộc khủng hoảng nhân đạo, trong đó có nạn đói."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-bbc-Satcampaignrss",
     "source": "BBC News",
     "sourceKey": "bbc",
