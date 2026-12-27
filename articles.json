@@ -1,5 +1,169 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-27",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+    "titleEn": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+    "titleVi": "Đại sứ Mỹ nói chế độ Cuba đang 'run rẩy' khi hoạt động quân sự thu hút sự chú ý",
+    "summaryVi": "Đại sứ Mỹ tại Liên Hợp Quốc cho biết chế độ Cuba đang \"run rẩy\" và \"mất chỗ đứng\"....",
+    "paragraphs": [
+      {
+        "en": "The US ambassador to the UN has said Cuba's regime is \"shaky\" and \"losing its footing\".",
+        "vi": "Đại sứ Mỹ tại Liên Hợp Quốc cho biết chế độ Cuba đang \"run rẩy\" và \"mất chỗ đứng\"."
+      },
+      {
+        "en": "Mike Waltz said on Saturday the country was \"the most diplomatically isolated that it has ever been\", as speculation grows that US President Donald Trump's administration is considering taking military action to topple the communist government there.",
+        "vi": "Mike Waltz hôm thứ Bảy cho biết đất nước này \"bị cô lập về mặt ngoại giao nhất từ ​​trước đến nay\", khi ngày càng có nhiều đồn đoán rằng chính quyền của Tổng thống Mỹ Donald Trump đang xem xét thực hiện hành động quân sự để lật đổ chính quyền cộng sản ở đó."
+      },
+      {
+        "en": "The US military said it was conducting \"maritime and amphibious training events\" in the Caribbean, including near Guantanamo Bay. A US Navy warship was also spotted off the coast of Cuba this week.",
+        "vi": "Quân đội Mỹ cho biết họ đang tiến hành “các sự kiện huấn luyện hàng hải và đổ bộ” ở vùng biển Caribe, bao gồm cả gần Vịnh Guantanamo. Một tàu chiến của Hải quân Mỹ cũng được phát hiện ngoài khơi Cuba trong tuần này."
+      },
+      {
+        "en": "Cuban President Miguel Díaz-Canel said his country would not surrender in the face of \"the latent danger of aggression\".",
+        "vi": "Chủ tịch Cuba Miguel Díaz-Canel cho biết đất nước của ông sẽ không đầu hàng trước \"nguy cơ xâm lược tiềm ẩn\"."
+      },
+      {
+        "en": "Footage verified by Reuters shows the USS Hershel \"Woody\" Williams about 7.5 miles (12km) off the coast of the eastern tip of Cuba as of Thursday morning. It was filmed by a cruise ship passenger.",
+        "vi": "Đoạn phim được Reuters xác minh cho thấy tàu USS Hershel \"Woody\" Williams cách bờ biển mũi phía đông của Cuba khoảng 7,5 dặm (12km) tính đến sáng thứ Năm. Nó được quay bởi một hành khách trên tàu du lịch."
+      },
+      {
+        "en": "The BBC confirmed via satellite firm Kpler that a vessel matching the warship's description was at that location at that time. It said the ship was last seen just after 23:00 on Friday to the south-east of Guantanamo Bay.",
+        "vi": "BBC xác nhận thông qua công ty vệ tinh Kpler rằng một con tàu phù hợp với mô tả của tàu chiến đã có mặt tại địa điểm đó vào thời điểm đó. Nó cho biết con tàu được nhìn thấy lần cuối chỉ sau 23:00 ngày thứ Sáu ở phía đông nam Vịnh Guantanamo."
+      },
+      {
+        "en": "A spokesperson for US Southern Command told the BBC that activity in the region was part of ongoing training events.",
+        "vi": "Người phát ngôn của Bộ Tư lệnh miền Nam Hoa Kỳ nói với BBC rằng hoạt động trong khu vực là một phần của các sự kiện huấn luyện đang diễn ra."
+      },
+      {
+        "en": "This included \"maritime interdiction, personnel recovery, casualty evacuation, among other activities that strengthen the ability of US forces to operate across a range of maritime and amphibious operations against all hemispheric threats\", it said.",
+        "vi": "Điều này bao gồm \"ngăn chặn hàng hải, phục hồi nhân sự, sơ tán thương vong, trong số các hoạt động khác nhằm tăng cường khả năng hoạt động của lực lượng Mỹ trên một loạt các hoạt động hàng hải và đổ bộ chống lại tất cả các mối đe dọa ở bán cầu\", nó nói."
+      },
+      {
+        "en": "The Miami Herald also reported that more than a dozen US Air Force aerial refuelling tankers flew to Florida on Friday and Saturday.",
+        "vi": "Tờ Miami Herald cũng đưa tin hơn chục máy bay tiếp nhiên liệu trên không của Không quân Mỹ đã bay tới Florida vào thứ Sáu và thứ Bảy."
+      },
+      {
+        "en": "Trump has repeatedly suggested possible military action in Cuba since returning to office and the successful capture of Venezuelan President Nicolás Maduro in a raid in January.",
+        "vi": "Trump đã nhiều lần đề xuất hành động quân sự có thể xảy ra ở Cuba kể từ khi trở lại nhiệm sở và bắt giữ thành công Tổng thống Venezuela Nicolás Maduro trong một cuộc đột kích vào tháng 1."
+      },
+      {
+        "en": "Earlier this week, he said he would review whether military action was required and make a decision \"over the next couple of weeks\".",
+        "vi": "Đầu tuần này, ông cho biết sẽ xem xét liệu có cần thực hiện hành động quân sự hay không và đưa ra quyết định “trong vài tuần tới”."
+      },
+      {
+        "en": "The Trump administration argues the Caribbean nation - just 90 miles (145km) south of Florida - is a national security threat to the US.",
+        "vi": "Chính quyền Trump lập luận rằng quốc gia Caribe - chỉ cách Florida 90 dặm (145 km) về phía nam - là mối đe dọa an ninh quốc gia đối với Mỹ."
+      },
+      {
+        "en": "Cuba's economy woes have been exacerbated by a US \"maximum pressure\" campaign that has included sanctions and an effective oil blockade since January.",
+        "vi": "Những khó khăn về kinh tế của Cuba đã trở nên trầm trọng hơn do chiến dịch \"gây áp lực tối đa\" của Mỹ, bao gồm các biện pháp trừng phạt và phong tỏa dầu mỏ hiệu quả kể từ tháng 1."
+      },
+      {
+        "en": "Much of Cuba's energy relied heavily on Venezuelan imports that have dried up since Maduro's capture, with many other shipments blocked by the US. This has caused nationwide rolling blackouts and worsened food and medicine shortages.",
+        "vi": "Phần lớn năng lượng của Cuba phụ thuộc nhiều vào hàng nhập khẩu của Venezuela vốn đã cạn kiệt kể từ khi ông Maduro bị bắt, cùng với nhiều chuyến hàng khác bị Mỹ chặn. Điều này đã gây ra tình trạng mất điện luân phiên trên toàn quốc và tình trạng thiếu lương thực và thuốc men ngày càng trầm trọng."
+      },
+      {
+        "en": "On Saturday, the Dominican Republic announced that it had seized 70,000 gallons of diesel that had been headed to Cuba with the help of US inspectors.",
+        "vi": "Hôm thứ Bảy, Cộng hòa Dominica thông báo họ đã thu giữ 70.000 gallon dầu diesel được vận chuyển đến Cuba với sự hỗ trợ của các thanh tra Hoa Kỳ."
+      },
+      {
+        "en": "\"The mythology, the fake propaganda on which it's sustained itself for nearly seven decades is crumbling and falling apart before the eyes of the world,\" Waltz, the incoming White House press secretary, said in the video posted on social media on Saturday.",
+        "vi": "Waltz, thư ký báo chí sắp tới của Nhà Trắng, cho biết trong video đăng trên mạng xã hội hôm thứ Bảy: “Thần thoại, tuyên truyền giả mạo mà nó đã duy trì trong gần bảy thập kỷ đang sụp đổ và sụp đổ trước mắt thế giới”."
+      },
+      {
+        "en": "Cuban President Díaz-Canel was quoted by state-owned news outlet Granma the same day as saying: \"We are fully aware of the challenges we are facing and the latent danger of aggression against the country - a scenario for which we have been preparing - because there will be no surrender and no surprises here.\"",
+        "vi": "Chủ tịch Cuba Díaz-Canel được hãng tin nhà nước Granma dẫn lời cùng ngày nói: \"Chúng tôi hoàn toàn nhận thức được những thách thức mà chúng tôi đang phải đối mặt và nguy cơ xâm lược tiềm ẩn đối với đất nước - một kịch bản mà chúng tôi đã chuẩn bị - bởi vì sẽ không có sự đầu hàng và không có bất ngờ nào ở đây.\""
+      },
+      {
+        "en": "Cuba's ambassador to the UN, Ernesto Soberón Guzmán, told CBS News, the BBC's US news partner, on Thursday that his country was prepared for potential US military action.",
+        "vi": "Đại sứ Cuba tại Liên Hợp Quốc, Ernesto Soberón Guzmán, nói với CBS News, đối tác tin tức Hoa Kỳ của BBC, hôm thứ Năm rằng đất nước của ông đã chuẩn bị cho hành động quân sự tiềm tàng của Hoa Kỳ."
+      },
+      {
+        "en": "\"The US government needs to understand that Cuba is an independent country and sovereign country, and they don't have the right to tell us what we have to do,\" he said.",
+        "vi": "Ông nói: “Chính phủ Mỹ cần hiểu rằng Cuba là một quốc gia độc lập và có chủ quyền, và họ không có quyền yêu cầu chúng tôi phải làm gì”."
+      },
+      {
+        "en": "Relations between Cuba and the US showed signs of thawing earlier in the year, with the two engaging in several rounds of talks and the CIA director visiting Havana to discuss security concerns.",
+        "vi": "Mối quan hệ giữa Cuba và Mỹ có dấu hiệu tan băng vào đầu năm, khi hai bên tham gia nhiều vòng đàm phán và giám đốc CIA đến thăm Havana để thảo luận về các vấn đề an ninh."
+      },
+      {
+        "en": "Trump said last week: \"I don't want to be talking about toppling a regime or anybody else right now, but there are some that are going to topple. They're not going to have a choice but to topple.\"",
+        "vi": "Trump đã nói vào tuần trước: \"Tôi không muốn nói về việc lật đổ một chế độ hoặc bất kỳ ai khác vào lúc này, nhưng có một số chế độ sẽ bị lật đổ. Họ sẽ không có lựa chọn nào khác ngoài việc lật đổ.\""
+      },
+      {
+        "en": "US Secretary of State Marco Rubio, a Cuban-American, called Havana a \"failed state\" that \"has to change\".",
+        "vi": "Ngoại trưởng Mỹ Marco Rubio, người Mỹ gốc Cuba, gọi Havana là “quốc gia thất bại” và “phải thay đổi”."
+      },
+      {
+        "en": "While other Cuban-Americans have welcomed the prospect of regime change, some US lawmakers have cautioned against potential military action.",
+        "vi": "Trong khi những người Mỹ gốc Cuba khác hoan nghênh viễn cảnh thay đổi chế độ, một số nhà lập pháp Hoa Kỳ lại cảnh báo về hành động quân sự tiềm tàng."
+      },
+      {
+        "en": "Senator Bill Cassidy, a Republican from Louisiana, argued that the Trump administration had made \"zero effort\" to prove Cuba was a risk to national security and said he wanted any pre-emptive attack to be approved by Congress.",
+        "vi": "Thượng nghị sĩ Bill Cassidy, đảng viên Đảng Cộng hòa từ Louisiana, lập luận rằng chính quyền Trump đã \"không nỗ lực\" để chứng minh Cuba là một mối nguy đối với an ninh quốc gia và cho biết ông muốn bất kỳ cuộc tấn công phủ đầu nào đều phải được Quốc hội thông qua."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-27",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss",
+    "titleEn": "Tracking the US warship spotted off Cuba",
+    "titleVi": "Theo dõi tàu chiến Mỹ phát hiện ngoài khơi Cuba",
+    "summaryVi": "Vào ngày 24 và 25 tháng 12, Al Jazeera đã theo dõi tàu USS Hershel 'Woody' Williams khi nó tiếp cận bờ biển Cuba....",
+    "paragraphs": [
+      {
+        "en": "On December 24 and 25, Al Jazeera tracked the USS Hershel 'Woody' Williams as it approached the Cuban coast.",
+        "vi": "Vào ngày 24 và 25 tháng 12, Al Jazeera đã theo dõi tàu USS Hershel 'Woody' Williams khi nó tiếp cận bờ biển Cuba."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-27",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
+    "titleEn": "Israeli forces bombard several areas of southern Syria",
+    "titleVi": "Lực lượng Israel ném bom một số khu vực ở miền nam Syria",
+    "summaryVi": "Cuộc pháo kích của Israel khiến một trạm bơm cung cấp nước cho 15.000 người không hoạt động được....",
+    "paragraphs": [
+      {
+        "en": "Israeli shelling puts a pumping station that supplies 15,000 people with water out of service.",
+        "vi": "Cuộc pháo kích của Israel khiến một trạm bơm cung cấp nước cho 15.000 người không hoạt động được."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-rsagingmontana",
     "source": "NPR News",
     "sourceKey": "npr",
