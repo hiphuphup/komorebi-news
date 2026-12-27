@@ -4,6 +4,154 @@
     "source": "BBC News",
     "sourceKey": "bbc",
     "topics": [
+      "politics"
+    ],
+    "date": "2026-12-27",
+    "readTime": "7 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+    "titleVi": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+    "summaryVi": "At least 31 Israeli police officers have been injured in new clashes with anti-government protesters in Tel Aviv, police say....",
+    "paragraphs": [
+      {
+        "en": "At least 31 Israeli police officers have been injured in new clashes with anti-government protesters in Tel Aviv, police say.",
+        "vi": "At least 31 Israeli police officers have been injured in new clashes with anti-government protesters in Tel Aviv, police say."
+      },
+      {
+        "en": "Police used stun grenades as hundreds of right-wing demonstrators broke through security perimeters onto the city's main Ayalon Highway on Saturday. The police said 29 \"rioters\" were arrested.",
+        "vi": "Police used stun grenades as hundreds of right-wing demonstrators broke through security perimeters onto the city's main Ayalon Highway on Saturday. The police said 29 \"rioters\" were arrested."
+      },
+      {
+        "en": "Meanwhile, Israel's Magen David Adom (MDA) ambulance service said it treated 123 people, including 37 police.",
+        "vi": "Meanwhile, Israel's Magen David Adom (MDA) ambulance service said it treated 123 people, including 37 police."
+      },
+      {
+        "en": "Former Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.",
+        "vi": "Former Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted."
+      },
+      {
+        "en": "Eisenkot said he supported Israelis' right to protest but warned a clear line must be drawn between legitimate rallies and \"dangerous, false incitement\".",
+        "vi": "Eisenkot said he supported Israelis' right to protest but warned a clear line must be drawn between legitimate rallies and \"dangerous, false incitement\"."
+      },
+      {
+        "en": "\"So far, 31 police officers have been injured and 29 rioters arrested,\"Israeli police wrote on X late on Saturday.",
+        "vi": "\"So far, 31 police officers have been injured and 29 rioters arrested,\"Israeli police wrote on X late on Saturday."
+      },
+      {
+        "en": "The police added: \"We will continue to allow everyone to make their voices heard and exercise their right to protest, but we will not allow violence, harm to police officers or endangerment of human life.\"",
+        "vi": "The police added: \"We will continue to allow everyone to make their voices heard and exercise their right to protest, but we will not allow violence, harm to police officers or endangerment of human life.\""
+      },
+      {
+        "en": "The MDA was later quoted by Israeli media as saying its responders had treated 123 people.",
+        "vi": "The MDA was later quoted by Israeli media as saying its responders had treated 123 people."
+      },
+      {
+        "en": "It added that 74 of them - including 23 police officers - required further hospital treatment. The other 49 people - including 14 officers - were treated on site.",
+        "vi": "It added that 74 of them - including 23 police officers - required further hospital treatment. The other 49 people - including 14 officers - were treated on site."
+      },
+      {
+        "en": "In the past few weeks Israel has seen a number of anti-government street protests, which often turned violent. Last weekend protests in Tel Aviv saw more than 30 people taken to hospital, including 13 police officers, and dozens of protesters arrested.",
+        "vi": "In the past few weeks Israel has seen a number of anti-government street protests, which often turned violent. Last weekend protests in Tel Aviv saw more than 30 people taken to hospital, including 13 police officers, and dozens of protesters arrested."
+      },
+      {
+        "en": "Netanyahu has described such rallies against Eisenkot's coalition government - formed last month with the support of Arab parties - as a \"fight\" for their home and identity, adding that the government should have a \"solid Jewish majority\".",
+        "vi": "Netanyahu has described such rallies against Eisenkot's coalition government - formed last month with the support of Arab parties - as a \"fight\" for their home and identity, adding that the government should have a \"solid Jewish majority\"."
+      },
+      {
+        "en": "Eisenkot called for calm after recent violence against Arab people and asked his opposition to \"act responsibly\".",
+        "vi": "Eisenkot called for calm after recent violence against Arab people and asked his opposition to \"act responsibly\"."
+      },
+      {
+        "en": "Netanyahu, Israel's longest serving prime minister who still commands wide support in the country, has become an increasingly divisive figure among Israelis over the past four years.",
+        "vi": "Netanyahu, Israel's longest serving prime minister who still commands wide support in the country, has become an increasingly divisive figure among Israelis over the past four years."
+      },
+      {
+        "en": "Eisenkot's election is seen by many - both inside Israel and outside it - as a moment of significant change.",
+        "vi": "Eisenkot's election is seen by many - both inside Israel and outside it - as a moment of significant change."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-27",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
+    "titleEn": "Could Sudan’s eastern front trigger a wider regional conflict?",
+    "titleVi": "Could Sudan’s eastern front trigger a wider regional conflict?",
+    "summaryVi": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation....",
+    "paragraphs": [
+      {
+        "en": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
+        "vi": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-27",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+    "titleEn": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+    "titleVi": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+    "summaryVi": "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport....",
+    "paragraphs": [
+      {
+        "en": "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.",
+        "vi": "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-toryempirehtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-27",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
+    "titleEn": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
+    "titleVi": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
+    "summaryVi": "Secretary of State Marco Rubio promotes the conservative idea that Western nations can act only if they take pride in their histories of conquest and expansion....",
+    "paragraphs": [
+      {
+        "en": "Secretary of State Marco Rubio promotes the conservative idea that Western nations can act only if they take pride in their histories of conquest and expansion.",
+        "vi": "Secretary of State Marco Rubio promotes the conservative idea that Western nations can act only if they take pride in their histories of conquest and expansion."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
       "society"
     ],
     "date": "2026-12-27",
