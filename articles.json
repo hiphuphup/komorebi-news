@@ -1,5 +1,101 @@
 [
   {
+    "id": "bot-npr-rsagingmontana",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-27",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
+    "titleEn": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
+    "titleVi": "Các triệu chứng sa sút trí tuệ có thể gây ra khủng hoảng tâm thần. Hệ thống chăm sóc sức khỏe chưa được chuẩn bị",
+    "summaryVi": "Sa sút trí tuệ gây ra các vấn đề về trí nhớ nhưng cũng có thể bao gồm các triệu chứng tâm thần gây nguy hiểm cho bệnh nhân hoặc người khác. Hệ thống chăm sóc sứ...",
+    "paragraphs": [
+      {
+        "en": "Dementia causes memory problems, but can also include psychiatric symptoms that endanger the patient or others. Healthcare systems aren't prepared to treat these complex, aging patients.",
+        "vi": "Sa sút trí tuệ gây ra các vấn đề về trí nhớ nhưng cũng có thể bao gồm các triệu chứng tâm thần gây nguy hiểm cho bệnh nhân hoặc người khác. Hệ thống chăm sóc sức khỏe chưa được chuẩn bị để điều trị cho những bệnh nhân già, phức tạp này."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-27",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss",
+    "titleEn": "Why have US lawmakers warned Trump over attacking Cuba?",
+    "titleVi": "Tại sao các nhà lập pháp Mỹ cảnh báo Trump về việc tấn công Cuba?",
+    "summaryVi": "Lời đe dọa của Trump gây ra phản ứng dữ dội khi các nhà lập pháp cảnh báo về các hành động vi hiến tiềm ẩn mà không có sự chấp thuận của Quốc hội....",
+    "paragraphs": [
+      {
+        "en": "Trump's threat draws backlash as lawmakers warn of potential unconstitutional actions without Congress approval.",
+        "vi": "Lời đe dọa của Trump gây ra phản ứng dữ dội khi các nhà lập pháp cảnh báo về các hành động vi hiến tiềm ẩn mà không có sự chấp thuận của Quốc hội."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-27",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/sports/2026/12/27/mohamed-salah-trabzonspor-turkiye-star-power-lasting-gains?traffic_source=rss",
+    "titleEn": "Trabzonspor and Salah: Can the team and its city harness his star power?",
+    "titleVi": "Trabzonspor và Salah: Liệu đội bóng và thành phố của họ có thể khai thác được sức mạnh ngôi sao của anh ấy không?",
+    "summaryVi": "Trabzon đang thu hút sự chú ý sau khi Mohamed Salah đến và thành phố đang cố gắng đảm bảo lợi ích lâu dài....",
+    "paragraphs": [
+      {
+        "en": "Trabzon is basking in the attention after Mohamed Salah's arrival, and the city is trying to ensure lasting gains.",
+        "vi": "Trabzon đang thu hút sự chú ý sau khi Mohamed Salah đến và thành phố đang cố gắng đảm bảo lợi ích lâu dài."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-iawarworldhtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "tech"
+    ],
+    "date": "2026-12-27",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
+    "titleEn": "How Ukraine Is Fighting Russia Around the World",
+    "titleVi": "Ukraine đang chống lại Nga trên khắp thế giới như thế nào",
+    "summaryVi": "Điều động lực lượng đặc biệt, đội máy bay không người lái và công nghệ, Ukraine đã mở nhiều mặt trận chống lại Nga từ châu Phi đến Trung Đông....",
+    "paragraphs": [
+      {
+        "en": "Dispatching special forces, drone teams and technology, Ukraine has opened multiple fronts against Russia from Africa to the Middle East.",
+        "vi": "Điều động lực lượng đặc biệt, đội máy bay không người lái và công nghệ, Ukraine đã mở nhiều mặt trận chống lại Nga từ châu Phi đến Trung Đông."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-ildingstrength",
     "source": "NPR News",
     "sourceKey": "npr",
