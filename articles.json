@@ -1,5 +1,226 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-27",
+    "readTime": "10 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Hezbollah's top military commander targeted in air strike, Israel says",
+    "titleVi": "Israel cho biết chỉ huy quân sự hàng đầu của Hezbollah là mục tiêu trong cuộc không kích",
+    "summaryVi": "* Trang chủ * Tin tức * Thể thao * Trái đất * Câu chuyện * Cuộc sống công việc * Du lịch * Văn hóa * Tương lai * Âm nhạc * TV * Thời tiết * Âm thanh...",
+    "paragraphs": [
+      {
+        "en": "* Home * News * Sport * Earth * Reel * Worklife * Travel * Culture * Future * Music * TV * Weather * Sounds",
+        "vi": "* Trang chủ * Tin tức * Thể thao * Trái đất * Câu chuyện * Cuộc sống công việc * Du lịch * Văn hóa * Tương lai * Âm nhạc * TV * Thời tiết * Âm thanh"
+      },
+      {
+        "en": "* Home * Climate * World * US & Canada * UK * Business * Tech * Science * Entertainment & Arts * Health",
+        "vi": "* Trang chủ * Khí hậu * Thế giới * Hoa Kỳ & Canada * Vương quốc Anh * Kinh doanh * Công nghệ * Khoa học * Giải trí & Nghệ thuật * Sức khỏe"
+      },
+      {
+        "en": "Bilal Abu Issa was targeted in an area south of Beirut, the Israeli military says",
+        "vi": "Quân đội Israel cho biết Bilal Abu Issa bị nhắm mục tiêu ở khu vực phía nam Beirut"
+      },
+      {
+        "en": "The Israeli military says it has targeted Hezbollah's top military commander in an air strike south of Beirut.",
+        "vi": "Quân đội Israel cho biết họ đã nhắm mục tiêu vào chỉ huy quân sự hàng đầu của Hezbollah trong một cuộc không kích ở phía nam Beirut."
+      },
+      {
+        "en": "The Israel Defense Forces (IDF) believes Bilal Abu Issa, the Iran-backed Shia Islamist group's chief of staff, was killed, according to Israeli media reports.",
+        "vi": "Truyền thông Israel đưa tin Lực lượng Phòng vệ Israel (IDF) tin rằng Bilal Abu Issa, tham mưu trưởng của nhóm Hồi giáo Shia được Iran hậu thuẫn, đã bị giết."
+      },
+      {
+        "en": "In a social media post, the IDF said it had struck Abu Issa \"at a hideout in the Mount Lebanon area in order to remove an immediate threat\".",
+        "vi": "Trong một bài đăng trên mạng xã hội, IDF cho biết họ đã tấn công Abu Issa \"tại một nơi ẩn náu ở khu vực Núi Lebanon nhằm loại bỏ mối đe dọa trước mắt\"."
+      },
+      {
+        "en": "The strike marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot replaced Benjamin Netanyahu as prime minister earlier this month.",
+        "vi": "Cuộc tấn công đánh dấu cuộc tấn công quan trọng nhất của Israel nhằm vào Hezbollah kể từ khi Gadi Eisenkot thay thế Benjamin Netanyahu làm thủ tướng hồi đầu tháng này."
+      },
+      {
+        "en": "If his death is confirmed, Abu Issa would be the third Hezbollah military chief to have been killed by Israel since October 2023, when Hezbollah began firing at Israeli positions in what it said was in support of Palestinians in Gaza.",
+        "vi": "Nếu cái chết của anh ta được xác nhận, Abu Issa sẽ là chỉ huy quân sự thứ ba của Hezbollah bị Israel giết kể từ tháng 10 năm 2023, khi Hezbollah bắt đầu bắn vào các vị trí của Israel nhằm hỗ trợ người Palestine ở Gaza."
+      },
+      {
+        "en": "A ceasefire was agreed in November 2024, but fighting resumed in March this year when Hezbollah launched rockets into Israel in retaliation for the killing of Iran's supreme leader in an Israeli strike at the start of the US-Israeli war against Iran.",
+        "vi": "Lệnh ngừng bắn đã được thống nhất vào tháng 11 năm 2024, nhưng giao tranh lại tiếp tục vào tháng 3 năm nay khi Hezbollah phóng tên lửa vào Israel để trả thù việc giết chết nhà lãnh đạo tối cao của Iran trong một cuộc tấn công của Israel khi bắt đầu cuộc chiến tranh Mỹ-Israel chống lại Iran."
+      },
+      {
+        "en": "Israel, Lebanon and the US agreed a ceasefire framework in June providing for Hezbollah's disarmament and the gradual withdrawal of Israeli forces from southern Lebanon as the Lebanese army takes control.",
+        "vi": "Israel, Lebanon và Mỹ đã đồng ý một khuôn khổ ngừng bắn vào tháng 6 nhằm giải trừ vũ khí của Hezbollah và rút dần lực lượng Israel khỏi miền nam Lebanon khi quân đội Lebanon nắm quyền kiểm soát."
+      },
+      {
+        "en": "However, Hezbollah has rejected the plan, and Israeli forces continue to occupy dozens of towns and villages in southern Lebanon while carrying out strikes on what they say are Hezbollah fighters, weapons and infrastructure.",
+        "vi": "Tuy nhiên, Hezbollah đã bác bỏ kế hoạch này và lực lượng Israel tiếp tục chiếm đóng hàng chục thị trấn và làng mạc ở miền nam Lebanon trong khi thực hiện các cuộc tấn công vào những gì họ cho là máy bay chiến đấu, vũ khí và cơ sở hạ tầng của Hezbollah."
+      },
+      {
+        "en": "At least 4,390 people have been killed in Israeli attacks in Lebanon since March, including 660 children and women, according to the Lebanese health ministry, whose figures do not differentiate between combatants and civilians.",
+        "vi": "Theo Bộ Y tế Lebanon, ít nhất 4.390 người đã thiệt mạng trong các cuộc tấn công của Israel ở Lebanon kể từ tháng 3, trong đó có 660 trẻ em và phụ nữ."
+      },
+      {
+        "en": "Israeli authorities say at least 41 Israeli soldiers and one civilian military contractor have been killed during combat operations in Lebanon, while two civilians have been killed by Hezbollah attacks in Israel and a third civilian has been killed by Israeli shellfire.",
+        "vi": "Chính quyền Israel cho biết ít nhất 41 binh sĩ Israel và một nhà thầu quân sự dân sự đã thiệt mạng trong các hoạt động chiến đấu ở Lebanon, trong khi hai thường dân thiệt mạng trong các cuộc tấn công của Hezbollah ở Israel và một thường dân thứ ba thiệt mạng do đạn pháo của Israel."
+      },
+      {
+        "en": "* Hezbollah says it is launching political campaign to defend its existence",
+        "vi": "* Hezbollah cho biết họ đang phát động chiến dịch chính trị để bảo vệ sự tồn tại của mình"
+      },
+      {
+        "en": "* 0:58 Is Russia trying to provoke Nato with actions in Finland? 00:00:58, play video Is Russia trying to provoke Nato with actions in Finland? * 1:22 Russia strikes Kyiv as Christmas ceasefire ends. 00:01:22, play video Russia strikes Kyiv as Christmas ceasefire ends * 0:28 Why have Christmas Day temperatures been so high? 00:00:28, play video Why have Christmas Day temperatures been so high? * 0:58 King: New technology has potential for 'tremendous good' and 'great harm' 00:00:58, play video King: New technology has potential for 'tremendous good' and 'great harm' * 1:21 Why does Christmas dinner make you sleepy? 00:01:21, play video Why does Christmas dinner make you sleepy? * 0:53 Know your rights for returning unwanted gifts. 00:00:53, play video Know your rights for returning unwanted gifts * 1:05'Why I'm in Antarctica with 1,000 penguins for Christmas' 00:01:05, play video'Why I'm in Antarctica with 1,000 penguins for Christmas' * 1:01 Could a temperature record be broken this Christmas? 00:01:01, play video Could a temperature record be broken this Christmas? * 1:13 The artistic magic behind the Christmas Gruffalo. 00:01:13, play video The artistic magic behind the Christmas Gruffalo * 1:20 Trainee guide dogs build their skills at the panto. 00:01:20, play video Trainee guide dogs build their skills at the panto * 0:17 Australian mountains see summer snow on Christmas Eve. 00:00:17, play video Australian mountains see summer snow on Christmas Eve * 0:46 What does the real nativity church look like inside? 00:00:46, play video What does the real nativity church look like inside? * 1:05 Why are people spending the holidays alone? 00:01:05, play video Why are people spending the holidays alone? * 0:50 Christmas Eve supermoon set to light up sky. 00:00:50, play video Christmas Eve supermoon set to light up sky * 1:36'It's wrong my son's killer has been protected' 00:01:36, play video'It's wrong my son's killer has been protected'",
+        "vi": "* 0:58 Nga đang cố khiêu khích NATO bằng hành động ở Phần Lan? 00:00:58, phát video Nga đang cố khiêu khích NATO bằng hành động ở Phần Lan? * 1:22 Nga tấn công Kyiv khi lệnh ngừng bắn Giáng sinh kết thúc. 00:01:22, phát video Nga tấn công Kyiv khi lệnh ngừng bắn Giáng sinh kết thúc * 0:28 Tại sao nhiệt độ ngày Giáng sinh lại cao như vậy? 00:00:28, phát video Tại sao nhiệt độ ngày Giáng sinh lại cao như vậy? * 0:58 King: Công nghệ mới có tiềm năng 'cực tốt' và 'tác hại lớn' 00:00:58, phát video King: Công nghệ mới có tiềm năng 'cực tốt' và 'tác hại lớn' * 1:21 Tại sao bữa tối Giáng sinh lại khiến bạn buồn ngủ? 00:01:21, phát video Tại sao bữa tối Giáng sinh lại khiến bạn buồn ngủ? * 0:53 Biết quyền của bạn khi trả lại những món quà không mong muốn. 00:00:53, phát video Biết quyền của bạn khi trả lại những món quà không mong muốn * 1:05'Tại sao tôi đến Nam Cực với 1.000 con chim cánh cụt vào dịp Giáng sinh' 00:01:05, phát video'Tại sao tôi lại ở Nam Cực với 1.000 con chim cánh cụt vào dịp Giáng sinh' * 1:01 Kỷ lục nhiệt độ có thể bị phá vỡ vào Giáng sinh này không? 00:01:01, phát video Kỷ lục nhiệt độ có thể bị phá vỡ vào Giáng sinh này? * 1:13 Phép thuật nghệ thuật đằng sau Gruffalo Giáng sinh. 00:01:13, phát video Phép thuật nghệ thuật đằng sau Lễ Giáng sinh Gruffalo * 1:20 Chó dẫn đường cho học viên xây dựng kỹ năng tại panto. 00:01:20, phát video Chó dẫn đường tập sự rèn luyện kỹ năng tại panto * 0:17 Những ngọn núi ở Úc ngắm tuyết mùa hè vào đêm Giáng sinh. 00:00:17, phát video Những ngọn núi ở Úc nhìn thấy tuyết mùa hè vào đêm Giáng sinh * 0:46 Bên trong nhà thờ Chúa Giáng sinh thực sự trông như thế nào? 00:00:46, phát video Nhà thờ Chúa Giáng Sinh thật sự trông như thế nào bên trong? * 1:05 Tại sao mọi người lại dành kỳ nghỉ lễ một mình? 00:01:05, phát video Tại sao mọi người lại dành kỳ nghỉ lễ một mình? * 0:50 Đêm Giáng sinh, siêu trăng sẽ sáng rực trên bầu trời. 00:00:50, phát video Siêu trăng đêm Giáng sinh thắp sáng bầu trời * 1:36'Sai rồi, kẻ giết con trai tôi đã được bảo vệ' 00:01:36, phát video'Sai rồi, kẻ giết con trai tôi đã được bảo vệ'"
+      },
+      {
+        "en": "* Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+        "vi": "* Phần Lan cáo buộc Nga vi phạm không phận mới, vài ngày sau khi bắn hạ tên lửa bị nghi ngờ"
+      },
+      {
+        "en": "* Heavy rain and strong winds sweep in on Boxing Day * The top books to look out for in 2027 * Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala? * Squeezable, stretchable… and hard to get hold of - the year of the squishy * Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds * The ice swimmer who lost her tolerance to cold... and then found it again * UK sees one of its mildest Christmas Days on record * A huge dinner, secret Santa and... penguins: How I'm spending Christmas in Antarctica * Royal Watch: Get the latest royal stories and analysis with Sean Coughlan’s weekly newsletter",
+        "vi": "* Mưa lớn và gió mạnh ập đến trong Ngày tặng quà * Những cuốn sách đáng chú ý nhất năm 2027 * Câu đố của năm 2026, Phần 2: Ca sĩ đeo mặt nạ bí ẩn tại Met Gala là ai? * Có thể bóp được, có thể co dãn… và khó nắm bắt - năm của sự yếu đuối * Vụ đặt cược của Canada để biến Thác Niagara thành Las Vegas ở phía bắc phải đối mặt với nhiều khó khăn * Vận động viên bơi lội trên băng đã mất khả năng chịu lạnh... và sau đó lại tìm thấy nó * Vương quốc Anh chứng kiến ​​một trong những Ngày Giáng sinh ôn hòa nhất được ghi nhận * Một bữa tối hoành tráng, ông già Noel bí mật và... chim cánh cụt: Tôi trải qua Giáng sinh ở Nam Cực như thế nào * Royal Watch: Nhận những câu chuyện và phân tích mới nhất về hoàng gia cùng với bản tin hàng tuần của Sean Coughlan"
+      },
+      {
+        "en": "* First Look: Doctor Foster returns on New Year's Day * Brand-new audio comedy series by Richard Curtis starring Bill Nighy * First look: It's beginning to look a lot like Traitors * Paul Sinha tests his guests on all the new things we learned in 2026",
+        "vi": "* Cái nhìn đầu tiên: Bác sĩ Foster trở lại vào ngày đầu năm mới * Loạt phim hài âm thanh hoàn toàn mới của Richard Curtis với sự tham gia của Bill Nighy * Cái nhìn đầu tiên: Nó bắt đầu trông rất giống Những kẻ phản bội * Paul Sinha kiểm tra các vị khách của mình về tất cả những điều mới mà chúng tôi đã học được vào năm 2026"
+      },
+      {
+        "en": "1. 1Harry Potter HBO show streamed by 2.7m fans in UK as Christmas Day viewing falls on TV channels 2. 2US ambassador says Cuba's regime is 'shaky' as military activity draws attention 3. 3Rare 'wave clouds' captured along Antrim coast on Christmas Day 4. 4Finland accuses Russia of new airspace violation, days after shooting down suspected missile 5. 5Fire crews called after Royal Navy warship HMS Glasgow takes on water 6. 6Double killer investigated over new assault claims 7. 7Hezbollah's top military commander targeted in air strike, Israel says 8. 8From backstabbing to books - Rachel Duffy a year on from Traitors win 9. 9Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire 10. 10Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
+        "vi": "1. 1Chương trình Harry Potter của HBO được 2,7 triệu người hâm mộ ở Anh phát trực tuyến khi lượt xem Ngày Giáng sinh rơi vào các kênh truyền hình 2. 2 Đại sứ Mỹ nói rằng chế độ Cuba đang 'run rẩy' khi hoạt động quân sự thu hút sự chú ý 3. 3 'Những đám mây sóng' hiếm hoi được chụp dọc theo bờ biển Antrim vào Ngày Giáng sinh 4. 4 Phần Lan cáo buộc Nga vi phạm không phận mới, vài ngày sau khi bắn hạ tên lửa bị nghi ngờ 5. 5 Đội cứu hỏa được gọi sau khi tàu chiến HMS Glasgow của Hải quân Hoàng gia Anh tiếp cận mặt nước 6. 6Kẻ giết người kép đã điều tra về các tuyên bố về vụ tấn công mới 7. 7Chỉ huy quân sự hàng đầu của Hezbollah bị nhắm mục tiêu trong cuộc không kích, Israel cho biết 8. 8Từ đâm sau lưng đến sách - Rachel Duffy một năm sau khi Kẻ phản bội giành chiến thắng 9. 9Zelensky cảnh báo về các cuộc tấn công 'quy mô lớn' tiềm tàng của Nga trước lệnh ngừng bắn tiếp theo 10. 10Câu đố của năm 2026, Phần 2: Ca sĩ đeo mặt nạ bí ẩn này tại Met Gala là ai?"
+      },
+      {
+        "en": "* Terms of Use * About the BBC * Privacy Policy * Cookies * Accessibility Help * Parental Guidance * Contact the BBC * Careers * BBC emails for you * Advertise with us",
+        "vi": "* Điều khoản sử dụng * Giới thiệu về BBC * Chính sách bảo mật * Cookie * Trợ giúp về khả năng truy cập * Hướng dẫn của phụ huynh * Liên hệ với BBC * Nghề nghiệp * Email BBC dành cho bạn * Quảng cáo với chúng tôi"
+      },
+      {
+        "en": "Copyright © 2026 BBC. The BBC is not responsible for the content of external sites. Read about our approach to external linking.",
+        "vi": "Bản quyền © 2026 BBC. BBC không chịu trách nhiệm về nội dung của các trang bên ngoài. Đọc về cách tiếp cận của chúng tôi với liên kết bên ngoài."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-terwinterstorm",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-27",
+    "readTime": "6 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
+    "titleEn": "Nor'easter could disrupt travel as millions head home after Christmas",
+    "titleVi": "Nor'easter có thể làm gián đoạn việc đi lại khi hàng triệu người về nhà sau Giáng sinh",
+    "summaryVi": "Một người đi bộ cầm ô băng qua đường gần Quảng trường Thời đại vào ngày 24 tháng 12 năm 2026, ở New York. Chú thích của Yuki Iwamura/APhide...",
+    "paragraphs": [
+      {
+        "en": "A pedestrian with an umbrella crosses the street near Times Square on Dec. 24, 2026, in New York. Yuki Iwamura/APhide caption",
+        "vi": "Một người đi bộ cầm ô băng qua đường gần Quảng trường Thời đại vào ngày 24 tháng 12 năm 2026, ở New York. Chú thích của Yuki Iwamura/APhide"
+      },
+      {
+        "en": "Another round of storms could cause travel chaos as millions head home after the holidays, forecasters warn, just days after severe weather disrupted travel across the U.S.",
+        "vi": "Các nhà dự báo cảnh báo một đợt bão khác có thể gây ra sự hỗn loạn trong việc đi lại khi hàng triệu người đổ về nhà sau kỳ nghỉ lễ, chỉ vài ngày sau khi thời tiết khắc nghiệt làm gián đoạn việc đi lại trên khắp nước Mỹ."
+      },
+      {
+        "en": "A powerful nor'easter will bring heavy rain and inland snow to parts of the Mid-Atlantic and the Northeast regions starting Sunday night, according to the National Weather Service. Flood watches have been issued for parts of the Carolinas up along the East Coast through Maine until Tuesday, with some places expected to see at least 3 inches of rain. Wind gusts over 40 mph are also expected and could lead to beach erosion along the East Coast.",
+        "vi": "Theo Cơ quan Thời tiết Quốc gia, một cơn bão nor'easter mạnh sẽ mang theo mưa lớn và tuyết nội địa đến các khu vực Trung Đại Tây Dương và Đông Bắc bắt đầu từ tối Chủ nhật. Cảnh báo lũ lụt đã được ban hành cho các khu vực của Carolinas dọc theo Bờ Đông qua Maine cho đến thứ Ba, với một số nơi dự kiến ​​​​sẽ có lượng mưa ít nhất 3 inch. Dự kiến ​​cũng sẽ có gió giật với vận tốc trên 40 dặm/giờ và có thể dẫn đến xói mòn bãi biển dọc Bờ Đông."
+      },
+      {
+        "en": "Marc Chenard, a meteorologist with the National Weather Service, said the main impacts from the storm system will be very wet conditions.",
+        "vi": "Marc Chenard, nhà khí tượng học của Cơ quan Thời tiết Quốc gia, cho biết tác động chính của hệ thống bão sẽ là điều kiện rất ẩm ướt."
+      },
+      {
+        "en": "\"We'll have heavy rain along coastal areas, strong winds as well, potentially some coastal flooding, maybe even some river and flash flooding, and then the snow,\" Chenard told NPR. \"It's a relatively warm system, so for snow, you're going to have to probably be up there in northern New England, upstate New York, into northern New England to get any more significant snowfall with this.\"",
+        "vi": "Chenard nói với NPR: “Chúng ta sẽ có mưa lớn dọc các khu vực ven biển, gió mạnh, có khả năng xảy ra lũ lụt ven biển, thậm chí có thể xảy ra lũ sông và lũ quét, sau đó là tuyết”. \"Đó là một hệ thống tương đối ấm áp, vì vậy để có tuyết, bạn có thể phải đến đó ở phía bắc New England, ngoại ô New York, vào phía bắc New England để có được lượng tuyết rơi đáng kể hơn trong đợt này.\""
+      },
+      {
+        "en": "The storm is set to occur nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the U.S. that left thousands without power and upended travel.",
+        "vi": "Cơn bão dự kiến ​​​​sẽ xảy ra gần ba ngày sau khi các cơn bão mang theo mưa lớn và tình trạng giống như bão tuyết đến các vùng của Hoa Kỳ khiến hàng nghìn người mất điện và việc đi lại bị gián đoạn."
+      },
+      {
+        "en": "More than 8,200 flights in the U.S. were delayed on Christmas Eve, according to the flight tracking site FlightAware.com. More than 1,400 flights were cancelled.",
+        "vi": "Theo trang web theo dõi chuyến bay FlightAware.com, hơn 8.200 chuyến bay ở Mỹ đã bị hoãn vào đêm Giáng sinh. Hơn 1.400 chuyến bay bị hủy."
+      },
+      {
+        "en": "Some communities around Seattle were still without power Saturday after being battered by back-to-back storms with rain, gusty winds and heavy snow that grounded flights.",
+        "vi": "Một số cộng đồng xung quanh Seattle vẫn bị mất điện vào thứ Bảy sau khi bị các cơn bão liên tiếp kèm theo mưa, gió giật và tuyết rơi dày đặc khiến các chuyến bay phải dừng hoạt động."
+      },
+      {
+        "en": "In New York, where there was heavy rain and high winds into Christmas, New York Gov. Kathy Hochul on Saturday morning warned those in the storm's path to monitor local forecasts and be prepared to adjust travel plans.",
+        "vi": "Tại New York, nơi có mưa lớn và gió lớn vào dịp Giáng sinh, Thống đốc New York Kathy Hochul vào sáng thứ Bảy đã cảnh báo những người đi trên đường đi của bão nên theo dõi dự báo địa phương và chuẩn bị điều chỉnh kế hoạch du lịch."
+      },
+      {
+        "en": "\"New Yorkers are no strangers to winter weather, but back-to-back storms pose their own risks that should be taken seriously,\" Hochul said in a statement. \"If you're traveling home after the holiday, make sure your vehicle is packed with emergency supplies, take it slow and leave yourself extra time to get to your destination, and, if possible, avoid travel during the worst of the weather.\"",
+        "vi": "Hochul cho biết trong một tuyên bố: “Người dân New York không xa lạ gì với thời tiết mùa đông, nhưng những cơn bão liên tiếp gây ra những rủi ro riêng cần được xem xét nghiêm túc”. “Nếu bạn về nhà sau kỳ nghỉ, hãy đảm bảo rằng phương tiện của bạn chứa đầy đồ dùng khẩn cấp, đi chậm lại và dành thêm thời gian để đến đích và nếu có thể, hãy tránh di chuyển trong thời tiết xấu nhất.”"
+      },
+      {
+        "en": "More than 121 million Americans are expected to travel between Dec. 23 and Jan. 3 for the holidays – the majority by car, according to AAA. Sunday, Monday, and Jan. 3 will be the busiest days for travelers going through TSA checkpoints, according to the agency.",
+        "vi": "Theo AAA, hơn 121 triệu người Mỹ dự kiến ​​sẽ đi du lịch từ ngày 23 tháng 12 đến ngày 3 tháng 1 để nghỉ lễ – phần lớn bằng ô tô. Theo cơ quan này, Chủ nhật, thứ Hai và ngày 3 tháng 1 sẽ là những ngày bận rộn nhất đối với du khách khi đi qua các trạm kiểm soát TSA."
+      },
+      {
+        "en": "On the West Coast, which has been hit with heavy rain and snow, a system will move in on Monday that could bring more rain along the coast and snow in higher elevations, Chenard said. The bigger concern for the West, he said, is a series of Pacific storms that are expected to bring heavy snow and flooding, including across parts of California, later next week.",
+        "vi": "Chenard cho biết, ở Bờ Tây, nơi hứng chịu mưa lớn và tuyết, một hệ thống sẽ di chuyển vào thứ Hai có thể mang lại nhiều mưa hơn dọc theo bờ biển và tuyết ở những vùng cao hơn. Ông nói, mối lo ngại lớn hơn đối với phương Tây là một loạt cơn bão ở Thái Bình Dương dự kiến ​​sẽ mang theo tuyết dày và lũ lụt, bao gồm khắp các khu vực của California, vào cuối tuần tới."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-27",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
+    "titleEn": "Arab bus driver attacked by group of yeshiva Jews",
+    "titleVi": "Tài xế xe buýt Ả Rập bị nhóm người Do Thái Yeshiva tấn công",
+    "summaryVi": "Một tài xế xe buýt người Ả Rập đã bị thương sau khi bị tấn công tại một khu định cư bất hợp pháp của Israel hôm thứ Bảy....",
+    "paragraphs": [
+      {
+        "en": "An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday.",
+        "vi": "Một tài xế xe buýt người Ả Rập đã bị thương sau khi bị tấn công tại một khu định cư bất hợp pháp của Israel hôm thứ Bảy."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics",
+      "society"
+    ],
+    "date": "2026-12-27",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
+    "titleEn": "Dominican Republic seizes Cuba-bound fuel shipment",
+    "titleVi": "Cộng hòa Dominica tịch thu lô hàng nhiên liệu đi Cuba",
+    "summaryVi": "Chính quyền Dominica tịch thu dầu diesel từ tàu treo cờ Comoros với sự giúp đỡ của hai cơ quan chính phủ Hoa Kỳ....",
+    "paragraphs": [
+      {
+        "en": "Dominican authorities confiscate diesel from Comoros-flagged vessel with help from two US government agencies.",
+        "vi": "Chính quyền Dominica tịch thu dầu diesel từ tàu treo cờ Comoros với sự giúp đỡ của hai cơ quan chính phủ Hoa Kỳ."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-aljazeera-afficsourcerss",
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
