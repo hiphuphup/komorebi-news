@@ -1,5 +1,53 @@
 [
   {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-27",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
+    "titleEn": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+    "titleVi": "Ethiopia khẳng định 'RSF không tiến hành cuộc tấn công từ lãnh thổ Ethiopia'",
+    "summaryVi": "Cố vấn Bộ trưởng phụ trách các vấn đề Đông Phi của Ethiopia phủ nhận lực lượng RSF đã tiến hành các cuộc tấn công từ lãnh thổ Ethiopia....",
+    "paragraphs": [
+      {
+        "en": "Ethiopia’s Minister Advisor for East African Affairs, denies RSF forces launched attacks from Ethiopian territory.",
+        "vi": "Cố vấn Bộ trưởng phụ trách các vấn đề Đông Phi của Ethiopia phủ nhận lực lượng RSF đã tiến hành các cuộc tấn công từ lãnh thổ Ethiopia."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-27",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+    "titleEn": "Ebola cases soar to 14,000 in DR Congo",
+    "titleVi": "Số ca mắc Ebola tăng vọt lên 14.000 ở CHDC Congo",
+    "summaryVi": "Một sự gia tăng mạnh mẽ so với những con số của ngày hôm trước và là con số mới nhất trong đợt bùng phát Ebola phát triển nhanh nhất của đất nước....",
+    "paragraphs": [
+      {
+        "en": "A sharp surge from the previous day's numbers and the latest in the country's fastest-growing Ebola outbreak.",
+        "vi": "Một sự gia tăng mạnh mẽ so với những con số của ngày hôm trước và là con số mới nhất trong đợt bùng phát Ebola phát triển nhanh nhất của đất nước."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-ttackinlebanon",
     "source": "NPR News",
     "sourceKey": "npr",
