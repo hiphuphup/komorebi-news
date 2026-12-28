@@ -1,5 +1,78 @@
 [
   {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-28",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
+    "titleEn": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+    "titleVi": "75.000 người Palestine thiệt mạng trong cuộc chiến diệt chủng của Israel ở Gaza",
+    "summaryVi": "Vụ sát hại Anwar Abu Rayala nâng tổng số người chết trong cuộc chiến của Israel ở Gaza lên 75.000 người Palestine kể từ tháng 10 năm 2023....",
+    "paragraphs": [
+      {
+        "en": "The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023.",
+        "vi": "Vụ sát hại Anwar Abu Rayala nâng tổng số người chết trong cuộc chiến của Israel ở Gaza lên 75.000 người Palestine kể từ tháng 10 năm 2023."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-28",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss",
+    "titleEn": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
+    "titleVi": "Năm điểm quan trọng rút ra từ bài phát biểu của Donald Trump về cuộc đình công của Mỹ ở Cuba",
+    "summaryVi": "Trump viện dẫn Học thuyết Monroe, khẳng định sự thống trị trong khu vực và bảo vệ các cuộc tấn công của Cuba khi cần thiết cho an ninh nội địa....",
+    "paragraphs": [
+      {
+        "en": "Trump invokes Monroe Doctrine, asserts regional dominance and defends Cuba strikes as necessary for homeland security.",
+        "vi": "Trump viện dẫn Học thuyết Monroe, khẳng định sự thống trị trong khu vực và bảo vệ các cuộc tấn công của Cuba khi cần thiết cho an ninh nội địa."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-marcorubiohtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "politics",
+      "society"
+    ],
+    "date": "2026-12-28",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/28/us/politics/us-strike-cuba-marco-rubio.html",
+    "titleEn": "Marco Rubio’s Goal of Remaking Cuba Is Bolstered by U.S. Strikes",
+    "titleVi": "Mục tiêu tái thiết Cuba của Marco Rubio được củng cố bởi các cuộc đình công của Mỹ",
+    "summaryVi": "Không rõ cuộc tấn công của Mỹ sẽ có tác động chính trị như thế nào đối với Ngoại trưởng, người được Đảng Cộng hòa coi là một ứng cử viên tổng thống mạnh mẽ....",
+    "paragraphs": [
+      {
+        "en": "It is unclear how the U.S. strike will reverberate politically for the secretary of state, who is seen by Republicans as a strong presidential contender.",
+        "vi": "Không rõ cuộc tấn công của Mỹ sẽ có tác động chính trị như thế nào đối với Ngoại trưởng, người được Đảng Cộng hòa coi là một ứng cử viên tổng thống mạnh mẽ."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-monroedoctrine",
     "source": "NPR News",
     "sourceKey": "npr",
