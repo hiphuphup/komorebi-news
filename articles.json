@@ -1,5 +1,501 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-28",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+    "titleVi": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+    "summaryVi": "By Arunoday Mukharji, Devina Gupta and Nagib Bahar,Reporting from India-Bangladesh border,Abdul Kalam Azad,Reporting from Dhaka and Soutik Biswas,Reporting from...",
+    "paragraphs": [
+      {
+        "en": "By Arunoday Mukharji, Devina Gupta and Nagib Bahar,Reporting from India-Bangladesh border,Abdul Kalam Azad,Reporting from Dhaka and Soutik Biswas,Reporting from Delhi",
+        "vi": "By Arunoday Mukharji, Devina Gupta and Nagib Bahar,Reporting from India-Bangladesh border,Abdul Kalam Azad,Reporting from Dhaka and Soutik Biswas,Reporting from Delhi"
+      },
+      {
+        "en": "Ousted Bangladesh prime minister Sheikh Hasina has vowed to try again after a high-stakes attempt to re-enter her country failed.",
+        "vi": "Ousted Bangladesh prime minister Sheikh Hasina has vowed to try again after a high-stakes attempt to re-enter her country failed."
+      },
+      {
+        "en": "She resigned and fled to India in 2024 before crowds stormed her official residence amid mass protests over rising costs and corruption. She was sentenced to death for ordering a brutal crackdown in which the UN estimates some 1,400 people were killed.",
+        "vi": "She resigned and fled to India in 2024 before crowds stormed her official residence amid mass protests over rising costs and corruption. She was sentenced to death for ordering a brutal crackdown in which the UN estimates some 1,400 people were killed."
+      },
+      {
+        "en": "Despite warnings of imprisonment and unrest, the 79-year-old leader announced she would return. She arrived on the Indian side of the border on Monday to increased security and camera crews.",
+        "vi": "Despite warnings of imprisonment and unrest, the 79-year-old leader announced she would return. She arrived on the Indian side of the border on Monday to increased security and camera crews."
+      },
+      {
+        "en": "But she was barred from entering Bangladesh, she told reporters, adding: \"Why can I not be allowed to enter my own country?\"",
+        "vi": "But she was barred from entering Bangladesh, she told reporters, adding: \"Why can I not be allowed to enter my own country?\""
+      },
+      {
+        "en": "She said the gate at the crossing was locked with a \"heavy chain\" and obstructed by containers. \"They have repeatedly filed cases against me and are now obstructing my return. Why are they stopping me?\"",
+        "vi": "She said the gate at the crossing was locked with a \"heavy chain\" and obstructed by containers. \"They have repeatedly filed cases against me and are now obstructing my return. Why are they stopping me?\""
+      },
+      {
+        "en": "Speaking of the death sentence, she said, \"I don't know why this punishment was given to me. I don't have any documents related to this case. A false case was filed and punishment was given to me.\"",
+        "vi": "Speaking of the death sentence, she said, \"I don't know why this punishment was given to me. I don't have any documents related to this case. A false case was filed and punishment was given to me.\""
+      },
+      {
+        "en": "Aminul Islam, the chief prosecutor of the International Crimes Tribunal which sentenced Hasina to death in November 2025, told Reuters on Monday that authorities would \"execute her death sentence\" if she entered Bangladesh.",
+        "vi": "Aminul Islam, the chief prosecutor of the International Crimes Tribunal which sentenced Hasina to death in November 2025, told Reuters on Monday that authorities would \"execute her death sentence\" if she entered Bangladesh."
+      },
+      {
+        "en": "Sheikh Hasina had earlier said she was returning to \"free Bangladesh from the grip of forces working against our nation\".",
+        "vi": "Sheikh Hasina had earlier said she was returning to \"free Bangladesh from the grip of forces working against our nation\"."
+      },
+      {
+        "en": "\"Only in recent weeks has it become more clear that she was serious about wanting to try to return,\" says Michael Kugelman, a senior fellow at the Atlantic Council think tank, who described the situation as \"remarkable\", but also \"a bit peculiar and even perhaps absurd\".",
+        "vi": "\"Only in recent weeks has it become more clear that she was serious about wanting to try to return,\" says Michael Kugelman, a senior fellow at the Atlantic Council think tank, who described the situation as \"remarkable\", but also \"a bit peculiar and even perhaps absurd\"."
+      },
+      {
+        "en": "Observers believe she is testing the authority of the current government in Dhaka, which is led by Tarique Rahman and his Bangladesh Nationalist Party, and forcing her way back into the political conversation, while exposing divisions among those who united to oust her.",
+        "vi": "Observers believe she is testing the authority of the current government in Dhaka, which is led by Tarique Rahman and his Bangladesh Nationalist Party, and forcing her way back into the political conversation, while exposing divisions among those who united to oust her."
+      },
+      {
+        "en": "She still has supporters in Bangladesh who have continued to take to the streets even though her Awami League party has been banned and largely shut out of mainstream politics.",
+        "vi": "She still has supporters in Bangladesh who have continued to take to the streets even though her Awami League party has been banned and largely shut out of mainstream politics."
+      },
+      {
+        "en": "PM Rahman held an emergency meeting on Monday with leaders of major political parties amid fears of widespread unrest if Hasina were to return.",
+        "vi": "PM Rahman held an emergency meeting on Monday with leaders of major political parties amid fears of widespread unrest if Hasina were to return."
+      },
+      {
+        "en": "Once hailed as a democracy icon, she became a divisive figure as her 15-year-rule turned increasingly repressive and her government was accused of targeting and even disappearing critics.",
+        "vi": "Once hailed as a democracy icon, she became a divisive figure as her 15-year-rule turned increasingly repressive and her government was accused of targeting and even disappearing critics."
+      },
+      {
+        "en": "Protesters in Dhaka rally next to a mannequin meant to represent Sheikh Hasina",
+        "vi": "Protesters in Dhaka rally next to a mannequin meant to represent Sheikh Hasina"
+      },
+      {
+        "en": "Already, tensions had been growing ahead of her attempt to cross the border.",
+        "vi": "Already, tensions had been growing ahead of her attempt to cross the border."
+      },
+      {
+        "en": "On the Indian side, in Petrapole, her supporters greeted her with smiling posters, while across the border in Benapole, protesters led by PM Rahman rallied against her return. BBC Bangla witnessed them chasing journalists and even beating some of them.",
+        "vi": "On the Indian side, in Petrapole, her supporters greeted her with smiling posters, while across the border in Benapole, protesters led by PM Rahman rallied against her return. BBC Bangla witnessed them chasing journalists and even beating some of them."
+      },
+      {
+        "en": "In south-western Bangladesh, at least six people were killed and dozens injured by gunshots on Kalna Bridge as hundreds of Hasina's supporters marched to welcome her.",
+        "vi": "In south-western Bangladesh, at least six people were killed and dozens injured by gunshots on Kalna Bridge as hundreds of Hasina's supporters marched to welcome her."
+      },
+      {
+        "en": "More were killed earlier this month when clashes broke out between her supporters and security forces in two Awami League strongholds, Gopalganj and Madharipur.",
+        "vi": "More were killed earlier this month when clashes broke out between her supporters and security forces in two Awami League strongholds, Gopalganj and Madharipur."
+      },
+      {
+        "en": "Her return also poses a challenge for India. Bangladesh has refused to provide Hasina with a passport, instead urging India to extradite her as a fugitive - a demand that has strained relations between the neighbours.",
+        "vi": "Her return also poses a challenge for India. Bangladesh has refused to provide Hasina with a passport, instead urging India to extradite her as a fugitive - a demand that has strained relations between the neighbours."
+      },
+      {
+        "en": "Delhi appears to be prioritising its longstanding relationship with Hasina, giving her the freedoms she would expect as a trusted guest, even as ties with Dhaka deteriorate, Kugelman says.",
+        "vi": "Delhi appears to be prioritising its longstanding relationship with Hasina, giving her the freedoms she would expect as a trusted guest, even as ties with Dhaka deteriorate, Kugelman says."
+      },
+      {
+        "en": "Many believe Hasina could be playing a longer game too: mobilising her supporters, challenging the conditions imposed by Dhaka and keeping alive the possibility of a negotiated return on more favourable terms.",
+        "vi": "Many believe Hasina could be playing a longer game too: mobilising her supporters, challenging the conditions imposed by Dhaka and keeping alive the possibility of a negotiated return on more favourable terms."
+      },
+      {
+        "en": "Sheikh Hasina's son, however, says she is unlikely to make another attempt to return to Bangladesh until the country's government changes.",
+        "vi": "Sheikh Hasina's son, however, says she is unlikely to make another attempt to return to Bangladesh until the country's government changes."
+      },
+      {
+        "en": "\"This was her main attempt to get back, and they have clearly gone all out to stop her,\" Sajeeb Wazed told Reuters from Delhi. He had arrived on Sunday night from his home in Washington to see his mother before she left for the border.",
+        "vi": "\"This was her main attempt to get back, and they have clearly gone all out to stop her,\" Sajeeb Wazed told Reuters from Delhi. He had arrived on Sunday night from his home in Washington to see his mother before she left for the border."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-eisenkotisrael",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "tech"
+    ],
+    "date": "2026-12-28",
+    "readTime": "7 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
+    "titleEn": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
+    "titleVi": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
+    "summaryVi": "* Download * Embed <iframe src=\"https://www.npr.org/player/embed/g-s1-161274/nx-s1-mx-6093823-1\" width=\"100%\" height=\"290\" frameborder=\"0\" scrolling=\"no\" title=...",
+    "paragraphs": [
+      {
+        "en": "* Download * Embed <iframe src=\"https://www.npr.org/player/embed/g-s1-161274/nx-s1-mx-6093823-1\" width=\"100%\" height=\"290\" frameborder=\"0\" scrolling=\"no\" title=\"NPR embedded audio player\">",
+        "vi": "* Download * Embed <iframe src=\"https://www.npr.org/player/embed/g-s1-161274/nx-s1-mx-6093823-1\" width=\"100%\" height=\"290\" frameborder=\"0\" scrolling=\"no\" title=\"NPR embedded audio player\">"
+      },
+      {
+        "en": "_Good morning. You're reading the Up First newsletter._Subscribe_here to get it delivered to your inbox, and_listen_to the Up First podcast for all the news you need to start your day._",
+        "vi": "_Good morning. You're reading the Up First newsletter._Subscribe_here to get it delivered to your inbox, and_listen_to the Up First podcast for all the news you need to start your day._"
+      },
+      {
+        "en": "President Trump said this morning that the United States had launched \"a precision strike\" on Cuba to \"eliminate\" the country's drone and missile program. Trump said the attack destroyed a military facility and a naval shipyard in Havana and warned that any retaliation would be met with greater military force. Cuba's ambassador to the United Nations condemned the attack as a violation of international law.",
+        "vi": "President Trump said this morning that the United States had launched \"a precision strike\" on Cuba to \"eliminate\" the country's drone and missile program. Trump said the attack destroyed a military facility and a naval shipyard in Havana and warned that any retaliation would be met with greater military force. Cuba's ambassador to the United Nations condemned the attack as a violation of international law."
+      },
+      {
+        "en": "View of the National Capitol and the Great Theatre of Havana as classic cars and pedestrians travel along a street, the day a light aircraft dropped leaflets calling for the \"independence\" of people on the crisis-hit island in Havana on December 4, 2026. YAMIL LAGE/AFP via Getty Imageshide caption",
+        "vi": "View of the National Capitol and the Great Theatre of Havana as classic cars and pedestrians travel along a street, the day a light aircraft dropped leaflets calling for the \"independence\" of people on the crisis-hit island in Havana on December 4, 2026. YAMIL LAGE/AFP via Getty Imageshide caption"
+      },
+      {
+        "en": "* 🎧 The attack marks an extraordinary escalation in the Trump administration's months-long campaign against Cuba, NPR's Eyder Peralta tells _Up First_. An oil blockade and mounting U.S. sanctions have crippled the island's economy and left much of the country without power. Peralta describes the limited military operation as a serious warning shot to the Cuban government. A Havana resident he spoke with early this morning reported calm streets, but the extent of the damage remains unclear. This is a developing story.",
+        "vi": "* 🎧 The attack marks an extraordinary escalation in the Trump administration's months-long campaign against Cuba, NPR's Eyder Peralta tells _Up First_. An oil blockade and mounting U.S. sanctions have crippled the island's economy and left much of the country without power. Peralta describes the limited military operation as a serious warning shot to the Cuban government. A Havana resident he spoke with early this morning reported calm streets, but the extent of the damage remains unclear. This is a developing story."
+      },
+      {
+        "en": "Prosecutors in Singapore brought two criminal charges today against Megaspeed, a cloud computing company accused of conspiring with another local firm to illegally transfer 576 computer servers containing Nvidia chips. Police valued the servers at nearly $162 million. Megaspeed, once the biggest buyer of Nvidia chips in Southeast Asia, is also under investigation in the U.S. for allegedly helping divert advanced chips to China.",
+        "vi": "Prosecutors in Singapore brought two criminal charges today against Megaspeed, a cloud computing company accused of conspiring with another local firm to illegally transfer 576 computer servers containing Nvidia chips. Police valued the servers at nearly $162 million. Megaspeed, once the biggest buyer of Nvidia chips in Southeast Asia, is also under investigation in the U.S. for allegedly helping divert advanced chips to China."
+      },
+      {
+        "en": "* 🎧The investigations come at an uncomfortable time for Singapore, one of Asia's leading AI hubs, reporter Adam Hancock tells _Up First_. Prime Minister Lawrence Wong has said that enforcing U.S. export controls isn't Singapore's responsibility. Across Southeast Asia, there are concerns about how Washington's crackdown on chip exports and potential retaliation from China could affect the region's AI boom.",
+        "vi": "* 🎧The investigations come at an uncomfortable time for Singapore, one of Asia's leading AI hubs, reporter Adam Hancock tells _Up First_. Prime Minister Lawrence Wong has said that enforcing U.S. export controls isn't Singapore's responsibility. Across Southeast Asia, there are concerns about how Washington's crackdown on chip exports and potential retaliation from China could affect the region's AI boom."
+      },
+      {
+        "en": "Israel is struggling to contain another wave of violence following protests against its new government. Former Prime Minister Benjamin Netanyahu has called on his supporters to protest every weekend to bring down the government that ousted him. After a peaceful rally in Tel Aviv this weekend, thousands flooded a highway, lit bonfires and attacked police, leaving protesters and officers injured. Meanwhile, groups of Israelis have been attacking Arab bus drivers, who are Palestinian citizens of Israel, nearly every day.",
+        "vi": "Israel is struggling to contain another wave of violence following protests against its new government. Former Prime Minister Benjamin Netanyahu has called on his supporters to protest every weekend to bring down the government that ousted him. After a peaceful rally in Tel Aviv this weekend, thousands flooded a highway, lit bonfires and attacked police, leaving protesters and officers injured. Meanwhile, groups of Israelis have been attacking Arab bus drivers, who are Palestinian citizens of Israel, nearly every day."
+      },
+      {
+        "en": "* 🎧 Netanyahu's campaign to bring down the government could backfire, a political scientist at Hebrew University tells NPR's Daniel Estrin. Though no Arab party is part of Israeli Prime Minister Gadi Eisenkot's coalition, anti-Arab incitement has made Arab lawmakers more determined to block a vote of no confidence. In response to the violence, Eisenkot's government has decided to enlist Israel's equivalent of the FBI, a government official not authorized to speak publicly tells NPR. The move could mean increased surveillance of far-right extremists, Estrin says.",
+        "vi": "* 🎧 Netanyahu's campaign to bring down the government could backfire, a political scientist at Hebrew University tells NPR's Daniel Estrin. Though no Arab party is part of Israeli Prime Minister Gadi Eisenkot's coalition, anti-Arab incitement has made Arab lawmakers more determined to block a vote of no confidence. In response to the violence, Eisenkot's government has decided to enlist Israel's equivalent of the FBI, a government official not authorized to speak publicly tells NPR. The move could mean increased surveillance of far-right extremists, Estrin says."
+      },
+      {
+        "en": "One fourth grader interviewed her mom about conceiving her through egg donation. Another investigated the viral \"six seven\" craze. Reading was also a popular topic, with young storytellers exploring their own learning differences. Listen to the four winners and five honorable mentions from this year's NPR Student Podcast Challenge for fourth graders.",
+        "vi": "One fourth grader interviewed her mom about conceiving her through egg donation. Another investigated the viral \"six seven\" craze. Reading was also a popular topic, with young storytellers exploring their own learning differences. Listen to the four winners and five honorable mentions from this year's NPR Student Podcast Challenge for fourth graders."
+      },
+      {
+        "en": "Clockwise from top left: Women install barricades to halt the shifting dunes that threaten to swamp the oasis outside their village of Kaou, Chad. The dune fixing is part of a broader intervention to support farming known as the Great Green Wall initiative. Pavadairayan, 60, a migrant laborer known as a \"basket man,\" carries fish from boats to the auction house at Kasimedu Fishing Harbour in Chennai, India. Sister Mary Consolata Nakawoojwa assists an elderly nun as she takes tea at the Little Sisters of St. Francis premises in Nkokonjeru, Uganda. School children walk through the shallows past submerged and abandoned school buildings at the El Molo Bay primary school in Komote, Kenya. Teachers at the school say the buildings have become a breeding ground for crocodiles. Clockwise from top left: Tommy Trenchard for NPR; Viraj Nayar for NPR; Stuart Tibaweswa for NPR and Tommy Trenchard for NPR.hide caption",
+        "vi": "Clockwise from top left: Women install barricades to halt the shifting dunes that threaten to swamp the oasis outside their village of Kaou, Chad. The dune fixing is part of a broader intervention to support farming known as the Great Green Wall initiative. Pavadairayan, 60, a migrant laborer known as a \"basket man,\" carries fish from boats to the auction house at Kasimedu Fishing Harbour in Chennai, India. Sister Mary Consolata Nakawoojwa assists an elderly nun as she takes tea at the Little Sisters of St. Francis premises in Nkokonjeru, Uganda. School children walk through the shallows past submerged and abandoned school buildings at the El Molo Bay primary school in Komote, Kenya. Teachers at the school say the buildings have become a breeding ground for crocodiles. Clockwise from top left: Tommy Trenchard for NPR; Viraj Nayar for NPR; Stuart Tibaweswa for NPR and Tommy Trenchard for NPR.hide caption"
+      },
+      {
+        "en": "Clockwise from top left: Tommy Trenchard for NPR; Viraj Nayar for NPR; Stuart Tibaweswa for NPR and Tommy Trenchard for NPR.",
+        "vi": "Clockwise from top left: Tommy Trenchard for NPR; Viraj Nayar for NPR; Stuart Tibaweswa for NPR and Tommy Trenchard for NPR."
+      },
+      {
+        "en": "This year, NPR's global health and development team captured striking portraits of fisherfolk working before dawn in India, shepherds trekking through moonlit mountains to attend night school in Lesotho and nuns caring for their elderly sisters in Uganda. Each image offers a glimpse into people's daily lives, aspirations and communities. See 12 of the team's favorite photos of 2026.",
+        "vi": "This year, NPR's global health and development team captured striking portraits of fisherfolk working before dawn in India, shepherds trekking through moonlit mountains to attend night school in Lesotho and nuns caring for their elderly sisters in Uganda. Each image offers a glimpse into people's daily lives, aspirations and communities. See 12 of the team's favorite photos of 2026."
+      },
+      {
+        "en": "1. NPR's Emmanuel Igunza sends greetings from the Machakos Country Bus Station in Nairobi, Kenya in this installment of Far-Flung Postcards. Though there are no planes there, the Kenyan travel hub is so busy that it is nicknamed the Machakos \"airport.\" 2. Despite this year's global health challenges, there was also some good news. Take this quiz that might just give you a healthy dose of optimism. 3. UNESCO recently added baklava to its Intangible Cultural Heritage list, sparking a sticky international debate. Several cultures claim the sweet pastry, but Turkey and Azerbaijan led the bid.",
+        "vi": "1. NPR's Emmanuel Igunza sends greetings from the Machakos Country Bus Station in Nairobi, Kenya in this installment of Far-Flung Postcards. Though there are no planes there, the Kenyan travel hub is so busy that it is nicknamed the Machakos \"airport.\" 2. Despite this year's global health challenges, there was also some good news. Take this quiz that might just give you a healthy dose of optimism. 3. UNESCO recently added baklava to its Intangible Cultural Heritage list, sparking a sticky international debate. Several cultures claim the sweet pastry, but Turkey and Azerbaijan led the bid."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-obituaries2026",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-28",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/28/nx-s1-6022250/obituaries-2026",
+    "titleEn": "Remembering the actors, writers and artists we lost in 2026",
+    "titleVi": "Remembering the actors, writers and artists we lost in 2026",
+    "summaryVi": "Clockwise from top left: Actor Catherine O'Hara, actor Michael Caine, playwright Adrienne Kennedy, actor Patrick Stewart, artist Yayoi Kusama and activist Glori...",
+    "paragraphs": [
+      {
+        "en": "Clockwise from top left: Actor Catherine O'Hara, actor Michael Caine, playwright Adrienne Kennedy, actor Patrick Stewart, artist Yayoi Kusama and activist Gloria Steinem. _Chris Pizzello/Invision/AP; Chris Jackson/Getty Images; Evening Standard/Hulton Archive/Getty Images; Jack Taylor/Getty Images; Andrew Toth/Getty Images; Anthony Camerano/AP_hide caption",
+        "vi": "Clockwise from top left: Actor Catherine O'Hara, actor Michael Caine, playwright Adrienne Kennedy, actor Patrick Stewart, artist Yayoi Kusama and activist Gloria Steinem. _Chris Pizzello/Invision/AP; Chris Jackson/Getty Images; Evening Standard/Hulton Archive/Getty Images; Jack Taylor/Getty Images; Andrew Toth/Getty Images; Anthony Camerano/AP_hide caption"
+      },
+      {
+        "en": "_Chris Pizzello/Invision/AP; Chris Jackson/Getty Images; Evening Standard/Hulton Archive/Getty Images; Jack Taylor/Getty Images; Andrew Toth/Getty Images; Anthony Camerano/AP_",
+        "vi": "_Chris Pizzello/Invision/AP; Chris Jackson/Getty Images; Evening Standard/Hulton Archive/Getty Images; Jack Taylor/Getty Images; Andrew Toth/Getty Images; Anthony Camerano/AP_"
+      },
+      {
+        "en": "_As 2026 comes to a close, we're taking a moment to remember some of the cultural icons we lost this year — the actors, writers and artists who helped us laugh, made us cry, and expanded our thinking. Read on for some of the notable losses in the arts world —and here you can find a tribute to the musicians who died this year._",
+        "vi": "_As 2026 comes to a close, we're taking a moment to remember some of the cultural icons we lost this year — the actors, writers and artists who helped us laugh, made us cry, and expanded our thinking. Read on for some of the notable losses in the arts world —and here you can find a tribute to the musicians who died this year._"
+      },
+      {
+        "en": "The Canadian born actress and screenwriter was known for absurdist comedy. She had a six-decade career in TV and film playing sometimes over-the-top, but endearing characters. \"I loved playing cocky untalented people,\" Catherine O'Hara told Fresh Air in 1992. O'Hara played the freaked-out mom of rascally son Kevin (Macaulay Culkin) in two _Home Alone_ movies. Later, she portrayed the self-centered, whiny matriarch in the riches-to-rags TV sitcom _Schitt's Creek._Read Mandalit del Barco's remembrance.",
+        "vi": "The Canadian born actress and screenwriter was known for absurdist comedy. She had a six-decade career in TV and film playing sometimes over-the-top, but endearing characters. \"I loved playing cocky untalented people,\" Catherine O'Hara told Fresh Air in 1992. O'Hara played the freaked-out mom of rascally son Kevin (Macaulay Culkin) in two _Home Alone_ movies. Later, she portrayed the self-centered, whiny matriarch in the riches-to-rags TV sitcom _Schitt's Creek._Read Mandalit del Barco's remembrance."
+      },
+      {
+        "en": "[](https://www.npr.org/2026/01/31/nx-s1-5695232/demond-wilson-obituary-sanford-and-son)",
+        "vi": "[](https://www.npr.org/2026/01/31/nx-s1-5695232/demond-wilson-obituary-sanford-and-son)"
+      },
+      {
+        "en": "Demond Wilson was in his 20s when he landed the role of Lamont Sanford, the put-upon offspring of the cantankerous Fred Sanford, played by Redd Foxx, in the popular 1970s NBC primetime comedy series _Sanford and Son_. The dad got all the best lines, but junior held his own in their frequent disputes. Read Chloe Veltman's remembrance.",
+        "vi": "Demond Wilson was in his 20s when he landed the role of Lamont Sanford, the put-upon offspring of the cantankerous Fred Sanford, played by Redd Foxx, in the popular 1970s NBC primetime comedy series _Sanford and Son_. The dad got all the best lines, but junior held his own in their frequent disputes. Read Chloe Veltman's remembrance."
+      },
+      {
+        "en": "[](https://www.npr.org/2026/02/11/nx-s1-5552216/james-van-der-beek-dead-dawsons-creek)",
+        "vi": "[](https://www.npr.org/2026/02/11/nx-s1-5552216/james-van-der-beek-dead-dawsons-creek)"
+      },
+      {
+        "en": "James Van Der Beek was 21 when he landed the lead role of 15-year-old Dawson Leery, an aspiring filmmaker, in the late 1990s and early aughts show _Dawson's Creek._ The teen coming-of-age drama was a hit, with millions of weekly viewers over 6 seasons. It helped both establish the fledgling WB network and the boom of teen-centered dramas. Read Mia Venkat's remembrance.",
+        "vi": "James Van Der Beek was 21 when he landed the lead role of 15-year-old Dawson Leery, an aspiring filmmaker, in the late 1990s and early aughts show _Dawson's Creek._ The teen coming-of-age drama was a hit, with millions of weekly viewers over 6 seasons. It helped both establish the fledgling WB network and the boom of teen-centered dramas. Read Mia Venkat's remembrance."
+      },
+      {
+        "en": "Over the course of an acting career that spanned decades, Robert Duvall appeared in over 90 films, including _To Kill a Mockingbird, The Godfather, The Great Santini_ and _Apocalypse Now_. He took traditional, old Hollywood archetypes of masculinity — soldiers, cops and cowboys — and imbued them with notes of melancholy, a vulnerability that made them come alive onscreen. Read Glen Weldon's remembrance.",
+        "vi": "Over the course of an acting career that spanned decades, Robert Duvall appeared in over 90 films, including _To Kill a Mockingbird, The Godfather, The Great Santini_ and _Apocalypse Now_. He took traditional, old Hollywood archetypes of masculinity — soldiers, cops and cowboys — and imbued them with notes of melancholy, a vulnerability that made them come alive onscreen. Read Glen Weldon's remembrance."
+      },
+      {
+        "en": "Filmmaker Frederick Wiseman, who captured the weirdness and wonder of everyday life",
+        "vi": "Filmmaker Frederick Wiseman, who captured the weirdness and wonder of everyday life"
+      },
+      {
+        "en": "The celebrated documentarian made roughly 50 documentaries, many of which chronicled the inner workings of institutions as diverse as a Massachusetts state psychiatric facility (_Titicut Follies,_ 1967), a high school in Philadelphia (_High School,_ 1968), the Idaho state legislature (_State Legislature,_ 2007), and the New York Public Library (_Ex Libris,_ 2017). Over the years, Frederick Wiseman became known for his meticulous, hands-on process. He directed, produced and edited his movies, some of which ran for as long as six hours. Read Chloe Veltman's remembrance.",
+        "vi": "The celebrated documentarian made roughly 50 documentaries, many of which chronicled the inner workings of institutions as diverse as a Massachusetts state psychiatric facility (_Titicut Follies,_ 1967), a high school in Philadelphia (_High School,_ 1968), the Idaho state legislature (_State Legislature,_ 2007), and the New York Public Library (_Ex Libris,_ 2017). Over the years, Frederick Wiseman became known for his meticulous, hands-on process. He directed, produced and edited his movies, some of which ran for as long as six hours. Read Chloe Veltman's remembrance."
+      },
+      {
+        "en": "The martial arts star fought his way to fame in such 1980s action movies as _The Delta Force, Code of Silence,_ and a trilogy of _Missing in Action_ films. On TV, Chuck Norris played a decorated Vietnam veteran with Cherokee ancestry in about 200 episodes of _Walker, Texas Ranger._ Though a mostly non-verbal tough guy was his go-to role on screen, off-screen he established philanthropies for children and veterans, became a nationally-syndicated health and fitness columnist, got active in Republican politics, and wrote about 10 books. Read Bob Mondello's remembrance.",
+        "vi": "The martial arts star fought his way to fame in such 1980s action movies as _The Delta Force, Code of Silence,_ and a trilogy of _Missing in Action_ films. On TV, Chuck Norris played a decorated Vietnam veteran with Cherokee ancestry in about 200 episodes of _Walker, Texas Ranger._ Though a mostly non-verbal tough guy was his go-to role on screen, off-screen he established philanthropies for children and veterans, became a nationally-syndicated health and fitness columnist, got active in Republican politics, and wrote about 10 books. Read Bob Mondello's remembrance."
+      },
+      {
+        "en": "Marjane Satrapi wrote about her adolescence in the new Islamic Republic — her rebellion, exile, return, and permanent departure — in _Persepolis_. Published in four French volumes between 2000 and 2003, Satrapi's autobiographical graphic novel became an international bestseller. It has since been translated into more than 20 languages. In 2007, Satrapi co-wrote and directed an animated film adaptation of _Persepolis_ with her creative partner Vincent Paronnaud. The film won the Jury Prize at the Cannes Film Festival, and earned Satrapi an Academy Award nomination in 2008. Read Ivy Buck and Chloe Veltman's remembrance.",
+        "vi": "Marjane Satrapi wrote about her adolescence in the new Islamic Republic — her rebellion, exile, return, and permanent departure — in _Persepolis_. Published in four French volumes between 2000 and 2003, Satrapi's autobiographical graphic novel became an international bestseller. It has since been translated into more than 20 languages. In 2007, Satrapi co-wrote and directed an animated film adaptation of _Persepolis_ with her creative partner Vincent Paronnaud. The film won the Jury Prize at the Cannes Film Festival, and earned Satrapi an Academy Award nomination in 2008. Read Ivy Buck and Chloe Veltman's remembrance."
+      },
+      {
+        "en": "[](https://www.npr.org/2026/06/17/nx-s1-5859321/jane-yolen-author-devils-arithmetic-dinosaur-books)",
+        "vi": "[](https://www.npr.org/2026/06/17/nx-s1-5859321/jane-yolen-author-devils-arithmetic-dinosaur-books)"
+      },
+      {
+        "en": "Jane Yolen published an astonishing number of books in her lifetime — more than 450. _Owl Moon,_ illustrated by John Schoenherr, won a Caldecott Medal in 1988. The picture book is about a father who takes his young daughter into the snowy woods in search of an owl on a winter night. She also wrote the popular \"How Do Dinosaurs … ?\" series. But Yolen also wrote across age groups and genres, including young adult fiction, fantasy, poetry and more. Read Chloee Weiner's remembrance.",
+        "vi": "Jane Yolen published an astonishing number of books in her lifetime — more than 450. _Owl Moon,_ illustrated by John Schoenherr, won a Caldecott Medal in 1988. The picture book is about a father who takes his young daughter into the snowy woods in search of an owl on a winter night. She also wrote the popular \"How Do Dinosaurs … ?\" series. But Yolen also wrote across age groups and genres, including young adult fiction, fantasy, poetry and more. Read Chloee Weiner's remembrance."
+      },
+      {
+        "en": "Betye Saar was a defining figure of the Black Arts Movement and a pioneer of assemblage art — the practice of creating 3D artworks using found objects and everyday items. Much of her work work, including her 1972 mixed media \"The Liberation of Aunt Jemima,\" tackled stereotypes about Black identity and women. Saar continued to create art in her home studio well into her late 90s. Read Chloe Veltman's remembrance.",
+        "vi": "Betye Saar was a defining figure of the Black Arts Movement and a pioneer of assemblage art — the practice of creating 3D artworks using found objects and everyday items. Much of her work work, including her 1972 mixed media \"The Liberation of Aunt Jemima,\" tackled stereotypes about Black identity and women. Saar continued to create art in her home studio well into her late 90s. Read Chloe Veltman's remembrance."
+      },
+      {
+        "en": "With his powerful baritone voice and big expressive eyes, the actor and singer inspired cultlike devotion among fans for portraying irresistible villains. Tim Curry will be most remembered, and is probably most beloved, for his role as Dr. Frank-N-Furter, the tyrannical gender-bending alien scientist in both stage and screen versions of _The Rocky Horror Picture Show._Read Alice Woelfle's remembrance.",
+        "vi": "With his powerful baritone voice and big expressive eyes, the actor and singer inspired cultlike devotion among fans for portraying irresistible villains. Tim Curry will be most remembered, and is probably most beloved, for his role as Dr. Frank-N-Furter, the tyrannical gender-bending alien scientist in both stage and screen versions of _The Rocky Horror Picture Show._Read Alice Woelfle's remembrance."
+      },
+      {
+        "en": "[](https://www.npr.org/2026/08/26/1102916697/yayoi-kusama-high-priestess-of-polka-dots-has-died)",
+        "vi": "[](https://www.npr.org/2026/08/26/1102916697/yayoi-kusama-high-priestess-of-polka-dots-has-died)"
+      },
+      {
+        "en": "The wildly imaginative Japanese artist was best known for her polka dot sculptures in eye-popping colors and shimmering \"Infinity Rooms\" with mirrored walls and twinkling lights that seem to go on forever. Yayoi Kusama often described her artwork as a means of survival. For the viewer, it was a reflection of one's place in the vast universe. \"Our earth is only one polka dot among a million stars in the cosmos,\" she wrote. Read Elizabeth Blair's remembrance.",
+        "vi": "The wildly imaginative Japanese artist was best known for her polka dot sculptures in eye-popping colors and shimmering \"Infinity Rooms\" with mirrored walls and twinkling lights that seem to go on forever. Yayoi Kusama often described her artwork as a means of survival. For the viewer, it was a reflection of one's place in the vast universe. \"Our earth is only one polka dot among a million stars in the cosmos,\" she wrote. Read Elizabeth Blair's remembrance."
+      },
+      {
+        "en": "Wendell Berry spent his life farming his land for food and reaping prose. It was land his family farmed and lived on for seven generations before him, in Henry County, Kentucky. He was a stark critic of industrialized farming, and skeptical of technology. Berry's writing was an endeavor in slowing down and noticing the world around you. Read Tilda Wilson and Noah Adams' remembrance.",
+        "vi": "Wendell Berry spent his life farming his land for food and reaping prose. It was land his family farmed and lived on for seven generations before him, in Henry County, Kentucky. He was a stark critic of industrialized farming, and skeptical of technology. Berry's writing was an endeavor in slowing down and noticing the world around you. Read Tilda Wilson and Noah Adams' remembrance."
+      },
+      {
+        "en": "Starting in the 1960s, at a time when women were largely limited to domestic roles, Gloria Steinem challenged gender stereotypes and championed feminist ideals like equality, sisterhood and reproductive freedom. In doing so, she inspired generations of women to do the same. Today, she's a household name that is synonymous with the women's rights movement. Read Juliana Kim's remembrance.",
+        "vi": "Starting in the 1960s, at a time when women were largely limited to domestic roles, Gloria Steinem challenged gender stereotypes and championed feminist ideals like equality, sisterhood and reproductive freedom. In doing so, she inspired generations of women to do the same. Today, she's a household name that is synonymous with the women's rights movement. Read Juliana Kim's remembrance."
+      },
+      {
+        "en": "[](https://www.npr.org/2026/09/14/nx-s1-5640705/bob-mackie-dead-cher-marilyn-monroe-elton-john-fashion)",
+        "vi": "[](https://www.npr.org/2026/09/14/nx-s1-5640705/bob-mackie-dead-cher-marilyn-monroe-elton-john-fashion)"
+      },
+      {
+        "en": "Over a career spanning more than six decades, Bob Mackie dressed generations of stars from Bette Midler to Taylor Swift. Some of his designs became as famous as the performers who wore them, such as Marilyn Monroe's risqué, rhinestone-encrusted sheath dress worn while singing to President John F. Kennedy in 1962, and Cher's jet-black, bondage-inspired ensemble topped with a feathered Mohawk headdress at the 1986 Oscars. Read Chloe Veltman's remembrance.",
+        "vi": "Over a career spanning more than six decades, Bob Mackie dressed generations of stars from Bette Midler to Taylor Swift. Some of his designs became as famous as the performers who wore them, such as Marilyn Monroe's risqué, rhinestone-encrusted sheath dress worn while singing to President John F. Kennedy in 1962, and Cher's jet-black, bondage-inspired ensemble topped with a feathered Mohawk headdress at the 1986 Oscars. Read Chloe Veltman's remembrance."
+      },
+      {
+        "en": "Annie Dillard wrote books characterized by spare prose and a deep connection to nature. Her 1974 Pulitzer Prize-winning _Pilgrim at Tinker Creek_ tells of a year she spent in Virginia's Roanoke Valley, observing the lives and deaths of the creatures there. One of her best-known titles, _The Writing Life,_ was just over 100 pages long. Dillard won many awards — including the National Humanities Medal in 2014 — and became one of the best-known literary writers in the country. Read Etelka Lehoczky's remembrance.",
+        "vi": "Annie Dillard wrote books characterized by spare prose and a deep connection to nature. Her 1974 Pulitzer Prize-winning _Pilgrim at Tinker Creek_ tells of a year she spent in Virginia's Roanoke Valley, observing the lives and deaths of the creatures there. One of her best-known titles, _The Writing Life,_ was just over 100 pages long. Dillard won many awards — including the National Humanities Medal in 2014 — and became one of the best-known literary writers in the country. Read Etelka Lehoczky's remembrance."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-28",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/us-strikes-cuba-what-we-know-so-far?traffic_source=rss",
+    "titleEn": "US strikes Cuba: What we know so far",
+    "titleVi": "US strikes Cuba: What we know so far",
+    "summaryVi": "US strikes Cuba: What we know so far...",
+    "paragraphs": [
+      {
+        "en": "US strikes Cuba: What we know so far",
+        "vi": "US strikes Cuba: What we know so far"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-28",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss",
+    "titleEn": "Israeli attacks on Gaza kill one person as hospital generators fail",
+    "titleVi": "Israeli attacks on Gaza kill one person as hospital generators fail",
+    "summaryVi": "Lack of fuel shuts off generators at two of enclave's main hospitals, putting patients at risk....",
+    "paragraphs": [
+      {
+        "en": "Lack of fuel shuts off generators at two of enclave's main hospitals, putting patients at risk.",
+        "vi": "Lack of fuel shuts off generators at two of enclave's main hospitals, putting patients at risk."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-ttacktrumphtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-28",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html",
+    "titleEn": "Trump Says U.S. Strike on Cuba Targeted ‘Large Accumulation’ of Weapons",
+    "titleVi": "Trump Says U.S. Strike on Cuba Targeted ‘Large Accumulation’ of Weapons",
+    "summaryVi": "“We had to take it out,” President Trump told The New York Times. He said the strike did not involve ground troops, but he would not say what the longer-term go...",
+    "paragraphs": [
+      {
+        "en": "“We had to take it out,” President Trump told The New York Times. He said the strike did not involve ground troops, but he would not say what the longer-term goals of the operation were.",
+        "vi": "“We had to take it out,” President Trump told The New York Times. He said the strike did not involve ground troops, but he would not say what the longer-term goals of the operation were."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-ackstrikeshtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-28",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
+    "titleEn": "What to Know About the U.S. Military Strike on Cuba",
+    "titleVi": "What to Know About the U.S. Military Strike on Cuba",
+    "summaryVi": "$1/week for your first yearLog in[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubs...",
+    "paragraphs": [
+      {
+        "en": "$1/week for your first yearLog in[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3FcampaignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F28%252Fworld%252Famericas%252Fcuba-us-attack-strikes.html&asset=masthead)",
+        "vi": "$1/week for your first yearLog in[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3FcampaignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F28%252Fworld%252Famericas%252Fcuba-us-attack-strikes.html&asset=masthead)"
+      },
+      {
+        "en": "* U.S. * Politics * New York * California * Education * Health * Obituaries * Science * Climate * Weather * Sports * Business * Tech * The Upshot * The Magazine",
+        "vi": "* U.S. * Politics * New York * California * Education * Health * Obituaries * Science * Climate * Weather * Sports * Business * Tech * The Upshot * The Magazine"
+      },
+      {
+        "en": "* Donald Trump * Supreme Court * Congress * Immigration * Abortion * Latest Polls",
+        "vi": "* Donald Trump * Supreme Court * Congress * Immigration * Abortion * Latest Polls"
+      },
+      {
+        "en": "* The Morning Make sense of the day’s news and ideas. * The Evening Catch up on big news, and wind down to end your day.",
+        "vi": "* The Morning Make sense of the day’s news and ideas. * The Evening Catch up on big news, and wind down to end your day."
+      },
+      {
+        "en": "* World * Africa * Americas * Asia * Australia * Canada * Europe * Middle East * Science * Climate * Weather * Health * Obituaries",
+        "vi": "* World * Africa * Americas * Asia * Australia * Canada * Europe * Middle East * Science * Climate * Weather * Health * Obituaries"
+      },
+      {
+        "en": "* Middle East Crisis * Russia-Ukraine War * China International Relations * The Global Profile * Leer en Español",
+        "vi": "* Middle East Crisis * Russia-Ukraine War * China International Relations * The Global Profile * Leer en Español"
+      },
+      {
+        "en": "* The World A guide to understanding the news, made for readers around the globe.",
+        "vi": "* The World A guide to understanding the news, made for readers around the globe."
+      },
+      {
+        "en": "* Your Places: Global Update The latest news for any part of the world you select. * Canada Letter Backstories and analysis from our Canadian correspondents.",
+        "vi": "* Your Places: Global Update The latest news for any part of the world you select. * Canada Letter Backstories and analysis from our Canadian correspondents."
+      },
+      {
+        "en": "* Business * Tech * Economy * Media * Finance and Markets * DealBook * Personal Tech * Energy Transition * Your Money",
+        "vi": "* Business * Tech * Economy * Media * Finance and Markets * DealBook * Personal Tech * Energy Transition * Your Money"
+      },
+      {
+        "en": "* DealBook The most crucial business and policy news you need to know. * On Tech Our best tech reporting from the week.",
+        "vi": "* DealBook The most crucial business and policy news you need to know. * On Tech Our best tech reporting from the week."
+      },
+      {
+        "en": "* Hard Fork Our tech journalists help you make sense of the rapidly changing tech world.",
+        "vi": "* Hard Fork Our tech journalists help you make sense of the rapidly changing tech world."
+      },
+      {
+        "en": "* Today's Arts * Book Review * Best Sellers * Dance * Movies * Music * Television * Theater * Pop Culture * T Magazine * Visual Arts",
+        "vi": "* Today's Arts * Book Review * Best Sellers * Dance * Movies * Music * Television * Theater * Pop Culture * T Magazine * Visual Arts"
+      },
+      {
+        "en": "* 100 Best Movies of the 21st Century * Critic’s Picks * What to Read * What to Watch * What to Listen To * 5 Minutes to Make You Love Music",
+        "vi": "* 100 Best Movies of the 21st Century * Critic’s Picks * What to Read * What to Watch * What to Listen To * 5 Minutes to Make You Love Music"
+      },
+      {
+        "en": "* Books Reviews, news and features to help you find your next read. * Watching Streaming TV and movie recommendations.",
+        "vi": "* Books Reviews, news and features to help you find your next read. * Watching Streaming TV and movie recommendations."
+      },
+      {
+        "en": "* Book Review The podcast that takes you inside the literary world. * Popcast Pop music news, new songs and albums, and artists of note.",
+        "vi": "* Book Review The podcast that takes you inside the literary world. * Popcast Pop music news, new songs and albums, and artists of note."
+      },
+      {
+        "en": "* All Lifestyle * Well * Travel * Style * Real Estate * Food * Love * Your Money * Personal Tech * T Magazine",
+        "vi": "* All Lifestyle * Well * Travel * Style * Real Estate * Food * Love * Your Money * Personal Tech * T Magazine"
+      },
+      {
+        "en": "* 36 Hours * Ask Well * The Hunt * Modern Love * Where to Eat * Vows * Social Q’s * The Ethicist * Ask the Therapist",
+        "vi": "* 36 Hours * Ask Well * The Hunt * Modern Love * Where to Eat * Vows * Social Q’s * The Ethicist * Ask the Therapist"
+      },
+      {
+        "en": "* The Weekender Unwind with stories about culture and the way we live. * Well Essential news and guidance to live your healthiest life.",
+        "vi": "* The Weekender Unwind with stories about culture and the way we live. * Well Essential news and guidance to live your healthiest life."
+      },
+      {
+        "en": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens",
+        "vi": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens"
+      },
+      {
+        "en": "* Interesting Times Mapping the new world order through interviews and conversations. * The Opinions You've heard the news, here's what to make of it. * The Ezra Klein Show Discussions of ideas that matter, plus book recommendations.",
+        "vi": "* Interesting Times Mapping the new world order through interviews and conversations. * The Opinions You've heard the news, here's what to make of it. * The Ezra Klein Show Discussions of ideas that matter, plus book recommendations."
+      },
+      {
+        "en": "* Today's Videos * U.S. * Politics * Immigration * NY Region * Science * Business * Culture * Books * Wellness * World * Africa * Americas * Asia * South Asia * Donald Trump * Middle East Crisis * Russia-Ukraine Crisis * Visual Investigations * Opinion Video",
+        "vi": "* Today's Videos * U.S. * Politics * Immigration * NY Region * Science * Business * Culture * Books * Wellness * World * Africa * Americas * Asia * South Asia * Donald Trump * Middle East Crisis * Russia-Ukraine Crisis * Visual Investigations * Opinion Video"
+      },
+      {
+        "en": "* The Headlines * The Daily * Hard Fork * The Ezra Klein Show * The Opinions * Serial Productions * The Book Review Podcast * Modern Love * Popcast * Cannonball * The Interview * The Wirecutter Show * Pablo Torre Finds Out",
+        "vi": "* The Headlines * The Daily * Hard Fork * The Ezra Klein Show * The Opinions * Serial Productions * The Book Review Podcast * Modern Love * Popcast * Cannonball * The Interview * The Wirecutter Show * Pablo Torre Finds Out"
+      },
+      {
+        "en": "* The Interview Conversations with the world’s most fascinating people. * The Headlines Your morning listen. Top stories, in 10 minutes. * The Last 12 Weeks A five-part series … on a deadline.",
+        "vi": "* The Interview Conversations with the world’s most fascinating people. * The Headlines Your morning listen. Top stories, in 10 minutes. * The Last 12 Weeks A five-part series … on a deadline."
+      },
+      {
+        "en": "* Shows Your guide to the best New York Times shows this week. * Serial Be the first to know about our new shows.",
+        "vi": "* Shows Your guide to the best New York Times shows this week. * Serial Be the first to know about our new shows."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-orsmoralinjury",
     "source": "NPR News",
     "sourceKey": "npr",
