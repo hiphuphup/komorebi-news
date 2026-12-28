@@ -1,5 +1,137 @@
 [
   {
+    "id": "bot-npr-nusstrikescuba",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-28",
+    "readTime": "8 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
+    "titleEn": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
+    "titleVi": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
+    "summaryVi": "Military personnel inspect the damage at a naval shipyard hit by U.S. strikes in Havana, Cuba, on Monday. Ramon Espinosa/APhide caption...",
+    "paragraphs": [
+      {
+        "en": "Military personnel inspect the damage at a naval shipyard hit by U.S. strikes in Havana, Cuba, on Monday. Ramon Espinosa/APhide caption",
+        "vi": "Military personnel inspect the damage at a naval shipyard hit by U.S. strikes in Havana, Cuba, on Monday. Ramon Espinosa/APhide caption"
+      },
+      {
+        "en": "President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard in the port of Havana.",
+        "vi": "President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard in the port of Havana."
+      },
+      {
+        "en": "On a Truth Social post, President Trump said American forces destroyed a facility where Cuba has been building, assembling and testing attack drones.",
+        "vi": "On a Truth Social post, President Trump said American forces destroyed a facility where Cuba has been building, assembling and testing attack drones."
+      },
+      {
+        "en": "The Cuban government has called the strike a violation of international law, as did China, Russia and France.",
+        "vi": "The Cuban government has called the strike a violation of international law, as did China, Russia and France."
+      },
+      {
+        "en": "Local residents watch as emergency vehicles head toward a naval shipyard in Havana following a U.S. strike. Ramon Espinosa/APhide caption",
+        "vi": "Local residents watch as emergency vehicles head toward a naval shipyard in Havana following a U.S. strike. Ramon Espinosa/APhide caption"
+      },
+      {
+        "en": "Residents stand on a street near a military shipyard following a U.S. strike. Ramon Espinosa/APhide caption",
+        "vi": "Residents stand on a street near a military shipyard following a U.S. strike. Ramon Espinosa/APhide caption"
+      },
+      {
+        "en": "Holes riddle a wall at a military shipyard following a U.S. strike. Ramon Espinosa/APhide caption",
+        "vi": "Holes riddle a wall at a military shipyard following a U.S. strike. Ramon Espinosa/APhide caption"
+      },
+      {
+        "en": "President Trump speaks as Secretary of State Marco Rubio (left) and Defense Secretary Pete Hegseth (right) listen at his Mar-a-Lago club on Monday in Palm Beach, Fla. Alex Brandon/APhide caption",
+        "vi": "President Trump speaks as Secretary of State Marco Rubio (left) and Defense Secretary Pete Hegseth (right) listen at his Mar-a-Lago club on Monday in Palm Beach, Fla. Alex Brandon/APhide caption"
+      },
+      {
+        "en": "Buildings at the lower right show roof damage from U.S. strikes at a naval shipyard in Havana. Ramon Espinosa/APhide caption",
+        "vi": "Buildings at the lower right show roof damage from U.S. strikes at a naval shipyard in Havana. Ramon Espinosa/APhide caption"
+      },
+      {
+        "en": "Members of Cuba's armed forces inspect the damage at a naval shipyard hit by U.S. strikes. Ramon Espinosa./APhide caption",
+        "vi": "Members of Cuba's armed forces inspect the damage at a naval shipyard hit by U.S. strikes. Ramon Espinosa./APhide caption"
+      },
+      {
+        "en": "Smoke billows from a warehouse of a Cuban navy base in Havana on Monday. Adalberto Roque/AFP via Getty Imageshide caption",
+        "vi": "Smoke billows from a warehouse of a Cuban navy base in Havana on Monday. Adalberto Roque/AFP via Getty Imageshide caption"
+      },
+      {
+        "en": "People demonstrate in support of U.S. military strikes in Cuba, in Miami's Little Havana neighborhood, on Monday. Rebecca Blackwell/APhide caption",
+        "vi": "People demonstrate in support of U.S. military strikes in Cuba, in Miami's Little Havana neighborhood, on Monday. Rebecca Blackwell/APhide caption"
+      },
+      {
+        "en": "People hold flags as they demonstrate in support of U.S. military strikes in Cuba, in Miami's Little Havana neighborhood. Rebecca Blackwell/APhide caption",
+        "vi": "People hold flags as they demonstrate in support of U.S. military strikes in Cuba, in Miami's Little Havana neighborhood. Rebecca Blackwell/APhide caption"
+      },
+      {
+        "en": "Buildings show damage from U.S. strikes at a naval shipyard. Ramon Espinosa/APhide caption",
+        "vi": "Buildings show damage from U.S. strikes at a naval shipyard. Ramon Espinosa/APhide caption"
+      },
+      {
+        "en": "Soldiers board a truck near a military garrison following a U.S. strike in Havana. Ramon Espinosa/APhide caption",
+        "vi": "Soldiers board a truck near a military garrison following a U.S. strike in Havana. Ramon Espinosa/APhide caption"
+      },
+      {
+        "en": "Local residents watch as vehicles head toward a naval shipyard following a U.S. strike. Ramon Espinosa/APhide caption",
+        "vi": "Local residents watch as vehicles head toward a naval shipyard following a U.S. strike. Ramon Espinosa/APhide caption"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-28",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/damage-and-destruction-at-cuban-site-after-us-strikes?traffic_source=rss",
+    "titleEn": "Damage and destruction at Cuban site after US strikes",
+    "titleVi": "Damage and destruction at Cuban site after US strikes",
+    "summaryVi": "Soldiers inspect damage at a Havana military facility after US strikes hit a Cuban naval shipyard....",
+    "paragraphs": [
+      {
+        "en": "Soldiers inspect damage at a Havana military facility after US strikes hit a Cuban naval shipyard.",
+        "vi": "Soldiers inspect damage at a Havana military facility after US strikes hit a Cuban naval shipyard."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-28",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
+    "titleEn": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+    "titleVi": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+    "summaryVi": "Russian president tells Finnish counterpart a cruise missile crossed into Finland last week in 'unintentional' incident....",
+    "paragraphs": [
+      {
+        "en": "Russian president tells Finnish counterpart a cruise missile crossed into Finland last week in 'unintentional' incident.",
+        "vi": "Russian president tells Finnish counterpart a cruise missile crossed into Finland last week in 'unintentional' incident."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-ctusattackcuba",
     "source": "NPR News",
     "sourceKey": "npr",
