@@ -1,5 +1,402 @@
 [
   {
+    "id": "bot-npr-monroedoctrine",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-28",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
+    "titleEn": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
+    "titleVi": "Trump viện dẫn Học thuyết Monroe để biện minh cho việc tấn công Cuba. Đây là lịch sử của nó",
+    "summaryVi": "Tổng thống Trump phát biểu trong khi Ngoại trưởng Marco Rubio, trái, và Bộ trưởng Quốc phòng Pete Hegseth, phải, lắng nghe tại câu lạc bộ Mar-a-Lago của ông hôm...",
+    "paragraphs": [
+      {
+        "en": "President Trump speaks as Secretary of State Marco Rubio, left, and Defense Secretary Pete Hegseth, right, listen at his Mar-a-Lago club on Monday. Alex Brandon/APhide caption",
+        "vi": "Tổng thống Trump phát biểu trong khi Ngoại trưởng Marco Rubio, trái, và Bộ trưởng Quốc phòng Pete Hegseth, phải, lắng nghe tại câu lạc bộ Mar-a-Lago của ông hôm thứ Hai. Alex Brandon/APẩn chú thích"
+      },
+      {
+        "en": "President Trump is once again invoking his own version of a U.S. foreign policy doctrine that dates back more than two centuries as a justification for ordering an attack on Cuba.",
+        "vi": "Tổng thống Trump một lần nữa viện dẫn học thuyết chính sách đối ngoại của Mỹ đã có từ hơn hai thế kỷ trước để biện minh cho việc ra lệnh tấn công Cuba."
+      },
+      {
+        "en": "In an 1823 address to Congress, President James Monroe cautioned European powers against interfering in the Americas by declaring that \"any attempt on their part to extend their system\" to the Western Hemisphere would be seen as \"dangerous to our peace and safety.\"",
+        "vi": "Trong bài phát biểu trước Quốc hội năm 1823, Tổng thống James Monroe cảnh báo các cường quốc châu Âu không nên can thiệp vào châu Mỹ bằng cách tuyên bố rằng \"bất kỳ nỗ lực nào từ phía họ nhằm mở rộng hệ thống của họ\" sang Tây bán cầu sẽ bị coi là \"nguy hiểm đối với hòa bình và an toàn của chúng ta\"."
+      },
+      {
+        "en": "But since its inception, the Monroe Doctrine has slowly evolved from what was largely a warning to U.S. rivals into something closer to a justification for U.S. military action in the region.",
+        "vi": "Nhưng kể từ khi ra đời, Học thuyết Monroe đã dần dần phát triển từ cái mà phần lớn là một lời cảnh báo đối với các đối thủ của Mỹ thành một cái gì đó gần giống với sự biện minh cho hành động quân sự của Mỹ trong khu vực."
+      },
+      {
+        "en": "In a Monday morning news conference from Mar-a-Lago, the president said Cuba \"was a direct threat to our homeland under the principles of our renewed and strengthened Monroe Doctrine.\" He added that \"the United States will ensure that America is never threatened in our own hemisphere.\" Secretary of Defense Pete Hegseth also referenced the \"Trump corollary to the Monroe Doctrine,\" calling the policy \"alive and well.\"",
+        "vi": "Trong cuộc họp báo sáng thứ Hai từ Mar-a-Lago, tổng thống nói Cuba “là mối đe dọa trực tiếp đối với quê hương chúng ta theo các nguyên tắc của Học thuyết Monroe được đổi mới và củng cố của chúng ta”. Ông nói thêm rằng “Hoa Kỳ sẽ đảm bảo rằng nước Mỹ không bao giờ bị đe dọa ở bán cầu của chúng ta”. Bộ trưởng Quốc phòng Pete Hegseth cũng đề cập đến “hệ quả tất yếu của Học thuyết Monroe của Trump”, gọi chính sách này là “vẫn còn tồn tại và tốt đẹp”."
+      },
+      {
+        "en": "Nearly a year ago, Venezuela was the target. Then, Trump said U.S. troops captured Venezuelan President Nicolás Maduro because his actions amounted to a \"gross violation of the core principles of American foreign policy dating back more than two centuries … to the Monroe Doctrine.\"",
+        "vi": "Gần một năm trước, Venezuela là mục tiêu. Sau đó, Trump cho biết quân đội Hoa Kỳ đã bắt giữ Tổng thống Venezuela Nicolás Maduro vì hành động của ông này đã \"vi phạm trắng trợn các nguyên tắc cốt lõi trong chính sách đối ngoại của Mỹ có từ hơn hai thế kỷ trước... đối với Học thuyết Monroe.\""
+      },
+      {
+        "en": "\"And the Monroe Doctrine is a big deal, but we've superseded it by a lot, by a real lot. They now call it the 'Donroe Doctrine,'\" he added at the time.",
+        "vi": "\"Và Học thuyết Monroe là một vấn đề lớn, nhưng chúng tôi đã thay thế nó rất nhiều, rất nhiều. Bây giờ họ gọi nó là 'Học thuyết Donroe',\" ông nói thêm vào thời điểm đó."
+      },
+      {
+        "en": "Monroe's warning to European powers in 1823 came at a time when Spain was struggling to hang on to its North American possessions — areas on the continent that included parts of Florida and vast areas of the present-day U.S. Southwest.",
+        "vi": "Lời cảnh báo của Monroe đối với các cường quốc châu Âu vào năm 1823 được đưa ra vào thời điểm Tây Ban Nha đang vật lộn để bám lấy tài sản ở Bắc Mỹ - các khu vực trên lục địa bao gồm các phần của Florida và các khu vực rộng lớn ở Tây Nam Hoa Kỳ ngày nay."
+      },
+      {
+        "en": "The Monroe Doctrine \"emerged from a geopolitical context in which the United States was a rising power, staking a claim to the Western Hemisphere as its sphere of influence,\" says Jay Sexton, director of the Kinder Institute on Constitutional Democracy at the University of Missouri.",
+        "vi": "Jay Sexton, giám đốc Viện Kinder về Dân chủ Hiến pháp tại Đại học Missouri, cho biết Học thuyết Monroe “nổi lên từ bối cảnh địa chính trị trong đó Hoa Kỳ là một cường quốc đang lên, khẳng định Tây bán cầu là phạm vi ảnh hưởng của mình”."
+      },
+      {
+        "en": "At its inception, the doctrine \"simply stated what European powers could not do in the Western Hemisphere\" but was deliberately open-ended, allowing \"later Americans [to] redeploy it or reimagine it for a new context,\" adds Sexton, who is author of _The Monroe Doctrine: Empire and Nation in Nineteenth-Century America_.",
+        "vi": "Khi mới bắt đầu, học thuyết này \"chỉ đơn giản tuyên bố những gì các cường quốc châu Âu không thể làm ở Tây bán cầu\" nhưng được mở rộng một cách có chủ ý, cho phép \"những người Mỹ sau này [triển khai lại hoặc hình dung lại nó cho một bối cảnh mới\", Sexton, tác giả của _Học thuyết Monroe: Đế chế và Quốc gia ở Mỹ thế kỷ 19_, cho biết thêm."
+      },
+      {
+        "en": "In fact, eight decades later, President Theodore Roosevelt reimagined the Monroe Doctrine as a more muscular policy — in part as a response to Britain, Germany and Italy's naval blockade of Venezuelan ports over that country's failure to pay back foreign debts.",
+        "vi": "Trên thực tế, tám thập kỷ sau, Tổng thống Theodore Roosevelt đã hình dung lại Học thuyết Monroe như một chính sách mạnh mẽ hơn - một phần là phản ứng trước việc Anh, Đức và Ý phong tỏa hải quân các cảng của Venezuela vì nước này không trả được nợ nước ngoài."
+      },
+      {
+        "en": "President Theodore Roosevelt's philosophy of \"speak softly and carry a big stick\" prioritized diplomacy first, with military force as a last resort. _William Allen Rogers_hide caption",
+        "vi": "Triết lý “nói nhẹ nhàng và mang theo cây gậy lớn” của Tổng thống Theodore Roosevelt ưu tiên ngoại giao trước, với lực lượng quân sự là phương sách cuối cùng. _William Allen Rogers_hide chú thích"
+      },
+      {
+        "en": "In his 1904 annual message to Congress, Roosevelt argued that \"chronic wrongdoing\" on the world stage required \"intervention by some civilized nation.\"",
+        "vi": "Trong thông điệp thường niên gửi Quốc hội năm 1904, Roosevelt lập luận rằng “những hành vi sai trái kinh niên” trên trường thế giới cần có “sự can thiệp của một quốc gia văn minh nào đó”."
+      },
+      {
+        "en": "The Roosevelt Corollary to the Monroe Doctrine, as Roosevelt's addition came to be known, justified intervention in Latin America to maintain regional stability, such as the U.S. support for Panama's secession from Colombia, which allowed the construction of the Panama Canal, and the sending of U.S. troops to Cuba in 1906 to quell an insurrection there. The corollary reflected Roosevelt's broader Big Stick philosophy — \"speak softly and carry a big stick\" — prioritizing diplomacy first, with military force as a last resort. Trump's approach appears to flip those priorities, says Michael Cullinane, chair of Theodore Roosevelt studies at Dickinson State University.",
+        "vi": "Hệ quả của Roosevelt đối với Học thuyết Monroe, như sự bổ sung của Roosevelt đã được biết đến, đã biện minh cho sự can thiệp vào châu Mỹ Latinh để duy trì sự ổn định trong khu vực, chẳng hạn như sự hỗ trợ của Hoa Kỳ cho việc Panama ly khai khỏi Colombia, cho phép xây dựng Kênh đào Panama và việc gửi quân đội Hoa Kỳ đến Cuba vào năm 1906 để dập tắt một cuộc nổi dậy ở đó. Hệ quả tất yếu phản ánh triết lý Cây gậy lớn rộng hơn của Roosevelt - \"nói nhẹ nhàng và mang theo một cây gậy lớn\" - ưu tiên ngoại giao trước, với lực lượng quân sự là phương sách cuối cùng. Michael Cullinane, chủ tịch nghiên cứu Theodore Roosevelt tại Đại học bang Dickinson, cho biết cách tiếp cận của Trump dường như đã lật ngược những ưu tiên đó."
+      },
+      {
+        "en": "\"Roosevelt strongly believed that the real advances are through diplomacy — slow, patient diplomacy — and not through military instruments,\" says Jon Alterman, the Brzezinski chair in global security and geostrategy at the Center for Strategic and International Studies, a bipartisan research organization in Washington, D.C.",
+        "vi": "Jon Alterman, chủ tịch Brzezinski về an ninh toàn cầu và địa chiến lược tại Trung tâm Nghiên cứu Chiến lược và Quốc tế, một tổ chức nghiên cứu lưỡng đảng ở Washington, D.C, cho biết: “Roosevelt tin tưởng mạnh mẽ rằng những tiến bộ thực sự là thông qua ngoại giao - ngoại giao chậm rãi, kiên nhẫn - chứ không phải thông qua các công cụ quân sự”."
+      },
+      {
+        "en": "President Theodore Roosevelt (center) sits on a steam shovel at the Culebra Cut of the Panama Canal in November 1906. _U.S. Library of Congress_/_AFP_hide caption",
+        "vi": "Tổng thống Theodore Roosevelt (giữa) ngồi trên một chiếc xẻng chạy bằng hơi nước tại Culebra Cut của Kênh đào Panama vào tháng 11 năm 1906. _U.S. Thư viện Quốc hội_/_AFP_hide chú thích"
+      },
+      {
+        "en": "In contrast, he says, Trump \"seems to think that the diplomacy stuff is slow and hard and imperfect, and the nice thing about the military is that things … [are] sharp and clear and successful.\"",
+        "vi": "Ngược lại, ông nói, Trump \"dường như nghĩ rằng công cụ ngoại giao chậm chạp, khó khăn và không hoàn hảo, và điều tốt đẹp về quân đội là mọi thứ… [rất] sắc bén, rõ ràng và thành công.\""
+      },
+      {
+        "en": "Cullinane notes that in the case of Venezuela, \"the lead-up to what Trump did is very similar to what Roosevelt did, but the 'speak softly' bit was missing.\" Trump, he says, \"didn't conduct diplomacy before using the big stick. He just used the big stick.\"",
+        "vi": "Cullinane lưu ý rằng trong trường hợp của Venezuela, \"việc dẫn dắt những gì Trump đã làm rất giống với những gì Roosevelt đã làm, nhưng thiếu đoạn 'nói nhẹ nhàng'.\" Ông nói, Trump \"đã không tiến hành ngoại giao trước khi sử dụng cây gậy lớn. Ông ấy chỉ sử dụng cây gậy lớn\"."
+      },
+      {
+        "en": "As much could be said of Cuba. Lawmakers from both sides of the aisle have criticized Trump for not making a strong public case to attack the island-nation.",
+        "vi": "Có thể nói rất nhiều điều về Cuba. Các nhà lập pháp từ cả hai đảng đã chỉ trích Trump vì đã không đưa ra lập luận công khai mạnh mẽ để tấn công quốc đảo này."
+      },
+      {
+        "en": "President Woodrow Wilson took \"gunboat diplomacy\" to a new level, expanding on the policies of Monroe and Roosevelt.",
+        "vi": "Tổng thống Woodrow Wilson đã đưa \"ngoại giao pháo hạm\" lên một tầm cao mới, mở rộng các chính sách của Monroe và Roosevelt."
+      },
+      {
+        "en": "Using America's growing naval power, Wilson demonstrated a more aggressive, interventionist approach than his predecessors, sending U.S. Marines to invade Haiti and the neighboring Dominican Republic to secure U.S. financial interests on Hispaniola. He inherited a U.S. Marine presence in Nicaragua ordered by his predecessor, William Howard Taft. Wilson later ordered the U.S. Navy to occupy the Mexican port of Veracruz as part of a campaign to depose Mexico's dictator. He also sent U.S. forces across the border in pursuit of Mexican guerrilla leader Pancho Villa.",
+        "vi": "Sử dụng sức mạnh hải quân ngày càng tăng của Mỹ, Wilson đã thể hiện một cách tiếp cận can thiệp, tích cực hơn so với những người tiền nhiệm, gửi Thủy quân lục chiến Hoa Kỳ xâm chiếm Haiti và Cộng hòa Dominica lân cận để đảm bảo lợi ích tài chính của Hoa Kỳ trên Hispaniola. Ông kế thừa sự hiện diện của Thủy quân lục chiến Hoa Kỳ tại Nicaragua theo lệnh của người tiền nhiệm, William Howard Taft. Wilson sau đó đã ra lệnh cho Hải quân Hoa Kỳ chiếm cảng Veracruz của Mexico như một phần của chiến dịch lật đổ nhà độc tài Mexico. Ông cũng cử lực lượng Hoa Kỳ qua biên giới để truy đuổi thủ lĩnh du kích Mexico Pancho Villa."
+      },
+      {
+        "en": "Wilson's policies may be the better analogy to Trump's own interpretation of the Monroe Doctrine. Like Trump, Wilson wanted to be seen as a peacemaker, famously pushing for the League of Nations — a predecessor to the United Nations — in the wake of World War I. \"The paradox of the Wilson years is that Wilson is the president that orders the most interventions in the Caribbean and Central America,\" Sexton says.",
+        "vi": "Các chính sách của Wilson có thể là sự tương tự tốt hơn với cách giải thích của Trump về Học thuyết Monroe. Giống như Trump, Wilson muốn được coi là người kiến ​​tạo hòa bình, nổi tiếng là thúc đẩy việc thành lập Hội Quốc Liên - tiền thân của Liên Hợp Quốc - sau Thế chiến thứ nhất. \"Điều nghịch lý trong những năm Wilson nắm quyền là Wilson là tổng thống ra lệnh can thiệp nhiều nhất vào vùng Caribe và Trung Mỹ,\" Sexton nói."
+      },
+      {
+        "en": "This political cartoon depicts President Woodrow Wilson handing a thick, heavy olive branch, representing the League of Nations, to a dove of peace, in 1919. _Hulton Archive_/_Getty Images_hide caption",
+        "vi": "Phim hoạt hình chính trị này mô tả Tổng thống Woodrow Wilson đang trao một cành ô liu dày và nặng, đại diện cho Hội Quốc Liên, cho một con chim bồ câu hòa bình, vào năm 1919. _Hulton Archive_/_Getty Images_hide chú thích"
+      },
+      {
+        "en": "But Douglas Brinkley, a professor of history at Rice University, warns against \"overthinking Trump's thinking\" on foreign policy. He argues that Trump \"just cherry-picks what's convenient from the bushel of American history.\"",
+        "vi": "Nhưng Douglas Brinkley, giáo sư lịch sử tại Đại học Rice, cảnh báo không nên “suy nghĩ quá mức về suy nghĩ của Trump” về chính sách đối ngoại. Ông lập luận rằng Trump \"chỉ chọn những gì thuận tiện từ trong lịch sử nước Mỹ.\""
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-tspoweroverwar",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-28",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
+    "titleEn": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
+    "titleVi": "Liệu các cuộc tấn công vào Cuba có gây áp lực lên Quốc hội mới tái khẳng định quyền lực của mình trước chiến tranh?",
+    "summaryVi": "Tổng thống Trump phát biểu từ Mar-a-Lago vài giờ sau cuộc tấn công vào Cuba. Alex Brandon/APẩn chú thích...",
+    "paragraphs": [
+      {
+        "en": "President Trump spoke from Mar-a-Lago hours after strikes on Cuba. Alex Brandon/APhide caption",
+        "vi": "Tổng thống Trump phát biểu từ Mar-a-Lago vài giờ sau cuộc tấn công vào Cuba. Alex Brandon/APẩn chú thích"
+      },
+      {
+        "en": "President Trump is again testing the president's power to use military force abroad, launching overnight strikes against Cuba without authorization from Congress.",
+        "vi": "Tổng thống Trump một lần nữa đang thử thách quyền lực của tổng thống trong việc sử dụng lực lượng quân sự ở nước ngoài, phát động các cuộc tấn công trong đêm nhằm vào Cuba mà không có sự cho phép của Quốc hội."
+      },
+      {
+        "en": "Modern presidents have asserted broad authority to use military force, despite the Constitution giving Congress the power to declare war. Historically, Congress has hesitated to push back.",
+        "vi": "Các tổng thống hiện đại đã khẳng định quyền lực rộng rãi trong việc sử dụng lực lượng quân sự, bất chấp Hiến pháp trao cho Quốc hội quyền tuyên chiến. Trong lịch sử, Quốc hội đã ngần ngại đẩy lùi."
+      },
+      {
+        "en": "That started to change over the last year as Trump's war with Iran dragged on, though the efforts have done little to rein in the conflict. In June, Congress passed a resolution directing Trump to end hostilities with Iran, which the White House refused to follow.",
+        "vi": "Điều đó bắt đầu thay đổi vào năm ngoái khi cuộc chiến của Trump với Iran kéo dài, mặc dù những nỗ lực này không giúp ích gì nhiều trong việc kiềm chế xung đột. Vào tháng 6, Quốc hội đã thông qua nghị quyết chỉ đạo Trump chấm dứt thù địch với Iran, điều mà Nhà Trắng từ chối tuân theo."
+      },
+      {
+        "en": "Now Democratic majorities are preparing to take control of Congress and incoming Democratic leaders pledge new action.",
+        "vi": "Hiện đa số đảng Dân chủ đang chuẩn bị nắm quyền kiểm soát Quốc hội và các nhà lãnh đạo sắp nhậm chức của Đảng Dân chủ cam kết hành động mới."
+      },
+      {
+        "en": "\"When the new Democratic majorities are sworn into the House and Senate on January 3, we will move swiftly to end them by passing war powers resolutions, cutting off Pentagon funding for unauthorized wars, and demanding answers from Administration officials in public hearings,\" Sen. Tim Kaine, D-Va., wrote in a statement.",
+        "vi": "Thượng nghị sĩ Tim Kaine, D-Va., viết trong một tuyên bố: “Khi đa số đảng Dân chủ mới tuyên thệ vào Hạ viện và Thượng viện vào ngày 3 tháng 1, chúng tôi sẽ nhanh chóng chấm dứt chúng bằng cách thông qua các nghị quyết về quyền lực chiến tranh, cắt nguồn tài trợ của Lầu Năm Góc cho các cuộc chiến tranh trái phép và yêu cầu câu trả lời từ các quan chức Chính quyền trong các phiên điều trần công khai”."
+      },
+      {
+        "en": "At a press briefing on Monday in Florida, Trump said Secretary of State Marco Rubio informed congressional leaders of the Cuba strikes. \"Marco, called everybody last night,\" Trump said. \"Some were not there, some didn't pick up their phone, some did, but he did this before and during the attack.\"",
+        "vi": "Tại cuộc họp báo hôm thứ Hai ở Florida, ông Trump cho biết Ngoại trưởng Marco Rubio đã thông báo cho các nhà lãnh đạo quốc hội về cuộc đình công ở Cuba. “Marco, tối qua đã gọi điện cho mọi người,” Trump nói. “Một số không có mặt ở đó, một số không nhấc máy, một số thì có, nhưng anh ta đã làm điều này trước và trong cuộc tấn công.”"
+      },
+      {
+        "en": "\"I was informed about the strike by Secretary of State Rubio shortly before it began early this morning,\" House Speaker Mike Johnson, a Republican, wrote on social media.",
+        "vi": "Chủ tịch Hạ viện Mike Johnson, một đảng viên Đảng Cộng hòa, viết trên mạng xã hội: “Tôi đã được Ngoại trưởng Rubio thông báo về cuộc đình công ngay trước khi nó bắt đầu vào sáng sớm nay”."
+      },
+      {
+        "en": "Senate Majority Leader John Thune, R-S.D., said he was notified by Rubio \"early this morning.\" Johnson said Rubio is coordinating a conference call Monday afternoon with a key, bipartisan group of lawmakers in the House and Senate known as the Gang of Eight.",
+        "vi": "Lãnh đạo đa số Thượng viện John Thune, R-S.D., cho biết ông đã được Rubio thông báo “sáng sớm nay”. Johnson cho biết Rubio đang điều phối một cuộc gọi hội nghị vào chiều thứ Hai với một nhóm các nhà lập pháp chủ chốt, lưỡng đảng tại Hạ viện và Thượng viện được gọi là Gang of Eight."
+      },
+      {
+        "en": "President Franklin Roosevelt speaks to a joint session of Congress on Dec. 8, 1941, a day after the Japanese attack on Pearl Harbor, Hawaii. (AP Photo) File photo/APhide caption",
+        "vi": "Tổng thống Franklin Roosevelt phát biểu tại phiên họp chung của Quốc hội vào ngày 8 tháng 12 năm 1941, một ngày sau cuộc tấn công của Nhật Bản vào Trân Châu Cảng, Hawaii. (Ảnh AP) Ảnh tệp/APẩn chú thích"
+      },
+      {
+        "en": "But Democrats say those attempts were perfunctory, accusing the Trump administration of not consulting with, or briefing the group in advance.",
+        "vi": "Nhưng các đảng viên Đảng Dân chủ cho rằng những nỗ lực đó chỉ mang tính chiếu lệ, cáo buộc chính quyền Trump không tham khảo ý kiến ​​hoặc thông báo trước cho nhóm."
+      },
+      {
+        "en": "\"The Trump administration says the Gang of Eight was consulted ahead of time,\" Senate Minority Leader Chuck Schumer, D-N.Y., wrote in a statement. \"That is a lie. We were not. Americans cannot believe anything this administration says about this new, illegal war.\"",
+        "vi": "“Chính quyền Trump nói rằng Gang of Eight đã được hỏi ý kiến ​​trước thời hạn,” Lãnh đạo thiểu số Thượng viện Chuck Schumer, D-N.Y., viết trong một tuyên bố. \"Đó là một lời nói dối. Chúng tôi không như vậy. Người Mỹ không thể tin bất cứ điều gì chính quyền này nói về cuộc chiến bất hợp pháp mới này.\""
+      },
+      {
+        "en": "The debate over proper notification highlights a broader question — whether Trump had the authority to act without authorization from Congress. Trump told reporters that Cuba posed a \"direct threat.\"",
+        "vi": "Cuộc tranh luận về thông báo thích hợp nêu bật một câu hỏi rộng hơn - liệu Trump có quyền hành động mà không có sự cho phép của Quốc hội hay không. Trump nói với các phóng viên rằng Cuba đặt ra một \"mối đe dọa trực tiếp\"."
+      },
+      {
+        "en": "\"The Cuban regime is reprehensible, but that is not a justification for unauthorized military force that could drag us into another costly war,\" Rep. Jim Himes, D-Conn., ranking member of the House Intelligence Committee. \"I have seen no intelligence to justify claims of any legitimate national security threat, nor was I notified before the strikes.\"",
+        "vi": "Dân biểu Jim Himes, D-Conn., thành viên cấp cao của Ủy ban Tình báo Hạ viện: “Chế độ Cuba thật đáng trách, nhưng đó không phải là lời biện minh cho việc sử dụng lực lượng quân sự trái phép có thể kéo chúng ta vào một cuộc chiến tốn kém khác”. “Tôi chưa thấy thông tin tình báo nào biện minh cho những tuyên bố về bất kỳ mối đe dọa an ninh quốc gia hợp pháp nào, tôi cũng không được thông báo trước cuộc tấn công.”"
+      },
+      {
+        "en": "In the wake of the midterm elections, a new Congress controlled by Democrats will be seated Jan. 3 and is expected to vote on more war powers measures. Schumer and House Minority Leader Hakeem Jeffries, the next presumptive House speaker, have already said efforts to end the war with Iran would be a top priority for the first weeks of the new Congress.",
+        "vi": "Sau cuộc bầu cử giữa nhiệm kỳ, Quốc hội mới do Đảng Dân chủ kiểm soát sẽ họp vào ngày 3 tháng 1 và dự kiến ​​​​sẽ bỏ phiếu về các biện pháp tăng cường quyền lực chiến tranh. Schumer và Lãnh đạo phe thiểu số Hạ viện Hakeem Jeffries, chủ tịch Hạ viện tiếp theo, đã nói rằng nỗ lực chấm dứt chiến tranh với Iran sẽ là ưu tiên hàng đầu trong những tuần đầu tiên của Quốc hội mới."
+      },
+      {
+        "en": "Democrats have pledged to cut off funding for the war in Iran. In the final weeks of the last Congress, they attempted to pass legislation that would block the administration from spending more money on offensive operations against Iran without authorization from Congress.",
+        "vi": "Đảng Dân chủ đã cam kết cắt tài trợ cho cuộc chiến ở Iran. Trong những tuần cuối cùng của Quốc hội vừa qua, họ đã cố gắng thông qua đạo luật nhằm ngăn chặn chính quyền chi nhiều tiền hơn cho các hoạt động tấn công chống lại Iran mà không có sự cho phép của Quốc hội."
+      },
+      {
+        "en": "Newly-installed Democratic committee chairs are also expected to call top officials to testify, which could happen as soon as next month.",
+        "vi": "Các chủ tịch ủy ban đảng Dân chủ mới được bổ nhiệm cũng dự kiến ​​sẽ triệu tập các quan chức cấp cao ra làm chứng, điều này có thể diễn ra ngay trong tháng tới."
+      },
+      {
+        "en": "Martin Dempsey, then general and chairman of the Joint Chiefs of Staff, appears at a Senate hearing in 2015 to face questions about new war powers to fight Islamic State Militants in the Mideast. Pablo Martinez Monsivais/APhide caption",
+        "vi": "Martin Dempsey, lúc đó là tướng và chủ tịch Hội đồng Tham mưu trưởng Liên quân, xuất hiện tại phiên điều trần của Thượng viện năm 2015 để đối mặt với các câu hỏi về sức mạnh chiến tranh mới nhằm chống lại phiến quân Nhà nước Hồi giáo ở Trung Đông. Chú thích của Pablo Martinez Monsivais/APhide"
+      },
+      {
+        "en": "\"The Trump administration owes Congress and the American people an immediate explanation of the intelligence underpinning these strikes, the nature and imminence of any specific threat to the United States, and a legal basis for this military action,\" wrote Sen. Mark Warner, D-Va., ranking member of the Senate Intelligence Committee.",
+        "vi": "Thượng nghị sĩ Mark Warner, D-Va., thành viên cấp cao của Ủy ban Tình báo Thượng viện, viết: “Chính quyền Trump nợ Quốc hội và người dân Mỹ một lời giải thích ngay lập tức về thông tin tình báo đằng sau các cuộc tấn công này, bản chất và mức độ sắp xảy ra của bất kỳ mối đe dọa cụ thể nào đối với Hoa Kỳ cũng như cơ sở pháp lý cho hành động quân sự này”."
+      },
+      {
+        "en": "The Constitution says the President is Commander in Chief. It also says the power to declare war rests with Congress. Making that delineation in practice has proven complicated and contested.",
+        "vi": "Hiến pháp quy định Tổng thống là Tổng tư lệnh. Nó cũng nói rằng quyền tuyên chiến thuộc về Quốc hội. Việc phân định đó trong thực tế đã được chứng minh là phức tạp và gây tranh cãi."
+      },
+      {
+        "en": "Matthew Waxman, professor of law at Columbia University in New York and an expert on war powers, served in several roles in the administration of George W. Bush. He says this separation of power between the executive and legislative branches in this space did not create much tension at first.",
+        "vi": "Matthew Waxman, giáo sư luật tại Đại học Columbia ở New York và là chuyên gia về sức mạnh chiến tranh, từng giữ một số vai trò trong chính quyền của George W. Bush. Ông nói rằng sự phân chia quyền lực giữa nhánh hành pháp và lập pháp trong không gian này ban đầu không tạo ra nhiều căng thẳng."
+      },
+      {
+        "en": "\"There just really wasn't much of a standing force,\" Waxman said in a March interview. \"The president would have to go to Congress to fund military forces in order to wage military campaigns abroad.\"",
+        "vi": "Waxman nói trong một cuộc phỏng vấn vào tháng 3: “Thực sự không có nhiều lực lượng thường trực. \"Tổng thống sẽ phải đến Quốc hội để tài trợ cho lực lượng quân sự nhằm tiến hành các chiến dịch quân sự ở nước ngoài.\""
+      },
+      {
+        "en": "And that's what presidents did up through President Franklin D. Roosevelt in World War II, the last time a president asked Congress for a formal declaration of war.",
+        "vi": "Và đó là điều mà các tổng thống đã làm thông qua Tổng thống Franklin D. Roosevelt trong Thế chiến thứ hai, lần cuối cùng một tổng thống yêu cầu Quốc hội chính thức tuyên chiến."
+      },
+      {
+        "en": "The U.S. emerged from that war as a global superpower and executive power grew too. And in 1950, President Harry Truman deployed troops without approval after communist North Korea invaded the South.",
+        "vi": "Hoa Kỳ nổi lên từ cuộc chiến đó với tư cách là một siêu cường toàn cầu và quyền hành pháp cũng tăng lên. Và vào năm 1950, Tổng thống Harry Truman đã triển khai quân đội mà không có sự chấp thuận sau khi Triều Tiên cộng sản xâm chiếm miền Nam."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics",
+      "society"
+    ],
+    "date": "2026-12-28",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss",
+    "titleEn": "Experts say US strike on Cuba violates domestic and international law",
+    "titleVi": "Chuyên gia cho rằng cuộc tấn công của Mỹ vào Cuba vi phạm luật pháp trong nước và quốc tế",
+    "summaryVi": "Đảng Dân chủ trong Quốc hội thề sẽ hành động trong khi các chuyên gia luật quốc tế kêu gọi cộng đồng quốc tế lên án....",
+    "paragraphs": [
+      {
+        "en": "Congressional Democrats vow action as international law experts call on the international community to condemn.",
+        "vi": "Đảng Dân chủ trong Quốc hội thề sẽ hành động trong khi các chuyên gia luật quốc tế kêu gọi cộng đồng quốc tế lên án."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-28",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
+    "titleEn": "Why is Sudan accusing Ethiopia of supporting the RSF?",
+    "titleVi": "Tại sao Sudan cáo buộc Ethiopia hỗ trợ RSF?",
+    "summaryVi": "Sudan đã tuyên bố Ethiopia là một quốc gia xâm lược, cáo buộc nước này tạo điều kiện cho các cuộc tấn công RSF xuyên biên giới....",
+    "paragraphs": [
+      {
+        "en": "Sudan has declared Ethiopia an aggressor state, accusing it of facilitating cross-border RSF attacks.",
+        "vi": "Sudan đã tuyên bố Ethiopia là một quốc gia xâm lược, cáo buộc nước này tạo điều kiện cho các cuộc tấn công RSF xuyên biên giới."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-pusstrikeshtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-28",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
+    "titleEn": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
+    "titleVi": "Phân tích trực quan làm giảm tuyên bố của Trump rằng máy bay không người lái Cuba là mối đe dọa",
+    "summaryVi": "$1/tuần cho năm đầu tiên của bạnNhật ký trong[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytime...",
+    "paragraphs": [
+      {
+        "en": "$1/week for your first yearLog in[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3FcampaignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F28%252Fworld%252Famericas%252Fcuba-drone-photos-trump-us-strikes.html&asset=masthead)",
+        "vi": "$1/tuần cho năm đầu tiên của bạnNhật ký trong[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3Fcampaig nId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F28%252Fworld%252Famericas%252Fcuba-drone-photos-trump-us-strikes.html&asset=masthead)"
+      },
+      {
+        "en": "* U.S. * Politics * New York * California * Education * Health * Obituaries * Science * Climate * Weather * Sports * Business * Tech * The Upshot * The Magazine",
+        "vi": "* Hoa Kỳ * Chính trị * New York * California * Giáo dục * Y tế * Cáo phó * Khoa học * Khí hậu * Thời tiết * Thể thao * Kinh doanh * Công nghệ * Kết quả cuối cùng * Tạp chí"
+      },
+      {
+        "en": "* Donald Trump * Supreme Court * Congress * Immigration * Abortion * Latest Polls",
+        "vi": "* Donald Trump * Tòa án tối cao * Quốc hội * Nhập cư * Phá thai * Cuộc thăm dò mới nhất"
+      },
+      {
+        "en": "* The Morning Make sense of the day’s news and ideas. * The Evening Catch up on big news, and wind down to end your day.",
+        "vi": "* Buổi sáng Tìm hiểu tin tức và ý tưởng trong ngày. * Buổi tối Cập nhật những tin tức quan trọng và thư giãn để kết thúc một ngày của bạn."
+      },
+      {
+        "en": "* World * Africa * Americas * Asia * Australia * Canada * Europe * Middle East * Science * Climate * Weather * Health * Obituaries",
+        "vi": "* Thế giới * Châu Phi * Châu Mỹ * Châu Á * Úc * Canada * Châu Âu * Trung Đông * Khoa học * Khí hậu * Thời tiết * Sức khỏe * Cáo phó"
+      },
+      {
+        "en": "* Middle East Crisis * Russia-Ukraine War * China International Relations * The Global Profile * Leer en Español",
+        "vi": "* Khủng hoảng Trung Đông * Chiến tranh Nga-Ukraine * Quan hệ quốc tế Trung Quốc * Hồ sơ toàn cầu * Leer en Español"
+      },
+      {
+        "en": "* The World A guide to understanding the news, made for readers around the globe.",
+        "vi": "* Thế giới Hướng dẫn hiểu tin tức, dành cho độc giả trên toàn cầu."
+      },
+      {
+        "en": "* Your Places: Global Update The latest news for any part of the world you select. * Canada Letter Backstories and analysis from our Canadian correspondents.",
+        "vi": "* Địa điểm của bạn: Cập nhật toàn cầu Tin tức mới nhất về bất kỳ nơi nào trên thế giới mà bạn chọn. * Câu chuyện và phân tích về Thư Canada từ các phóng viên Canada của chúng tôi."
+      },
+      {
+        "en": "* Business * Tech * Economy * Media * Finance and Markets * DealBook * Personal Tech * Energy Transition * Your Money",
+        "vi": "* Kinh doanh * Công nghệ * Kinh tế * Truyền thông * Tài chính và Thị trường * Sổ giao dịch * Công nghệ cá nhân * Chuyển đổi năng lượng * Tiền của bạn"
+      },
+      {
+        "en": "* DealBook The most crucial business and policy news you need to know. * On Tech Our best tech reporting from the week.",
+        "vi": "* DealBook Những tin tức chính sách và kinh doanh quan trọng nhất mà bạn cần biết. * Về công nghệ Báo cáo công nghệ tốt nhất của chúng tôi trong tuần."
+      },
+      {
+        "en": "* Hard Fork Our tech journalists help you make sense of the rapidly changing tech world.",
+        "vi": "* Hard Fork Các nhà báo công nghệ của chúng tôi giúp bạn hiểu được thế giới công nghệ đang thay đổi nhanh chóng."
+      },
+      {
+        "en": "* Today's Arts * Book Review * Best Sellers * Dance * Movies * Music * Television * Theater * Pop Culture * T Magazine * Visual Arts",
+        "vi": "* Nghệ thuật ngày nay * Đánh giá sách * Sách bán chạy nhất * Khiêu vũ * Phim * Âm nhạc * Truyền hình * Sân khấu * Văn hóa đại chúng * Tạp chí T * Nghệ thuật tạo hình"
+      },
+      {
+        "en": "* 100 Best Movies of the 21st Century * Critic’s Picks * What to Read * What to Watch * What to Listen To * 5 Minutes to Make You Love Music",
+        "vi": "* 100 Phim Hay Nhất Thế Kỷ 21 * Lựa Chọn Của Nhà Phê Bình * Đọc Gì * Xem Gì * Nghe Gì * 5 Phút Khiến Bạn Yêu Âm Nhạc"
+      },
+      {
+        "en": "* Books Reviews, news and features to help you find your next read. * Watching Streaming TV and movie recommendations.",
+        "vi": "* Đánh giá sách, tin tức và tính năng để giúp bạn tìm lần đọc tiếp theo. * Xem khuyến nghị truyền hình trực tuyến và phim."
+      },
+      {
+        "en": "* Book Review The podcast that takes you inside the literary world. * Popcast Pop music news, new songs and albums, and artists of note.",
+        "vi": "* Đánh giá sách Podcast đưa bạn vào thế giới văn học. * Tin tức nhạc Popcast Popcast, các bài hát và album mới cũng như các nghệ sĩ nổi tiếng."
+      },
+      {
+        "en": "* All Lifestyle * Well * Travel * Style * Real Estate * Food * Love * Your Money * Personal Tech * T Magazine",
+        "vi": "* Tất cả phong cách sống * Vâng * Du lịch * Phong cách * Bất động sản * Thức ăn * Tình yêu * Tiền của bạn * Công nghệ cá nhân * Tạp chí T"
+      },
+      {
+        "en": "* 36 Hours * Ask Well * The Hunt * Modern Love * Where to Eat * Vows * Social Q’s * The Ethicist * Ask the Therapist",
+        "vi": "* 36 giờ * Hỏi kỹ * Cuộc đi săn * Tình yêu hiện đại * Ăn ở đâu * Lời thề * Câu hỏi xã hội * Nhà đạo đức * Hỏi nhà trị liệu"
+      },
+      {
+        "en": "* The Weekender Unwind with stories about culture and the way we live. * Well Essential news and guidance to live your healthiest life.",
+        "vi": "* The Weekender Thư giãn với những câu chuyện về văn hóa và cách sống của chúng ta. * Tin tức và hướng dẫn cần thiết để bạn có cuộc sống khỏe mạnh nhất."
+      },
+      {
+        "en": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens",
+        "vi": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens"
+      },
+      {
+        "en": "* Interesting Times Mapping the new world order through interviews and conversations. * The Opinions You've heard the news, here's what to make of it. * The Ezra Klein Show Discussions of ideas that matter, plus book recommendations.",
+        "vi": "* Thời điểm thú vị Lập bản đồ trật tự thế giới mới thông qua các cuộc phỏng vấn và trò chuyện. * Ý kiến ​​Bạn đã nghe tin tức, đây là những gì bạn có thể hiểu. * The Ezra Klein Show Thảo luận về những ý tưởng quan trọng, cùng với các đề xuất về sách."
+      },
+      {
+        "en": "* Today's Videos * U.S. * Politics * Immigration * NY Region * Science * Business * Culture * Books * Wellness * World * Africa * Americas * Asia * South Asia * Donald Trump * Middle East Crisis * Russia-Ukraine Crisis * Visual Investigations * Opinion Video",
+        "vi": "* Video hôm nay * Hoa Kỳ * Chính trị * Nhập cư * Vùng NY * Khoa học * Kinh doanh * Văn hóa * Sách * Sức khỏe * Thế giới * Châu Phi * Châu Mỹ * Châu Á * Nam Á * Donald Trump * Khủng hoảng Trung Đông * Khủng hoảng Nga-Ukraine * Điều tra trực quan * Video ý kiến"
+      },
+      {
+        "en": "* The Headlines * The Daily * Hard Fork * The Ezra Klein Show * The Opinions * Serial Productions * The Book Review Podcast * Modern Love * Popcast * Cannonball * The Interview * The Wirecutter Show * Pablo Torre Finds Out",
+        "vi": "* Tiêu đề * Hàng ngày * Hard Fork * Buổi biểu diễn của Ezra Klein * Ý kiến ​​* Sản xuất nối tiếp * Podcast đánh giá sách * Tình yêu hiện đại * Popcast * Cannonball * Cuộc phỏng vấn * The Wirecutter Show * Pablo Torre phát hiện ra"
+      },
+      {
+        "en": "* The Interview Conversations with the world’s most fascinating people. * The Headlines Your morning listen. Top stories, in 10 minutes. * The Last 12 Weeks A five-part series … on a deadline.",
+        "vi": "* Cuộc trò chuyện phỏng vấn với những người hấp dẫn nhất thế giới. * Các Tiêu Đề Buổi sáng của bạn hãy lắng nghe. Những câu chuyện hàng đầu, trong 10 phút. * 12 Tuần Qua Một loạt bài gồm năm phần… có thời hạn."
+      },
+      {
+        "en": "* Shows Your guide to the best New York Times shows this week. * Serial Be the first to know about our new shows.",
+        "vi": "* Hiển thị hướng dẫn của bạn về các chương trình hay nhất của New York Times trong tuần này. * Serial Hãy là người đầu tiên biết về các chương trình mới của chúng tôi."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-nusstrikescuba",
     "source": "NPR News",
     "sourceKey": "npr",
