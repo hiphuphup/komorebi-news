@@ -1,5 +1,310 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "tech",
+      "society"
+    ],
+    "date": "2026-12-28",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+    "titleVi": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+    "summaryVi": "* Home * News * Sport * Earth * Reel * Worklife * Travel * Culture * Future * Music * TV * Weather * Sounds...",
+    "paragraphs": [
+      {
+        "en": "* Home * News * Sport * Earth * Reel * Worklife * Travel * Culture * Future * Music * TV * Weather * Sounds",
+        "vi": "* Home * News * Sport * Earth * Reel * Worklife * Travel * Culture * Future * Music * TV * Weather * Sounds"
+      },
+      {
+        "en": "* Home * Climate * World * US & Canada * UK * Business * Tech * Science * Entertainment & Arts * Health",
+        "vi": "* Home * Climate * World * US & Canada * UK * Business * Tech * Science * Entertainment & Arts * Health"
+      },
+      {
+        "en": "US President Donald Trump has said he will not sign a bill that would put tighter limits on AI chip exports, calling it \"not necessary\" and arguing that it would do \"serious damage\" to the US-China relationship.",
+        "vi": "US President Donald Trump has said he will not sign a bill that would put tighter limits on AI chip exports, calling it \"not necessary\" and arguing that it would do \"serious damage\" to the US-China relationship."
+      },
+      {
+        "en": "He added that he would allow the legislation to move forward without his signature.",
+        "vi": "He added that he would allow the legislation to move forward without his signature."
+      },
+      {
+        "en": "Trump's Sunday announcement marks a reversal from his position earlier this week, when he said he would sign the legislation Congress passed in December.",
+        "vi": "Trump's Sunday announcement marks a reversal from his position earlier this week, when he said he would sign the legislation Congress passed in December."
+      },
+      {
+        "en": "The Export Controls Modernization Act was passed unanimously by Congress, with lawmakers saying it would help protect national security and the US technology sector.",
+        "vi": "The Export Controls Modernization Act was passed unanimously by Congress, with lawmakers saying it would help protect national security and the US technology sector."
+      },
+      {
+        "en": "The legislation consolidates five separate bills into one aimed at restricting the sale of semiconductor chip manufacturing equipment to China and other countries considered American adversaries.",
+        "vi": "The legislation consolidates five separate bills into one aimed at restricting the sale of semiconductor chip manufacturing equipment to China and other countries considered American adversaries."
+      },
+      {
+        "en": "The legislation has been criticised by China as \"egregious in nature\", with Beijing warning that it would lead to \"massive disruption and chaos in international supply chains\".",
+        "vi": "The legislation has been criticised by China as \"egregious in nature\", with Beijing warning that it would lead to \"massive disruption and chaos in international supply chains\"."
+      },
+      {
+        "en": "China added that it \"will resolutely take countermeasures\" to protect its interests.",
+        "vi": "China added that it \"will resolutely take countermeasures\" to protect its interests."
+      },
+      {
+        "en": "In his Truth Social post on Sunday, the president described the bill as \"hostile and insulting\" to China.",
+        "vi": "In his Truth Social post on Sunday, the president described the bill as \"hostile and insulting\" to China."
+      },
+      {
+        "en": "He argued that it will push China to accelerate its own chip-making capabilities to the detriment of the US and would do harm to American workers.",
+        "vi": "He argued that it will push China to accelerate its own chip-making capabilities to the detriment of the US and would do harm to American workers."
+      },
+      {
+        "en": "\"I will allow this misguided Legislation to move forward, but will not sign it, because it is so bad and dangerous for our Country, and its National Security,\" Trump wrote.",
+        "vi": "\"I will allow this misguided Legislation to move forward, but will not sign it, because it is so bad and dangerous for our Country, and its National Security,\" Trump wrote."
+      },
+      {
+        "en": "The president also said the law could risk sparking a broader trade war with China, using Beijing ending a pledge to buy American agriculture exports like soybeans and corn as an example.",
+        "vi": "The president also said the law could risk sparking a broader trade war with China, using Beijing ending a pledge to buy American agriculture exports like soybeans and corn as an example."
+      },
+      {
+        "en": "\"Farmers, and everyone else, will be forced to pay a very Big Price,\" he wrote.",
+        "vi": "\"Farmers, and everyone else, will be forced to pay a very Big Price,\" he wrote."
+      },
+      {
+        "en": "European Council President António Costa said it would intrude on \"autonomous decisions regarding export controls and national security\".",
+        "vi": "European Council President António Costa said it would intrude on \"autonomous decisions regarding export controls and national security\"."
+      },
+      {
+        "en": "The EU Chamber of Commerce in China said the legislation could leave its members facing US penalties for failing to comply and Chinese retaliation for complying.",
+        "vi": "The EU Chamber of Commerce in China said the legislation could leave its members facing US penalties for failing to comply and Chinese retaliation for complying."
+      },
+      {
+        "en": "The legislation will have a particular impact on ASML, Europe's most valuable company and maker of the most advanced chip-making machines in the world.",
+        "vi": "The legislation will have a particular impact on ASML, Europe's most valuable company and maker of the most advanced chip-making machines in the world."
+      },
+      {
+        "en": "ASML said it could \"further disrupt\" global supply chains for chips, exacerbate shortages and negatively impact the US, Europe and other economies.",
+        "vi": "ASML said it could \"further disrupt\" global supply chains for chips, exacerbate shortages and negatively impact the US, Europe and other economies."
+      },
+      {
+        "en": "The most advanced of its machines have never been sold to China, but the law will impose restrictions on older machines and their servicing.",
+        "vi": "The most advanced of its machines have never been sold to China, but the law will impose restrictions on older machines and their servicing."
+      },
+      {
+        "en": "Tokyo, meanwhile, is concerned that the legislation risks \"undermining the premise that each country conducts export controls while exercising its own sovereignty,\" said Japan's trade minister Ryosei Akazawa.",
+        "vi": "Tokyo, meanwhile, is concerned that the legislation risks \"undermining the premise that each country conducts export controls while exercising its own sovereignty,\" said Japan's trade minister Ryosei Akazawa."
+      },
+      {
+        "en": "In addition to restricting AI chip exports, the legislation requires firms to track products to stop chips being smuggled to restricted countries.",
+        "vi": "In addition to restricting AI chip exports, the legislation requires firms to track products to stop chips being smuggled to restricted countries."
+      },
+      {
+        "en": "It was passed following concerns by US lawmakers that chips are being illegally diverted to China after Nvidia boss, Jensen Huang, revealed he had an affair with a businesswoman suspected of being a Chinese spy.",
+        "vi": "It was passed following concerns by US lawmakers that chips are being illegally diverted to China after Nvidia boss, Jensen Huang, revealed he had an affair with a businesswoman suspected of being a Chinese spy."
+      },
+      {
+        "en": "Lawmakers have become increasingly worried in recent weeks about whether America can maintain its edge over China in the rollout of AI.",
+        "vi": "Lawmakers have become increasingly worried in recent weeks about whether America can maintain its edge over China in the rollout of AI."
+      },
+      {
+        "en": "The House of Representatives passed the legislation on 21 December in a 331-0 vote, a day after the Senate unanimously passed the package. This is considered to be a veto-proof majority.",
+        "vi": "The House of Representatives passed the legislation on 21 December in a 331-0 vote, a day after the Senate unanimously passed the package. This is considered to be a veto-proof majority."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-28",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+    "titleVi": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+    "summaryVi": "* Home * News * Sport * Earth * Reel * Worklife * Travel * Culture * Future * Music * TV * Weather * Sounds...",
+    "paragraphs": [
+      {
+        "en": "* Home * News * Sport * Earth * Reel * Worklife * Travel * Culture * Future * Music * TV * Weather * Sounds",
+        "vi": "* Home * News * Sport * Earth * Reel * Worklife * Travel * Culture * Future * Music * TV * Weather * Sounds"
+      },
+      {
+        "en": "* Home * Climate * World * US & Canada * UK * Business * Tech * Science * Entertainment & Arts * Health",
+        "vi": "* Home * Climate * World * US & Canada * UK * Business * Tech * Science * Entertainment & Arts * Health"
+      },
+      {
+        "en": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+        "vi": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles"
+      },
+      {
+        "en": "Ukraine's President Volodymyr Zelensky said the country has carried out its first strike inside Russia using only domestically-built cruise and ballistic missiles.",
+        "vi": "Ukraine's President Volodymyr Zelensky said the country has carried out its first strike inside Russia using only domestically-built cruise and ballistic missiles."
+      },
+      {
+        "en": "The \"important\" operation targeted the Elektrodetal plant, which supplies electronics for Russian missiles in Karachev, Bryansk, about 75 miles (120km) from Ukraine's border, he added.",
+        "vi": "The \"important\" operation targeted the Elektrodetal plant, which supplies electronics for Russian missiles in Karachev, Bryansk, about 75 miles (120km) from Ukraine's border, he added."
+      },
+      {
+        "en": "It comes after fighting between the two countries resumed following the first of three short ceasefires ending on Friday. Further deadly strikes were reported across Ukraine on Sunday.",
+        "vi": "It comes after fighting between the two countries resumed following the first of three short ceasefires ending on Friday. Further deadly strikes were reported across Ukraine on Sunday."
+      },
+      {
+        "en": "Zelensky has warned of possible \"massive\" Russian attacks ahead of New Year's Eve, when the second ceasefire is due to begin.",
+        "vi": "Zelensky has warned of possible \"massive\" Russian attacks ahead of New Year's Eve, when the second ceasefire is due to begin."
+      },
+      {
+        "en": "On Sunday, he wrote in a social media post: \"For the first time, Ukrainian warriors successfully struck a target on Russian territory using exclusively Ukraine's own missile and ballistic capabilities.\"",
+        "vi": "On Sunday, he wrote in a social media post: \"For the first time, Ukrainian warriors successfully struck a target on Russian territory using exclusively Ukraine's own missile and ballistic capabilities.\""
+      },
+      {
+        "en": "He said Ukraine had achieved its goal of putting home-made ballistic missiles into operational use before the end of the year.",
+        "vi": "He said Ukraine had achieved its goal of putting home-made ballistic missiles into operational use before the end of the year."
+      },
+      {
+        "en": "The attack included FP-5 and Neptune cruise missiles, as well as Sapsan and newly developed FP-7 ballistic missiles.",
+        "vi": "The attack included FP-5 and Neptune cruise missiles, as well as Sapsan and newly developed FP-7 ballistic missiles."
+      },
+      {
+        "en": "Ballistic missiles are rocket-powered, reaching high speeds as they descend, while cruise missiles are propelled by jet engines and generally fly closer to the ground.",
+        "vi": "Ballistic missiles are rocket-powered, reaching high speeds as they descend, while cruise missiles are propelled by jet engines and generally fly closer to the ground."
+      },
+      {
+        "en": "Egor Kovalchuk, the governor of the Bryansk, said missiles hit Karachev, injuring three people and damaging buildings and civilian infrastructure. He did not mention the plant.",
+        "vi": "Egor Kovalchuk, the governor of the Bryansk, said missiles hit Karachev, injuring three people and damaging buildings and civilian infrastructure. He did not mention the plant."
+      },
+      {
+        "en": "During the war, Ukraine has used weapons from its allies, including the US and UK, but supplies have been limited.",
+        "vi": "During the war, Ukraine has used weapons from its allies, including the US and UK, but supplies have been limited."
+      },
+      {
+        "en": "Ukraine has been trying to produce missiles domestically, but it does not yet have the industrial capacity to produce as many long-range weapons as Russia.",
+        "vi": "Ukraine has been trying to produce missiles domestically, but it does not yet have the industrial capacity to produce as many long-range weapons as Russia."
+      },
+      {
+        "en": "Meanwhile, Russian strikes continued across Ukraine, with 18 regions attacked since early on Sunday, according to the country's emergency service.",
+        "vi": "Meanwhile, Russian strikes continued across Ukraine, with 18 regions attacked since early on Sunday, according to the country's emergency service."
+      },
+      {
+        "en": "In Kyiv, one person was killed when residential buildings and a car repair shop were hit, and another person was killed in a strike on a residential area in Kremenchuk.",
+        "vi": "In Kyiv, one person was killed when residential buildings and a car repair shop were hit, and another person was killed in a strike on a residential area in Kremenchuk."
+      },
+      {
+        "en": "In Volyn, a person was killed when a drone crashed, according to local officials, and at least five people have been killed in Mykolaiv since Saturday night.",
+        "vi": "In Volyn, a person was killed when a drone crashed, according to local officials, and at least five people have been killed in Mykolaiv since Saturday night."
+      },
+      {
+        "en": "Members of the State Emergency Service spray water from a hose on to a building damaged in a drone strike in Kyiv on 27 December",
+        "vi": "Members of the State Emergency Service spray water from a hose on to a building damaged in a drone strike in Kyiv on 27 December"
+      },
+      {
+        "en": "Zelensky said on Sunday that Russia had launched more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week, which included the 48-hour ceasefire that ended on Christmas Day.",
+        "vi": "Zelensky said on Sunday that Russia had launched more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week, which included the 48-hour ceasefire that ended on Christmas Day."
+      },
+      {
+        "en": "A total of three short ceasefires were brokered by the US earlier this month.",
+        "vi": "A total of three short ceasefires were brokered by the US earlier this month."
+      },
+      {
+        "en": "Both sides said the first truce largely held, although they also accused each other of smaller violations.",
+        "vi": "Both sides said the first truce largely held, although they also accused each other of smaller violations."
+      },
+      {
+        "en": "The other two pauses in fighting are scheduled for 31 December to 2 January and from 6 to 8 January, covering Orthodox Christmas on 7 January.",
+        "vi": "The other two pauses in fighting are scheduled for 31 December to 2 January and from 6 to 8 January, covering Orthodox Christmas on 7 January."
+      },
+      {
+        "en": "Zelensky has warned of possible \"massive\" Russian strikes ahead of the new year, citing his country's intelligence officers.",
+        "vi": "Zelensky has warned of possible \"massive\" Russian strikes ahead of the new year, citing his country's intelligence officers."
+      },
+      {
+        "en": "* Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+        "vi": "* Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-28",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
+    "titleEn": "Three explosions in Beirut’s southern suburbs",
+    "titleVi": "Three explosions in Beirut’s southern suburbs",
+    "summaryVi": "Three reported explosions have been reported in Beirut’s southern suburbs, a Hezbollah stronghold....",
+    "paragraphs": [
+      {
+        "en": "Three reported explosions have been reported in Beirut’s southern suburbs, a Hezbollah stronghold.",
+        "vi": "Three reported explosions have been reported in Beirut’s southern suburbs, a Hezbollah stronghold."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "economy"
+    ],
+    "date": "2026-12-28",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss",
+    "titleEn": "China’s economy is entering 2027 burdened by consumers who won’t spend",
+    "titleVi": "China’s economy is entering 2027 burdened by consumers who won’t spend",
+    "summaryVi": "The world's second-largest economy is increasingly reliant on exports, leaving it vulnerable to rising protectionism....",
+    "paragraphs": [
+      {
+        "en": "The world's second-largest economy is increasingly reliant on exports, leaving it vulnerable to rising protectionism.",
+        "vi": "The world's second-largest economy is increasingly reliant on exports, leaving it vulnerable to rising protectionism."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-iranletterhtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-28",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html",
+    "titleEn": "Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks",
+    "titleVi": "Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks",
+    "summaryVi": "The joint letter from early December sought to cut out intermediaries and move beyond the “status quo of neither peace nor war,” U.S. officials said....",
+    "paragraphs": [
+      {
+        "en": "The joint letter from early December sought to cut out intermediaries and move beyond the “status quo of neither peace nor war,” U.S. officials said.",
+        "vi": "The joint letter from early December sought to cut out intermediaries and move beyond the “status quo of neither peace nor war,” U.S. officials said."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-aljazeera-afficsourcerss",
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
