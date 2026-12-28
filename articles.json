@@ -1,5 +1,101 @@
 [
   {
+    "id": "bot-npr-mpcubausstrike",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-28",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+    "titleEn": "Trump says U.S. launched 'precision strike' against Cuba",
+    "titleVi": "Trump says U.S. launched 'precision strike' against Cuba",
+    "summaryVi": "Trump said the U.S. struck the military facility and naval shipyard in the Port of Havana. He said the strike on Cuba \"was completely successful\" and that \"all ...",
+    "paragraphs": [
+      {
+        "en": "Trump said the U.S. struck the military facility and naval shipyard in the Port of Havana. He said the strike on Cuba \"was completely successful\" and that \"all offensive weapons\" were destroyed.",
+        "vi": "Trump said the U.S. struck the military facility and naval shipyard in the Port of Havana. He said the strike on Cuba \"was completely successful\" and that \"all offensive weapons\" were destroyed."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-28",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes?traffic_source=rss",
+    "titleEn": "Smoke rises and explosions heard above Cuba after US strikes",
+    "titleVi": "Smoke rises and explosions heard above Cuba after US strikes",
+    "summaryVi": "Smoke rises and explosions heard above Cuba after US strikes...",
+    "paragraphs": [
+      {
+        "en": "Smoke rises and explosions heard above Cuba after US strikes",
+        "vi": "Smoke rises and explosions heard above Cuba after US strikes"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-28",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
+    "titleEn": "Political earthquake: Serbia elects student-backed professor as president",
+    "titleVi": "Political earthquake: Serbia elects student-backed professor as president",
+    "summaryVi": "Anticorruption candidate Radomir Saicic elected Serbia's president, ending Aleksandar Vucic’s long grip on power....",
+    "paragraphs": [
+      {
+        "en": "Anticorruption candidate Radomir Saicic elected Serbia's president, ending Aleksandar Vucic’s long grip on power.",
+        "vi": "Anticorruption candidate Radomir Saicic elected Serbia's president, ending Aleksandar Vucic’s long grip on power."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-ressureoilhtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-28",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-pressure-oil.html",
+    "titleEn": "Key Moments in Trump’s Pressure Campaign Against Cuba",
+    "titleVi": "Key Moments in Trump’s Pressure Campaign Against Cuba",
+    "summaryVi": "Over the last year, President Trump and his aides have made no secret of their desire to see a change of government in Cuba....",
+    "paragraphs": [
+      {
+        "en": "Over the last year, President Trump and his aides have made no secret of their desire to see a change of government in Cuba.",
+        "vi": "Over the last year, President Trump and his aides have made no secret of their desire to see a change of government in Cuba."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-eednvidiachips",
     "source": "NPR News",
     "sourceKey": "npr",
