@@ -1,5 +1,190 @@
 [
   {
+    "id": "bot-npr-eednvidiachips",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "tech"
+    ],
+    "date": "2026-12-28",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+    "titleEn": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+    "titleVi": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+    "summaryVi": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and ...",
+    "paragraphs": [
+      {
+        "en": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of servers containing Nvidia chips.",
+        "vi": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of servers containing Nvidia chips."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "economy",
+      "politics"
+    ],
+    "date": "2026-12-28",
+    "readTime": "8 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/opinions/2026/12/28/2026-was-the-year-of-protest-2027-can-be-the-year-of-solutions?traffic_source=rss",
+    "titleEn": "2026 was the year of protest; 2027 can be the year of solutions",
+    "titleVi": "2026 was the year of protest; 2027 can be the year of solutions",
+    "summaryVi": "We are living through an age of protest and young people are at its heart. In 2024, sustained student-led unrest overthrew Bangladeshi Prime Minister Sheikh Has...",
+    "paragraphs": [
+      {
+        "en": "We are living through an age of protest and young people are at its heart. In 2024, sustained student-led unrest overthrew Bangladeshi Prime Minister Sheikh Hasina. In 2025, a “Gen Z uprising” brought down the government in Nepal. This year, the Cockroach Janata Party toppled a minister in India, while a student movement in Serbia ousted longtime strongman Aleksandar Vucic. Meanwhile, in France, Spain, Italy, Portugal and Germany, the youth are protesting worsening socioeconomic conditions.",
+        "vi": "We are living through an age of protest and young people are at its heart. In 2024, sustained student-led unrest overthrew Bangladeshi Prime Minister Sheikh Hasina. In 2025, a “Gen Z uprising” brought down the government in Nepal. This year, the Cockroach Janata Party toppled a minister in India, while a student movement in Serbia ousted longtime strongman Aleksandar Vucic. Meanwhile, in France, Spain, Italy, Portugal and Germany, the youth are protesting worsening socioeconomic conditions."
+      },
+      {
+        "en": "This protest wave can be understood as a generational response to intergenerational injustice. Whether it be education, work, housing, or the fate of the planet, young people face the unique misfortune of being the demographic most seriously impacted today by a system whose failings also foreclose their possible tomorrows.",
+        "vi": "This protest wave can be understood as a generational response to intergenerational injustice. Whether it be education, work, housing, or the fate of the planet, young people face the unique misfortune of being the demographic most seriously impacted today by a system whose failings also foreclose their possible tomorrows."
+      },
+      {
+        "en": "Ultimately, this all comes back to capitalism and the signal failure of our political elites to discipline the profit motive that drives it, or to check the inequality that it generates. For far too long they have hidden behind the idea that growth will generate the surplus capital required, alongside money for social policy to help meet unmet social needs.",
+        "vi": "Ultimately, this all comes back to capitalism and the signal failure of our political elites to discipline the profit motive that drives it, or to check the inequality that it generates. For far too long they have hidden behind the idea that growth will generate the surplus capital required, alongside money for social policy to help meet unmet social needs."
+      },
+      {
+        "en": "So, what is to be done? The demands we hear from young protesters consistently point towards the first part of an answer: higher taxation for the wealthy, less money for the military, increased investment in public services and meaningful action on the climate.",
+        "vi": "So, what is to be done? The demands we hear from young protesters consistently point towards the first part of an answer: higher taxation for the wealthy, less money for the military, increased investment in public services and meaningful action on the climate."
+      },
+      {
+        "en": "These are all measures that governments can undertake in the new year to provide immediate relief to young people and offer hope for the future. Combined, they amount to a revived social democracy and a rewritten, post-neoliberal social contract that all of us should get behind.",
+        "vi": "These are all measures that governments can undertake in the new year to provide immediate relief to young people and offer hope for the future. Combined, they amount to a revived social democracy and a rewritten, post-neoliberal social contract that all of us should get behind."
+      },
+      {
+        "en": "But we can and must do better, and this means taking on capitalism itself and attacking the kleptocratic concentrations of political-economic power that have brought us to where we are. That, in turn, entails treating inequality as an existential threat, pursuing genuinely radical redistribution, and consistently, unashamedly making the case for a system of provision that prioritises people and planet over profit.",
+        "vi": "But we can and must do better, and this means taking on capitalism itself and attacking the kleptocratic concentrations of political-economic power that have brought us to where we are. That, in turn, entails treating inequality as an existential threat, pursuing genuinely radical redistribution, and consistently, unashamedly making the case for a system of provision that prioritises people and planet over profit."
+      },
+      {
+        "en": "What would this look like in policy terms? There are multiple proposals that could improve life immediately and into the future, while also laying the groundwork for more radical subsequent action – what philosopher Andre Gorz famously called “non-reformist reforms”.",
+        "vi": "What would this look like in policy terms? There are multiple proposals that could improve life immediately and into the future, while also laying the groundwork for more radical subsequent action – what philosopher Andre Gorz famously called “non-reformist reforms”."
+      },
+      {
+        "en": "The first of these is Basic income. It is a regular cash payment given to all people in perpetuity without a means test or work requirement. Its purpose is to provide a guaranteed floor of economic security. Implemented now, it would address the economic precarity facing young people while also giving them time for further social and political action.",
+        "vi": "The first of these is Basic income. It is a regular cash payment given to all people in perpetuity without a means test or work requirement. Its purpose is to provide a guaranteed floor of economic security. Implemented now, it would address the economic precarity facing young people while also giving them time for further social and political action."
+      },
+      {
+        "en": "Second, basic income could be combined with a Public Works Guarantee that offers everyone work in the public sector or support to establish bottom-up local service activities. Unlike standard Jobs Guarantees, which tend to provide subsidised labour for private profit, the Public Works Guarantee would offer everybody the chance to put their energy to socially productive use, gaining skills and experience while also contributing to the public good. This, in turn, would go some way towards a revival of the commons.",
+        "vi": "Second, basic income could be combined with a Public Works Guarantee that offers everyone work in the public sector or support to establish bottom-up local service activities. Unlike standard Jobs Guarantees, which tend to provide subsidised labour for private profit, the Public Works Guarantee would offer everybody the chance to put their energy to socially productive use, gaining skills and experience while also contributing to the public good. This, in turn, would go some way towards a revival of the commons."
+      },
+      {
+        "en": "Third, a Public Infrastructure Law would ensure that foundational public goods like education and housing are taken back into public hands. With education, this would translate into free higher study and the cancelling of student debt. With housing, it could begin with rent controls that ensure affordability, push towards “second homes taxes” that reduce market concentration and finally involve a land value tax that is used to fund guaranteed public housing for all who need it.",
+        "vi": "Third, a Public Infrastructure Law would ensure that foundational public goods like education and housing are taken back into public hands. With education, this would translate into free higher study and the cancelling of student debt. With housing, it could begin with rent controls that ensure affordability, push towards “second homes taxes” that reduce market concentration and finally involve a land value tax that is used to fund guaranteed public housing for all who need it."
+      },
+      {
+        "en": "Get instant alerts and updates based on your interests. Be the first to know when big stories happen.",
+        "vi": "Get instant alerts and updates based on your interests. Be the first to know when big stories happen."
+      },
+      {
+        "en": "Big capital will inevitably resist such measures and for this reason the success of any progressive reform will require directly confronting wealth concentration and its corrosive impact on democracy.",
+        "vi": "Big capital will inevitably resist such measures and for this reason the success of any progressive reform will require directly confronting wealth concentration and its corrosive impact on democracy."
+      },
+      {
+        "en": "Here, we could begin with the twin measures of a wealth tax plus statutory political funding, which would raise public funds, end private political donations and ensure national funding for political parties proportionate to their membership. These measures, in turn, could become a staging post for something as radical as the proposal from political philosopher, Ingrid Robeyns, to establish legal limits to wealth.",
+        "vi": "Here, we could begin with the twin measures of a wealth tax plus statutory political funding, which would raise public funds, end private political donations and ensure national funding for political parties proportionate to their membership. These measures, in turn, could become a staging post for something as radical as the proposal from political philosopher, Ingrid Robeyns, to establish legal limits to wealth."
+      },
+      {
+        "en": "Finally, on the climate, two proposals immediately present themselves. The first – tackling fossil power – would aim at weakening fossil fuel companies through measures that go beyond standard carbon pricing to include profit ceilings, bans on political lobbying and the dismantling of financial protections that disincentivise private investment.",
+        "vi": "Finally, on the climate, two proposals immediately present themselves. The first – tackling fossil power – would aim at weakening fossil fuel companies through measures that go beyond standard carbon pricing to include profit ceilings, bans on political lobbying and the dismantling of financial protections that disincentivise private investment."
+      },
+      {
+        "en": "The second – a citizen’s climate assembly – would mandate a randomly selected group of citizens to work with scientific experts and professional facilitators towards a net-zero transition plan. This would have the singular task of deliberating on the suite of measures necessary to reach net zero in the fastest timeframe possible without destabilising society.",
+        "vi": "The second – a citizen’s climate assembly – would mandate a randomly selected group of citizens to work with scientific experts and professional facilitators towards a net-zero transition plan. This would have the singular task of deliberating on the suite of measures necessary to reach net zero in the fastest timeframe possible without destabilising society."
+      },
+      {
+        "en": "Radical though these proposals may seem, they are gaining ground. And if history has taught us anything, it is that if progressives do not take ground when they are on the offensive, then reactionary, establishment forces will do so. The stakes are too high to let that happen.",
+        "vi": "Radical though these proposals may seem, they are gaining ground. And if history has taught us anything, it is that if progressives do not take ground when they are on the offensive, then reactionary, establishment forces will do so. The stakes are too high to let that happen."
+      },
+      {
+        "en": "_The views expressed in this article are the author’s own and do not necessarily reflect Al Jazeera’s editorial stance._",
+        "vi": "_The views expressed in this article are the author’s own and do not necessarily reflect Al Jazeera’s editorial stance._"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-28",
+    "readTime": "6 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/residents-flee-flooded-homes-in-paraguay-as-river-rises-to-a-record-level?traffic_source=rss",
+    "titleEn": "Residents flee flooded homes in Paraguay as river rises to a record level",
+    "titleVi": "Residents flee flooded homes in Paraguay as river rises to a record level",
+    "summaryVi": "Sign upEnrich your Al Jazeera experience by signing in or creating an account....",
+    "paragraphs": [
+      {
+        "en": "Sign upEnrich your Al Jazeera experience by signing in or creating an account.",
+        "vi": "Sign upEnrich your Al Jazeera experience by signing in or creating an account."
+      },
+      {
+        "en": "* Middle East * Africa * Asia * US & Canada * Latin America * Europe * Asia Pacific",
+        "vi": "* Middle East * Africa * Asia * US & Canada * Latin America * Europe * Asia Pacific"
+      },
+      {
+        "en": "* Explained * Sport * Opinion * Video * Interactives * More Show more sections",
+        "vi": "* Explained * Sport * Opinion * Video * Interactives * More Show more sections"
+      },
+      {
+        "en": "* Originals * Features * Economy * Human Rights * Climate Crisis * Investigations * In Pictures * Science & Technology * Podcasts * Travel * Sponsored Content",
+        "vi": "* Originals * Features * Economy * Human Rights * Climate Crisis * Investigations * In Pictures * Science & Technology * Podcasts * Travel * Sponsored Content"
+      },
+      {
+        "en": "* US-Israel war on Iran * Yemen conflict * Middle East * Africa * Asia * Asia Pacific * Europe * Latin America * US & Canada",
+        "vi": "* US-Israel war on Iran * Yemen conflict * Middle East * Africa * Asia * Asia Pacific * Europe * Latin America * US & Canada"
+      },
+      {
+        "en": "Residents in Paraguay’s capital, Asuncion, are fleeing their submerged homes and seeking higher ground after El Nino-linked heavy rainfall pushed the Paraguay River to surpass its highest record level from 1983. More than 40,000 people are taking refuge in emergency shelters.",
+        "vi": "Residents in Paraguay’s capital, Asuncion, are fleeing their submerged homes and seeking higher ground after El Nino-linked heavy rainfall pushed the Paraguay River to surpass its highest record level from 1983. More than 40,000 people are taking refuge in emergency shelters."
+      },
+      {
+        "en": "[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Faje.news%2Fu4v1z0)[](https://twitter.com/intent/tweet?text=Residents%20flee%20flooded%20homes%20in%20Paraguay%20as%20river%20rises%20to%20a%20record%20level&source=sharethiscom&related=sharethis&via=AJEnglish&url=https%3A%2F%2Faje.news%2Fu4v1z0)[](whatsapp://send?text=https%3A%2F%2Faje.news%2Fu4v1z0)[](https://aje.news/u4v1z0)",
+        "vi": "[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Faje.news%2Fu4v1z0)[](https://twitter.com/intent/tweet?text=Residents%20flee%20flooded%20homes%20in%20Paraguay%20as%20river%20rises%20to%20a%20record%20level&source=sharethiscom&related=sharethis&via=AJEnglish&url=https%3A%2F%2Faje.news%2Fu4v1z0)[](whatsapp://send?text=https%3A%2F%2Faje.news%2Fu4v1z0)[](https://aje.news/u4v1z0)"
+      },
+      {
+        "en": "* ### Red rebellion: Fans protest as United climb off bottom of table Video Duration 02 minutes 00 seconds 02:00 * ### Three explosions in Beirut’s southern suburbs Video Duration 00 minutes 32 seconds 00:32 * ### Serbia’s Saicic set to win presidential vote Video Duration 00 minutes 43 seconds 00:43 * ### Gaza doctor Hussam Abu Safia enters third year in Israeli detention Video Duration 01 minutes 55 seconds 01:55 * ### Sudan declares Ethiopia an aggressor state over alleged attacks Video Duration 01 minutes 40 seconds 01:40 * ### Rival protests erupt in Bangladesh over Hasina’s return plans Video Duration 01 minutes 30 seconds 01:30 * ### Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’ Video Duration 01 minutes 04 seconds 01:04",
+        "vi": "* ### Red rebellion: Fans protest as United climb off bottom of table Video Duration 02 minutes 00 seconds 02:00 * ### Three explosions in Beirut’s southern suburbs Video Duration 00 minutes 32 seconds 00:32 * ### Serbia’s Saicic set to win presidential vote Video Duration 00 minutes 43 seconds 00:43 * ### Gaza doctor Hussam Abu Safia enters third year in Israeli detention Video Duration 01 minutes 55 seconds 01:55 * ### Sudan declares Ethiopia an aggressor state over alleged attacks Video Duration 01 minutes 40 seconds 01:40 * ### Rival protests erupt in Bangladesh over Hasina’s return plans Video Duration 01 minutes 30 seconds 01:30 * ### Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’ Video Duration 01 minutes 04 seconds 01:04"
+      },
+      {
+        "en": "* About Us * Code of Ethics * Terms and Conditions * EU/EEA Regulatory Notice * Privacy Policy * Cookie Policy * Cookie Preferences * Accessibility Statement * Sitemap * Work for us",
+        "vi": "* About Us * Code of Ethics * Terms and Conditions * EU/EEA Regulatory Notice * Privacy Policy * Cookie Policy * Cookie Preferences * Accessibility Statement * Sitemap * Work for us"
+      },
+      {
+        "en": "* Contact Us * User Accounts Help * Advertise with us * Stay Connected * Newsletters * Channel Finder * TV Schedule * Podcasts * Submit a Tip * Paid Partner Content",
+        "vi": "* Contact Us * User Accounts Help * Advertise with us * Stay Connected * Newsletters * Channel Finder * TV Schedule * Podcasts * Submit a Tip * Paid Partner Content"
+      },
+      {
+        "en": "* Al Jazeera Arabic * Al Jazeera English * Al Jazeera Investigative Unit * Al Jazeera Mubasher * Al Jazeera Documentary * Al Jazeera Balkans * AJ+",
+        "vi": "* Al Jazeera Arabic * Al Jazeera English * Al Jazeera Investigative Unit * Al Jazeera Mubasher * Al Jazeera Documentary * Al Jazeera Balkans * AJ+"
+      },
+      {
+        "en": "* Al Jazeera Centre for Studies * Al Jazeera Media Institute * Learn Arabic * Al Jazeera Centre for Public Liberties & Human Rights * Al Jazeera Forum * Al Jazeera Hotel Partners",
+        "vi": "* Al Jazeera Centre for Studies * Al Jazeera Media Institute * Learn Arabic * Al Jazeera Centre for Public Liberties & Human Rights * Al Jazeera Forum * Al Jazeera Hotel Partners"
+      },
+      {
+        "en": "* [](https://www.facebook.com/aljazeera) * [](https://twitter.com/ajenglish) * [](https://www.youtube.com/aljazeeraenglish) * [](https://www.instagram.com/aljazeeraenglish/?hl=en) * [](https://www.aljazeera.com/xml/rss/all.xml) * [](https://bsky.app/profile/aljazeera.com) * [](https://www.tiktok.com/@aljazeeraenglish)",
+        "vi": "* [](https://www.facebook.com/aljazeera) * [](https://twitter.com/ajenglish) * [](https://www.youtube.com/aljazeeraenglish) * [](https://www.instagram.com/aljazeeraenglish/?hl=en) * [](https://www.aljazeera.com/xml/rss/all.xml) * [](https://bsky.app/profile/aljazeera.com) * [](https://www.tiktok.com/@aljazeeraenglish)"
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-bbc-Satcampaignrss",
     "source": "BBC News",
     "sourceKey": "bbc",
