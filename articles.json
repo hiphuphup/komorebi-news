@@ -1,5 +1,470 @@
 [
   {
+    "id": "bot-npr-orsmoralinjury",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-28",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury",
+    "titleEn": "Doctors describe their own distress trying to treat immigrant patients fearful of ICE",
+    "titleVi": "Các bác sĩ mô tả nỗi đau khổ của chính họ khi cố gắng điều trị cho những bệnh nhân nhập cư sợ ICE",
+    "summaryVi": "Một nhân viên nói chuyện với các bệnh nhân tiềm năng tại bãi đậu xe ở Greeley, Colo., bên ngoài Đơn vị Y tế Di động của Quận Weld. Juanita Hurtado Huérfano cho ...",
+    "paragraphs": [
+      {
+        "en": "A worker talks to potential patients in a parking lot in Greeley, Colo., outside Weld County's Mobile Health Unit. Juanita Hurtado Huérfano for Colorado Public Radiohide caption",
+        "vi": "Một nhân viên nói chuyện với các bệnh nhân tiềm năng tại bãi đậu xe ở Greeley, Colo., bên ngoài Đơn vị Y tế Di động của Quận Weld. Juanita Hurtado Huérfano cho Colorado Public Radiohide chú thích"
+      },
+      {
+        "en": "Hundreds gathered at a Catholic parish in the agricultural community of Greeley, Colorado, last winter for a mass — one that included vaccinations and check-ups.",
+        "vi": "Hàng trăm người đã tập trung tại một giáo xứ Công giáo trong cộng đồng nông nghiệp Greeley, Colorado, vào mùa đông năm ngoái để dự thánh lễ – một thánh lễ bao gồm tiêm chủng và kiểm tra sức khỏe."
+      },
+      {
+        "en": "One man, whose family immigrated from Guatemala, brought his mother to get a physical at the free health fair, held in the parking lot. She'd been too fearful of being deported to visit her regular doctor.",
+        "vi": "Một người đàn ông có gia đình nhập cư từ Guatemala đã đưa mẹ đến khám sức khỏe tại hội chợ y tế miễn phí được tổ chức ở bãi đậu xe. Cô đã quá sợ bị trục xuất để đến gặp bác sĩ thường xuyên của mình."
+      },
+      {
+        "en": "\"She's afraid that they're gonna send her information to immigration and contact them,\" he said. \"So I would say there's a lot of fear right now in the community.\"",
+        "vi": "“Cô ấy sợ họ sẽ gửi thông tin của cô ấy tới cơ quan nhập cư và liên lạc với họ,” anh nói. “Vì vậy, tôi có thể nói rằng hiện tại có rất nhiều nỗi sợ hãi trong cộng đồng.”"
+      },
+      {
+        "en": "That fear has been stoked by news reports about agents from Immigration and Customs Enforcement (ICE) entering hospitals and surgery centers, and Medicaid patient data being shared with ICE, a policy change under the Trump administration that is now embroiled in litigation.",
+        "vi": "Nỗi sợ hãi đó đã được khơi dậy bởi các bản tin về các đặc vụ của Cơ quan Thực thi Di trú và Hải quan (ICE) vào bệnh viện và trung tâm phẫu thuật, cũng như dữ liệu bệnh nhân Medicaid được chia sẻ với ICE, một thay đổi chính sách dưới thời chính quyền Trump hiện đang bị lôi kéo vào các vụ kiện tụng."
+      },
+      {
+        "en": "On Jan. 20, 2025, the first day of the second Trump administration, the Department of Homeland Security rescinded a 2021 policy, put in place during the Biden administration, that forbade ICE enforcement inside or near hospitals, clinics, and shelters.",
+        "vi": "Vào ngày 20 tháng 1 năm 2025, ngày đầu tiên của chính quyền Trump thứ hai, Bộ An ninh Nội địa đã hủy bỏ chính sách năm 2021, được áp dụng dưới thời chính quyền Biden, cấm thực thi ICE bên trong hoặc gần bệnh viện, phòng khám và nơi trú ẩn."
+      },
+      {
+        "en": "Dr. Apoorva Ram, a primary care physician in Aurora, a Denver suburb, sees the impacts every day in her practice.",
+        "vi": "Tiến sĩ Apoorva Ram, bác sĩ chăm sóc chính ở Aurora, ngoại ô Denver, nhận thấy những tác động hàng ngày trong quá trình hành nghề của mình."
+      },
+      {
+        "en": "Many of her immigrant patients canceled or switched appointments, she said, worried that visits to the emergency room or their primary care doctor could lead to getting picked up by ICE.",
+        "vi": "Cô cho biết, nhiều bệnh nhân nhập cư của cô đã hủy hoặc chuyển cuộc hẹn vì lo lắng rằng việc đến phòng cấp cứu hoặc bác sĩ chăm sóc chính của họ có thể dẫn đến việc bị ICE đón."
+      },
+      {
+        "en": "\"I saw depression and anxiety kind of start to spike in some of the patient populations that had to be thinking about this all the time,\" she said.",
+        "vi": "Cô nói: “Tôi thấy chứng trầm cảm và lo lắng bắt đầu tăng đột biến ở một số nhóm bệnh nhân luôn phải suy nghĩ về điều này”."
+      },
+      {
+        "en": "Immigrant patients are fearful and distressed, but so are their doctors. For a study published in July in JAMA Internal Medicine, researchers interviewed 38 doctors across the country, most of them specialists in internal or family medicine.",
+        "vi": "Bệnh nhân nhập cư rất sợ hãi và đau khổ, nhưng bác sĩ của họ cũng vậy. Đối với một nghiên cứu được công bố vào tháng 7 trên JAMA Internal Medicine, các nhà nghiên cứu đã phỏng vấn 38 bác sĩ trên cả nước, hầu hết đều là chuyên gia về nội khoa hoặc gia đình."
+      },
+      {
+        "en": "The researchers wanted to understand how the escalating actions by ICE were possibly hampering or changing medical care — and how that affected the doctors' own understanding of their ability to keep patients safe and healthy.",
+        "vi": "Các nhà nghiên cứu muốn hiểu các hành động leo thang của ICE có thể cản trở hoặc thay đổi việc chăm sóc y tế như thế nào - và điều đó ảnh hưởng như thế nào đến sự hiểu biết của chính bác sĩ về khả năng giữ cho bệnh nhân được an toàn và khỏe mạnh."
+      },
+      {
+        "en": "Doctors in the qualitative study described a healthcare workforce under strain and haunted by feelings of powerlessness. Many experienced a form of psychological distress known as moral injury.",
+        "vi": "Các bác sĩ trong nghiên cứu định tính đã mô tả lực lượng lao động chăm sóc sức khỏe đang bị căng thẳng và bị ám ảnh bởi cảm giác bất lực. Nhiều người đã trải qua một dạng đau khổ tâm lý được gọi là tổn thương tinh thần."
+      },
+      {
+        "en": "\"It's not quite the same thing as burnout,\" said Ram, who was interviewed for the study. \"This feels like something that's morally wrong.\"",
+        "vi": "Ram, người được phỏng vấn cho nghiên cứu, cho biết: “Nó không hoàn toàn giống như kiệt sức”. \"Điều này có cảm giác như có điều gì đó sai trái về mặt đạo đức.\""
+      },
+      {
+        "en": "\"It's this sense that you can't provide the care that you know the patient needs because of outside forces,\" said Dr. Lilia Cervantes, one of the study's authors. She is the Director of Immigrant Health at the University of Colorado's Anschutz School of Medicine.",
+        "vi": "Tiến sĩ Lilia Cervantes, một trong những tác giả của nghiên cứu, cho biết: “Có nghĩa là bạn không thể cung cấp sự chăm sóc mà bạn biết bệnh nhân cần vì các lực lượng bên ngoài”. Cô là Giám đốc Y tế Người nhập cư tại Trường Y Anschutz của Đại học Colorado."
+      },
+      {
+        "en": "One of Ram's immigrant patients needed crucial abdominal surgery. Then, the patient was ordered deported, and the deportation date was the day before the scheduled operation.",
+        "vi": "Một trong những bệnh nhân nhập cư của Ram cần được phẫu thuật bụng quan trọng. Sau đó, bệnh nhân được lệnh trục xuất và ngày trục xuất là một ngày trước ngày phẫu thuật theo lịch trình."
+      },
+      {
+        "en": "Ram and others scrambled to re-schedule the surgery and the pre-operative appointments.",
+        "vi": "Ram và những người khác tranh nhau sắp xếp lại lịch phẫu thuật và các cuộc hẹn trước phẫu thuật."
+      },
+      {
+        "en": "\"I felt sick, like this sick gratefulness that we had time to prepare for this one patient,\" Ram said. \"It made me reflect on all the people that we don't have time to prepare for and how much worse the impacts are on those people.\"",
+        "vi": "Ram nói: “Tôi cảm thấy buồn nôn, giống như lòng biết ơn bệnh hoạn mà chúng tôi đã dành thời gian chuẩn bị cho một bệnh nhân này”. “Nó khiến tôi suy ngẫm về tất cả những người mà chúng tôi không có thời gian để chuẩn bị và những tác động tồi tệ hơn đối với những người đó.”"
+      },
+      {
+        "en": "\"I know she got the surgery and then I don't know what happened after that,\" Ram said.",
+        "vi": "Ram nói: “Tôi biết cô ấy đã phẫu thuật và sau đó tôi không biết chuyện gì xảy ra sau đó”."
+      },
+      {
+        "en": "Dr. Apoorva Ram sits in a building on the University of Colorado Anschutz medical campus in Aurora on July 15, 2026. Kevin J. Beaty/Denveritehide caption",
+        "vi": "Bác sĩ Apoorva Ram ngồi trong một tòa nhà trong khuôn viên y tế Đại học Colorado Anschutz ở Aurora vào ngày 15 tháng 7 năm 2026. Chú thích của Kevin J. Beaty/Denveritehide"
+      },
+      {
+        "en": "Doctors interviewed for the study shared stories about how they changed their treatment approach from what they would normally do, Cervantes said.",
+        "vi": "Các bác sĩ được phỏng vấn cho nghiên cứu đã chia sẻ những câu chuyện về cách họ thay đổi phương pháp điều trị so với những gì họ thường làm, Cervantes cho biết."
+      },
+      {
+        "en": "Examples included switching a medication from an injection given in the office, to a pill the patient could take at home — to minimize trips out of the house.",
+        "vi": "Các ví dụ bao gồm việc chuyển đổi thuốc từ thuốc tiêm tại phòng khám sang thuốc viên mà bệnh nhân có thể uống ở nhà - để giảm thiểu việc phải ra khỏi nhà."
+      },
+      {
+        "en": "Doctors worked with patients to conduct some check-ups over telehealth, but they sometimes worried whether that was clinically adequate.",
+        "vi": "Các bác sĩ đã làm việc với bệnh nhân để tiến hành một số cuộc kiểm tra qua telehealth, nhưng đôi khi họ lo lắng liệu điều đó có phù hợp về mặt lâm sàng hay không."
+      },
+      {
+        "en": "\"These are sort of medical decisions that are based purely because the patient is facing a fear of deportation,\" Cervantes said.",
+        "vi": "Cervantes nói: “Đây là những quyết định y tế hoàn toàn dựa trên việc bệnh nhân đang phải đối mặt với nỗi sợ bị trục xuất”."
+      },
+      {
+        "en": "Dr. Lilia Cervantes is Director of Immigrant Health at the University of Colorado's Anschutz School of Medicine in the Denver suburb of Aurora. Kevin J. Beaty/Denveritehide caption",
+        "vi": "Tiến sĩ Lilia Cervantes là Giám đốc Y tế Người nhập cư tại Trường Y Anschutz của Đại học Colorado ở vùng ngoại ô Aurora của Denver. Chú thích của Kevin J. Beaty/Denveritehide"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-esglobalhealth",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-28",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/28/g-s1-156764/inspiration-profiles-global-health",
+    "titleEn": "Lost your mojo? Take inspiration from these resolute humans we profiled in 2026",
+    "titleVi": "Bạn bị mất mojo? Lấy cảm hứng từ những con người kiên quyết mà chúng tôi đã lập hồ sơ vào năm 2026",
+    "summaryVi": "Hàng trên từ trái sang: Dawit Tamru đứng đầu trường hộ sinh tại một bệnh viện đại học ở Dire Dawa, Ethiopia. Anh em Joseph, Alumbwe và Gift cầu nguyện trước bữa...",
+    "paragraphs": [
+      {
+        "en": "Top row from left: Dawit Tamru heads the school of midwifery at a university hospital in Dire Dawa, Ethiopia. Brothers Joseph, Alumbwe and Gift pray before a meal. Their parents died of AIDS earlier this year; teenage Joseph acts in loco parentis. Bottom row from left: Pushmaya Tamang and Januka Dhital help people in Nepal cope after this year's floods. American pediatrician Rupa Narra shares a before and after photo from a shift in an Ebola treatment unit in Butembo, Democratic Republic of the Congo. Clockwise from top left: Ben de la Cruz/NPR; Andy Higgins for NPR; Family photos/LightRocket; Courtesy of Dr. Rupa Narra. Diptych by NPR.hide caption",
+        "vi": "Hàng trên từ trái sang: Dawit Tamru đứng đầu trường hộ sinh tại một bệnh viện đại học ở Dire Dawa, Ethiopia. Anh em Joseph, Alumbwe và Gift cầu nguyện trước bữa ăn. Cha mẹ của họ đã chết vì AIDS vào đầu năm nay; thiếu niên Joseph hành động theo loco parentis. Hàng dưới từ trái sang: Pushmaya Tamang và Januka Dhital giúp người dân Nepal ứng phó sau lũ lụt năm nay. Bác sĩ nhi khoa người Mỹ Rupa Narra chia sẻ bức ảnh trước và sau khi làm ca tại đơn vị điều trị Ebola ở Butembo, Cộng hòa Dân chủ Congo. Theo chiều kim đồng hồ từ trên cùng bên trái: Ben de la Cruz/NPR; Andy Higgins cho NPR; Ảnh gia đình/LightRocket; Được phép của Tiến sĩ Rupa Narra. Chú thích Diptych của NPR.hide"
+      },
+      {
+        "en": "Clockwise from top left: Ben de la Cruz/NPR; Andy Higgins for NPR; Family photos/LightRocket; Courtesy of Dr. Rupa Narra. Diptych by NPR.",
+        "vi": "Theo chiều kim đồng hồ từ trên cùng bên trái: Ben de la Cruz/NPR; Andy Higgins cho NPR; Ảnh gia đình/LightRocket; Được phép của Tiến sĩ Rupa Narra. Diptych của NPR."
+      },
+      {
+        "en": "If I had to vote for the most impressive person of 2026, I think I'd go for Ezra Frech, the Paralympian gold medalist who mastered the art of the tango. He took his prosthetic leg to the stage of _Dancing with the Stars_ — and kept on dancing after his artificial limb FLEW OFF during the finals being aired LIVE. He managed to reattach it and finish his number! His dancing chops earned him the disco-ball-topped and ever-so-important Mirrorball trophy.",
+        "vi": "Nếu phải bầu chọn người ấn tượng nhất năm 2026, tôi nghĩ tôi sẽ chọn Ezra Frech, vận động viên đoạt huy chương vàng Paralympian, người thông thạo nghệ thuật tango. Anh ấy đã mang chiếc chân giả của mình lên sân khấu _Dancing with the Stars_ - và tiếp tục nhảy sau khi chiếc chân giả của anh ấy TẮT trong suốt trận chung kết được phát sóng TRỰC TIẾP. Anh ấy đã cố gắng gắn lại nó và hoàn thành số của mình! Những pha nhảy điêu luyện của anh ấy đã mang về cho anh ấy chiếc cúp Mirrorball trên đỉnh quả bóng disco và vô cùng quan trọng."
+      },
+      {
+        "en": "So many resiliently impressive figures lead more private lives. Here are some of the profiles from the world of global health and development that we published this year — people who quietly and determinedly make a difference.",
+        "vi": "Rất nhiều nhân vật ấn tượng kiên cường có cuộc sống riêng tư hơn. Dưới đây là một số hồ sơ về thế giới y tế và phát triển toàn cầu mà chúng tôi đã xuất bản trong năm nay - những người lặng lẽ và quyết tâm tạo ra sự khác biệt."
+      },
+      {
+        "en": "Dawit Tamiru knew he wanted to be a midwife when he was just about 10 years old.",
+        "vi": "Dawit Tamiru biết mình muốn trở thành nữ hộ sinh khi mới khoảng 10 tuổi."
+      },
+      {
+        "en": "It started the day his mother gave birth to his younger sister. After the little girl arrived something wasn't right: His mother had not delivered the placenta as typically happens after the birth. He recalls that the traditional birth attendant, who Tamiru says had minimal training, advised his mother that perhaps she was having twins and they should wait to see if another baby came.",
+        "vi": "Mọi chuyện bắt đầu từ ngày mẹ anh sinh em gái anh. Sau khi cô bé chào đời, có điều gì đó không ổn: Mẹ cậu bé đã không chuyển nhau thai như thường lệ sau khi sinh. Anh nhớ lại rằng người đỡ đẻ truyền thống, người mà Tamiru nói chỉ được đào tạo tối thiểu, đã khuyên mẹ anh rằng có lẽ bà đang sinh đôi và họ nên chờ xem liệu đứa trẻ khác có chào đời hay không."
+      },
+      {
+        "en": "Tamiru recalls watching his mother bleeding at their home in Ethiopia and deteriorating.",
+        "vi": "Tamiru nhớ lại cảnh mẹ anh chảy máu tại nhà của họ ở Ethiopia và tình trạng ngày càng xấu đi."
+      },
+      {
+        "en": "\"She was gasping and having difficulty,\" he remembers. \"I was very young. I was very nervous. I didn't know what to do. It was hard to wait, and I just prayed.\"",
+        "vi": "“Cô ấy thở hổn hển và gặp khó khăn,” anh nhớ lại. \"Tôi còn rất trẻ. Tôi rất lo lắng. Tôi không biết phải làm gì. Thật khó để chờ đợi và tôi chỉ cầu nguyện.\""
+      },
+      {
+        "en": "\"When I saw her the next morning, [she was] safe. I couldn't believe it. I just thanked my God, and I said, 'Who did that? Who saved my mother's life?' \"",
+        "vi": "\"Khi tôi nhìn thấy cô ấy vào sáng hôm sau, [cô ấy] vẫn an toàn. Tôi không thể tin được. Tôi chỉ cảm ơn Chúa và nói: 'Ai đã làm điều đó? Ai đã cứu mạng mẹ tôi?' \""
+      },
+      {
+        "en": "Today, he's an assistant professor of midwifery at Haramaya University and heads the School of Midwifery at Haramaya University Hiwot Fana Comprehensive Specialized Hospital. Asked about the perception that midwivery is a profession for females, he says, \"It is a common misconception. I think anyone, regardless of the gender, could provide this service — anyone who is skilled, knowledgeable and compassionate for childbirthing women and newborns. I think the most important factor is passion.\"",
+        "vi": "Hiện nay, ông là trợ lý giáo sư về hộ sinh tại Đại học Haramaya và đứng đầu Trường Hộ sinh tại Bệnh viện Chuyên khoa Toàn diện Hiwot Fana của Đại học Haramaya. Khi được hỏi về quan niệm coi hộ sinh là nghề dành cho phụ nữ, anh nói: \"Đó là một quan niệm sai lầm phổ biến. Tôi nghĩ bất kỳ ai, bất kể giới tính, đều có thể cung cấp dịch vụ này - bất kỳ ai có kỹ năng, hiểu biết và có lòng nhân ái với phụ nữ sinh con và trẻ sơ sinh. Tôi nghĩ yếu tố quan trọng nhất là niềm đam mê.\""
+      },
+      {
+        "en": "This teen boy set out to get people talking about periods. He's now a Diana honoree",
+        "vi": "Cậu thiếu niên này đặt mục tiêu khiến mọi người bàn tán về kinh nguyệt. Bây giờ anh ấy là người được vinh danh của Diana"
+      },
+      {
+        "en": "At just 14, Aadvik Jain, studying in India's capital city, Delhi, set out to do exactly that. It all began when he watched a close friend struggle with debilitating menstrual pain that wasn't being taken seriously. He says he then thought of the tender loving care he got when he broke his toe.",
+        "vi": "Mới 14 tuổi, Aadvik Jain, đang học tại thủ đô Delhi của Ấn Độ, đã đặt ra mục tiêu thực hiện chính xác điều đó. Mọi chuyện bắt đầu khi anh chứng kiến ​​một người bạn thân vật lộn với cơn đau bụng kinh suy nhược mà không được coi trọng. Anh ấy nói rằng sau đó anh ấy đã nghĩ đến sự chăm sóc yêu thương dịu dàng mà anh ấy nhận được khi bị gãy ngón chân."
+      },
+      {
+        "en": "He wondered: \"What if a girl could simply tell her father, \"Dad, I'm having really bad cramps, and I can't go to school today,\" and he would say, 'Okay, let me get you a heating pad?' But because menstruation is such a hush-hush topic, especially around the men in a family, that kind of conversation often doesn't happen.",
+        "vi": "Anh ấy tự hỏi: \"Điều gì sẽ xảy ra nếu một cô gái có thể nói với bố mình rằng: \"Bố ơi, con bị chuột rút rất nặng và hôm nay con không thể đến trường\" và ông ấy sẽ nói: 'Được rồi, để con lấy cho bố một miếng đệm sưởi nhé?' Nhưng vì kinh nguyệt là một chủ đề được giữ kín, đặc biệt là với những người đàn ông trong gia đình nên những cuộc trò chuyện kiểu đó thường không xảy ra."
+      },
+      {
+        "en": "Jain, now 18, started the initiative Team Period with three close friends. Together, they challenge menstrual stigma through workshops, street performances, awareness campaigns and efforts to improve access to menstrual pads and products. This year, he's among the 198 young people from 44 countries who were honored with the Diana Award, an international recognition for young changemakers working to improve lives in their communities.",
+        "vi": "Jain, hiện 18 tuổi, bắt đầu sáng kiến ​​Team Period cùng ba người bạn thân. Cùng nhau, họ thách thức sự kỳ thị về kinh nguyệt thông qua các buổi hội thảo, biểu diễn trên đường phố, các chiến dịch nâng cao nhận thức và nỗ lực cải thiện khả năng tiếp cận các sản phẩm và băng vệ sinh kinh nguyệt. Năm nay, anh nằm trong số 198 thanh niên đến từ 44 quốc gia được vinh danh với Giải thưởng Diana, một sự công nhận quốc tế dành cho những người trẻ tạo ra sự thay đổi đang nỗ lực cải thiện cuộc sống trong cộng đồng của họ."
+      },
+      {
+        "en": "\"Of course, people were surprised that a 15-year-old boy wanted to tackle menstrual shame,\" he says. \"But our friends were very supportive because we never approached the issue as experts. We approached it as learners.",
+        "vi": "Ông nói: “Tất nhiên, mọi người rất ngạc nhiên khi một cậu bé 15 tuổi lại muốn giải quyết nỗi xấu hổ về kinh nguyệt”. “Nhưng bạn bè của chúng tôi rất ủng hộ vì chúng tôi chưa bao giờ tiếp cận vấn đề này với tư cách là chuyên gia. Chúng tôi tiếp cận nó với tư cách là người học."
+      },
+      {
+        "en": "\"Everything we did was approached with empathy, sensitivity and respect. One girl might be completely comfortable talking about her periods in front of a classroom, while another might be deeply embarrassed. Our goal is to end that shame.\"",
+        "vi": "\"Mọi thứ chúng tôi làm đều được tiếp cận với sự đồng cảm, nhạy cảm và tôn trọng. Một cô gái có thể hoàn toàn thoải mái khi nói về kỳ kinh của mình trước lớp, trong khi một cô gái khác có thể vô cùng xấu hổ. Mục tiêu của chúng tôi là chấm dứt sự xấu hổ đó.\""
+      },
+      {
+        "en": "How a Black fossil digger became a superstar in the very white world of paleontology",
+        "vi": "Làm thế nào một người đào hóa thạch da đen trở thành siêu sao trong thế giới cổ sinh vật học rất trắng"
+      },
+      {
+        "en": "Lazarus Kgasi is one of eight children. Back when he finished high school, he knew full well what he had to do — find a job to support his family. He says; \"When you are strong enough to go and work, it's what every Black boy at my age do.\"",
+        "vi": "Lazarus Kgasi là một trong tám người con. Trở lại khi học xong trung học, anh ấy biết rất rõ mình phải làm gì - tìm một công việc để hỗ trợ gia đình. Anh ấy nói; \"Khi bạn đủ sức khỏe để đi làm, đó là điều mà mọi cậu bé da đen ở độ tuổi của tôi đều làm.\""
+      },
+      {
+        "en": "He did clerical work. He tried his hand as an auto mechanic. Then, on a whim, in 2000, he applied for a job as a fossil digger in the Cradle of Humankind in South Africa. Kgasi was joining the ranks of the numerous Black men who, over the years, dug out fossils for white researchers who examined and identified them — and then took credit for them.",
+        "vi": "Ông ấy làm công việc văn thư. Anh ấy đã thử sức mình với vai trò là một thợ sửa ô tô. Sau đó, trong một ý thích bất chợt, vào năm 2000, anh đã nộp đơn xin việc làm thợ đào hóa thạch tại Cái nôi của loài người ở Nam Phi. Kgasi đang gia nhập hàng ngũ rất nhiều người đàn ông Da đen, trong nhiều năm, đã đào hóa thạch cho các nhà nghiên cứu da trắng để kiểm tra và xác định chúng - và sau đó ghi công cho chúng."
+      },
+      {
+        "en": "For months, Kgasi didn't know why he was digging. He had never learned about human evolution or the role that his country had played in reconstructing the story of our ancestors. But after about two years, he began to wonder — what exactly were these things he was pulling out of the earth? So he asked the American and European researchers he was working for.",
+        "vi": "Trong nhiều tháng, Kgasi không biết tại sao mình lại đào. Anh ấy chưa bao giờ biết về sự tiến hóa của loài người hay vai trò của đất nước anh ấy trong việc tái dựng lại câu chuyện về tổ tiên chúng ta. Nhưng sau khoảng hai năm, anh bắt đầu tự hỏi - chính xác những thứ anh đang kéo ra khỏi trái đất là gì? Vì vậy, ông đã hỏi ý kiến ​​các nhà nghiên cứu Mỹ và châu Âu mà ông đang làm việc."
+      },
+      {
+        "en": "\"I was one of the luckiest one to be taught why this is important and why are we doing this,\" recalls Kgasi. \"I started having a lot of researchers sharing their knowledge with me and treating me as an equal.\"",
+        "vi": "Kgasi nhớ lại: “Tôi là một trong những người may mắn nhất được dạy tại sao điều này lại quan trọng và tại sao chúng tôi lại làm điều này”. \"Tôi bắt đầu có nhiều nhà nghiên cứu chia sẻ kiến ​​thức của họ với tôi và đối xử bình đẳng với tôi.\""
+      },
+      {
+        "en": "The researchers put Kgasi in charge of the field site. He began doing preliminary identifications of the fossils. He got hired by the local university, first as a fossil excavator and then as a manager of the other excavators. And soon, he started doing his own research, which he continues to this day. He also acts as a mentor, encouraging others to consider studying paleontology.",
+        "vi": "Các nhà nghiên cứu giao Kgasi phụ trách địa điểm thực địa. Ông bắt đầu thực hiện việc nhận dạng sơ bộ các hóa thạch. Anh ấy được trường đại học địa phương thuê, đầu tiên là người đào hóa thạch và sau đó là người quản lý các máy đào khác. Và chẳng bao lâu sau, anh ấy bắt đầu thực hiện nghiên cứu của riêng mình và vẫn tiếp tục cho đến ngày nay. Ông cũng đóng vai trò là người cố vấn, khuyến khích người khác xem xét việc nghiên cứu cổ sinh vật học."
+      },
+      {
+        "en": "For Kgasi, the students and young people he engages with are heirs to a powerful legacy. \"These fossils are not mine,\" he says. \"They belong to everybody in South Africa.\"",
+        "vi": "Đối với Kgasi, những sinh viên và thanh niên mà anh giao tiếp đều là những người thừa kế một di sản hùng mạnh. “Những hóa thạch này không phải của tôi,” anh nói. \"Chúng thuộc về tất cả mọi người ở Nam Phi.\""
+      },
+      {
+        "en": "These 3 brothers lost their parents to AIDS. Now the eldest is raising the younger two",
+        "vi": "3 anh em này đã mất cha mẹ vì bệnh AIDS. Bây giờ người lớn nhất đang nuôi hai đứa nhỏ"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "economy",
+      "politics"
+    ],
+    "date": "2026-12-28",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss",
+    "titleEn": "As Yemen’s war escalates, consumers cut spending and businesses suffer",
+    "titleVi": "Khi chiến tranh Yemen leo thang, người tiêu dùng cắt giảm chi tiêu và doanh nghiệp gặp khó khăn",
+    "summaryVi": "Sanaa, Yemen – Trước khi mặt trời lặn hôm thứ Năm, một trong những khu mua sắm chính ở thủ đô của Yemen yên tĩnh lạ thường, chỉ có một vài khách hàng ghé qua cá...",
+    "paragraphs": [
+      {
+        "en": "Sanaa, Yemen – Before sunset on Thursday, one of the main shopping areas in Yemen’s capital was unusually quiet, with just a few customers browsing its shops.",
+        "vi": "Sanaa, Yemen – Trước khi mặt trời lặn hôm thứ Năm, một trong những khu mua sắm chính ở thủ đô của Yemen yên tĩnh lạ thường, chỉ có một vài khách hàng ghé qua các cửa hàng của nó."
+      },
+      {
+        "en": "In one clothes store, Abdu Yahia, 38, tried on a jacket he liked. A delivery worker in Sanaa, Yahia thought it would help protect him from the cold weather.",
+        "vi": "Tại một cửa hàng quần áo, Abdu Yahia, 38 tuổi, đã thử chiếc áo khoác mà anh thích. Yahia, một nhân viên giao hàng ở Sanaa nghĩ rằng nó sẽ giúp bảo vệ anh khỏi thời tiết lạnh giá."
+      },
+      {
+        "en": "list of 3 items * list 1 of 3Enemies on Yemen’s battlefield, loving brothers on the phone * list 2 of 3Borrowing to eat: How Yemeni families are surviving on credit * list 3 of 3Yemen’s children take on the burden of feeding families as war rages",
+        "vi": "danh sách 3 mục * danh sách 1 trong 3 kẻ thù trên chiến trường Yemen, yêu anh em qua điện thoại * danh sách 2 trên 3 Vay ăn: Các gia đình Yemen sống nhờ tín dụng như thế nào * danh sách 3 trong số 3 đứa trẻ Yemen gánh gánh nặng nuôi sống gia đình khi chiến tranh hoành hành"
+      },
+      {
+        "en": "end of list The price tag read 5,000 Yemeni riyals (about $20), but he only had 3,500. He tried to negotiate a lower price, but left the shop empty-handed after the salesman refused his offer.",
+        "vi": "cuối danh sách Thẻ ghi giá 5.000 riyal Yemen (khoảng 20 USD), nhưng anh ta chỉ có 3.500. Anh ta cố gắng thương lượng mức giá thấp hơn nhưng lại ra về tay trắng sau khi người bán hàng từ chối lời đề nghị của anh ta."
+      },
+      {
+        "en": "“I understand the price is fair, but it is beyond my financial capacity. Lately, I have found it difficult to buy a kilogramme of sugar or flour, let alone a jacket,” Yahia told Al Jazeera.",
+        "vi": "Yahia nói với Al Jazeera: \"Tôi hiểu mức giá này hợp lý nhưng nó vượt quá khả năng tài chính của tôi. Gần đây, tôi thấy khó mua được một kg đường hay bột mì chứ đừng nói đến một chiếc áo khoác\"."
+      },
+      {
+        "en": "As Yemen’s long-running war between the internationally recognised government and the Houthis expands and the economy slows down, people’s purchasing power is eroding and commercial activity is weakening. Goods and services that families could previously afford are becoming out of reach, while businesses are struggling to stay afloat, with some forced to close.",
+        "vi": "Khi cuộc chiến kéo dài ở Yemen giữa chính phủ được quốc tế công nhận và người Houthis ngày càng mở rộng và nền kinh tế chậm lại, sức mua của người dân đang bị xói mòn và hoạt động thương mại đang suy yếu. Hàng hóa và dịch vụ mà trước đây các gia đình có thể mua được đang trở nên xa tầm tay, trong khi các doanh nghiệp đang phải vật lộn để duy trì hoạt động, một số buộc phải đóng cửa."
+      },
+      {
+        "en": "Fighting has intensified in recent months, adding to the country’s economic pressures and compounding the impact of suspended oil exports, energy shortages and weak demand. Yemen’s economy is estimated to have contracted by 1.5 percent in 2026, marking its fourth consecutive year of decline, according to the World Bank.",
+        "vi": "Giao tranh đã gia tăng trong những tháng gần đây, làm tăng thêm áp lực kinh tế của đất nước và làm tăng thêm tác động của việc xuất khẩu dầu bị đình chỉ, thiếu năng lượng và nhu cầu yếu. Theo Ngân hàng Thế giới, nền kinh tế Yemen ước tính giảm 1,5% vào năm 2026, đánh dấu năm suy giảm thứ tư liên tiếp."
+      },
+      {
+        "en": "Mustafa Mohammed, a 45-year-old builder in Sanaa, said his income had fallen over the past two months because demand for his services has dropped. He attributed the decline to the escalating war.",
+        "vi": "Mustafa Mohammed, một thợ xây dựng 45 tuổi ở Sanaa, cho biết thu nhập của anh đã giảm trong hai tháng qua vì nhu cầu về dịch vụ của anh giảm sút. Ông cho rằng sự suy giảm là do chiến tranh leo thang."
+      },
+      {
+        "en": "“During war, prices increase and people prefer to wait for a better time to begin construction work, such as building a family house. This trend costs daily wage workers their source of income. Their ability to spend becomes very limited,” Mohammed told Al Jazeera.",
+        "vi": "Mohammed nói với Al Jazeera: \"Trong chiến tranh, giá cả tăng cao và mọi người thích chờ đợi thời điểm tốt hơn để bắt đầu công việc xây dựng, chẳng hạn như xây nhà cho gia đình. Xu hướng này khiến những người làm công ăn lương hàng ngày mất đi nguồn thu nhập. Khả năng chi tiêu của họ trở nên rất hạn chế\"."
+      },
+      {
+        "en": "Over the last two months, he had found work for only two weeks, describing the decline in demand as “unprecedented”.",
+        "vi": "Trong hai tháng qua, anh chỉ tìm được việc làm trong hai tuần, mô tả sự sụt giảm nhu cầu là “chưa từng có”."
+      },
+      {
+        "en": "“Some wealthy people are uncertain of what will happen in the coming months, and this makes them unwilling to spend. They fear the escalating war will destroy what they build or they feel that they need to save money to use it when the war deescalates,” he said.",
+        "vi": "\"Một số người giàu không chắc chắn điều gì sẽ xảy ra trong những tháng tới và điều này khiến họ không muốn chi tiêu. Họ sợ chiến tranh leo thang sẽ phá hủy những gì họ xây dựng hoặc họ cảm thấy cần tiết kiệm tiền để sử dụng khi chiến tranh xuống thang\", ông nói."
+      },
+      {
+        "en": "Mohammed said he sympathised with many construction workers who wake up early and gather at familiar spots in the city, hoping to be hired.",
+        "vi": "Mohammed cho biết ông thông cảm với nhiều công nhân xây dựng thức dậy sớm và tập trung tại những địa điểm quen thuộc trong thành phố với hy vọng được tuyển dụng."
+      },
+      {
+        "en": "“They wait for hours with their equipment, such as shovels, but most return home before noon. It is real misery when you go back to your children with nothing to eat,” he said.",
+        "vi": "\"Họ đợi hàng giờ với các thiết bị của mình, chẳng hạn như xẻng, nhưng hầu hết đều trở về nhà trước buổi trưa. Thật là khốn khổ khi bạn trở về với con cái mà không có gì để ăn\", ông nói."
+      },
+      {
+        "en": "Yemen, where more than 80 percent of the population lives below the poverty line, has been mired in war since the Houthis took control of Sanaa in 2014. This prompted a Saudi-led military intervention the following year in support of the country’s internationally recognised government. The years-long war has caused what the UN previously described as the world’s worst humanitarian crisis.",
+        "vi": "Yemen, nơi hơn 80% dân số sống dưới mức nghèo khổ, đã sa lầy vào chiến tranh kể từ khi người Houthis nắm quyền kiểm soát Sanaa vào năm 2014. Điều này đã thúc đẩy sự can thiệp quân sự do Saudi dẫn đầu vào năm sau để hỗ trợ chính phủ được quốc tế công nhận của đất nước. Cuộc chiến kéo dài nhiều năm đã gây ra điều mà Liên Hợp Quốc trước đây mô tả là cuộc khủng hoảng nhân đạo tồi tệ nhất thế giới."
+      },
+      {
+        "en": "For a decade, Ismael had owned and run a cafeteria in Maeen district in Sanaa. In previous years, he usually made a profit or broke even – and if he incurred losses, he was able to absorb them.",
+        "vi": "Trong một thập kỷ, Ismael đã sở hữu và điều hành một quán cà phê ở quận Maeen, Sanaa. Trong những năm trước, anh ấy thường kiếm được lợi nhuận hoặc hòa vốn – và nếu thua lỗ, anh ấy có thể bù đắp chúng."
+      },
+      {
+        "en": "However, the business slowdown in the second half of this year has been “unbearable”, he said.",
+        "vi": "Tuy nhiên, ông cho biết, tình trạng kinh doanh chậm lại trong nửa cuối năm nay là “không thể chịu đựng được”."
+      },
+      {
+        "en": "“Week after week, expenses outweighed revenues. For two months, I paid the rent and the two employees’ salaries from my savings. I could not sustain this any more. So, I shut my cafeteria down,” Ismael told Al Jazeera.",
+        "vi": "Ismael nói với Al Jazeera: \"Tuần này qua tuần khác, chi phí lớn hơn doanh thu. Trong hai tháng, tôi trả tiền thuê nhà và lương cho hai nhân viên bằng tiền tiết kiệm của mình. Tôi không thể duy trì khoản này nữa. Vì vậy, tôi đóng cửa quán cà phê của mình\"."
+      },
+      {
+        "en": "Over the past two months, the fuel prices have risen by 20 percent in Sanaa and other Houthi-controlled territories, dealing a painful blow to small business owners such as Ismael. Authorities in Sanaa attributed the fuel price rise to global price changes.",
+        "vi": "Trong hai tháng qua, giá nhiên liệu đã tăng 20% ​​ở Sanaa và các vùng lãnh thổ do Houthi kiểm soát khác, giáng một đòn đau đớn vào các chủ doanh nghiệp nhỏ như Ismael. Các nhà chức trách ở Sanaa cho rằng giá nhiên liệu tăng là do giá cả thế giới thay đổi."
+      },
+      {
+        "en": "“After the fuel price rise, electricity fees increased, and transport costs of goods went up. This created a burden on my operating budget, and my profit margin declined sharply,” Ismael said.",
+        "vi": "Ismael cho biết: \"Sau khi giá nhiên liệu tăng, phí điện tăng và chi phí vận chuyển hàng hóa tăng cao. Điều này tạo ra gánh nặng cho ngân sách hoạt động của tôi và tỷ suất lợi nhuận của tôi giảm mạnh\"."
+      },
+      {
+        "en": "Before the escalation, Ismael’s cafeteria generated 50,000 Yemeni riyals (about $100) a day. In recent weeks, the revenue did not exceed 15,000 riyals.",
+        "vi": "Trước khi leo thang, căng tin của Ismael kiếm được 50.000 riyal Yemen (khoảng 100 USD) mỗi ngày. Trong những tuần gần đây, doanh thu không vượt quá 15.000 riyal."
+      },
+      {
+        "en": "“This money cannot cover the rent, electricity, cost of raw materials and the wages of the two employees,” he said.",
+        "vi": "Ông nói: “Số tiền này không thể trang trải tiền thuê nhà, điện, chi phí nguyên vật liệu và tiền lương của hai nhân viên”."
+      },
+      {
+        "en": "He said raising the prices of his sandwiches and the cold and hot drinks he offers was not a viable option.",
+        "vi": "Anh ấy nói rằng việc tăng giá bánh mì và đồ uống nóng và lạnh mà anh ấy cung cấp không phải là một lựa chọn khả thi."
+      },
+      {
+        "en": "“The number of customers has declined. I do not know why they disappeared, and those who come would not bear an increase in the price of my products.”",
+        "vi": "\"Lượng khách hàng ngày càng giảm, tôi không biết tại sao họ lại biến mất, những người đến cũng sẽ không chịu nổi việc tăng giá sản phẩm của tôi\"."
+      },
+      {
+        "en": "Many residents have avoided going outside at night unless necessary amid concerns about drone attacks and air raids. This has brought commercial activity in parts of the city to a standstill.",
+        "vi": "Nhiều người dân tránh ra ngoài vào ban đêm trừ khi cần thiết vì lo ngại về các cuộc tấn công bằng máy bay không người lái và không kích. Điều này đã khiến hoạt động thương mại ở nhiều nơi trong thành phố bị đình trệ."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-28",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts?traffic_source=rss",
+    "titleEn": "US strikes Cuba: The Caribbean island explained in maps and charts",
+    "titleVi": "Mỹ tấn công Cuba: Đảo Caribe được giải thích bằng bản đồ và biểu đồ",
+    "summaryVi": "Hoa Kỳ đã tiến hành các cuộc không kích vào Cuba, tấn công các mục tiêu ở thủ đô Havana, sau nhiều tuần tăng cường quân sự xung quanh hòn đảo Caribe....",
+    "paragraphs": [
+      {
+        "en": "The United States has launched air strikes on Cuba, hitting targets in the capital, Havana, after weeks of military buildup around the Caribbean island.",
+        "vi": "Hoa Kỳ đã tiến hành các cuộc không kích vào Cuba, tấn công các mục tiêu ở thủ đô Havana, sau nhiều tuần tăng cường quân sự xung quanh hòn đảo Caribe."
+      },
+      {
+        "en": "US President Donald Trump said on Monday that a military facility and a naval shipyard had been destroyed in Havana’s port. He claimed Cuba was using the site to build and test attack drones that could threaten the US. Trump said the goal of the strike was “to eliminate its offensive drone and missile program”.",
+        "vi": "Tổng thống Mỹ Donald Trump hôm thứ Hai cho biết một cơ sở quân sự và một xưởng đóng tàu hải quân đã bị phá hủy ở cảng Havana. Ông tuyên bố Cuba đang sử dụng địa điểm này để chế tạo và thử nghiệm máy bay không người lái tấn công có thể đe dọa Mỹ. Trump cho biết mục tiêu của cuộc tấn công là \"loại bỏ chương trình tên lửa và máy bay không người lái tấn công của nước này\"."
+      },
+      {
+        "en": "list of 4 items * list 1 of 4US launches strike against Cuba, Trump says * list 2 of 4CARICOM offers to mediate between Cuba and the US amid rising tensions * list 3 of 4Smoke rises and explosions heard above Cuba after US strikes * list 4 of 4How Trump’s fuel embargo is devastating healthcare in Cuba",
+        "vi": "danh sách 4 mục * danh sách 1 trong 4 mục tiêu của Mỹ tấn công Cuba, Trump nói * danh sách 2 trong số 4CARICOM đề nghị làm trung gian giữa Cuba và Mỹ trong bối cảnh căng thẳng gia tăng * danh sách 3 trong số 4 vụ nổ khói bốc lên trên bầu trời Cuba sau các cuộc tấn công của Mỹ * danh sách 4 trong số 4 lệnh cấm vận nhiên liệu của Trump đang tàn phá nền y tế ở Cuba như thế nào"
+      },
+      {
+        "en": "end of list The attack began at 2am in Havana (06:00 GMT) and hit four warehouse units holding the Cuban military’s underwater and aerial drones, US officials told CBS News. It was launched from outside Cuban airspace, they said.",
+        "vi": "Các quan chức Mỹ nói với CBS News rằng cuộc tấn công bắt đầu lúc 2 giờ sáng ở Havana (06:00 GMT) và tấn công 4 đơn vị kho chứa máy bay không người lái và máy bay không người lái dưới nước của quân đội Cuba. Họ cho biết nó được phóng từ bên ngoài không phận Cuba."
+      },
+      {
+        "en": "In the days before the strikes, at least 22 US refuelling aircraft were moved to Florida, and cruise ship passengers filmed a US warship 12km (7.5 miles) off Cuba’s coast on December 24.",
+        "vi": "Trong những ngày trước cuộc tấn công, ít nhất 22 máy bay tiếp nhiên liệu của Mỹ đã được chuyển đến Florida và hành khách trên tàu du lịch đã quay phim một tàu chiến Mỹ cách bờ biển Cuba 12km (7,5 dặm) vào ngày 24/12."
+      },
+      {
+        "en": "There was no immediate word on casualties or official response from Havana. On Sunday, before the strikes, President Miguel Diaz-Canel wrote on X: “We do not want war, but we do not fear it.”",
+        "vi": "Không có thông tin ngay lập tức về thương vong hoặc phản hồi chính thức từ Havana. Vào Chủ nhật, trước cuộc đình công, Tổng thống Miguel Diaz-Canel đã viết trên X: “Chúng tôi không muốn chiến tranh, nhưng chúng tôi không sợ điều đó”."
+      },
+      {
+        "en": "Democrats and Republicans in Congress have warned Trump against an attack, and the Caribbean bloc CARICOM has offered to mediate.",
+        "vi": "Đảng Dân chủ và Đảng Cộng hòa tại Quốc hội đã cảnh báo Trump về một cuộc tấn công, và khối Caribe CARICOM đã đề nghị hòa giải."
+      },
+      {
+        "en": "The strikes follow a months-long US oil blockade and new sanctions announced on December 18. Havana expects the economy to shrink by 12 percent this year.",
+        "vi": "Các cuộc đình công diễn ra sau lệnh phong tỏa dầu mỏ kéo dài nhiều tháng của Mỹ và các lệnh trừng phạt mới được công bố vào ngày 18 tháng 12. Havana dự kiến ​​nền kinh tế sẽ suy giảm 12% trong năm nay."
+      },
+      {
+        "en": "Cuba, the largest island in the Caribbean, lies 150km (93 miles) from Key West, Florida, at its closest point. It is home to about 9.4 million people, according to its National Office of Statistics and Information (ONEI).",
+        "vi": "Cuba, hòn đảo lớn nhất vùng Caribe, nằm cách Key West, Florida 150 km (93 dặm) tại điểm gần nhất. Theo Văn phòng Thống kê và Thông tin Quốc gia (ONEI), đây là nơi sinh sống của khoảng 9,4 triệu người."
+      },
+      {
+        "en": "With a median age of 45, it has one of the region’s oldest populations. About 17 percent of Cubans are 65 or above, the highest share in Latin America, according to the World Bank.",
+        "vi": "Với độ tuổi trung bình là 45, đây là một trong những nơi có dân số già nhất khu vực. Theo Ngân hàng Thế giới, khoảng 17% người dân Cuba có độ tuổi từ 65 trở lên, tỷ lệ cao nhất ở Mỹ Latinh."
+      },
+      {
+        "en": "The peso has also plunged in value. On December 24, one US dollar was worth 932 pesos at the central bank’s floating exchange rate, although access to foreign currency at that rate remains limited.",
+        "vi": "Đồng peso cũng sụt giảm giá trị. Vào ngày 24 tháng 12, một đô la Mỹ trị giá 932 peso theo tỷ giá hối đoái thả nổi của ngân hàng trung ương, mặc dù khả năng tiếp cận ngoại tệ ở tỷ giá đó vẫn còn hạn chế."
+      },
+      {
+        "en": "An informal money changer holds a stack of Cuban pesos to be exchanged for foreign currency in Havana, Cuba, on June 11, 2026 [Pablo Miranzo/Anadolu via Getty Images]",
+        "vi": "Một người đổi tiền không chính thức cầm một xấp peso Cuba để đổi lấy ngoại tệ ở Havana, Cuba, vào ngày 11 tháng 6 năm 2026 [Pablo Miranzo/Anadolu qua Getty Images]"
+      },
+      {
+        "en": "Three in four Cubans live in urban areas. The capital Havana, on the northwestern coast, is home to about 1.7 million people, nearly one in five Cubans.",
+        "vi": "Ba trong bốn người Cuba sống ở khu vực thành thị. Thủ đô Havana, trên bờ biển phía tây bắc, là nơi sinh sống của khoảng 1,7 triệu người, gần một phần năm người Cuba."
+      },
+      {
+        "en": "The next largest cities lie further east: Santiago de Cuba (379,000), Holguin (246,000) and Camaguey (244,000). The city of Guantanamo (186,000) is separate from the nearby US naval base that shares its name.",
+        "vi": "Các thành phố lớn tiếp theo nằm xa hơn về phía đông: Santiago de Cuba (379.000), Holguin (246.000) và Camaguey (244.000). Thành phố Guantanamo (186.000) nằm tách biệt với căn cứ hải quân Hoa Kỳ gần đó có cùng tên."
+      },
+      {
+        "en": "Cuba is experiencing an unprecedented population exodus. Its population stood at 9.43 million at the end of 2025, according to official figures. The Council on Foreign Relations estimates that between 1.6 million and 2.75 million people have left since 2020, equivalent to 13-25 percent of the population.",
+        "vi": "Cuba đang trải qua một cuộc di cư dân số chưa từng có. Theo số liệu chính thức, dân số của nước này đứng ở mức 9,43 triệu người vào cuối năm 2025. Hội đồng Quan hệ Đối ngoại ước tính có khoảng 1,6 triệu đến 2,75 triệu người đã rời đi kể từ năm 2020, tương đương 13-25% dân số."
+      },
+      {
+        "en": "The exodus gathered pace in November 2021, when Nicaragua dropped visa requirements for Cubans, opening a land route to the US. With that path largely closed under Trump, more are heading to Brazil, where asylum applications nearly doubled to more than 44,000 in 2024.",
+        "vi": "Cuộc di cư tăng tốc vào tháng 11 năm 2021, khi Nicaragua bãi bỏ yêu cầu thị thực đối với người Cuba, mở đường bộ đến Hoa Kỳ. Với con đường đó phần lớn đã bị đóng lại dưới thời Trump, nhiều người đang hướng tới Brazil, nơi số đơn xin tị nạn tăng gần gấp đôi lên hơn 44.000 vào năm 2024."
+      },
+      {
+        "en": "Most of those leaving are of working age, among them doctors, nurses and teachers.",
+        "vi": "Những người ra đi phần lớn đều ở độ tuổi lao động, trong đó có bác sĩ, y tá và giáo viên."
+      },
+      {
+        "en": "Long power cuts have disrupted transport, water, healthcare and food distribution, according to the United Nations. Some doctors begin operations with the power on and “finish it with the light of their cellphone”, Lianys Torres Rivera, Cuba’s top diplomat in Washington, told Al Jazeera.",
+        "vi": "Theo Liên Hợp Quốc, việc cắt điện kéo dài đã làm gián đoạn hoạt động giao thông, nước, chăm sóc sức khỏe và phân phối thực phẩm. Lianys Torres Rivera, nhà ngoại giao hàng đầu của Cuba tại Washington, nói với Al Jazeera rằng một số bác sĩ bắt đầu phẫu thuật khi bật nguồn và “kết thúc nó bằng ánh sáng của điện thoại di động của họ”."
+      },
+      {
+        "en": "A doctor talks to a patient at a public hospital in Havana, Cuba, on March 18, 2026 [Norlys Perez/Reuters]",
+        "vi": "Một bác sĩ nói chuyện với một bệnh nhân tại một bệnh viện công ở Havana, Cuba, vào ngày 18 tháng 3 năm 2026 [Norlys Perez/Reuters]"
+      },
+      {
+        "en": "The UN says 76 percent of essential medicines are unavailable and more than 2.3 million people have faced water cuts lasting more than two weeks. Nearly one million people receive food aid.",
+        "vi": "Liên Hợp Quốc cho biết 76% thuốc thiết yếu không có sẵn và hơn 2,3 triệu người phải đối mặt với tình trạng cắt nước kéo dài hơn hai tuần. Gần một triệu người nhận được viện trợ lương thực."
+      },
+      {
+        "en": "The average monthly state salary was 7,354 pesos in August, worth about $8 at the floating rate.",
+        "vi": "Mức lương trung bình hàng tháng của bang là 7.354 peso trong tháng 8, trị giá khoảng 8 USD theo tỷ giá thả nổi."
+      },
+      {
+        "en": "Maria Teresa Marti, 32, peels a mango for her children during a nationwide blackout in Havana, Cuba, on July 11, 2026 [Norlys Perez/Reuters]",
+        "vi": "Maria Teresa Marti, 32 tuổi, gọt xoài cho các con trong thời gian mất điện toàn quốc ở Havana, Cuba, vào ngày 11 tháng 7 năm 2026 [Norlys Perez / Reuters]"
+      },
+      {
+        "en": "Diaz-Canel is president, but power does not rest with him alone. Cuba is a one-party state, and the Communist Party, which he also leads, sets its political direction. The 470-member National Assembly elects the president, while Prime Minister Manuel Marrero Cruz runs the government day-to-day.",
+        "vi": "Diaz-Canel là chủ tịch, nhưng quyền lực không chỉ thuộc về một mình ông. Cuba là một quốc gia độc đảng và Đảng Cộng sản do ông lãnh đạo đặt ra đường hướng chính trị cho đất nước này. Quốc hội gồm 470 thành viên bầu ra tổng thống, trong khi Thủ tướng Manuel Marrero Cruz điều hành chính phủ hàng ngày."
+      },
+      {
+        "en": "“The real power in Cuba really rests with the Castro clan, Raul Castro and his family, and then GAESA, the military-controlled conglomerate that controls probably about 60 percent of the economy in Cuba,” Orlando Perez, a political science professor at the University of North Texas at Dallas, told Al Jazeera in March.",
+        "vi": "Orlando Perez, giáo sư khoa học chính trị tại Đại học Bắc Texas ở Dallas, nói với Al Jazeera vào tháng 3: “Quyền lực thực sự ở Cuba thực sự nằm trong tay gia tộc Castro, Raul Castro và gia đình ông ấy, sau đó là GAESA, tập đoàn do quân đội kiểm soát và có lẽ kiểm soát khoảng 60% nền kinh tế ở Cuba”."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-mpcubausstrike",
     "source": "NPR News",
     "sourceKey": "npr",
