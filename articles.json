@@ -1,5 +1,54 @@
 [
   {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-29",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/opinions/2026/12/29/sudans-army-should-choose-dialogue-over-confrontation-with-ethiopia?traffic_source=rss",
+    "titleEn": "Sudan’s army should choose dialogue over confrontation with Ethiopia",
+    "titleVi": "Sudan’s army should choose dialogue over confrontation with Ethiopia",
+    "summaryVi": "Ethiopia remains committed to de-escalation and a peaceful resolution of the Sudanese conflict....",
+    "paragraphs": [
+      {
+        "en": "Ethiopia remains committed to de-escalation and a peaceful resolution of the Sudanese conflict.",
+        "vi": "Ethiopia remains committed to de-escalation and a peaceful resolution of the Sudanese conflict."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics",
+      "tech"
+    ],
+    "date": "2026-12-29",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss",
+    "titleEn": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
+    "titleVi": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
+    "summaryVi": "China has warned of retaliation and Taiwan has hit back, as new US chip rules are set to take effect on January 1 ....",
+    "paragraphs": [
+      {
+        "en": "China has warned of retaliation and Taiwan has hit back, as new US chip rules are set to take effect on January 1 .",
+        "vi": "China has warned of retaliation and Taiwan has hit back, as new US chip rules are set to take effect on January 1 ."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-ctorsmoralcode",
     "source": "NPR News",
     "sourceKey": "npr",
