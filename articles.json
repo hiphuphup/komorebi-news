@@ -1,5 +1,474 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "economy"
+    ],
+    "date": "2026-12-29",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+    "titleVi": "Việc trở về quê hương thất bại của Hasina thử thách canh bạc của Ấn Độ trước Bangladesh",
+    "summaryVi": "Sheikh Hasina vẫy tay tại cửa khẩu biên giới Petrapole-Benapole trong nỗ lực trở về nhà đầy kịch tính vào thứ Hai...",
+    "paragraphs": [
+      {
+        "en": "Sheikh Hasina waves at the Petrapole-Benapole border crossing during her dramatic attempt to return home on Monday",
+        "vi": "Sheikh Hasina vẫy tay tại cửa khẩu biên giới Petrapole-Benapole trong nỗ lực trở về nhà đầy kịch tính vào thứ Hai"
+      },
+      {
+        "en": "Just when there were tentative signs of a reset with Dhaka, Sheikh Hasina's dramatic attempt to return home has threatened to derail it.",
+        "vi": "Ngay khi có những dấu hiệu dự kiến ​​​​về việc thiết lập lại quan hệ với Dhaka, nỗ lực trở về nhà đầy ấn tượng của Sheikh Hasina đã đe dọa làm trật bánh."
+      },
+      {
+        "en": "The ousted prime minister failed to cross the border on Monday, but managed to turn what might have been a question of extradition and accountability into a political spectacle - with India, once again, at its centre.",
+        "vi": "Vị thủ tướng bị lật đổ đã không thể vượt qua biên giới hôm thứ Hai, nhưng đã xoay sở để biến vấn đề có thể là vấn đề dẫn độ và trách nhiệm giải trình thành một cảnh tượng chính trị - với Ấn Độ, một lần nữa, là trung tâm của nó."
+      },
+      {
+        "en": "Standing at the Petrapole border crossing in India, Hasina spoke to reporters twice, demanding: \"Why can I not be allowed to enter my own country?\"",
+        "vi": "Đứng tại cửa khẩu biên giới Petrapole ở Ấn Độ, Hasina đã nói chuyện với các phóng viên hai lần, yêu cầu: \"Tại sao tôi không được phép vào đất nước của mình?\""
+      },
+      {
+        "en": "The 79-year-old, who fled to India in August 2024 after a student-led uprising ended her 15-year rule, returned to the Indian side after the attempted crossing failed.",
+        "vi": "Người phụ nữ 79 tuổi, trốn sang Ấn Độ vào tháng 8 năm 2024 sau khi cuộc nổi dậy do sinh viên lãnh đạo chấm dứt 15 năm cai trị của bà, đã quay trở lại phía Ấn Độ sau khi nỗ lực vượt biển thất bại."
+      },
+      {
+        "en": "But she had made her point. Her son, Sajeeb Wazed, subsequently told Reuters that another attempt was unlikely until Bangladesh's government changed.",
+        "vi": "Nhưng cô ấy đã đưa ra quan điểm của mình. Con trai của bà, Sajeeb Wazed, sau đó nói với Reuters rằng một nỗ lực khác khó có thể xảy ra cho đến khi chính phủ Bangladesh thay đổi."
+      },
+      {
+        "en": "Sheikh Hasina's attempt to enter Bangladesh was covered live by many different broadcasters and platforms around the world",
+        "vi": "Nỗ lực tiến vào Bangladesh của Sheikh Hasina đã được nhiều đài truyền hình và nền tảng khác nhau trên khắp thế giới đưa tin trực tiếp"
+      },
+      {
+        "en": "The political significance of the episode lies less in the failed crossing than in the change of narrative.",
+        "vi": "Ý nghĩa chính trị của tình tiết này ít nằm ở việc vượt biển thất bại hơn là ở sự thay đổi của câu chuyện."
+      },
+      {
+        "en": "Hasina, sentenced to death in absentia for crimes against humanity over her government's deadly crackdown on protesters, has recast herself as a leader denied the right to return home.",
+        "vi": "Hasina, bị kết án tử hình vắng mặt vì tội ác chống lại loài người trong cuộc đàn áp chết người của chính phủ đối với những người biểu tình, đã thay đổi bản thân khi một nhà lãnh đạo bị từ chối quyền trở về nhà."
+      },
+      {
+        "en": "The UN estimates that as many as 1,400 people were killed, mostly by security forces, during the uprising. Hasina rejects the conviction as politically motivated, while her trial raised questions about due process. Bangladesh, where her Awami League party is banned, says she will be arrested if she returns and has repeatedly sought her extradition from India.",
+        "vi": "Liên Hợp Quốc ước tính có tới 1.400 người thiệt mạng, chủ yếu là do lực lượng an ninh, trong cuộc nổi dậy. Hasina bác bỏ bản án vì có động cơ chính trị, trong khi phiên tòa xét xử cô đặt ra câu hỏi về thủ tục tố tụng hợp pháp. Bangladesh, nơi đảng Liên đoàn Awami của cô bị cấm, cho biết cô sẽ bị bắt nếu quay trở lại và đã nhiều lần yêu cầu dẫn độ cô khỏi Ấn Độ."
+      },
+      {
+        "en": "\"We've seen multiple mass uprisings in recent years with unpopular leaders ousted. What makes the Bangladesh case unique is how a chastened leader bounced back so quickly to try to return. It doesn't usually work that way,\" Michael Kugelman, a senior fellow for South Asia at the Atlantic Council, told the BBC.",
+        "vi": "Michael Kugelman, một thành viên cấp cao về Nam Á tại Hội đồng Đại Tây Dương, nói với BBC: “Chúng tôi đã chứng kiến ​​nhiều cuộc nổi dậy quần chúng trong những năm gần đây với các nhà lãnh đạo không được lòng dân bị lật đổ. Điều khiến trường hợp ở Bangladesh trở nên độc đáo là tại sao một nhà lãnh đạo bị trừng phạt lại nhanh chóng quay trở lại để cố gắng quay trở lại. Điều đó thường không xảy ra như vậy”."
+      },
+      {
+        "en": "Delhi has offered no public explanation of the episode. Claims that Indian agencies scripted the drama remain unsubstantiated. But Hasina has lived in India since fleeing Dhaka, and the spectacle has inevitably drawn attention to the political space she continues to enjoy there, despite Bangladesh's demands for her extradition.",
+        "vi": "Delhi không đưa ra lời giải thích công khai nào về tình tiết này. Tuyên bố rằng các cơ quan Ấn Độ viết kịch bản cho bộ phim vẫn chưa có cơ sở. Nhưng Hasina đã sống ở Ấn Độ kể từ khi trốn khỏi Dhaka, và cảnh tượng này chắc chắn đã thu hút sự chú ý đến không gian chính trị mà cô tiếp tục tận hưởng ở đó, bất chấp yêu cầu dẫn độ cô của Bangladesh."
+      },
+      {
+        "en": "Tarique Rahman had reportedly indicated an interest in visiting India in January",
+        "vi": "Tarique Rahman được cho là đã thể hiện sự quan tâm đến việc đến thăm Ấn Độ vào tháng 1"
+      },
+      {
+        "en": "Avinash Paliwal, a scholar of South Asian politics at SOAS University of London, cautions against describing Hasina's foiled homecoming as \"unprecedented\".",
+        "vi": "Avinash Paliwal, một học giả về chính trị Nam Á tại Đại học SOAS ở London, cảnh báo không nên mô tả việc Hasina trở về quê hương thất bại là \"chưa từng có\"."
+      },
+      {
+        "en": "\"India has hosted Sheikh Hasina in exile before and helped curate her homecoming. What is unprecedented is Dhaka's measures to stop her from crossing the border. It has put Dhaka under immense pressure about next steps and what to do with the Awami League as a political party,\" Paliwal told the BBC.",
+        "vi": "Paliwal nói với BBC: \"Ấn Độ đã tiếp đón Sheikh Hasina lưu vong trước đây và giúp sắp xếp việc trở về quê hương của cô ấy. Điều chưa từng có là các biện pháp chưa từng có của Dhaka nhằm ngăn cô ấy vượt biên. Nó đã khiến Dhaka chịu áp lực rất lớn về các bước tiếp theo và phải làm gì với Liên đoàn Awami với tư cách là một đảng chính trị\"."
+      },
+      {
+        "en": "India had sheltered Hasina in exile from 1975 to 1981, following the assassination of her father, Sheikh Mujibur Rahman, before she returned to Bangladesh.",
+        "vi": "Ấn Độ đã che chở cho Hasina sống lưu vong từ năm 1975 đến năm 1981, sau vụ ám sát cha cô, Sheikh Mujibur Rahman, trước khi cô trở về Bangladesh."
+      },
+      {
+        "en": "For Sreeradha Datta, a specialist in India-Bangladesh relations, the political outcome has been striking.",
+        "vi": "Đối với Sreeradha Datta, một chuyên gia về quan hệ Ấn Độ-Bangladesh, kết quả chính trị rất đáng chú ý."
+      },
+      {
+        "en": "\"India has turned an accused person into a hero. That is perhaps its biggest gain from this episode,\" she says. \"The narrative has changed completely.\"",
+        "vi": "Cô nói: “Ấn Độ đã biến một người bị buộc tội thành một anh hùng. Đó có lẽ là lợi ích lớn nhất của họ từ vụ việc này”. \"Câu chuyện đã thay đổi hoàn toàn.\""
+      },
+      {
+        "en": "Hasina can now claim she is willing to face even a death sentence, while portraying the government in Dhaka as unwilling to let her return.",
+        "vi": "Hasina giờ đây có thể tuyên bố rằng cô ấy sẵn sàng đối mặt với cả bản án tử hình, đồng thời miêu tả chính phủ ở Dhaka không muốn để cô ấy quay trở lại."
+      },
+      {
+        "en": "\"She says she isn't afraid of the death sentence. That will make headlines everywhere. India has handed her a powerful political platform,\" Datta says.",
+        "vi": "Datta nói: “Bà ấy nói rằng bà ấy không sợ án tử hình. Điều đó sẽ gây chú ý khắp nơi. Ấn Độ đã trao cho bà ấy một nền tảng chính trị mạnh mẽ”."
+      },
+      {
+        "en": "In the process, she argues, Hasina has managed to look politically bigger than Tarique Rahman, Bangladesh's new prime minister.",
+        "vi": "Bà lập luận rằng trong quá trình này, Hasina đã cố gắng để trông có vẻ lớn hơn về mặt chính trị so với Tarique Rahman, thủ tướng mới của Bangladesh."
+      },
+      {
+        "en": "Hasina was sentenced to death in absentia for crimes against humanity over her government's crackdown on protesters in 2024",
+        "vi": "Hasina bị kết án tử hình vắng mặt vì tội ác chống lại loài người trong cuộc đàn áp của chính phủ cô đối với người biểu tình vào năm 2024"
+      },
+      {
+        "en": "That is an uncomfortable development for Rahman's governing Bangladesh Nationalist Party (BNP).",
+        "vi": "Đó là một diễn biến không mấy dễ chịu đối với Đảng Quốc gia Bangladesh (BNP) cầm quyền của Rahman."
+      },
+      {
+        "en": "Having emerged from years of political exclusion under Hasina, the party might have expected to dominate the post-uprising landscape.",
+        "vi": "Nổi lên sau nhiều năm bị loại trừ về mặt chính trị dưới thời Hasina, đảng này có thể đã kỳ vọng sẽ thống trị bối cảnh hậu nổi dậy."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-hopeinusstrike",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-29",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+    "titleEn": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+    "titleVi": "Người dân Cuba ở Florida vui mừng, thấy tia hy vọng trong cuộc đình công của Mỹ",
+    "summaryVi": "Liên kết trợ năng * Chuyển đến nội dung chính * Phím tắt cho trình phát âm thanh...",
+    "paragraphs": [
+      {
+        "en": "Accessibility links * Skip to main content * Keyboard shortcuts for audio player",
+        "vi": "Liên kết trợ năng * Chuyển đến nội dung chính * Phím tắt cho trình phát âm thanh"
+      },
+      {
+        "en": "* Newsletters * Sign InPersonalize Your Experience * NPR Shop * Get NPR+ * Donate * Local Station * NPR Network",
+        "vi": "* Bản tin * Đăng nhậpCá nhân hóa trải nghiệm của bạn * Cửa hàng NPR * Nhận NPR+ * Quyên góp * Trạm địa phương * Mạng NPR"
+      },
+      {
+        "en": "Close Navigation Menu * Home * NewsExpand/collapse submenu for News * National * World * Politics * Business * Health * Science * Climate * Race",
+        "vi": "Đóng Menu điều hướng * Trang chủ * Tin tứcMở rộng/thu gọn menu con cho Tin tức * Quốc gia * Thế giới * Chính trị * Kinh doanh * Sức khỏe * Khoa học * Khí hậu * Chủng tộc"
+      },
+      {
+        "en": "* CultureExpand/collapse submenu for Culture * Books * Movies * Television * Pop Culture * Food * Art & Design * Performing Arts * Life Kit * Gaming",
+        "vi": "* Văn hóaMở rộng/thu gọn menu con cho Văn hóa * Sách * Phim * Truyền hình * Văn hóa đại chúng * Ẩm thực * Nghệ thuật & Thiết kế * Nghệ thuật biểu diễn * Bộ đồ dùng cuộc sống * Chơi game"
+      },
+      {
+        "en": "* MusicExpand/collapse submenu for Music * The Best Music of 2026 * Tiny Desk * All Songs Considered * Music Features * Live Sessions",
+        "vi": "* Âm nhạcMở rộng/thu gọn menu con cho Âm nhạc * Âm nhạc hay nhất năm 2026 * Bàn nhỏ * Tất cả các bài hát được xem xét * Tính năng âm nhạc * Phiên trực tiếp"
+      },
+      {
+        "en": "Daily * Morning Edition * Weekend Edition Saturday * Weekend Edition Sunday * All Things Considered * Up First * Here & Now * NPR Politics Podcast",
+        "vi": "Hàng ngày * Phiên bản buổi sáng * Phiên bản cuối tuần Thứ bảy * Phiên bản cuối tuần Chủ nhật * Tất cả những điều được xem xét * Lên đầu tiên * Tại đây & Bây giờ * Podcast Chính trị NPR"
+      },
+      {
+        "en": "Featured * Wait Wait...Don't Tell Me! * Fresh Air * Wild Card with Rachel Martin * It's Been a Minute * Machine Gods",
+        "vi": "Nổi bật * Đợi đã Đợi đã...Đừng nói với tôi! * Không khí trong lành * Wild Card với Rachel Martin * Đã một phút trôi qua * Thần máy"
+      },
+      {
+        "en": "* Search * Newsletters * NPR Shop * Get NPR+ * Sign InPersonalize Your Experience",
+        "vi": "* Tìm kiếm * Bản tin * Cửa hàng NPR * Nhận NPR+ * Đăng nhậpCá nhân hóa trải nghiệm của bạn"
+      },
+      {
+        "en": "* [](https://www.npr.org/music/) * The Best Music of 2026 * Tiny Desk * All Songs Considered * Music Features * Live Sessions",
+        "vi": "* [](https://www.npr.org/music/) * Âm nhạc hay nhất năm 2026 * Bàn nhỏ * Tất cả các bài hát được xem xét * Tính năng âm nhạc * Phiên trực tiếp"
+      },
+      {
+        "en": "Cubans in Florida celebrate US strike on Cuba military installationHundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government.",
+        "vi": "Người dân Cuba ở Florida ăn mừng cuộc tấn công của Mỹ vào cơ sở quân sự Cuba Hàng trăm người Cuba đã tập trung trên đường phố Little Havana ở Miami để ăn mừng cuộc tấn công của Mỹ vào cơ sở quân sự ở Cuba. Nhiều người hải ngoại từ lâu đã tuyệt vọng rằng Hoa Kỳ đã không thực hiện thêm các bước nữa để lật đổ chính phủ do Cộng sản lãnh đạo."
+      },
+      {
+        "en": "[](https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike)",
+        "vi": "[](https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike)"
+      },
+      {
+        "en": "A person wraps himself with a U.S. flag bearing an image of President Donald Trump and Secretary of State Marco Rubio, during a demonstration in support of U.S. military strikes in Cuba, in Miami's Little Havana neighborhood, Monday, Dec. 28, 2026. Rebecca Blackwell/APhide caption",
+        "vi": "Một người quấn lá cờ Hoa Kỳ có hình Tổng thống Donald Trump và Ngoại trưởng Marco Rubio, trong một cuộc biểu tình ủng hộ các cuộc tấn công quân sự của Hoa Kỳ ở Cuba, tại khu phố Little Havana của Miami, Thứ Hai, ngày 28 tháng 12 năm 2026. Chú thích của Rebecca Blackwell / APhide"
+      },
+      {
+        "en": "MIAMI — Hundreds of Cubans gathered before dawn Monday outside a restaurant and bakery in the streets of Florida's Little Havana, known as the hub of the diaspora in Miami.",
+        "vi": "MIAMI – Hàng trăm người Cuba đã tụ tập trước bình minh hôm thứ Hai bên ngoài một nhà hàng và tiệm bánh trên đường phố Little Havana của Florida, được biết đến là trung tâm của cộng đồng hải ngoại ở Miami."
+      },
+      {
+        "en": "They were euphoric at the news that President Donald Trump had launched a strike on Cuba to destroy a military facility. Many have been waiting decades for an end to Communist rule on the island.",
+        "vi": "Họ phấn khởi trước thông tin Tổng thống Donald Trump tiến hành tấn công Cuba để phá hủy một cơ sở quân sự. Nhiều người đã chờ đợi hàng thập kỷ để chấm dứt sự cai trị của Cộng sản trên đảo."
+      },
+      {
+        "en": "Cubans and Cuban-Americans carried flags and signs of \"Patria y Vida,\" or \"Homeland and Life,\" the rallying cry for anti-government protests that erupted in Cuba in 2021. Others were banging pots and shouting \"Viva Cuba Libre\" outside the restaurant Versailles, a popular hangout spot for Cuban exiles.",
+        "vi": "Người Cuba và người Mỹ gốc Cuba mang theo cờ và biển hiệu \"Patria y Vida\" hay \"Quê hương và Cuộc sống\", lời kêu gọi biểu tình chống chính phủ nổ ra ở Cuba vào năm 2021. Những người khác đang đập nồi và hét lên \"Viva Cuba Libre\" bên ngoài nhà hàng Versailles, một địa điểm lui tới nổi tiếng của những người Cuba lưu vong."
+      },
+      {
+        "en": "\"There hasn't been a glimmer of hope that the long nightmare of the Cuban people is going to finally be over until this morning,\" Miami Mayor Eileen Higgins told NPR. \"People are filled with joy about it.\"",
+        "vi": "Thị trưởng Miami Eileen Higgins nói với NPR: “Không có một tia hy vọng nào rằng cơn ác mộng kéo dài của người dân Cuba cuối cùng sẽ kết thúc cho đến sáng nay”. \"Mọi người tràn ngập niềm vui về điều đó.\""
+      },
+      {
+        "en": "As the crowds grew, Miami officials shut down a stretch of one of the main traffic arteries in Miami, known as Calle Ocho. They sang the lyrics to Cuban salsa artist Willy Chirino's \"Nuestro Dia (Ya Viene Llegando).\" The song, whose English translation is \"Our Day (It's Coming Soon),\" has evolved into an anthem for exiles' desire for a political change in Cuba.",
+        "vi": "Khi đám đông ngày càng tăng, các quan chức Miami đã đóng cửa một đoạn đường huyết mạch giao thông chính ở Miami, được gọi là Calle Ocho. Họ hát lời bài hát \"Nuestro Dia (Ya Viene Llegando)\" của nghệ sĩ salsa người Cuba Willy Chirino. Bài hát có bản dịch tiếng Anh là \"Our Day (It's Coming Soon)\" đã phát triển thành một bài quốc ca thể hiện mong muốn thay đổi chính trị ở Cuba của những người lưu vong."
+      },
+      {
+        "en": "Artist Luis Manuel Otero Alcántara, who served five years as a political prisoner connected to his role in the 2021 anti-government protests, sought exile in Miami earlier this year, was among those celebrating.",
+        "vi": "Nghệ sĩ Luis Manuel Otero Alcántara, người đã ngồi tù 5 năm với tư cách là tù nhân chính trị có liên quan đến vai trò của ông trong các cuộc biểu tình chống chính phủ năm 2021, đã xin lưu vong ở Miami vào đầu năm nay, nằm trong số những người ăn mừng."
+      },
+      {
+        "en": "\"There's definitely a mix of happiness and concern because you know you have brothers, sons, and friends who are imprisoned, and the regime can retaliate against them,\" Otero Alcántara told Miami member station WLRN. \"And we feel happy because we know this is a big step toward freedom for Cuba.\"",
+        "vi": "Otero Alcántara nói với đài thành viên WLRN của Miami: “Chắc chắn có sự xen lẫn giữa hạnh phúc và lo lắng vì bạn biết rằng bạn có anh em, con trai và bạn bè đang bị cầm tù và chế độ có thể trả thù họ”. “Và chúng tôi cảm thấy vui mừng vì biết đây là một bước tiến lớn hướng tới tự do cho Cuba.”"
+      },
+      {
+        "en": "A car with a wrap with a text reading \"Freedom for Cuba\" moves as people holding Cuban and U.S. flags demonstrate in support of U.S. military strikes in Cuba, in Miami's Little Havana neighborhood, Monday, Dec. 28, 2026. Rebecca Blackwell/APhide caption",
+        "vi": "Một chiếc ô tô có dòng chữ \"Tự do cho Cuba\" di chuyển khi những người cầm cờ Cuba và Hoa Kỳ biểu tình ủng hộ các cuộc tấn công của quân đội Hoa Kỳ ở Cuba, tại khu phố Little Havana của Miami, Thứ Hai, ngày 28 tháng 12 năm 2026. Chú thích của Rebecca Blackwell / APhide"
+      },
+      {
+        "en": "In Tampa, Cubans gathered at a memorial that honors the four pilots who were members of the activist group, Brothers to the Rescue. The two planes they were flying were shot down by the Cuban military in 1996. (Cuba said the planes were within their international airspace and were dropping anti-government leaflets.)",
+        "vi": "Tại Tampa, người dân Cuba tập trung tại một đài tưởng niệm vinh danh bốn phi công là thành viên của nhóm hoạt động Anh em cứu hộ. Hai chiếc máy bay mà họ đang bay đã bị quân đội Cuba bắn hạ vào năm 1996. (Cuba cho biết các máy bay này nằm trong không phận quốc tế của họ và đang thả truyền đơn chống chính phủ.)"
+      },
+      {
+        "en": "Some Cubans also gathered near Mar-a-Lago, where Trump has been staying for the past few weeks, to demonstrate support, waving flags and signs that said \"freedom for Cuba.\"",
+        "vi": "Một số người Cuba cũng tập trung gần Mar-a-Lago, nơi ông Trump đã ở trong vài tuần qua, để thể hiện sự ủng hộ, vẫy cờ và biển hiệu “tự do cho Cuba”."
+      },
+      {
+        "en": "In the Miami suburb of Hialeah, where three out of four residents are Cuban or Cuban-American, people were video-calling relatives and glued to their smart phones as they scrolled through news reports.",
+        "vi": "Ở ngoại ô Miami của Hialeah, nơi ba trong số bốn cư dân là người Cuba hoặc người Mỹ gốc Cuba, mọi người gọi điện video cho người thân và dán mắt vào điện thoại thông minh khi họ xem các bản tin."
+      },
+      {
+        "en": "Hialeah Mayor Bryan Calvo told WLRN that there is a strong connection between the municipality and people who still live in Cuba.",
+        "vi": "Thị trưởng Hialeah Bryan Calvo nói với WLRN rằng có mối liên hệ chặt chẽ giữa thành phố này và những người vẫn sống ở Cuba."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-ilitarystrikes",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-29",
+    "readTime": "6 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
+    "titleEn": "Cuba vows defiance after U.S. military strikes",
+    "titleVi": "Cuba thề thách thức sau các cuộc tấn công của quân đội Mỹ",
+    "summaryVi": "Liên kết trợ năng * Chuyển đến nội dung chính * Phím tắt cho trình phát âm thanh...",
+    "paragraphs": [
+      {
+        "en": "Accessibility links * Skip to main content * Keyboard shortcuts for audio player",
+        "vi": "Liên kết trợ năng * Chuyển đến nội dung chính * Phím tắt cho trình phát âm thanh"
+      },
+      {
+        "en": "Close Navigation Menu * Home * NewsExpand/collapse submenu for News * National * World * Politics * Business * Health * Science * Climate * Race",
+        "vi": "Đóng Menu điều hướng * Trang chủ * Tin tứcMở rộng/thu gọn menu con cho Tin tức * Quốc gia * Thế giới * Chính trị * Kinh doanh * Sức khỏe * Khoa học * Khí hậu * Chủng tộc"
+      },
+      {
+        "en": "* CultureExpand/collapse submenu for Culture * Books * Movies * Television * Pop Culture * Food * Art & Design * Performing Arts * Life Kit * Gaming",
+        "vi": "* Văn hóaMở rộng/thu gọn menu con cho Văn hóa * Sách * Phim * Truyền hình * Văn hóa đại chúng * Ẩm thực * Nghệ thuật & Thiết kế * Nghệ thuật biểu diễn * Bộ đồ dùng cuộc sống * Chơi game"
+      },
+      {
+        "en": "* MusicExpand/collapse submenu for Music * The Best Music of 2026 * Tiny Desk * All Songs Considered * Music Features * Live Sessions",
+        "vi": "* Âm nhạcMở rộng/thu gọn menu con cho Âm nhạc * Âm nhạc hay nhất năm 2026 * Bàn nhỏ * Tất cả các bài hát được xem xét * Tính năng âm nhạc * Phiên trực tiếp"
+      },
+      {
+        "en": "Daily * Morning Edition * Weekend Edition Saturday * Weekend Edition Sunday * All Things Considered * Up First * Here & Now * NPR Politics Podcast",
+        "vi": "Hàng ngày * Phiên bản buổi sáng * Phiên bản cuối tuần Thứ bảy * Phiên bản cuối tuần Chủ nhật * Tất cả những điều được xem xét * Lên đầu tiên * Tại đây & Bây giờ * Podcast Chính trị NPR"
+      },
+      {
+        "en": "Featured * Wait Wait...Don't Tell Me! * Fresh Air * Wild Card with Rachel Martin * It's Been a Minute * Machine Gods",
+        "vi": "Nổi bật * Đợi đã Đợi đã...Đừng nói với tôi! * Không khí trong lành * Wild Card với Rachel Martin * Đã một phút trôi qua * Thần máy"
+      },
+      {
+        "en": "* [](https://www.npr.org/music/) * The Best Music of 2026 * Tiny Desk * All Songs Considered * Music Features * Live Sessions",
+        "vi": "* [](https://www.npr.org/music/) * Âm nhạc hay nhất năm 2026 * Bàn nhỏ * Tất cả các bài hát được xem xét * Tính năng âm nhạc * Phiên trực tiếp"
+      },
+      {
+        "en": "Cuba vows defiance after U.S. military strikesThe U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or desires.",
+        "vi": "Cuba thề thách thức sau các cuộc tấn công của quân đội MỹQuân đội Mỹ đã tấn công một xưởng đóng tàu của hải quân Cuba trong cái mà Tổng thống Trump gọi là \"các cuộc tấn công chính xác\" nhằm tiêu diệt cuộc tấn công của Cuba. Cuba phủ nhận họ có bất kỳ khả năng hoặc mong muốn quân sự tấn công nào."
+      },
+      {
+        "en": "[](https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes)",
+        "vi": "[](https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes)"
+      },
+      {
+        "en": "Toggle more options * Download * EmbedEmbed <iframe src=\"https://www.npr.org/player/embed/nx-s1-6093887/nx-s1-10060756\" width=\"100%\" height=\"290\" frameborder=\"0\" scrolling=\"no\" title=\"NPR embedded audio player\">",
+        "vi": "Chuyển đổi các tùy chọn khác * Tải xuống * Nhúng <iframe src=\"https://www.npr.org/player/embed/nx-s1-6093887/nx-s1-10060756\" width=\"100%\" Height=\"290\" frameborder=\"0\" Scrolling=\"no\" title=\"Trình phát âm thanh nhúng NPR\">"
+      },
+      {
+        "en": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or desires.",
+        "vi": "Quân đội Hoa Kỳ đã tấn công một xưởng đóng tàu của hải quân Cuba trong cái mà Tổng thống Trump gọi là “các cuộc tấn công chính xác” để tiêu diệt cuộc tấn công của Cuba. Cuba phủ nhận họ có bất kỳ khả năng hoặc mong muốn quân sự tấn công nào."
+      },
+      {
+        "en": "NPR does not offer or accept money for coverage or interviews. Anyone who makes such an offer or request is not an NPR employee and does not represent NPR.",
+        "vi": "NPR không cung cấp hoặc nhận tiền cho việc đưa tin hoặc phỏng vấn. Bất kỳ ai đưa ra đề nghị hoặc yêu cầu như vậy đều không phải là nhân viên NPR và không đại diện cho NPR."
+      },
+      {
+        "en": "* Newsletters * Facebook * Instagram * Press * Public Editor * Corrections * Transcripts * Contact & Help",
+        "vi": "* Bản tin * Facebook * Instagram * Báo chí * Biên tập viên công khai * Chỉnh sửa * Bản ghi chép * Liên hệ & Trợ giúp"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-29",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
+    "titleEn": "Trump blames Cuba for funding Black Lives Matter protests",
+    "titleVi": "Trump đổ lỗi cho Cuba tài trợ cho các cuộc biểu tình Black Lives Matter",
+    "summaryVi": "Tổng thống Mỹ Donald Trump cáo buộc Cuba tài trợ cho các cuộc biểu tình Black Lives Matter và tình trạng bất ổn ở Minnesota....",
+    "paragraphs": [
+      {
+        "en": "US President Donald Trump has accused Cuba of funding Black Lives Matter protests and unrest in Minnesota.",
+        "vi": "Tổng thống Mỹ Donald Trump cáo buộc Cuba tài trợ cho các cuộc biểu tình Black Lives Matter và tình trạng bất ổn ở Minnesota."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics",
+      "society"
+    ],
+    "date": "2026-12-29",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
+    "titleEn": "Morocco’s Israel ties face public opposition over Gaza war",
+    "titleVi": "Quan hệ Israel của Maroc vấp phải sự phản đối của công chúng về cuộc chiến ở Gaza",
+    "summaryVi": "Việc bổ nhiệm Zineb Bentahila làm đại sứ đầu tiên của Maroc tại Israel tiếp tục phản đối việc bình thường hóa trong bối cảnh chiến tranh ở Gaza....",
+    "paragraphs": [
+      {
+        "en": "Zineb Bentahila’s appointment as Morocco’s first ambassador to Israel renews opposition to normalisation amid Gaza war.",
+        "vi": "Việc bổ nhiệm Zineb Bentahila làm đại sứ đầu tiên của Maroc tại Israel tiếp tục phản đối việc bình thường hóa trong bối cảnh chiến tranh ở Gaza."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-balameduckhtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-29",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-lame-duck.html",
+    "titleEn": "In Striking Cuba, Trump Defies Post-Midterm Politics",
+    "titleVi": "Tấn công Cuba, Trump thách thức chính trị hậu giữa kỳ",
+    "summaryVi": "$1/tuần cho năm đầu tiên của bạnNhật ký trong[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytime...",
+    "paragraphs": [
+      {
+        "en": "$1/week for your first yearLog in[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3FcampaignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F28%252Fus%252Fpolitics%252Ftrump-cuba-lame-duck.html&asset=masthead)",
+        "vi": "$1/tuần cho năm đầu tiên của bạnNhật ký trong[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer% 3FcampaignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F28%252Fus%252Fpolitics%252Ftrump-cuba-lame-duck.html&asset=masthead)"
+      },
+      {
+        "en": "* U.S. * Politics * New York * California * Education * Health * Obituaries * Science * Climate * Weather * Sports * Business * Tech * The Upshot * The Magazine",
+        "vi": "* Hoa Kỳ * Chính trị * New York * California * Giáo dục * Y tế * Cáo phó * Khoa học * Khí hậu * Thời tiết * Thể thao * Kinh doanh * Công nghệ * Kết quả cuối cùng * Tạp chí"
+      },
+      {
+        "en": "* Donald Trump * Supreme Court * Congress * Immigration * Abortion * Latest Polls",
+        "vi": "* Donald Trump * Tòa án tối cao * Quốc hội * Nhập cư * Phá thai * Cuộc thăm dò mới nhất"
+      },
+      {
+        "en": "* The Morning Make sense of the day’s news and ideas. * The Evening Catch up on big news, and wind down to end your day.",
+        "vi": "* Buổi sáng Tìm hiểu tin tức và ý tưởng trong ngày. * Buổi tối Cập nhật những tin tức quan trọng và thư giãn để kết thúc một ngày của bạn."
+      },
+      {
+        "en": "* World * Africa * Americas * Asia * Australia * Canada * Europe * Middle East * Science * Climate * Weather * Health * Obituaries",
+        "vi": "* Thế giới * Châu Phi * Châu Mỹ * Châu Á * Úc * Canada * Châu Âu * Trung Đông * Khoa học * Khí hậu * Thời tiết * Sức khỏe * Cáo phó"
+      },
+      {
+        "en": "* Middle East Crisis * Russia-Ukraine War * China International Relations * The Global Profile * Leer en Español",
+        "vi": "* Khủng hoảng Trung Đông * Chiến tranh Nga-Ukraine * Quan hệ quốc tế Trung Quốc * Hồ sơ toàn cầu * Leer en Español"
+      },
+      {
+        "en": "* The World A guide to understanding the news, made for readers around the globe.",
+        "vi": "* Thế giới Hướng dẫn hiểu tin tức, dành cho độc giả trên toàn cầu."
+      },
+      {
+        "en": "* Your Places: Global Update The latest news for any part of the world you select. * Canada Letter Backstories and analysis from our Canadian correspondents.",
+        "vi": "* Địa điểm của bạn: Cập nhật toàn cầu Tin tức mới nhất về bất kỳ nơi nào trên thế giới mà bạn chọn. * Câu chuyện và phân tích về Thư Canada từ các phóng viên Canada của chúng tôi."
+      },
+      {
+        "en": "* Business * Tech * Economy * Media * Finance and Markets * DealBook * Personal Tech * Energy Transition * Your Money",
+        "vi": "* Kinh doanh * Công nghệ * Kinh tế * Truyền thông * Tài chính và Thị trường * Sổ giao dịch * Công nghệ cá nhân * Chuyển đổi năng lượng * Tiền của bạn"
+      },
+      {
+        "en": "* DealBook The most crucial business and policy news you need to know. * On Tech Our best tech reporting from the week.",
+        "vi": "* DealBook Những tin tức chính sách và kinh doanh quan trọng nhất mà bạn cần biết. * Về công nghệ Báo cáo công nghệ tốt nhất của chúng tôi trong tuần."
+      },
+      {
+        "en": "* Hard Fork Our tech journalists help you make sense of the rapidly changing tech world.",
+        "vi": "* Hard Fork Các nhà báo công nghệ của chúng tôi giúp bạn hiểu được thế giới công nghệ đang thay đổi nhanh chóng."
+      },
+      {
+        "en": "* Today's Arts * Book Review * Best Sellers * Dance * Movies * Music * Television * Theater * Pop Culture * T Magazine * Visual Arts",
+        "vi": "* Nghệ thuật ngày nay * Đánh giá sách * Sách bán chạy nhất * Khiêu vũ * Phim * Âm nhạc * Truyền hình * Sân khấu * Văn hóa đại chúng * Tạp chí T * Nghệ thuật tạo hình"
+      },
+      {
+        "en": "* 100 Best Movies of the 21st Century * Critic’s Picks * What to Read * What to Watch * What to Listen To * 5 Minutes to Make You Love Music",
+        "vi": "* 100 Phim Hay Nhất Thế Kỷ 21 * Lựa Chọn Của Nhà Phê Bình * Đọc Gì * Xem Gì * Nghe Gì * 5 Phút Khiến Bạn Yêu Âm Nhạc"
+      },
+      {
+        "en": "* Books Reviews, news and features to help you find your next read. * Watching Streaming TV and movie recommendations.",
+        "vi": "* Đánh giá sách, tin tức và tính năng để giúp bạn tìm lần đọc tiếp theo. * Xem khuyến nghị truyền hình trực tuyến và phim."
+      },
+      {
+        "en": "* Book Review The podcast that takes you inside the literary world. * Popcast Pop music news, new songs and albums, and artists of note.",
+        "vi": "* Đánh giá sách Podcast đưa bạn vào thế giới văn học. * Tin tức nhạc Popcast Popcast, các bài hát và album mới cũng như các nghệ sĩ nổi tiếng."
+      },
+      {
+        "en": "* All Lifestyle * Well * Travel * Style * Real Estate * Food * Love * Your Money * Personal Tech * T Magazine",
+        "vi": "* Tất cả phong cách sống * Vâng * Du lịch * Phong cách * Bất động sản * Thức ăn * Tình yêu * Tiền của bạn * Công nghệ cá nhân * Tạp chí T"
+      },
+      {
+        "en": "* 36 Hours * Ask Well * The Hunt * Modern Love * Where to Eat * Vows * Social Q’s * The Ethicist * Ask the Therapist",
+        "vi": "* 36 giờ * Hỏi kỹ * Cuộc đi săn * Tình yêu hiện đại * Ăn ở đâu * Lời thề * Câu hỏi xã hội * Nhà đạo đức * Hỏi nhà trị liệu"
+      },
+      {
+        "en": "* The Weekender Unwind with stories about culture and the way we live. * Well Essential news and guidance to live your healthiest life.",
+        "vi": "* The Weekender Thư giãn với những câu chuyện về văn hóa và cách sống của chúng ta. * Tin tức và hướng dẫn cần thiết để bạn có cuộc sống khỏe mạnh nhất."
+      },
+      {
+        "en": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens",
+        "vi": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens"
+      },
+      {
+        "en": "* Interesting Times Mapping the new world order through interviews and conversations. * The Opinions You've heard the news, here's what to make of it. * The Ezra Klein Show Discussions of ideas that matter, plus book recommendations.",
+        "vi": "* Thời điểm thú vị Lập bản đồ trật tự thế giới mới thông qua các cuộc phỏng vấn và trò chuyện. * Ý kiến ​​Bạn đã nghe tin tức, đây là những gì bạn có thể hiểu. * The Ezra Klein Show Thảo luận về những ý tưởng quan trọng, cùng với các đề xuất về sách."
+      },
+      {
+        "en": "* Today's Videos * U.S. * Politics * Immigration * NY Region * Science * Business * Culture * Books * Wellness * World * Africa * Americas * Asia * South Asia * Donald Trump * Middle East Crisis * Russia-Ukraine Crisis * Visual Investigations * Opinion Video",
+        "vi": "* Video hôm nay * Hoa Kỳ * Chính trị * Nhập cư * Vùng NY * Khoa học * Kinh doanh * Văn hóa * Sách * Sức khỏe * Thế giới * Châu Phi * Châu Mỹ * Châu Á * Nam Á * Donald Trump * Khủng hoảng Trung Đông * Khủng hoảng Nga-Ukraine * Điều tra trực quan * Video ý kiến"
+      },
+      {
+        "en": "* The Headlines * The Daily * Hard Fork * The Ezra Klein Show * The Opinions * Serial Productions * The Book Review Podcast * Modern Love * Popcast * Cannonball * The Interview * The Wirecutter Show * Pablo Torre Finds Out",
+        "vi": "* Tiêu đề * Hàng ngày * Hard Fork * Buổi biểu diễn của Ezra Klein * Ý kiến ​​* Sản xuất nối tiếp * Podcast đánh giá sách * Tình yêu hiện đại * Popcast * Cannonball * Cuộc phỏng vấn * The Wirecutter Show * Pablo Torre phát hiện ra"
+      },
+      {
+        "en": "* The Interview Conversations with the world’s most fascinating people. * The Headlines Your morning listen. Top stories, in 10 minutes. * The Last 12 Weeks A five-part series … on a deadline.",
+        "vi": "* Cuộc trò chuyện phỏng vấn với những người hấp dẫn nhất thế giới. * Các Tiêu Đề Buổi sáng của bạn hãy lắng nghe. Những câu chuyện hàng đầu, trong 10 phút. * 12 Tuần Qua Một loạt bài gồm năm phần… có thời hạn."
+      },
+      {
+        "en": "* Shows Your guide to the best New York Times shows this week. * Serial Be the first to know about our new shows.",
+        "vi": "* Hiển thị hướng dẫn của bạn về các chương trình hay nhất của New York Times trong tuần này. * Serial Hãy là người đầu tiên biết về các chương trình mới của chúng tôi."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-aljazeera-afficsourcerss",
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
