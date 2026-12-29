@@ -1,5 +1,286 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-29",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+    "titleEn": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+    "titleVi": "Mỹ bảo vệ cuộc tấn công vào Cuba sau những chỉ trích gay gắt từ Trung Quốc và Nga tại cuộc họp khẩn cấp của Liên Hợp Quốc",
+    "summaryVi": "Hoa Kỳ nhấn mạnh rằng Cuba gây ra \"mối đe dọa quân sự tấn công ngày càng tăng\" sau khi vấp phải sự chỉ trích gay gắt tại Liên Hợp Quốc từ các cường quốc thế giớ...",
+    "paragraphs": [
+      {
+        "en": "The US has insisted that Cuba poses a \"growing offensive military threat\" after facing fierce criticism at the United Nations from world powers, which urged it to hold off from further strikes against the Caribbean nation.",
+        "vi": "Hoa Kỳ nhấn mạnh rằng Cuba gây ra \"mối đe dọa quân sự tấn công ngày càng tăng\" sau khi vấp phải sự chỉ trích gay gắt tại Liên Hợp Quốc từ các cường quốc thế giới, khiến nước này phải hoãn các cuộc tấn công tiếp theo nhằm vào quốc gia Caribe này."
+      },
+      {
+        "en": "Russia told an emergency UN Security Council meeting there \"can be no justification\" for what it called an \"entirely unprovoked and unlawful\" strike on a Havana shipyard on Monday.",
+        "vi": "Nga tuyên bố trong cuộc họp khẩn cấp của Hội đồng Bảo an Liên Hợp Quốc rằng “không thể có lời biện minh nào” cho cái mà nước này gọi là cuộc tấn công “hoàn toàn vô cớ và bất hợp pháp” vào xưởng đóng tàu ở Havana hôm thứ Hai."
+      },
+      {
+        "en": "China also condemned the attack, saying Cuba had just cause to safeguard its independence.",
+        "vi": "Trung Quốc cũng lên án vụ tấn công, nói rằng Cuba có lý do chính đáng để bảo vệ nền độc lập của mình."
+      },
+      {
+        "en": "But US envoy Mike Waltz said the strikes were intended to protect US territory and international shipping lanes and that it would not allow Cuba to develop \"one-way suicide drones...right off our shores\".",
+        "vi": "Nhưng đặc phái viên Hoa Kỳ Mike Waltz cho biết các cuộc tấn công nhằm bảo vệ lãnh thổ Hoa Kỳ và các tuyến đường vận chuyển quốc tế và điều đó sẽ không cho phép Cuba phát triển \"máy bay không người lái tự sát một chiều...ngay ngoài khơi bờ biển của chúng tôi\"."
+      },
+      {
+        "en": "On Monday, President Donald Trump announced that US forces had launched \"a precision strike\" on a shipyard in Havana, accusing Cuba of \"covertly building, developing and testing\" weapons at the site that could threaten the United States and its interests.",
+        "vi": "Hôm thứ Hai, Tổng thống Donald Trump tuyên bố lực lượng Mỹ đã tiến hành \"cuộc tấn công chính xác\" vào một xưởng đóng tàu ở Havana, cáo buộc Cuba \"bí mật chế tạo, phát triển và thử nghiệm\" vũ khí tại địa điểm này có thể đe dọa Hoa Kỳ và lợi ích của nước này."
+      },
+      {
+        "en": "Waltz echoed these claims in his statement to the Security Council - without offering any new evidence - saying Cuba was developing \"critical infrastructure\" to produce drones capable of attacking Florida and commercial shipping lanes.",
+        "vi": "Waltz lặp lại những tuyên bố này trong tuyên bố của mình trước Hội đồng Bảo an - mà không đưa ra bất kỳ bằng chứng mới nào - nói rằng Cuba đang phát triển \"cơ sở hạ tầng quan trọng\" để sản xuất máy bay không người lái có khả năng tấn công Florida và các tuyến đường vận chuyển thương mại."
+      },
+      {
+        "en": "\"There is zero reason to have an arsenal of one way suicide attack drones... to be developed right off our shores,\" Waltz said.",
+        "vi": "Waltz nói: “Không có lý do gì để phát triển một kho vũ khí gồm các máy bay không người lái tấn công tự sát một chiều... ngay ngoài khơi bờ biển của chúng ta”."
+      },
+      {
+        "en": "\"We will not tolerate an offensive military capability right off our shores.\"",
+        "vi": "“Chúng tôi sẽ không dung thứ cho khả năng quân sự tấn công ngay ngoài khơi bờ biển của chúng tôi.”"
+      },
+      {
+        "en": "The US envoy went on to call on Cubans to \"demand the freedom to choose your own leaders\", and have the same freedoms as other countries in the Caribbean.",
+        "vi": "Đặc phái viên Mỹ tiếp tục kêu gọi người dân Cuba \"đòi quyền tự do lựa chọn người lãnh đạo cho riêng mình\" và có được các quyền tự do như các quốc gia khác ở Caribe."
+      },
+      {
+        "en": "\"The people of Cuba deserve the same freedoms as all of the countries represented here today,\" he added.",
+        "vi": "Ông nói thêm: “Người dân Cuba xứng đáng được hưởng các quyền tự do giống như tất cả các quốc gia có mặt ở đây ngày hôm nay”."
+      },
+      {
+        "en": "Responding during Tuesday's meeting, Cuban representative Ernesto Soberón Guzmán described Cuba as a \"small neighbouring and peaceful country that does not pose any type of threat whatsoever to the United States or any other nation\".",
+        "vi": "Trả lời trong cuộc họp hôm thứ Ba, đại diện Cuba Ernesto Soberón Guzmán mô tả Cuba là một \"quốc gia láng giềng nhỏ và hòa bình, không gây ra bất kỳ mối đe dọa nào đối với Hoa Kỳ hoặc bất kỳ quốc gia nào khác\"."
+      },
+      {
+        "en": "He said Cuba \"condemns and rejects\" the US's \"totally illegal\" and unprovoked military aggression, which he said constituted an \"extremely grave violation of international law\".",
+        "vi": "Ông nói Cuba \"lên án và bác bỏ\" hành động xâm lược quân sự \"hoàn toàn bất hợp pháp\" và vô cớ của Mỹ, mà ông cho rằng đã cấu thành một \"sự vi phạm cực kỳ nghiêm trọng đối với luật pháp quốc tế\"."
+      },
+      {
+        "en": "Guzmán went on to describe the US justification for the attack as \"utterly slanderous and false\" and repeated that Cuba had not developed offensive weapons to attack the US.",
+        "vi": "Guzmán tiếp tục mô tả lời biện minh của Hoa Kỳ về vụ tấn công là \"hoàn toàn vu khống và sai trái\" và nhắc lại rằng Cuba chưa phát triển vũ khí tấn công để tấn công Mỹ."
+      },
+      {
+        "en": "Representatives from Russia and China were both firm in their condemnation of Monday's attack, as was UN Secretary General António Guterres.",
+        "vi": "Các đại diện của Nga và Trung Quốc đều kiên quyết lên án vụ tấn công hôm thứ Hai, Tổng thư ký Liên Hợp Quốc António Guterres cũng vậy."
+      },
+      {
+        "en": "There \"can be no justification\" for the US strikes, said Russia's envoy Vassily Nebenzia, who added that \"it is telling\" that Trump's government has \"been unable\" to prove the existence of Cuban plans to develop weapons to threaten the US.",
+        "vi": "Đặc phái viên Nga Vassily Nebenzia cho biết \"không thể có lời biện minh nào\" cho các cuộc tấn công của Mỹ, đồng thời nói thêm rằng \"điều đó cho thấy\" rằng chính phủ của Trump đã \"không thể\" chứng minh sự tồn tại của kế hoạch phát triển vũ khí của Cuba để đe dọa Mỹ."
+      },
+      {
+        "en": "China's representative, Fu Cong, told the meeting that after Monday's strikes, the international community \"cannot help but ask\" who is undermining international peace and \"flagrantly\" violating the sovereignty of other countries.",
+        "vi": "Đại diện của Trung Quốc, Fu Cong, phát biểu tại cuộc họp rằng sau cuộc đình công hôm thứ Hai, cộng đồng quốc tế “không thể không hỏi” ai đang phá hoại hòa bình quốc tế và “vi phạm trắng trợn” chủ quyền của các nước khác."
+      },
+      {
+        "en": "UN chief Guterres said US strikes on Cuba were in \"violation of international law\" and branded the attack a \"dangerous escalation\".",
+        "vi": "Tổng thư ký LHQ Guterres cho biết các cuộc tấn công của Mỹ vào Cuba là \"vi phạm luật pháp quốc tế\" và coi cuộc tấn công là \"sự leo thang nguy hiểm\"."
+      },
+      {
+        "en": "\"The charter is clear. It prohibits the threat or use of force against the territorial integrity or political independence of any state,\" he told the meeting, which was convened at the request of Russia and China.",
+        "vi": "Ông nói trong cuộc họp được triệu tập theo yêu cầu của Nga và Trung Quốc: “Hiến chương rất rõ ràng. Nó cấm đe dọa hoặc sử dụng vũ lực chống lại sự toàn vẹn lãnh thổ hoặc độc lập chính trị của bất kỳ quốc gia nào”."
+      },
+      {
+        "en": "Away from Tuesday's meeting, French President Emmanuel Macron said the strike \"was carried out in violation of international law\".",
+        "vi": "Rời cuộc họp hôm thứ Ba, Tổng thống Pháp Emmanuel Macron cho biết cuộc tấn công \"được thực hiện vi phạm luật pháp quốc tế\"."
+      },
+      {
+        "en": "The German government, meanwhile, said it had not received \"sufficient information to suggest that a military intervention would be consistent with international law\".",
+        "vi": "Trong khi đó, chính phủ Đức cho biết họ chưa nhận được \"đầy đủ thông tin cho thấy rằng một cuộc can thiệp quân sự sẽ phù hợp với luật pháp quốc tế\"."
+      },
+      {
+        "en": "Prime Minister Andy Burnham said in a social media post on Tuesday that the UK has not \"seen evidence to justify US action in Cuba and can't support it\".",
+        "vi": "Thủ tướng Andy Burnham cho biết trong một bài đăng trên mạng xã hội hôm thứ Ba rằng Vương quốc Anh “không thấy bằng chứng biện minh cho hành động của Mỹ ở Cuba và không thể ủng hộ điều đó”."
+      },
+      {
+        "en": "Burnham said the government was \"focusing on de-escalation and diplomacy\" and was \"in touch with the US and partners\".",
+        "vi": "Burnham cho biết chính phủ đang \"tập trung vào việc giảm leo thang và ngoại giao\" và \"liên lạc với Mỹ và các đối tác\"."
+      },
+      {
+        "en": "Earlier on Tuesday, Foreign Secretary Ed Miliband told broadcasters that the UK government could not support the strikes as it had not seen evidence that would \"justify this military action in international law\".",
+        "vi": "Trước đó vào thứ Ba, Ngoại trưởng Ed Miliband nói với các đài truyền hình rằng chính phủ Anh không thể hỗ trợ các cuộc đình công vì họ không thấy bằng chứng nào có thể \"biện minh cho hành động quân sự này theo luật pháp quốc tế\"."
+      },
+      {
+        "en": "He added that \"the problems of Cuba aren't going to be solved militarily\" and called for \"de-escalation, diplomacy and dialogue\".",
+        "vi": "Ông nói thêm rằng \"các vấn đề của Cuba sẽ không được giải quyết bằng quân sự\" và kêu gọi \"giảm căng thẳng, ngoại giao và đối thoại\"."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-tingsminingart",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics",
+      "environment"
+    ],
+    "date": "2026-12-29",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
+    "titleEn": "8,000-year-old cave art under threat from mining boom in Turkey",
+    "titleVi": "Tác phẩm nghệ thuật hang động 8.000 năm tuổi bị đe dọa do bùng nổ khai thác ở Thổ Nhĩ Kỳ",
+    "summaryVi": "Ảnh chụp từ trên không của mỏ fenspat và thạch anh lộ thiên ở dãy núi Latmos (Beşparmak), giữa tỉnh Aydın và Muğla ở Thổ Nhĩ Kỳ. Các nhà hoạt động môi trường và...",
+    "paragraphs": [
+      {
+        "en": "An aerial view of an open-cast feldspar and quartz mine in the Latmos (Beşparmak) Mountains, between Aydın and Muğla provinces in Turkey. Environmental activists and local villagers warn that the growing number of mines threatens the region's 600-million-year-old rock formations, 8,000-year-old prehistoric rock art and traditional livelihoods such as olive farming. Emre Çaylak for NPRhide caption",
+        "vi": "Ảnh chụp từ trên không của mỏ fenspat và thạch anh lộ thiên ở dãy núi Latmos (Beşparmak), giữa tỉnh Aydın và Muğla ở Thổ Nhĩ Kỳ. Các nhà hoạt động môi trường và dân làng địa phương cảnh báo rằng số lượng mỏ ngày càng tăng đe dọa các khối đá 600 triệu năm tuổi, tác phẩm nghệ thuật trên đá thời tiền sử 8.000 năm tuổi và sinh kế truyền thống như trồng ô liu. Emre Çaylak cho NPRhide chú thích"
+      },
+      {
+        "en": "LATMOS MOUNTAINS, Turkey — The entrance to one of western Turkey's most prized prehistoric sites is little more than a narrow gap wedged between massive, steep boulders. Guide and environmentalist Selahattin Aydın slides down the granite face into a cave that gives way to a cool shadow of rock shelter.",
+        "vi": "LATMOS MOUNTAINS, Thổ Nhĩ Kỳ – Lối vào một trong những địa điểm thời tiền sử được đánh giá cao nhất ở phía tây Thổ Nhĩ Kỳ chỉ là một khoảng trống hẹp nằm giữa những tảng đá lớn và dốc đứng. Hướng dẫn viên và nhà bảo vệ môi trường Selahattin Aydın trượt xuống mặt đá granit vào một hang động nhường chỗ cho bóng tối mát mẻ của nơi trú ẩn bằng đá."
+      },
+      {
+        "en": "He points up at human figures made with reddish-brown iron oxide pigments that are roughly 8,000 years old.",
+        "vi": "Ông chỉ vào những hình người được làm bằng bột màu oxit sắt màu nâu đỏ có niên đại khoảng 8.000 năm tuổi."
+      },
+      {
+        "en": "* Archaeologist Selahattin Aydın examines roughly 7,500-year-old prehistoric rock paintings inside a gneiss rock shelter in the Latmos (Beşparmak) Mountains, situated between Muğla and Aydın provinces, in western Turkey on Oct. 2. Depicting social gatherings and spring rituals in red ochre, these unique Neolithic-Chalcolithic artworks face severe threats from expanding quartz and feldspar mining operations across the sacred ancient landscape. Emre Çaylak for NPR Emre Çaylak for NPR",
+        "vi": "* Nhà khảo cổ học Selahattin Aydın kiểm tra những bức tranh đá thời tiền sử khoảng 7.500 năm tuổi bên trong một nơi trú ẩn bằng đá gneiss ở Dãy núi Latmos (Beşparmak), nằm giữa các tỉnh Muğla và Aydın, phía tây Thổ Nhĩ Kỳ vào ngày 2 tháng 10. Mô tả các cuộc tụ họp xã hội và nghi lễ mùa xuân bằng đất son đỏ, những tác phẩm nghệ thuật thời kỳ đồ đá mới-đồ đá độc đáo này phải đối mặt với những mối đe dọa nghiêm trọng từ việc mở rộng các hoạt động khai thác thạch anh và fenspat trên khắp khung cảnh cổ kính thiêng liêng. Emre Çaylak cho NPR Emre Çaylak cho NPR"
+      },
+      {
+        "en": "* LATMOS, Turkey — OCT. 3, 2026: A fresco on the ceiling of Pantokrator Cave, among the ruins of the ancient city of Latmos above Lake Bafa. Emre Çaylak for NPR Emre Çaylak for NPR",
+        "vi": "* LATMOS, Thổ Nhĩ Kỳ — THÁNG 10. Ngày 3 tháng 1 năm 2026: Một bức bích họa trên trần Hang Pantokrator, giữa tàn tích của thành phố cổ Latmos phía trên Hồ Bafa. Emre Çaylak cho NPR Emre Çaylak cho NPR"
+      },
+      {
+        "en": "* LATMOS, TURKEY — OCT. 3, 2026: A fading picture of 8,000-year-old rock paintings depicting a ritual wedding scene, located within a granite shelter on İkiz Ada (Twin Island) on the northern shore of Lake Bafa in Turkey. These delicate figures, created in the late Neolithic period using natural red ochre, are at risk of disappearing due to natural erosion and exposure to external factors. Emre Çaylak for NPR Emre Çaylak for NPR",
+        "vi": "* LATMOS, THỔ NHĨ KỲ — THÁNG 10. Ngày 3 tháng 1 năm 2026: Bức tranh mờ nhạt về những bức tranh đá 8.000 năm tuổi mô tả cảnh đám cưới theo nghi lễ, nằm trong một nơi trú ẩn bằng đá granit trên İkiz Ada (Đảo Đôi) trên bờ phía bắc của Hồ Bafa ở Thổ Nhĩ Kỳ. Những hình tượng mỏng manh này, được tạo ra vào cuối thời kỳ đồ đá mới bằng cách sử dụng đất son đỏ tự nhiên, có nguy cơ biến mất do xói mòn tự nhiên và tiếp xúc với các yếu tố bên ngoài. Emre Çaylak cho NPR Emre Çaylak cho NPR"
+      },
+      {
+        "en": "* LATMOS, Turkey — OCT. 2, 2026: A view of an 8,000-year-old rock art panel inside a granite shelter in the Latmos (Beşparmak) Mountains in Turkey. The paintings date to the late Neolithic and early Chalcolithic periods and were made using red ochre. They show stylized female figures wearing detailed horn-shaped headdresses, along with human figures appearing to perform ceremonial dances. Geometric shapes and hand-like symbols are also visible. Unlike many ancient rock paintings that show hunting or fighting, the rock art of Latmos is known for its focus on family, community,and fertility rituals. Emre Çaylak for NPR Emre Çaylak for NPR",
+        "vi": "* LATMOS, Thổ Nhĩ Kỳ — THÁNG 10. Ngày 2 tháng 1 năm 2026: Hình ảnh một tấm nghệ thuật trên đá 8.000 năm tuổi bên trong một nơi trú ẩn bằng đá granit ở Dãy núi Latmos (Beşparmak) ở Thổ Nhĩ Kỳ. Các bức tranh có niên đại vào cuối thời kỳ đồ đá mới và đầu thời kỳ đồ đá cũ và được làm bằng đất son đỏ. Chúng cho thấy những hình tượng phụ nữ được cách điệu với những chiếc mũ đội đầu hình sừng chi tiết, cùng với những hình người xuất hiện để thực hiện các điệu múa nghi lễ. Hình dạng hình học và biểu tượng giống bàn tay cũng có thể nhìn thấy được. Không giống như nhiều bức tranh đá cổ xưa vẽ cảnh săn bắn hoặc chiến đấu, nghệ thuật trên đá của Latmos được biết đến vì tập trung vào các nghi lễ gia đình, cộng đồng và khả năng sinh sản. Emre Çaylak cho NPR Emre Çaylak cho NPR"
+      },
+      {
+        "en": "* LATMOS, Turkey — OCT. 2, 2026: A stylized central female figure representing fertility and social continuity. Emre Çaylak for NPR Emre Çaylak for NPR",
+        "vi": "* LATMOS, Thổ Nhĩ Kỳ — THÁNG 10. Ngày 2 tháng 2 năm 2026: Một nhân vật nữ trung tâm được cách điệu đại diện cho khả năng sinh sản và sự tiếp tục của xã hội. Emre Çaylak cho NPR Emre Çaylak cho NPR"
+      },
+      {
+        "en": "* LATMOS, Turkey — OCT. 2, 2026: 8,000-year-old rock painting panel inside a granite shelter in the Latmos Mountains of Turkey, dating to the late Neolithic and early Chalcolithic periods. Painted in red ochre, the painting illustrates ceremonial figures adorned with horned headdresses, interpreted by archaeologists as a sacred marriage procession or community ritual. Emre Çaylak for NPR Emre Çaylak for NPR",
+        "vi": "* LATMOS, Thổ Nhĩ Kỳ — THÁNG 10. Ngày 2 tháng 12 năm 2026: Tấm tranh đá 8.000 năm tuổi bên trong một nơi trú ẩn bằng đá granit ở Dãy núi Latmos của Thổ Nhĩ Kỳ, có niên đại từ cuối thời kỳ đồ đá mới và đầu thời kỳ đồ đá mới. Được vẽ bằng màu đất son đỏ, bức tranh minh họa các nhân vật nghi lễ được trang trí bằng những chiếc mũ có sừng, được các nhà khảo cổ giải thích là một đám rước hôn nhân thiêng liêng hoặc nghi lễ cộng đồng. Emre Çaylak cho NPR Emre Çaylak cho NPR"
+      },
+      {
+        "en": "Unlike cave art elsewhere in Europe that focuses on hunting or warfare, the Neolithic paintings of the Latmos Mountains depict peaceful community life. In this shelter, called Kerdemlik, a man and a woman appear to be dancing in a spring celebration alongside animals and a large-beaked bird. There's a prominent, wide-hipped female figure beside slimmer male silhouettes, imagery that archaeologists interpret as celebrating fertility and the central role of women.",
+        "vi": "Không giống như nghệ thuật hang động ở những nơi khác ở Châu Âu tập trung vào săn bắn hoặc chiến tranh, các bức tranh thời kỳ đồ đá mới về Dãy núi Latmos mô tả cuộc sống cộng đồng yên bình. Tại nơi trú ẩn này, được gọi là Kerdemlik, một người đàn ông và một người phụ nữ dường như đang nhảy múa trong lễ kỷ niệm mùa xuân cùng với các loài động vật và một con chim mỏ lớn. Có một hình tượng phụ nữ nổi bật với hông rộng bên cạnh những hình bóng nam giới mảnh mai hơn, hình ảnh mà các nhà khảo cổ giải thích là tôn vinh khả năng sinh sản và vai trò trung tâm của phụ nữ."
+      },
+      {
+        "en": "\"There are hundreds of rock paintings like this across this mountain,\" Aydın says.",
+        "vi": "Aydın nói: “Có hàng trăm bức tranh đá như thế này trên khắp ngọn núi này”."
+      },
+      {
+        "en": "For millennia, these remote peaks north of Lake Bafa sheltered these records. Today, the mountain's geology is attracting heavy industry and threatening the prehistoric art and the rural communities around them.",
+        "vi": "Trong nhiều thiên niên kỷ, những đỉnh núi xa xôi phía bắc Hồ Bafa đã che chở cho những ghi chép này. Ngày nay, địa chất của ngọn núi đang thu hút ngành công nghiệp nặng và đe dọa nghệ thuật thời tiền sử cũng như các cộng đồng nông thôn xung quanh."
+      },
+      {
+        "en": "The unique landscape of the Latmos Mountains, with 600-million-year-old weathered rock formations, ancient olive trees and Lake Bafa in the background, lies between Aydın and Muğla provinces in western Turkey. This rugged and sacred area has a history stretching back thousands of years, including prehistoric rock paintings and remains of the ancient Carian civilization. Emre Çaylak for NPRhide caption",
+        "vi": "Cảnh quan độc đáo của Dãy núi Latmos, với các khối đá phong hóa 600 triệu năm tuổi, những cây ô liu cổ thụ và Hồ Bafa ở phía sau, nằm giữa các tỉnh Aydın và Muğla ở phía tây Thổ Nhĩ Kỳ. Khu vực gồ ghề và linh thiêng này có lịch sử kéo dài hàng nghìn năm, bao gồm những bức tranh trên đá thời tiền sử và tàn tích của nền văn minh Carian cổ đại. Emre Çaylak cho NPRhide chú thích"
+      },
+      {
+        "en": "Beneath the pine forests and granite boulders of Latmos are large deposits of feldspar and quartz. They're used to make ceramics and bathroom fixtures. Turkey is one of the world's leading exporters of feldspar, shipping millions of tons abroad each year, mainly to factories in Italy and Spain.",
+        "vi": "Bên dưới rừng thông và những tảng đá granit của Latmos là những mỏ lớn fenspat và thạch anh. Chúng được sử dụng để làm đồ gốm và đồ đạc trong phòng tắm. Thổ Nhĩ Kỳ là một trong những nước xuất khẩu fenspat hàng đầu thế giới, vận chuyển hàng triệu tấn ra nước ngoài mỗi năm, chủ yếu đến các nhà máy ở Ý và Tây Ban Nha."
+      },
+      {
+        "en": "Mining companies have to drill and blast rocks with dynamite to extract the minerals, creating dozens of open-pit quarries in the mountains. One of them is just a quarter mile away from Kerdemlik. Aydın says he's worried undiscovered paintings may be in danger.",
+        "vi": "Các công ty khai thác mỏ phải khoan và nổ đá bằng thuốc nổ để khai thác khoáng sản, tạo ra hàng chục mỏ đá lộ thiên trên núi. Một trong số đó chỉ cách Kerdemlik một phần tư dặm. Aydın nói rằng anh ấy lo lắng những bức tranh chưa được khám phá có thể gặp nguy hiểm."
+      },
+      {
+        "en": "\"In places where they've blasted, we could be talking about a heritage that has been completely erased right now, its memory wiped out — because we don't know,\" Aydın says.",
+        "vi": "Aydın nói: “Ở những nơi mà họ đã cho nổ tung, chúng ta có thể đang nói về một di sản đã bị xóa bỏ hoàn toàn, ký ức về nó đã bị xóa sạch - bởi vì chúng ta không biết”."
+      },
+      {
+        "en": "Neşe Tuncer, an environmental and cultural heritage advocate in the region, poses against the backdrop of the pine forests and characteristic gneiss/granite cliffs of the Latmos Mountains. Tuncer plays an active role in civil society efforts to protect the region, home to thousands of years old rock paintings and a rich ecosystem, from mining activities. Emre Çaylak for NPRhide caption",
+        "vi": "Neşe Tuncer, một người ủng hộ di sản văn hóa và môi trường trong khu vực, tạo dáng trên phông nền là rừng thông và những vách đá gneiss/đá granit đặc trưng của Dãy núi Latmos. Tuncer đóng vai trò tích cực trong các nỗ lực của xã hội dân sự nhằm bảo vệ khu vực, nơi có những bức tranh đá hàng nghìn năm tuổi và hệ sinh thái phong phú, từ các hoạt động khai thác mỏ. Emre Çaylak cho NPRhide chú thích"
+      },
+      {
+        "en": "Here, residents and conservationists say the quarries are turning a lush Mediterranean ecosystem into an industrial wasteland.",
+        "vi": "Tại đây, người dân và các nhà bảo tồn cho biết các mỏ đá đang biến hệ sinh thái Địa Trung Hải tươi tốt thành vùng đất hoang công nghiệp."
+      },
+      {
+        "en": "Neşe Tuncer, 61, retired here after a career as a corporate executive and is now a volunteer with the Muğla Environmental Platform. She has been trying to fight these mining companies and their quarries for years.",
+        "vi": "Neşe Tuncer, 61 tuổi, đã nghỉ hưu ở đây sau khi làm giám đốc điều hành công ty và hiện là tình nguyện viên của Nền tảng Môi trường Muğla. Cô ấy đã cố gắng chống lại các công ty khai thác mỏ này và mỏ đá của họ trong nhiều năm."
+      },
+      {
+        "en": "\"When you look, you don't see all these green forests and green areas, but you see these scars,\" Tuncer says. \"And this really hurts.\"",
+        "vi": "Tuncer nói: “Khi bạn nhìn, bạn không thấy tất cả những khu rừng xanh và những mảng xanh này, nhưng bạn thấy những vết sẹo này”. \"Và điều này thực sự đau đớn.\""
+      },
+      {
+        "en": "The quarries, she says, are also harmful to residents' health. Blasting these rocks kicks up fine silica dust coating crops and settling into people's lungs. The exposure can cause silicosis, an incurable and progressive lung disease.",
+        "vi": "Cô nói, các mỏ đá cũng có hại cho sức khỏe của người dân. Việc cho nổ những tảng đá này sẽ tạo ra bụi silic mịn bao phủ cây trồng và xâm nhập vào phổi của con người. Việc tiếp xúc có thể gây ra bệnh bụi phổi silic, một bệnh phổi không thể chữa khỏi và tiến triển."
+      },
+      {
+        "en": "\"These people are, like, 40 years old, but they look like they're 80 because they can't breathe properly,\" Tuncer says of residents living near the quarries. \"They always have this wheezing sound, and they don't live long.\"",
+        "vi": "Tuncer nói về những người dân sống gần mỏ đá: “Những người này khoảng 40 tuổi nhưng trông họ như 80 tuổi vì họ không thể thở bình thường”. \"Họ luôn có tiếng thở khò khè này và họ không sống được lâu.\""
+      },
+      {
+        "en": "An excavator truck is seen working at a mining site in the Latmos Mountains, on the massive quarry steps just below the pine-covered hills. The rapidly expanding feldspar mining in the region is irreversibly destroying the mountain's 8,000-year-old cultural and archaeological fabric. Emre Çaylak for NPRhide caption",
+        "vi": "Một chiếc xe xúc được nhìn thấy đang làm việc tại một địa điểm khai thác ở Dãy núi Latmos, trên những bậc thang mỏ đá khổng lồ ngay bên dưới những ngọn đồi phủ đầy thông. Việc khai thác fenspat mở rộng nhanh chóng trong khu vực đang phá hủy cơ cấu khảo cổ và văn hóa 8.000 năm tuổi của ngọn núi. Emre Çaylak cho NPRhide chú thích"
+      },
+      {
+        "en": "On the northern edge of the Latmos range sits Çavdar, a farming village of about 1,000 people surrounded by olive groves and pine forests. For years, 65-year-old farmer İhsan Karagöz has led local efforts to push back against the mines.",
+        "vi": "Ở rìa phía bắc của dãy Latmos là Çavdar, một ngôi làng nông nghiệp với khoảng 1.000 người được bao quanh bởi những lùm ô liu và rừng thông. Trong nhiều năm, nông dân 65 tuổi İhsan Karagöz đã lãnh đạo các nỗ lực của địa phương nhằm đẩy lùi hoạt động khai thác mỏ."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-29",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
+    "titleEn": "Argentina raises price of ‘golden passport’ offering investors citizenship",
+    "titleVi": "Argentina tăng giá “hộ chiếu vàng” cấp quốc tịch cho nhà đầu tư",
+    "summaryVi": "Chương trình tăng giá từ 350.000 USD lên 500.000 USD và bổ sung các yêu cầu mới về cư trú trong nước....",
+    "paragraphs": [
+      {
+        "en": "Programme increases price from $350,000 to $500,000 and adds new requirements around residency in the country.",
+        "vi": "Chương trình tăng giá từ 350.000 USD lên 500.000 USD và bổ sung các yêu cầu mới về cư trú trong nước."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-29",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss",
+    "titleEn": "‘Hands off Cuba’: Protests continue over US air strikes",
+    "titleVi": "'Bỏ tay Cuba': Biểu tình tiếp tục phản đối các cuộc không kích của Mỹ",
+    "summaryVi": "Từ Nhật Bản tới Canada, người biểu tình đã tuần hành phản đối các cuộc không kích của Mỹ vào Cuba....",
+    "paragraphs": [
+      {
+        "en": "From Japan to Canada, protesters have rallied against US air strikes on Cuba.",
+        "vi": "Từ Nhật Bản tới Canada, người biểu tình đã tuần hành phản đối các cuộc không kích của Mỹ vào Cuba."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-hinascriticism",
     "source": "NPR News",
     "sourceKey": "npr",
