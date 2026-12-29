@@ -1,5 +1,402 @@
 [
   {
+    "id": "bot-npr-usicianswelost",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-29",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/29/g-s1-158938/in-memoriam-2026-the-musicians-we-lost",
+    "titleEn": "In Memoriam 2026: The Musicians We Lost",
+    "titleVi": "In Memoriam 2026: The Musicians We Lost",
+    "summaryVi": "_Dolly Parton. Cassandra Wilson. Bob Weir. Close your eyes and you can hear their voices. Same with the way Sonny Rollins, Richard Lloyd, or Ruth Slenczynska ap...",
+    "paragraphs": [
+      {
+        "en": "_Dolly Parton. Cassandra Wilson. Bob Weir. Close your eyes and you can hear their voices. Same with the way Sonny Rollins, Richard Lloyd, or Ruth Slenczynska approached their instruments. Music imprints on us through the people who make it, and the effect lingers after they are gone. What is music but the human expression of longing, loving and living?_",
+        "vi": "_Dolly Parton. Cassandra Wilson. Bob Weir. Close your eyes and you can hear their voices. Same with the way Sonny Rollins, Richard Lloyd, or Ruth Slenczynska approached their instruments. Music imprints on us through the people who make it, and the effect lingers after they are gone. What is music but the human expression of longing, loving and living?_"
+      },
+      {
+        "en": "_What follows is a memorial to the musicians, producers, critics and industry folks we lost in 2026, listed below in chronological order by the date they left us._",
+        "vi": "_What follows is a memorial to the musicians, producers, critics and industry folks we lost in 2026, listed below in chronological order by the date they left us._"
+      },
+      {
+        "en": "Founding guitarist of Black Midi, known for his harsh noise and wistful, abstract riffs",
+        "vi": "Founding guitarist of Black Midi, known for his harsh noise and wistful, abstract riffs"
+      },
+      {
+        "en": "Several of his songs are country classics, but his collaborations with Alan Jackson, especially \"Chattahoochee,\" might have been enough to earn his spot in the Nashville Songwriters Hall of Fame",
+        "vi": "Several of his songs are country classics, but his collaborations with Alan Jackson, especially \"Chattahoochee,\" might have been enough to earn his spot in the Nashville Songwriters Hall of Fame"
+      },
+      {
+        "en": "Before rocking angular bass riffs in Bellini, the graphic designer created album covers for Touch & Go Records releases by The Jesus Lizard, Slint and Big Black",
+        "vi": "Before rocking angular bass riffs in Bellini, the graphic designer created album covers for Touch & Go Records releases by The Jesus Lizard, Slint and Big Black"
+      },
+      {
+        "en": "A founding member of the Grateful Dead and, after the original group ended, a keeper of the flame of its music and legacy for three decades",
+        "vi": "A founding member of the Grateful Dead and, after the original group ended, a keeper of the flame of its music and legacy for three decades"
+      },
+      {
+        "en": "A rapper and producer affiliated with the Fugees, who co-wrote and -produced songs on the 1996 classic _The Score_",
+        "vi": "A rapper and producer affiliated with the Fugees, who co-wrote and -produced songs on the 1996 classic _The Score_"
+      },
+      {
+        "en": "The thundering drums behind Siouxsie and the Banshees' first two albums, _The Scream_ and _Join Hands_",
+        "vi": "The thundering drums behind Siouxsie and the Banshees' first two albums, _The Scream_ and _Join Hands_"
+      },
+      {
+        "en": "American folk musician and self-proclaimed \"Song Poet\" who, over a long underground career, inspired the likes of David Bowie, the Grateful Dead and Big Thief's Adrianne Lenker",
+        "vi": "American folk musician and self-proclaimed \"Song Poet\" who, over a long underground career, inspired the likes of David Bowie, the Grateful Dead and Big Thief's Adrianne Lenker"
+      },
+      {
+        "en": "The American guitarist's lush and folkloric touch reshaped jazz on both his solo efforts and with the fusion band Oregon",
+        "vi": "The American guitarist's lush and folkloric touch reshaped jazz on both his solo efforts and with the fusion band Oregon"
+      },
+      {
+        "en": "Painterly jazz pianist whose early recordings helped to define the ECM sound",
+        "vi": "Painterly jazz pianist whose early recordings helped to define the ECM sound"
+      },
+      {
+        "en": "Prolific drummer, half of the reggae and dub duo Sly and Robbie, whose credits included Jamaican heavyweights Peter Tosh, Bunny Wailer and Beanie Man, as well as Bob Dylan and Sinead O'Connor",
+        "vi": "Prolific drummer, half of the reggae and dub duo Sly and Robbie, whose credits included Jamaican heavyweights Peter Tosh, Bunny Wailer and Beanie Man, as well as Bob Dylan and Sinead O'Connor"
+      },
+      {
+        "en": "The bassist not only named Funkadelic, but developed a cosmic approach to the low end",
+        "vi": "The bassist not only named Funkadelic, but developed a cosmic approach to the low end"
+      },
+      {
+        "en": "The American soul singer's smooth, powerful voice alights the orchestral strings of \"Jealous Kind of Fella\"",
+        "vi": "The American soul singer's smooth, powerful voice alights the orchestral strings of \"Jealous Kind of Fella\""
+      },
+      {
+        "en": "In the rock band Three Dog Knight, his voice propelled the most popular versions of \"An Old Fashioned Love Song\" and \"Joy to the World\"",
+        "vi": "In the rock band Three Dog Knight, his voice propelled the most popular versions of \"An Old Fashioned Love Song\" and \"Joy to the World\""
+      },
+      {
+        "en": "His exceptional fluency on clarinet and tenor saxophone made him a prominent voice in acoustic jazz across five decades",
+        "vi": "His exceptional fluency on clarinet and tenor saxophone made him a prominent voice in acoustic jazz across five decades"
+      },
+      {
+        "en": "Founding member of The 5th Dimension, a vocal group sweetly nestled in the space between psychedelic soul and bubblegum pop",
+        "vi": "Founding member of The 5th Dimension, a vocal group sweetly nestled in the space between psychedelic soul and bubblegum pop"
+      },
+      {
+        "en": "Sensitive Hungarian pianist and conductor who brought insight to Chopin and Liszt",
+        "vi": "Sensitive Hungarian pianist and conductor who brought insight to Chopin and Liszt"
+      },
+      {
+        "en": "The bassist, who started in an early version of Blondie and ended up in Television, had a subtle yet powerful approach to the low end",
+        "vi": "The bassist, who started in an early version of Blondie and ended up in Television, had a subtle yet powerful approach to the low end"
+      },
+      {
+        "en": "The founding guitarist of Cake co-wrote the band's signature song \"The Distance\"",
+        "vi": "The founding guitarist of Cake co-wrote the band's signature song \"The Distance\""
+      },
+      {
+        "en": "An indie rocker in Tres Chicas, Let's Active and Oh-OK, and the inspiration behind The Replacements' love letter to college radio, \"Left of the Dial\"",
+        "vi": "An indie rocker in Tres Chicas, Let's Active and Oh-OK, and the inspiration behind The Replacements' love letter to college radio, \"Left of the Dial\""
+      },
+      {
+        "en": "The guitarist was a force of West African music, fusing funk and jazz with traditional Ghanaian music, later finding new life in hip-hop samples",
+        "vi": "The guitarist was a force of West African music, fusing funk and jazz with traditional Ghanaian music, later finding new life in hip-hop samples"
+      },
+      {
+        "en": "Jazz producer who worked for or helped to found a number of labels, including Signal, Prestige, Cobblestone and Xanadu",
+        "vi": "Jazz producer who worked for or helped to found a number of labels, including Signal, Prestige, Cobblestone and Xanadu"
+      },
+      {
+        "en": "German conductor and Bach specialist, the first to record all of the composer's nearly 200 sacred cantatas",
+        "vi": "German conductor and Bach specialist, the first to record all of the composer's nearly 200 sacred cantatas"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-ationsscrutiny",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-29",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
+    "titleEn": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
+    "titleVi": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
+    "summaryVi": "Protesters gathered in front of the Red Cross headquarters in Washington, D.C., on Sunday. They rallied against the Trump administration's plans to sell the bui...",
+    "paragraphs": [
+      {
+        "en": "Protesters gathered in front of the Red Cross headquarters in Washington, D.C., on Sunday. They rallied against the Trump administration's plans to sell the building to Trump's presidential library foundation for $25 million. Tierney L. Cross/Getty Imageshide caption",
+        "vi": "Protesters gathered in front of the Red Cross headquarters in Washington, D.C., on Sunday. They rallied against the Trump administration's plans to sell the building to Trump's presidential library foundation for $25 million. Tierney L. Cross/Getty Imageshide caption"
+      },
+      {
+        "en": "Revelations that the Trump administration plans to sell the Red Cross' historic D.C. headquarters to Trump's presidential library foundation have prompted backlash from watchdog groups and Democrats, who are vowing to investigate and block the deal.",
+        "vi": "Revelations that the Trump administration plans to sell the Red Cross' historic D.C. headquarters to Trump's presidential library foundation have prompted backlash from watchdog groups and Democrats, who are vowing to investigate and block the deal."
+      },
+      {
+        "en": "It has also renewed scrutiny over Trump's library foundation, which critics say has raised millions of dollars since last year with little transparency about who is donating and what they may have gotten in return.",
+        "vi": "It has also renewed scrutiny over Trump's library foundation, which critics say has raised millions of dollars since last year with little transparency about who is donating and what they may have gotten in return."
+      },
+      {
+        "en": "\"What we know is that it's quickly becoming what appears to be the be-all, end-all of slush funds for Donald Trump,\" said Jon Golinger, who has been researching the foundation for the consumer advocacy nonprofit Public Citizen.",
+        "vi": "\"What we know is that it's quickly becoming what appears to be the be-all, end-all of slush funds for Donald Trump,\" said Jon Golinger, who has been researching the foundation for the consumer advocacy nonprofit Public Citizen."
+      },
+      {
+        "en": "The Donald J. Trump Presidential Library Foundation, which was created last year, is led by the president's son Eric Trump. The organization has said it expects to receive $1 billion in contributions by the end of 2027 — but, as a 501(c)(3) nonprofit, it is not required to disclose its donors.",
+        "vi": "The Donald J. Trump Presidential Library Foundation, which was created last year, is led by the president's son Eric Trump. The organization has said it expects to receive $1 billion in contributions by the end of 2027 — but, as a 501(c)(3) nonprofit, it is not required to disclose its donors."
+      },
+      {
+        "en": "Groups such as Public Citizen, as well as Democratic members of Congress led by Sen. Elizabeth Warren, are trying to paint a picture of the foundation's financial dealings. They've pieced together the few available clues, including a 2025 tax return released last month, lobbyist disclosures and media reports.",
+        "vi": "Groups such as Public Citizen, as well as Democratic members of Congress led by Sen. Elizabeth Warren, are trying to paint a picture of the foundation's financial dealings. They've pieced together the few available clues, including a 2025 tax return released last month, lobbyist disclosures and media reports."
+      },
+      {
+        "en": "And they're raising alarm bells about conflicts of interest at what they say could be an unprecedented scale.",
+        "vi": "And they're raising alarm bells about conflicts of interest at what they say could be an unprecedented scale."
+      },
+      {
+        "en": "\"Every president since the 1930s has established a presidential library after their term ends, to honor their legacy and allow scholars and the public to learn about their time in office,\" Warren wrote in a 2025 report. \"But President Donald Trump may be using his future presidential library as a possible tool for corruption and bribery while still in office.\"",
+        "vi": "\"Every president since the 1930s has established a presidential library after their term ends, to honor their legacy and allow scholars and the public to learn about their time in office,\" Warren wrote in a 2025 report. \"But President Donald Trump may be using his future presidential library as a possible tool for corruption and bribery while still in office.\""
+      },
+      {
+        "en": "For instance, the Japanese investment company SoftBank donated $50 million to the foundation last year — the single biggest donation Golinger said he has seen to any presidential library in decades. Two months later, the firm got a major federal lease to build a data center in Ohio.",
+        "vi": "For instance, the Japanese investment company SoftBank donated $50 million to the foundation last year — the single biggest donation Golinger said he has seen to any presidential library in decades. Two months later, the firm got a major federal lease to build a data center in Ohio."
+      },
+      {
+        "en": "\"Whether those were explicit conversations or deals, we don't know,\" Golinger said. \"But what we do know is that it looks pretty bad.\"",
+        "vi": "\"Whether those were explicit conversations or deals, we don't know,\" Golinger said. \"But what we do know is that it looks pretty bad.\""
+      },
+      {
+        "en": "NPR reached out to the White House and Trump's foundation, as well as SoftBank, but did not hear back by publication time.",
+        "vi": "NPR reached out to the White House and Trump's foundation, as well as SoftBank, but did not hear back by publication time."
+      },
+      {
+        "en": "Donald Sherman, the president and CEO of the government watchdog Citizens for Responsibility and Ethics in Washington (CREW), said Trump has created a \"pay-to-play\" environment in which corporations are rewarded for supporting his pet projects.",
+        "vi": "Donald Sherman, the president and CEO of the government watchdog Citizens for Responsibility and Ethics in Washington (CREW), said Trump has created a \"pay-to-play\" environment in which corporations are rewarded for supporting his pet projects."
+      },
+      {
+        "en": "Those include not only Trump's library, but projects like Trump Accounts, his White House ballroom, his inauguration and administration events celebrating the country's 250th birthday.",
+        "vi": "Those include not only Trump's library, but projects like Trump Accounts, his White House ballroom, his inauguration and administration events celebrating the country's 250th birthday."
+      },
+      {
+        "en": "A CREW analysis released earlier this month found that 21 companies — many in tech, banking and defense — have funded three or more such projects for a combined total of $176 million. The analysis concludes: \"In many cases, these companies have not just sought influence, but received significant wins.\"",
+        "vi": "A CREW analysis released earlier this month found that 21 companies — many in tech, banking and defense — have funded three or more such projects for a combined total of $176 million. The analysis concludes: \"In many cases, these companies have not just sought influence, but received significant wins.\""
+      },
+      {
+        "en": "\"You can put your thumb on the scale — or I guess you can put a bag of money on the scale — and change how this administration approaches its government work,\" Sherman said. \"That harms everyday Americans who cannot afford a seat at the president's table.\"",
+        "vi": "\"You can put your thumb on the scale — or I guess you can put a bag of money on the scale — and change how this administration approaches its government work,\" Sherman said. \"That harms everyday Americans who cannot afford a seat at the president's table.\""
+      },
+      {
+        "en": "Donations are also helping to fund Trump projects like his White House ballroom, pictured earlier this month. Alex Brandon/APhide caption",
+        "vi": "Donations are also helping to fund Trump projects like his White House ballroom, pictured earlier this month. Alex Brandon/APhide caption"
+      },
+      {
+        "en": "Golinger told NPR that based on his research, Trump's foundation took in at least $132 million last year.",
+        "vi": "Golinger told NPR that based on his research, Trump's foundation took in at least $132 million last year."
+      },
+      {
+        "en": "About $55 million came from Trump family members — including the president himself, transferring funds from his personal legal settlements with ABC, Meta, Paramount, and X. Another roughly $77 million came from corporations, lobbyists and wealthy presidential appointees.",
+        "vi": "About $55 million came from Trump family members — including the president himself, transferring funds from his personal legal settlements with ABC, Meta, Paramount, and X. Another roughly $77 million came from corporations, lobbyists and wealthy presidential appointees."
+      },
+      {
+        "en": "And that's not an exhaustive accounting. Earlier this month, _The_ _New York Times_ — citing three anonymous sources — reported that Trump's inauguration fund transferred nearly $170 million in leftover funds to his library earlier this year, which would bring its known total closer to $300 million. NPR has not independently confirmed this reporting.",
+        "vi": "And that's not an exhaustive accounting. Earlier this month, _The_ _New York Times_ — citing three anonymous sources — reported that Trump's inauguration fund transferred nearly $170 million in leftover funds to his library earlier this year, which would bring its known total closer to $300 million. NPR has not independently confirmed this reporting."
+      },
+      {
+        "en": "\"This shouldn't be a cat-and-mouse game to hide money in this fund that's supposed to be used to benefit people in posterity, not enrich the president, his family or his friends,\" Golinger said.",
+        "vi": "\"This shouldn't be a cat-and-mouse game to hide money in this fund that's supposed to be used to benefit people in posterity, not enrich the president, his family or his friends,\" Golinger said."
+      },
+      {
+        "en": "The _New York Times_, _Wall Street Journal_ and Reuters have all reported that Trump had considered firing embattled Commerce Secretary Howard Lutnick last year until he donated $25 million to the library fund.",
+        "vi": "The _New York Times_, _Wall Street Journal_ and Reuters have all reported that Trump had considered firing embattled Commerce Secretary Howard Lutnick last year until he donated $25 million to the library fund."
+      },
+      {
+        "en": "\"At some point, he was on the hot seat … And he made a $25 million donation to Trump's library to keep his job,\" Rep. Raja Krishnamoorthi, D-Ill., told NPR's _Morning Edition_earlier this month, days before Lutnick defended his department's handling of Nvidia AI chip exports in a combative Senate hearing. (NPR has not independently verified this reporting.)",
+        "vi": "\"At some point, he was on the hot seat … And he made a $25 million donation to Trump's library to keep his job,\" Rep. Raja Krishnamoorthi, D-Ill., told NPR's _Morning Edition_earlier this month, days before Lutnick defended his department's handling of Nvidia AI chip exports in a combative Senate hearing. (NPR has not independently verified this reporting.)"
+      },
+      {
+        "en": "Golinger said the foundation tax filing that was released last month shows that \"there's others,\" albeit on a smaller scale.",
+        "vi": "Golinger said the foundation tax filing that was released last month shows that \"there's others,\" albeit on a smaller scale."
+      },
+      {
+        "en": "Florida surgeon Dr. Anjani Sinha donated $1 million last year and is now the U.S. ambassador to Singapore. The U.S.-based fintech company Plaid Inc., which has disclosed lobbying the Trump administration on AI and banking rule changes, donated $100,000 to the foundation.",
+        "vi": "Florida surgeon Dr. Anjani Sinha donated $1 million last year and is now the U.S. ambassador to Singapore. The U.S.-based fintech company Plaid Inc., which has disclosed lobbying the Trump administration on AI and banking rule changes, donated $100,000 to the foundation."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-29",
+    "readTime": "6 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/cubans-describe-shrapnel-falling-on-homes-during-us-attack?traffic_source=rss",
+    "titleEn": "Cubans describe shrapnel falling on homes during US attack",
+    "titleVi": "Cubans describe shrapnel falling on homes during US attack",
+    "summaryVi": "Sign upEnrich your Al Jazeera experience by signing in or creating an account....",
+    "paragraphs": [
+      {
+        "en": "Sign upEnrich your Al Jazeera experience by signing in or creating an account.",
+        "vi": "Sign upEnrich your Al Jazeera experience by signing in or creating an account."
+      },
+      {
+        "en": "* Middle East * Africa * Asia * US & Canada * Latin America * Europe * Asia Pacific",
+        "vi": "* Middle East * Africa * Asia * US & Canada * Latin America * Europe * Asia Pacific"
+      },
+      {
+        "en": "* Explained * Sport * Opinion * Video * Interactives * More Show more sections",
+        "vi": "* Explained * Sport * Opinion * Video * Interactives * More Show more sections"
+      },
+      {
+        "en": "* Originals * Features * Economy * Human Rights * Climate Crisis * Investigations * In Pictures * Science & Technology * Podcasts * Travel * Sponsored Content",
+        "vi": "* Originals * Features * Economy * Human Rights * Climate Crisis * Investigations * In Pictures * Science & Technology * Podcasts * Travel * Sponsored Content"
+      },
+      {
+        "en": "* US strikes Cuba * US-Israel war on Iran * Middle East * Africa * Asia * Asia Pacific * Europe * Latin America * US & Canada",
+        "vi": "* US strikes Cuba * US-Israel war on Iran * Middle East * Africa * Asia * Asia Pacific * Europe * Latin America * US & Canada"
+      },
+      {
+        "en": "Havana resident Angel Reiner was woken up by the US attack on the naval shipyard near his home on Monday, he describes the moment the whole house shook.",
+        "vi": "Havana resident Angel Reiner was woken up by the US attack on the naval shipyard near his home on Monday, he describes the moment the whole house shook."
+      },
+      {
+        "en": "[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Faje.news%2Feuu9s1)[](https://twitter.com/intent/tweet?text=Cubans%20describe%20shrapnel%20falling%20on%20homes%20during%20US%20attack&source=sharethiscom&related=sharethis&via=AJEnglish&url=https%3A%2F%2Faje.news%2Feuu9s1)[](whatsapp://send?text=https%3A%2F%2Faje.news%2Feuu9s1)[](https://aje.news/euu9s1)",
+        "vi": "[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Faje.news%2Feuu9s1)[](https://twitter.com/intent/tweet?text=Cubans%20describe%20shrapnel%20falling%20on%20homes%20during%20US%20attack&source=sharethiscom&related=sharethis&via=AJEnglish&url=https%3A%2F%2Faje.news%2Feuu9s1)[](whatsapp://send?text=https%3A%2F%2Faje.news%2Feuu9s1)[](https://aje.news/euu9s1)"
+      },
+      {
+        "en": "* ### Salva Kiir seeks to extend 15-year rule in South Sudan election Video Duration 01 minutes 28 seconds 01:28 * ### Thousands march in Havana to condemn US military strikes Video Duration 01 minutes 04 seconds 01:04 * ### Eastern Libya’s new military commander Saddam Haftar takes oath Video Duration 01 minutes 23 seconds 01:23 * ### Trump blames Cuba for funding Black Lives Matter protests Video Duration 00 minutes 32 seconds 00:32 * ### Why did the US attack Cuba? Video Duration 02 minutes 25 seconds 02:25 * ### 75,000 Palestinians killed in Israel’s genocidal war on Gaza Video Duration 01 minutes 34 seconds 01:34 * ### World reacts to US strikes on Cuba Video Duration 02 minutes 18 seconds 02:18",
+        "vi": "* ### Salva Kiir seeks to extend 15-year rule in South Sudan election Video Duration 01 minutes 28 seconds 01:28 * ### Thousands march in Havana to condemn US military strikes Video Duration 01 minutes 04 seconds 01:04 * ### Eastern Libya’s new military commander Saddam Haftar takes oath Video Duration 01 minutes 23 seconds 01:23 * ### Trump blames Cuba for funding Black Lives Matter protests Video Duration 00 minutes 32 seconds 00:32 * ### Why did the US attack Cuba? Video Duration 02 minutes 25 seconds 02:25 * ### 75,000 Palestinians killed in Israel’s genocidal war on Gaza Video Duration 01 minutes 34 seconds 01:34 * ### World reacts to US strikes on Cuba Video Duration 02 minutes 18 seconds 02:18"
+      },
+      {
+        "en": "* About Us * Code of Ethics * Terms and Conditions * EU/EEA Regulatory Notice * Privacy Policy * Cookie Policy * Cookie Preferences * Accessibility Statement * Sitemap * Work for us",
+        "vi": "* About Us * Code of Ethics * Terms and Conditions * EU/EEA Regulatory Notice * Privacy Policy * Cookie Policy * Cookie Preferences * Accessibility Statement * Sitemap * Work for us"
+      },
+      {
+        "en": "* Contact Us * User Accounts Help * Advertise with us * Stay Connected * Newsletters * Channel Finder * TV Schedule * Podcasts * Submit a Tip * Paid Partner Content",
+        "vi": "* Contact Us * User Accounts Help * Advertise with us * Stay Connected * Newsletters * Channel Finder * TV Schedule * Podcasts * Submit a Tip * Paid Partner Content"
+      },
+      {
+        "en": "* Al Jazeera Arabic * Al Jazeera English * Al Jazeera Investigative Unit * Al Jazeera Mubasher * Al Jazeera Documentary * Al Jazeera Balkans * AJ+",
+        "vi": "* Al Jazeera Arabic * Al Jazeera English * Al Jazeera Investigative Unit * Al Jazeera Mubasher * Al Jazeera Documentary * Al Jazeera Balkans * AJ+"
+      },
+      {
+        "en": "* Al Jazeera Centre for Studies * Al Jazeera Media Institute * Learn Arabic * Al Jazeera Centre for Public Liberties & Human Rights * Al Jazeera Forum * Al Jazeera Hotel Partners",
+        "vi": "* Al Jazeera Centre for Studies * Al Jazeera Media Institute * Learn Arabic * Al Jazeera Centre for Public Liberties & Human Rights * Al Jazeera Forum * Al Jazeera Hotel Partners"
+      },
+      {
+        "en": "* [](https://www.facebook.com/aljazeera) * [](https://twitter.com/ajenglish) * [](https://www.youtube.com/aljazeeraenglish) * [](https://www.instagram.com/aljazeeraenglish/?hl=en) * [](https://www.aljazeera.com/xml/rss/all.xml) * [](https://bsky.app/profile/aljazeera.com) * [](https://www.tiktok.com/@aljazeeraenglish)",
+        "vi": "* [](https://www.facebook.com/aljazeera) * [](https://twitter.com/ajenglish) * [](https://www.youtube.com/aljazeeraenglish) * [](https://www.instagram.com/aljazeeraenglish/?hl=en) * [](https://www.aljazeera.com/xml/rss/all.xml) * [](https://bsky.app/profile/aljazeera.com) * [](https://www.tiktok.com/@aljazeeraenglish)"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "economy",
+      "environment"
+    ],
+    "date": "2026-12-29",
+    "readTime": "9 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/opinions/2026/12/29/africas-cocoa-farmers-should-not-foot-europes-green-bill?traffic_source=rss",
+    "titleEn": "Africa’s cocoa farmers should not foot Europe’s green bill",
+    "titleVi": "Africa’s cocoa farmers should not foot Europe’s green bill",
+    "summaryVi": "From December 30, a cocoa bean sold into the European Union will need an address. That is the day the EU Deforestation Regulation (EUDR) starts to apply to larg...",
+    "paragraphs": [
+      {
+        "en": "From December 30, a cocoa bean sold into the European Union will need an address. That is the day the EU Deforestation Regulation (EUDR) starts to apply to large and medium-sized companies. It is not a ban on African cocoa. It is a demand for proof. The company that first puts cocoa on the European market must show the plot of land where it grew and that no forest has been cleared there since the end of 2020.",
+        "vi": "From December 30, a cocoa bean sold into the European Union will need an address. That is the day the EU Deforestation Regulation (EUDR) starts to apply to large and medium-sized companies. It is not a ban on African cocoa. It is a demand for proof. The company that first puts cocoa on the European market must show the plot of land where it grew and that no forest has been cleared there since the end of 2020."
+      },
+      {
+        "en": "Protecting forests is right. African farmers are among the first to suffer when the rain fails. But look closely at who does the work. The rule only asks companies to try to see that farmers are paid fairly. I can find nothing in it that makes them pay the farmer for the proof. The EU has made the proof compulsory and the payment optional.",
+        "vi": "Protecting forests is right. African farmers are among the first to suffer when the rain fails. But look closely at who does the work. The rule only asks companies to try to see that farmers are paid fairly. I can find nothing in it that makes them pay the farmer for the proof. The EU has made the proof compulsory and the payment optional."
+      },
+      {
+        "en": "To see what is at stake, look at what happened in southwest Cameroon a week before Christmas.",
+        "vi": "To see what is at stake, look at what happened in southwest Cameroon a week before Christmas."
+      },
+      {
+        "en": "The announced reference price for cocoa was 2,800 Central African francs a kilo, a little below $5. In the town of Bombe, a farmer sold through a cooperative and was paid all of it. In Bangem, three farmers were paid 2,500 or 2,550, one of them through a cooperative. Same week, same announced price. On a 65kg (143lb) bag, the lowest of those prices means 19,500 francs less in the farmer’s hand, about $32. That is more than 40 percent of a month’s legal minimum farm wage. It is school fees. It is medicine.",
+        "vi": "The announced reference price for cocoa was 2,800 Central African francs a kilo, a little below $5. In the town of Bombe, a farmer sold through a cooperative and was paid all of it. In Bangem, three farmers were paid 2,500 or 2,550, one of them through a cooperative. Same week, same announced price. On a 65kg (143lb) bag, the lowest of those prices means 19,500 francs less in the farmer’s hand, about $32. That is more than 40 percent of a month’s legal minimum farm wage. It is school fees. It is medicine."
+      },
+      {
+        "en": "I know about these sales because somebody wrote them down. I lead United Nations University Africa Natural Resources. Since September, researchers in Cameroon working with us have been phoning farmers and writing down the price they say they were paid, beside the price announced. We send the record to Cameroon’s Ministry of Trade. We published our findings in a policy brief on December 22.",
+        "vi": "I know about these sales because somebody wrote them down. I lead United Nations University Africa Natural Resources. Since September, researchers in Cameroon working with us have been phoning farmers and writing down the price they say they were paid, beside the price announced. We send the record to Cameroon’s Ministry of Trade. We published our findings in a policy brief on December 22."
+      },
+      {
+        "en": "In 104 of the 144 sales we recorded, we could tell whether the cocoa could be traced from the farm to the buyer. Farmers with a clear trail received almost 97 francs of every 100 announced. Where the trail broke, they received about 93.",
+        "vi": "In 104 of the 144 sales we recorded, we could tell whether the cocoa could be traced from the farm to the buyer. Farmers with a clear trail received almost 97 francs of every 100 announced. Where the trail broke, they received about 93."
+      },
+      {
+        "en": "These are prices given by phone, not receipts, from a few districts. Distance and transport may explain some of the gap. I cannot tell you that the paper trail earned those farmers more, and no buyer told us he was paying for the proof. What I can say is simple. Farmers whose cocoa could be traced lost less of the announced price.",
+        "vi": "These are prices given by phone, not receipts, from a few districts. Distance and transport may explain some of the gap. I cannot tell you that the paper trail earned those farmers more, and no buyer told us he was paying for the proof. What I can say is simple. Farmers whose cocoa could be traced lost less of the announced price."
+      },
+      {
+        "en": "Now think about what the EU is asking for. Somebody has to map every farm. Somebody has to register the farmer, keep traceable cocoa separate from cocoa of unknown origin and carry the papers to the port. This costs money. Starlink Global and Ideal, Nigeria’s biggest cocoa exporter, told the Reuters news agency in August that it had spent between $40 and $80 per tonne on mapping and tracing its supply chain since 2023, without recovering those costs from its European buyers.",
+        "vi": "Now think about what the EU is asking for. Somebody has to map every farm. Somebody has to register the farmer, keep traceable cocoa separate from cocoa of unknown origin and carry the papers to the port. This costs money. Starlink Global and Ideal, Nigeria’s biggest cocoa exporter, told the Reuters news agency in August that it had spent between $40 and $80 per tonne on mapping and tracing its supply chain since 2023, without recovering those costs from its European buyers."
+      },
+      {
+        "en": "When the people at the top will not pay, the bill usually travels down. At the bottom is the farmer. In Ivory Coast, which grows more cocoa than any other country, the guaranteed minimum price for farmers this season is 1,200 francs a kilo, about $2. There is no room in that price for the EU’s paperwork.",
+        "vi": "When the people at the top will not pay, the bill usually travels down. At the bottom is the farmer. In Ivory Coast, which grows more cocoa than any other country, the guaranteed minimum price for farmers this season is 1,200 francs a kilo, about $2. There is no room in that price for the EU’s paperwork."
+      },
+      {
+        "en": "African governments have not been sitting still. Ghana passed a law this year that gives farmers at least 70 percent of the gross price their cocoa is exported for. Ivory Coast made electronic farmer cards compulsory for cocoa sales in September. Africa is doing its part. The EU must now do its own.",
+        "vi": "African governments have not been sitting still. Ghana passed a law this year that gives farmers at least 70 percent of the gross price their cocoa is exported for. Ivory Coast made electronic farmer cards compulsory for cocoa sales in September. Africa is doing its part. The EU must now do its own."
+      },
+      {
+        "en": "Get instant alerts and updates based on your interests. Be the first to know when big stories happen.",
+        "vi": "Get instant alerts and updates based on your interests. Be the first to know when big stories happen."
+      },
+      {
+        "en": "First, the EU should not wait until 2030, when the rule is due for review. The European Commission should ask companies now, in the first year, one plain question: What did you pay the farmer for the proof? And it should publish the answers. Satellites can show whether the forest is still standing. They cannot show whether the family beside it was paid.",
+        "vi": "First, the EU should not wait until 2030, when the rule is due for review. The European Commission should ask companies now, in the first year, one plain question: What did you pay the farmer for the proof? And it should publish the answers. Satellites can show whether the forest is still standing. They cannot show whether the family beside it was paid."
+      },
+      {
+        "en": "Second, buyers should put the proof on the farmer’s receipt: The farm’s number, the weight, the price, and what was added so the cocoa could be traced. A farmer who holds that paper can bargain. A farmer who does not must take what is offered. Mapping the farms and keeping these records is also paid work that young people in the village can do.",
+        "vi": "Second, buyers should put the proof on the farmer’s receipt: The farm’s number, the weight, the price, and what was added so the cocoa could be traced. A farmer who holds that paper can bargain. A farmer who does not must take what is offered. Mapping the farms and keeping these records is also paid work that young people in the village can do."
+      },
+      {
+        "en": "Third, Africa’s cocoa boards should publish, every month, what farmers were paid for cocoa that could be traced and for cocoa that could not. If traced cocoa earns nothing extra, everyone will see who is doing the EU’s work for free.",
+        "vi": "Third, Africa’s cocoa boards should publish, every month, what farmers were paid for cocoa that could be traced and for cocoa that could not. If traced cocoa earns nothing extra, everyone will see who is doing the EU’s work for free."
+      },
+      {
+        "en": "None of this weakens the protection of forests. A family that earns enough from the trees it has already planted may have less reason to cut down the next forest.",
+        "vi": "None of this weakens the protection of forests. A family that earns enough from the trees it has already planted may have less reason to cut down the next forest."
+      },
+      {
+        "en": "And this will not stop at cocoa. The same rule covers coffee, rubber, palm oil, soya, timber and cattle. The buyers of the world are starting to ask where everything comes from. So much of it comes from Africa. If the answer is worth something to the buyer, it must be worth something to the person who gives it.",
+        "vi": "And this will not stop at cocoa. The same rule covers coffee, rubber, palm oil, soya, timber and cattle. The buyers of the world are starting to ask where everything comes from. So much of it comes from Africa. If the answer is worth something to the buyer, it must be worth something to the person who gives it."
+      },
+      {
+        "en": "From next year, more of the cocoa in Europe’s chocolate will come with proof that no forest was cut down for it. Ask the company that made it for one thing more: Proof that the farmer was paid.",
+        "vi": "From next year, more of the cocoa in Europe’s chocolate will come with proof that no forest was cut down for it. Ask the company that made it for one thing more: Proof that the farmer was paid."
+      },
+      {
+        "en": "_The views expressed in this article are the author’s own and do not necessarily reflect Al Jazeera’s editorial stance._",
+        "vi": "_The views expressed in this article are the author’s own and do not necessarily reflect Al Jazeera’s editorial stance._"
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-aljazeera-afficsourcerss",
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
