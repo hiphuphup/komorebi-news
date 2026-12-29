@@ -1,5 +1,518 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-29",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Democrats push war powers measure after Trump's strikes on Cuba",
+    "titleVi": "Democrats push war powers measure after Trump's strikes on Cuba",
+    "summaryVi": "Democrats have argued that the Trump administration has not provided adequate justification for the US military strikes in Cuba and vowed to rein in the preside...",
+    "paragraphs": [
+      {
+        "en": "Democrats have argued that the Trump administration has not provided adequate justification for the US military strikes in Cuba and vowed to rein in the president with a war powers measure to block further action.",
+        "vi": "Democrats have argued that the Trump administration has not provided adequate justification for the US military strikes in Cuba and vowed to rein in the president with a war powers measure to block further action."
+      },
+      {
+        "en": "It comes after several senior members from both parties were briefed by the Trump administration on Monday's US strikes in Cuba.",
+        "vi": "It comes after several senior members from both parties were briefed by the Trump administration on Monday's US strikes in Cuba."
+      },
+      {
+        "en": "Trump said the \"precision strikes\" on the Port of Havana were aimed at destroying Cuban drones and missiles, which he said were a threat to US security.",
+        "vi": "Trump said the \"precision strikes\" on the Port of Havana were aimed at destroying Cuban drones and missiles, which he said were a threat to US security."
+      },
+      {
+        "en": "But Democrats who were briefed by the Trump administration after the attack expressed dissatisfaction with the information they were given, arguing they did not hear sufficient evidence of a Cuban threat.",
+        "vi": "But Democrats who were briefed by the Trump administration after the attack expressed dissatisfaction with the information they were given, arguing they did not hear sufficient evidence of a Cuban threat."
+      },
+      {
+        "en": "\"In a one-hour call, no one from the Trump Administration could point to a shred of any direct or imminent threat to the US or our interests,\" said Democratic Senate Minority Leader Chuck Schumer in a post on X.",
+        "vi": "\"In a one-hour call, no one from the Trump Administration could point to a shred of any direct or imminent threat to the US or our interests,\" said Democratic Senate Minority Leader Chuck Schumer in a post on X."
+      },
+      {
+        "en": "Democratic Representative Hakeem Jeffries, who is poised to lead the House in January when Democrats come into power, also criticised the administration on what he called a lack of evidence.",
+        "vi": "Democratic Representative Hakeem Jeffries, who is poised to lead the House in January when Democrats come into power, also criticised the administration on what he called a lack of evidence."
+      },
+      {
+        "en": "Jeffries said Democrats would introduce a war powers resolution next week that will \"prohibit military hostilities against Cuba\".",
+        "vi": "Jeffries said Democrats would introduce a war powers resolution next week that will \"prohibit military hostilities against Cuba\"."
+      },
+      {
+        "en": "After hearing from the administration on the attacks in Cuba, Schumer, who is set to lead the Senate in January, threatened to use congressional powers to rein in Trump.",
+        "vi": "After hearing from the administration on the attacks in Cuba, Schumer, who is set to lead the Senate in January, threatened to use congressional powers to rein in Trump."
+      },
+      {
+        "en": "\"Congress has constitutional war powers, control over military funding, and the authority to compel testimony. We intend to use them,\" he said on social media.",
+        "vi": "\"Congress has constitutional war powers, control over military funding, and the authority to compel testimony. We intend to use them,\" he said on social media."
+      },
+      {
+        "en": "It comes after Schumer and other members of Congress said they were not consulted prior to the strikes.",
+        "vi": "It comes after Schumer and other members of Congress said they were not consulted prior to the strikes."
+      },
+      {
+        "en": "Trump disputed this, telling reporters on Monday: \"We told Congress and Congress has been seeing it.\"",
+        "vi": "Trump disputed this, telling reporters on Monday: \"We told Congress and Congress has been seeing it.\""
+      },
+      {
+        "en": "Under the US Constitution, only Congress can declare war, but the president has the power to take military action. The president must ask Congress for authorisations and funding for longer, sustained operations.",
+        "vi": "Under the US Constitution, only Congress can declare war, but the president has the power to take military action. The president must ask Congress for authorisations and funding for longer, sustained operations."
+      },
+      {
+        "en": "Typically, a president's administration briefs the \"gang of eight\", made up of congressional party leaders as well as the heads of both intelligence committees, about plans to carry out strikes or make larger incursions.",
+        "vi": "Typically, a president's administration briefs the \"gang of eight\", made up of congressional party leaders as well as the heads of both intelligence committees, about plans to carry out strikes or make larger incursions."
+      },
+      {
+        "en": "Presidents in the past have also shared information with other lawmakers who may have policy interests in military actions.",
+        "vi": "Presidents in the past have also shared information with other lawmakers who may have policy interests in military actions."
+      },
+      {
+        "en": "An administration official told the Washington Sun that the gang of eight was alerted about the Cuba attack. Trump also told POLITICO the administration notified Congress \"just prior to the attack\".",
+        "vi": "An administration official told the Washington Sun that the gang of eight was alerted about the Cuba attack. Trump also told POLITICO the administration notified Congress \"just prior to the attack\"."
+      },
+      {
+        "en": "Outgoing Republican Speaker of the House Mike Johnson said he was informed by Rubio of the strikes shortly before they began. He added he has requested a full briefing for all members of Congress.",
+        "vi": "Outgoing Republican Speaker of the House Mike Johnson said he was informed by Rubio of the strikes shortly before they began. He added he has requested a full briefing for all members of Congress."
+      },
+      {
+        "en": "But Schumer and other Democrats - who will control both chambers from 3 January - said they were not informed until after.",
+        "vi": "But Schumer and other Democrats - who will control both chambers from 3 January - said they were not informed until after."
+      },
+      {
+        "en": "\"I have seen no intelligence indicating that Cuba posed an imminent threat to the United States. Congress and the American people deserve answers,\" Senator Mark Warner, the top Democrat on Senate's Intelligence Committee, said after the call.",
+        "vi": "\"I have seen no intelligence indicating that Cuba posed an imminent threat to the United States. Congress and the American people deserve answers,\" Senator Mark Warner, the top Democrat on Senate's Intelligence Committee, said after the call."
+      },
+      {
+        "en": "He said both the Director of National Intelligence and the CIA Director would testify before the committee next week about the strikes.",
+        "vi": "He said both the Director of National Intelligence and the CIA Director would testify before the committee next week about the strikes."
+      },
+      {
+        "en": "Republican Senator Mike Lee, a Trump ally, also raised questions about congressional notification of the strikes.",
+        "vi": "Republican Senator Mike Lee, a Trump ally, also raised questions about congressional notification of the strikes."
+      },
+      {
+        "en": "\"Looking forward to being briefed soon on why these airstrikes were necessary, how long they're likely to continue, and why no AUMF or declaration of war was sought from Congress,\" he posted on X, referring to an Authorization for Use of Military Force.",
+        "vi": "\"Looking forward to being briefed soon on why these airstrikes were necessary, how long they're likely to continue, and why no AUMF or declaration of war was sought from Congress,\" he posted on X, referring to an Authorization for Use of Military Force."
+      },
+      {
+        "en": "Appearing later on Monday at a news conference alongside Secretary of State Marco Rubio and Secretary of Defense Pete Hegseth, Trump accused Cuba of \"covertly building... a weapons programme that involved aerial drones, menacing missiles and unmanned underwater attack systems\".",
+        "vi": "Appearing later on Monday at a news conference alongside Secretary of State Marco Rubio and Secretary of Defense Pete Hegseth, Trump accused Cuba of \"covertly building... a weapons programme that involved aerial drones, menacing missiles and unmanned underwater attack systems\"."
+      },
+      {
+        "en": "He described \"unbelievably sophisticated\" systems, including torpedoes, that could threaten the US and its interests.",
+        "vi": "He described \"unbelievably sophisticated\" systems, including torpedoes, that could threaten the US and its interests."
+      },
+      {
+        "en": "The US president also accused the Cuban government of \"subjecting its people to decades of misery and suffering\" and turning the country \"into a prison camp\".",
+        "vi": "The US president also accused the Cuban government of \"subjecting its people to decades of misery and suffering\" and turning the country \"into a prison camp\"."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-29",
+    "readTime": "8 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss",
+    "titleEn": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
+    "titleVi": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
+    "summaryVi": "_A storm knocked down trees and power lines on the US East Coast, with falling trees killing two people in Virginia and one in New York._...",
+    "paragraphs": [
+      {
+        "en": "_A storm knocked down trees and power lines on the US East Coast, with falling trees killing two people in Virginia and one in New York._",
+        "vi": "_A storm knocked down trees and power lines on the US East Coast, with falling trees killing two people in Virginia and one in New York._"
+      },
+      {
+        "en": "At least three people have been killed after a powerful storm battered parts of the US East Coast, authorities said.",
+        "vi": "At least three people have been killed after a powerful storm battered parts of the US East Coast, authorities said."
+      },
+      {
+        "en": "Two people died after being struck by a falling tree in rural Virginia on Monday, while a man was killed in a New York City suburb when a tree fell on his car, local authorities said, according to the Associated Press (AP) news agency.",
+        "vi": "Two people died after being struck by a falling tree in rural Virginia on Monday, while a man was killed in a New York City suburb when a tree fell on his car, local authorities said, according to the Associated Press (AP) news agency."
+      },
+      {
+        "en": "list of 4 items * list 1 of 4UN says ‘exceptional’ El Nino will peak in January, then remain strong * list 2 of 4Record El Nino unleashes deadly South American floods ahead of holidays * list 3 of 4Boat accident in Ecuador kills at least six during El Nino-fuelled storms * list 4 of 4Southern Australia warned of ‘catastrophic’ bushfire risk",
+        "vi": "list of 4 items * list 1 of 4UN says ‘exceptional’ El Nino will peak in January, then remain strong * list 2 of 4Record El Nino unleashes deadly South American floods ahead of holidays * list 3 of 4Boat accident in Ecuador kills at least six during El Nino-fuelled storms * list 4 of 4Southern Australia warned of ‘catastrophic’ bushfire risk"
+      },
+      {
+        "en": "end of list The storm barrelled through the East Coast, knocking down trees and power lines and pummeling the region with heavy rain and strong winds that disrupted travel after the Christmas holiday.",
+        "vi": "end of list The storm barrelled through the East Coast, knocking down trees and power lines and pummeling the region with heavy rain and strong winds that disrupted travel after the Christmas holiday."
+      },
+      {
+        "en": "The extreme weather comes just days after a major cross-country storm system hit the US, cutting power for more than 250,000 households on Christmas Eve, according to data from PowerOutage.us.",
+        "vi": "The extreme weather comes just days after a major cross-country storm system hit the US, cutting power for more than 250,000 households on Christmas Eve, according to data from PowerOutage.us."
+      },
+      {
+        "en": "This year’s especially strong El Nino, which temporarily warms much of the central Pacific, is contributing to stormy weather across the US, experts say.",
+        "vi": "This year’s especially strong El Nino, which temporarily warms much of the central Pacific, is contributing to stormy weather across the US, experts say."
+      },
+      {
+        "en": "In Virginia, a falling tree killed Richard Schwenk, 68, and Susan Schwenk, 73, according to the local sheriff’s office. It appeared they were trying to clear fallen trees from the road in Rockbridge County when the accident happened.",
+        "vi": "In Virginia, a falling tree killed Richard Schwenk, 68, and Susan Schwenk, 73, according to the local sheriff’s office. It appeared they were trying to clear fallen trees from the road in Rockbridge County when the accident happened."
+      },
+      {
+        "en": "In New York, a man was killed when a tree fell on his vehicle and caused it to veer off the roadway, according to police in Clarkstown, a town north of New York City. A passenger was also injured and taken to hospital.",
+        "vi": "In New York, a man was killed when a tree fell on his vehicle and caused it to veer off the roadway, according to police in Clarkstown, a town north of New York City. A passenger was also injured and taken to hospital."
+      },
+      {
+        "en": "Heavy snowfall caused havoc across parts of the East Coast on Monday, with the National Weather Service (NWS) reporting that some areas of western Virginia and West Virginia received 46 to 51cm (18 to 20 inches) of snow.",
+        "vi": "Heavy snowfall caused havoc across parts of the East Coast on Monday, with the National Weather Service (NWS) reporting that some areas of western Virginia and West Virginia received 46 to 51cm (18 to 20 inches) of snow."
+      },
+      {
+        "en": "In the southern Appalachian Mountains, drivers were stranded for hours on highways in western Virginia, where many travellers reported being stuck in kilometre-long traffic jams.",
+        "vi": "In the southern Appalachian Mountains, drivers were stranded for hours on highways in western Virginia, where many travellers reported being stuck in kilometre-long traffic jams."
+      },
+      {
+        "en": "Get instant alerts and updates based on your interests. Be the first to know when big stories happen.",
+        "vi": "Get instant alerts and updates based on your interests. Be the first to know when big stories happen."
+      },
+      {
+        "en": "“It was just mayhem,” Collin Terenzini, a Baptist pastor from Hendersonville, North Carolina, told AP. He was stuck in traffic on Interstate 81 in Virginia for 12 hours.",
+        "vi": "“It was just mayhem,” Collin Terenzini, a Baptist pastor from Hendersonville, North Carolina, told AP. He was stuck in traffic on Interstate 81 in Virginia for 12 hours."
+      },
+      {
+        "en": "Heavy rains also caused flooding in several areas, prompting New Jersey Governor Mikie Sherrill to declare a state of emergency for all 21 counties on Monday afternoon, citing the risk of river flooding following last week’s storm.",
+        "vi": "Heavy rains also caused flooding in several areas, prompting New Jersey Governor Mikie Sherrill to declare a state of emergency for all 21 counties on Monday afternoon, citing the risk of river flooding following last week’s storm."
+      },
+      {
+        "en": "A pedestrian walks with a broken umbrella, as storms hit New York [Yuki Iwamura/AP]",
+        "vi": "A pedestrian walks with a broken umbrella, as storms hit New York [Yuki Iwamura/AP]"
+      },
+      {
+        "en": "Meanwhile, the next potent Pacific storm system is forecast to arrive Tuesday in Northern California, which has faced heavy rains for weeks, and is expected to continue through the week.",
+        "vi": "Meanwhile, the next potent Pacific storm system is forecast to arrive Tuesday in Northern California, which has faced heavy rains for weeks, and is expected to continue through the week."
+      },
+      {
+        "en": "Blizzard conditions are expected across Lake Tahoe and throughout the Sierra Nevada, where 1.8 to 3.7 metres (6 to 12 ft) of snow could fall through Friday.",
+        "vi": "Blizzard conditions are expected across Lake Tahoe and throughout the Sierra Nevada, where 1.8 to 3.7 metres (6 to 12 ft) of snow could fall through Friday."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "economy",
+      "politics"
+    ],
+    "date": "2026-12-29",
+    "readTime": "7 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
+    "titleEn": "UK watchdog warns consumers against sharing bank logins with AI agents",
+    "titleVi": "UK watchdog warns consumers against sharing bank logins with AI agents",
+    "summaryVi": "_The Financial Conduct Authority also warned tech firms they could face regulatory action if AI agents provide financial services._...",
+    "paragraphs": [
+      {
+        "en": "_The Financial Conduct Authority also warned tech firms they could face regulatory action if AI agents provide financial services._",
+        "vi": "_The Financial Conduct Authority also warned tech firms they could face regulatory action if AI agents provide financial services._"
+      },
+      {
+        "en": "The United Kingdom’s financial watchdog has warned consumers not to share banking passwords or login details with artificial intelligence (AI) agents, as it intensifies scrutiny of the increasingly popular AI bots.",
+        "vi": "The United Kingdom’s financial watchdog has warned consumers not to share banking passwords or login details with artificial intelligence (AI) agents, as it intensifies scrutiny of the increasingly popular AI bots."
+      },
+      {
+        "en": "Tuesday’s warning from the Financial Conduct Authority (FCA) comes after the body published research showing one in eight adults surveyed would be happy to let an AI agent invest 100 British pounds ($127) on their behalf without approving every trade.",
+        "vi": "Tuesday’s warning from the Financial Conduct Authority (FCA) comes after the body published research showing one in eight adults surveyed would be happy to let an AI agent invest 100 British pounds ($127) on their behalf without approving every trade."
+      },
+      {
+        "en": "list of 4 items * list 1 of 4Why is the world fighting over AI chips? * list 2 of 4Cyberattack hits Australia’s Home Affairs Department * list 3 of 4Chat GPT-6.3 Astra: Has AI killed privacy forever? * list 4 of 4How much was spent on the AI race in 2026?This article will be opened in a new browser window",
+        "vi": "list of 4 items * list 1 of 4Why is the world fighting over AI chips? * list 2 of 4Cyberattack hits Australia’s Home Affairs Department * list 3 of 4Chat GPT-6.3 Astra: Has AI killed privacy forever? * list 4 of 4How much was spent on the AI race in 2026?This article will be opened in a new browser window"
+      },
+      {
+        "en": "end of list The FCA last month warned technology and social media companies that they face regulatory action if their AI agents cross the threshold into regulated financial services, such as providing financial advice.",
+        "vi": "end of list The FCA last month warned technology and social media companies that they face regulatory action if their AI agents cross the threshold into regulated financial services, such as providing financial advice."
+      },
+      {
+        "en": "Personal AI agents have grown in popularity, with major releases including OpenAI’s ChatGPT Dots and Meta’s Muse. According to the FCA, nearly a third of 18- to 24-year-olds in the UK have used a personal AI agent, compared with 16 percent of adults overall.",
+        "vi": "Personal AI agents have grown in popularity, with major releases including OpenAI’s ChatGPT Dots and Meta’s Muse. According to the FCA, nearly a third of 18- to 24-year-olds in the UK have used a personal AI agent, compared with 16 percent of adults overall."
+      },
+      {
+        "en": "“AI agents could make managing your money easier, but there’s a big difference between asking AI for help and giving it permission to act,” FCA strategy director Charlotte Clark said.",
+        "vi": "“AI agents could make managing your money easier, but there’s a big difference between asking AI for help and giving it permission to act,” FCA strategy director Charlotte Clark said."
+      },
+      {
+        "en": "“Before you let an agent act for you, check what it can access, set clear limits and make sure you understand what it can do without asking again,” she added.",
+        "vi": "“Before you let an agent act for you, check what it can access, set clear limits and make sure you understand what it can do without asking again,” she added."
+      },
+      {
+        "en": "HSBC is among the UK banks that have banned customers from using AI agents to access their accounts or carry out online transactions, including payments.",
+        "vi": "HSBC is among the UK banks that have banned customers from using AI agents to access their accounts or carry out online transactions, including payments."
+      },
+      {
+        "en": "UK Prime Minister Andy Burnham recently warned of the potential impact of a cyberattack on the country’s financial system.",
+        "vi": "UK Prime Minister Andy Burnham recently warned of the potential impact of a cyberattack on the country’s financial system."
+      },
+      {
+        "en": "Speaking at the Group of 20 (G20) summit in Miami earlier this month, Burnham urged businesses, banks and the public to urgently step up cybersecurity measures.",
+        "vi": "Speaking at the Group of 20 (G20) summit in Miami earlier this month, Burnham urged businesses, banks and the public to urgently step up cybersecurity measures."
+      },
+      {
+        "en": "Burnham plans to prioritise AI safety when the UK assumes the G20 presidency next year.",
+        "vi": "Burnham plans to prioritise AI safety when the UK assumes the G20 presidency next year."
+      },
+      {
+        "en": "Get instant alerts and updates based on your interests. Be the first to know when big stories happen.",
+        "vi": "Get instant alerts and updates based on your interests. Be the first to know when big stories happen."
+      },
+      {
+        "en": "He said he would push for an international agreement around what his office called “four key guardrails”. These include human control over what AI does; transparency about potential risks; independent verification to manage those risks; and ensuring AI is a force for good.",
+        "vi": "He said he would push for an international agreement around what his office called “four key guardrails”. These include human control over what AI does; transparency about potential risks; independent verification to manage those risks; and ensuring AI is a force for good."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-rikestrumphtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-29",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
+    "titleEn": "After U.S. Strikes Cuba, Trump Warns ‘We’re Not Finished’",
+    "titleVi": "After U.S. Strikes Cuba, Trump Warns ‘We’re Not Finished’",
+    "summaryVi": "$1/week for your first yearLog in[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubs...",
+    "paragraphs": [
+      {
+        "en": "$1/week for your first yearLog in[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3FcampaignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F28%252Fworld%252Famericas%252Fcuba-us-strikes-trump.html&asset=masthead)",
+        "vi": "$1/week for your first yearLog in[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3FcampaignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F28%252Fworld%252Famericas%252Fcuba-us-strikes-trump.html&asset=masthead)"
+      },
+      {
+        "en": "* U.S. * Politics * New York * California * Education * Health * Obituaries * Science * Climate * Weather * Sports * Business * Tech * The Upshot * The Magazine",
+        "vi": "* U.S. * Politics * New York * California * Education * Health * Obituaries * Science * Climate * Weather * Sports * Business * Tech * The Upshot * The Magazine"
+      },
+      {
+        "en": "* Donald Trump * Supreme Court * Congress * Immigration * Abortion * Latest Polls",
+        "vi": "* Donald Trump * Supreme Court * Congress * Immigration * Abortion * Latest Polls"
+      },
+      {
+        "en": "* The Morning Make sense of the day’s news and ideas. * The Evening Catch up on big news, and wind down to end your day.",
+        "vi": "* The Morning Make sense of the day’s news and ideas. * The Evening Catch up on big news, and wind down to end your day."
+      },
+      {
+        "en": "* World * Africa * Americas * Asia * Australia * Canada * Europe * Middle East * Science * Climate * Weather * Health * Obituaries",
+        "vi": "* World * Africa * Americas * Asia * Australia * Canada * Europe * Middle East * Science * Climate * Weather * Health * Obituaries"
+      },
+      {
+        "en": "* Middle East Crisis * Russia-Ukraine War * China International Relations * The Global Profile * Leer en Español",
+        "vi": "* Middle East Crisis * Russia-Ukraine War * China International Relations * The Global Profile * Leer en Español"
+      },
+      {
+        "en": "* The World A guide to understanding the news, made for readers around the globe.",
+        "vi": "* The World A guide to understanding the news, made for readers around the globe."
+      },
+      {
+        "en": "* Your Places: Global Update The latest news for any part of the world you select. * Canada Letter Backstories and analysis from our Canadian correspondents.",
+        "vi": "* Your Places: Global Update The latest news for any part of the world you select. * Canada Letter Backstories and analysis from our Canadian correspondents."
+      },
+      {
+        "en": "* Business * Tech * Economy * Media * Finance and Markets * DealBook * Personal Tech * Energy Transition * Your Money",
+        "vi": "* Business * Tech * Economy * Media * Finance and Markets * DealBook * Personal Tech * Energy Transition * Your Money"
+      },
+      {
+        "en": "* DealBook The most crucial business and policy news you need to know. * On Tech Our best tech reporting from the week.",
+        "vi": "* DealBook The most crucial business and policy news you need to know. * On Tech Our best tech reporting from the week."
+      },
+      {
+        "en": "* Hard Fork Our tech journalists help you make sense of the rapidly changing tech world.",
+        "vi": "* Hard Fork Our tech journalists help you make sense of the rapidly changing tech world."
+      },
+      {
+        "en": "* Today's Arts * Book Review * Best Sellers * Dance * Movies * Music * Television * Theater * Pop Culture * T Magazine * Visual Arts",
+        "vi": "* Today's Arts * Book Review * Best Sellers * Dance * Movies * Music * Television * Theater * Pop Culture * T Magazine * Visual Arts"
+      },
+      {
+        "en": "* 100 Best Movies of the 21st Century * Critic’s Picks * What to Read * What to Watch * What to Listen To * 5 Minutes to Make You Love Music",
+        "vi": "* 100 Best Movies of the 21st Century * Critic’s Picks * What to Read * What to Watch * What to Listen To * 5 Minutes to Make You Love Music"
+      },
+      {
+        "en": "* Books Reviews, news and features to help you find your next read. * Watching Streaming TV and movie recommendations.",
+        "vi": "* Books Reviews, news and features to help you find your next read. * Watching Streaming TV and movie recommendations."
+      },
+      {
+        "en": "* Book Review The podcast that takes you inside the literary world. * Popcast Pop music news, new songs and albums, and artists of note.",
+        "vi": "* Book Review The podcast that takes you inside the literary world. * Popcast Pop music news, new songs and albums, and artists of note."
+      },
+      {
+        "en": "* All Lifestyle * Well * Travel * Style * Real Estate * Food * Love * Your Money * Personal Tech * T Magazine",
+        "vi": "* All Lifestyle * Well * Travel * Style * Real Estate * Food * Love * Your Money * Personal Tech * T Magazine"
+      },
+      {
+        "en": "* 36 Hours * Ask Well * The Hunt * Modern Love * Where to Eat * Vows * Social Q’s * The Ethicist * Ask the Therapist",
+        "vi": "* 36 Hours * Ask Well * The Hunt * Modern Love * Where to Eat * Vows * Social Q’s * The Ethicist * Ask the Therapist"
+      },
+      {
+        "en": "* The Weekender Unwind with stories about culture and the way we live. * Well Essential news and guidance to live your healthiest life.",
+        "vi": "* The Weekender Unwind with stories about culture and the way we live. * Well Essential news and guidance to live your healthiest life."
+      },
+      {
+        "en": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens",
+        "vi": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens"
+      },
+      {
+        "en": "* Interesting Times Mapping the new world order through interviews and conversations. * The Opinions You've heard the news, here's what to make of it. * The Ezra Klein Show Discussions of ideas that matter, plus book recommendations.",
+        "vi": "* Interesting Times Mapping the new world order through interviews and conversations. * The Opinions You've heard the news, here's what to make of it. * The Ezra Klein Show Discussions of ideas that matter, plus book recommendations."
+      },
+      {
+        "en": "* Today's Videos * U.S. * Politics * Immigration * NY Region * Science * Business * Culture * Books * Wellness * World * Africa * Americas * Asia * South Asia * Donald Trump * Middle East Crisis * Russia-Ukraine Crisis * Visual Investigations * Opinion Video",
+        "vi": "* Today's Videos * U.S. * Politics * Immigration * NY Region * Science * Business * Culture * Books * Wellness * World * Africa * Americas * Asia * South Asia * Donald Trump * Middle East Crisis * Russia-Ukraine Crisis * Visual Investigations * Opinion Video"
+      },
+      {
+        "en": "* The Headlines * The Daily * Hard Fork * The Ezra Klein Show * The Opinions * Serial Productions * The Book Review Podcast * Modern Love * Popcast * Cannonball * The Interview * The Wirecutter Show * Pablo Torre Finds Out",
+        "vi": "* The Headlines * The Daily * Hard Fork * The Ezra Klein Show * The Opinions * Serial Productions * The Book Review Podcast * Modern Love * Popcast * Cannonball * The Interview * The Wirecutter Show * Pablo Torre Finds Out"
+      },
+      {
+        "en": "* The Interview Conversations with the world’s most fascinating people. * The Headlines Your morning listen. Top stories, in 10 minutes. * The Last 12 Weeks A five-part series … on a deadline.",
+        "vi": "* The Interview Conversations with the world’s most fascinating people. * The Headlines Your morning listen. Top stories, in 10 minutes. * The Last 12 Weeks A five-part series … on a deadline."
+      },
+      {
+        "en": "* Shows Your guide to the best New York Times shows this week. * Serial Be the first to know about our new shows.",
+        "vi": "* Shows Your guide to the best New York Times shows this week. * Serial Be the first to know about our new shows."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-oedoctrinehtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-29",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/28/us/politics/cuba-strike-donroe-doctrine.html",
+    "titleEn": "Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision",
+    "titleVi": "Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision",
+    "summaryVi": "$1/week for your first yearLog in[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubs...",
+    "paragraphs": [
+      {
+        "en": "$1/week for your first yearLog in[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3FcampaignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F28%252Fus%252Fpolitics%252Fcuba-strike-donroe-doctrine.html&asset=masthead)",
+        "vi": "$1/week for your first yearLog in[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3FcampaignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F28%252Fus%252Fpolitics%252Fcuba-strike-donroe-doctrine.html&asset=masthead)"
+      },
+      {
+        "en": "* U.S. * Politics * New York * California * Education * Health * Obituaries * Science * Climate * Weather * Sports * Business * Tech * The Upshot * The Magazine",
+        "vi": "* U.S. * Politics * New York * California * Education * Health * Obituaries * Science * Climate * Weather * Sports * Business * Tech * The Upshot * The Magazine"
+      },
+      {
+        "en": "* Donald Trump * Supreme Court * Congress * Immigration * Abortion * Latest Polls",
+        "vi": "* Donald Trump * Supreme Court * Congress * Immigration * Abortion * Latest Polls"
+      },
+      {
+        "en": "* The Morning Make sense of the day’s news and ideas. * The Evening Catch up on big news, and wind down to end your day.",
+        "vi": "* The Morning Make sense of the day’s news and ideas. * The Evening Catch up on big news, and wind down to end your day."
+      },
+      {
+        "en": "* World * Africa * Americas * Asia * Australia * Canada * Europe * Middle East * Science * Climate * Weather * Health * Obituaries",
+        "vi": "* World * Africa * Americas * Asia * Australia * Canada * Europe * Middle East * Science * Climate * Weather * Health * Obituaries"
+      },
+      {
+        "en": "* Middle East Crisis * Russia-Ukraine War * China International Relations * The Global Profile * Leer en Español",
+        "vi": "* Middle East Crisis * Russia-Ukraine War * China International Relations * The Global Profile * Leer en Español"
+      },
+      {
+        "en": "* The World A guide to understanding the news, made for readers around the globe.",
+        "vi": "* The World A guide to understanding the news, made for readers around the globe."
+      },
+      {
+        "en": "* Your Places: Global Update The latest news for any part of the world you select. * Canada Letter Backstories and analysis from our Canadian correspondents.",
+        "vi": "* Your Places: Global Update The latest news for any part of the world you select. * Canada Letter Backstories and analysis from our Canadian correspondents."
+      },
+      {
+        "en": "* Business * Tech * Economy * Media * Finance and Markets * DealBook * Personal Tech * Energy Transition * Your Money",
+        "vi": "* Business * Tech * Economy * Media * Finance and Markets * DealBook * Personal Tech * Energy Transition * Your Money"
+      },
+      {
+        "en": "* DealBook The most crucial business and policy news you need to know. * On Tech Our best tech reporting from the week.",
+        "vi": "* DealBook The most crucial business and policy news you need to know. * On Tech Our best tech reporting from the week."
+      },
+      {
+        "en": "* Hard Fork Our tech journalists help you make sense of the rapidly changing tech world.",
+        "vi": "* Hard Fork Our tech journalists help you make sense of the rapidly changing tech world."
+      },
+      {
+        "en": "* Today's Arts * Book Review * Best Sellers * Dance * Movies * Music * Television * Theater * Pop Culture * T Magazine * Visual Arts",
+        "vi": "* Today's Arts * Book Review * Best Sellers * Dance * Movies * Music * Television * Theater * Pop Culture * T Magazine * Visual Arts"
+      },
+      {
+        "en": "* 100 Best Movies of the 21st Century * Critic’s Picks * What to Read * What to Watch * What to Listen To * 5 Minutes to Make You Love Music",
+        "vi": "* 100 Best Movies of the 21st Century * Critic’s Picks * What to Read * What to Watch * What to Listen To * 5 Minutes to Make You Love Music"
+      },
+      {
+        "en": "* Books Reviews, news and features to help you find your next read. * Watching Streaming TV and movie recommendations.",
+        "vi": "* Books Reviews, news and features to help you find your next read. * Watching Streaming TV and movie recommendations."
+      },
+      {
+        "en": "* Book Review The podcast that takes you inside the literary world. * Popcast Pop music news, new songs and albums, and artists of note.",
+        "vi": "* Book Review The podcast that takes you inside the literary world. * Popcast Pop music news, new songs and albums, and artists of note."
+      },
+      {
+        "en": "* All Lifestyle * Well * Travel * Style * Real Estate * Food * Love * Your Money * Personal Tech * T Magazine",
+        "vi": "* All Lifestyle * Well * Travel * Style * Real Estate * Food * Love * Your Money * Personal Tech * T Magazine"
+      },
+      {
+        "en": "* 36 Hours * Ask Well * The Hunt * Modern Love * Where to Eat * Vows * Social Q’s * The Ethicist * Ask the Therapist",
+        "vi": "* 36 Hours * Ask Well * The Hunt * Modern Love * Where to Eat * Vows * Social Q’s * The Ethicist * Ask the Therapist"
+      },
+      {
+        "en": "* The Weekender Unwind with stories about culture and the way we live. * Well Essential news and guidance to live your healthiest life.",
+        "vi": "* The Weekender Unwind with stories about culture and the way we live. * Well Essential news and guidance to live your healthiest life."
+      },
+      {
+        "en": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens",
+        "vi": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens"
+      },
+      {
+        "en": "* Interesting Times Mapping the new world order through interviews and conversations. * The Opinions You've heard the news, here's what to make of it. * The Ezra Klein Show Discussions of ideas that matter, plus book recommendations.",
+        "vi": "* Interesting Times Mapping the new world order through interviews and conversations. * The Opinions You've heard the news, here's what to make of it. * The Ezra Klein Show Discussions of ideas that matter, plus book recommendations."
+      },
+      {
+        "en": "* Today's Videos * U.S. * Politics * Immigration * NY Region * Science * Business * Culture * Books * Wellness * World * Africa * Americas * Asia * South Asia * Donald Trump * Middle East Crisis * Russia-Ukraine Crisis * Visual Investigations * Opinion Video",
+        "vi": "* Today's Videos * U.S. * Politics * Immigration * NY Region * Science * Business * Culture * Books * Wellness * World * Africa * Americas * Asia * South Asia * Donald Trump * Middle East Crisis * Russia-Ukraine Crisis * Visual Investigations * Opinion Video"
+      },
+      {
+        "en": "* The Headlines * The Daily * Hard Fork * The Ezra Klein Show * The Opinions * Serial Productions * The Book Review Podcast * Modern Love * Popcast * Cannonball * The Interview * The Wirecutter Show * Pablo Torre Finds Out",
+        "vi": "* The Headlines * The Daily * Hard Fork * The Ezra Klein Show * The Opinions * Serial Productions * The Book Review Podcast * Modern Love * Popcast * Cannonball * The Interview * The Wirecutter Show * Pablo Torre Finds Out"
+      },
+      {
+        "en": "* The Interview Conversations with the world’s most fascinating people. * The Headlines Your morning listen. Top stories, in 10 minutes. * The Last 12 Weeks A five-part series … on a deadline.",
+        "vi": "* The Interview Conversations with the world’s most fascinating people. * The Headlines Your morning listen. Top stories, in 10 minutes. * The Last 12 Weeks A five-part series … on a deadline."
+      },
+      {
+        "en": "* Shows Your guide to the best New York Times shows this week. * Serial Be the first to know about our new shows.",
+        "vi": "* Shows Your guide to the best New York Times shows this week. * Serial Be the first to know about our new shows."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-aljazeera-afficsourcerss",
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
