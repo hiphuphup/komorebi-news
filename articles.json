@@ -1,5 +1,77 @@
 [
   {
+    "id": "bot-npr-hinascriticism",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-29",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+    "titleEn": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+    "titleVi": "Mông Cổ phong cậu bé 11 tuổi làm lãnh đạo tinh thần mới, vấp phải sự chỉ trích của Trung Quốc",
+    "summaryVi": "Việc lựa chọn các nhà lãnh đạo trong Phật giáo Tây Tạng là một vấn đề chính trị gây nhiều tranh cãi, với một bên là Trung Quốc và một bên là Đức Đạt Lai Lạt Ma....",
+    "paragraphs": [
+      {
+        "en": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other.",
+        "vi": "Việc lựa chọn các nhà lãnh đạo trong Phật giáo Tây Tạng là một vấn đề chính trị gây nhiều tranh cãi, với một bên là Trung Quốc và một bên là Đức Đạt Lai Lạt Ma."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-29",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
+    "titleEn": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
+    "titleVi": "Brazil, Canada và Mexico lên án chung việc Mỹ tấn công Cuba",
+    "summaryVi": "Tuyên bố được nhà ngoại giao hàng đầu của mỗi nước ký, báo hiệu mối quan hệ ngày càng sâu sắc trong bối cảnh tình trạng bất ổn toàn cầu ngày càng gia tăng....",
+    "paragraphs": [
+      {
+        "en": "The statement, signed by each country's top diplomat, signals deepening ties amid growing global uncertainty.",
+        "vi": "Tuyên bố được nhà ngoại giao hàng đầu của mỗi nước ký, báo hiệu mối quan hệ ngày càng sâu sắc trong bối cảnh tình trạng bất ổn toàn cầu ngày càng gia tăng."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-29",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss",
+    "titleEn": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
+    "titleVi": "Thủ tướng Anh ‘không ủng hộ’ nhưng tránh lên án Mỹ tấn công Cuba",
+    "summaryVi": "Burnham đặt câu hỏi về bằng chứng biện minh cho cuộc tấn công của Mỹ khi Nga và Trung Quốc đứng vững với đồng minh của họ ở Havana....",
+    "paragraphs": [
+      {
+        "en": "Burnham questions evidence to justify US strike as Russia and China stand firmly with their ally in Havana.",
+        "vi": "Burnham đặt câu hỏi về bằng chứng biện minh cho cuộc tấn công của Mỹ khi Nga và Trung Quốc đứng vững với đồng minh của họ ở Havana."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-bbc-Satcampaignrss",
     "source": "BBC News",
     "sourceKey": "bbc",
