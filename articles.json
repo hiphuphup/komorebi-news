@@ -1,5 +1,305 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-29",
+    "readTime": "6 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+    "titleEn": "US strike on Havana in maps and images",
+    "titleVi": "Mỹ tấn công Havana trên bản đồ và hình ảnh",
+    "summaryVi": "Các bức ảnh và hình ảnh vệ tinh cho thấy hậu quả của cái mà Donald Trump gọi là \"cuộc tấn công chính xác\" vào một cơ sở quân sự tại xưởng đóng tàu hải quân ở th...",
+    "paragraphs": [
+      {
+        "en": "Photos and satellite images show the aftermath of what Donald Trump called a \"precision strike\" on a military facility in a naval shipyard in the Cuban capital Havana.",
+        "vi": "Các bức ảnh và hình ảnh vệ tinh cho thấy hậu quả của cái mà Donald Trump gọi là \"cuộc tấn công chính xác\" vào một cơ sở quân sự tại xưởng đóng tàu hải quân ở thủ đô Havana của Cuba."
+      },
+      {
+        "en": "US officials said the operation began at 02:00 EST (07:00 GMT) on Monday and was launched from outside Cuban airspace.",
+        "vi": "Các quan chức Mỹ cho biết hoạt động này bắt đầu lúc 02:00 EST (07:00 GMT) hôm thứ Hai và được tiến hành từ bên ngoài không phận Cuba."
+      },
+      {
+        "en": "Trump said US fighter jets had dropped 32 bombs, claiming they had all hit their intended targets.",
+        "vi": "Trump cho biết máy bay chiến đấu của Mỹ đã thả 32 quả bom và khẳng định tất cả chúng đều đánh trúng mục tiêu đã định."
+      },
+      {
+        "en": "Cuba's President Miguel Díaz-Canel said one person had been injured in the \"limited but completely unjustified\" strike.",
+        "vi": "Chủ tịch Cuba Miguel Díaz-Canel cho biết một người đã bị thương trong cuộc đình công \"có giới hạn nhưng hoàn toàn phi lý\"."
+      },
+      {
+        "en": "The air strikes took place at night to minimise the risk of casualties, according to Trump.",
+        "vi": "Theo ông Trump, các cuộc không kích diễn ra vào ban đêm để giảm thiểu nguy cơ thương vong."
+      },
+      {
+        "en": "The first photos to emerge were grainy images of smoke rising from the dockyards.",
+        "vi": "Những bức ảnh đầu tiên xuất hiện là hình ảnh khói bốc lên từ xưởng đóng tàu."
+      },
+      {
+        "en": "Photos emerging throughout the day showed significant damage to several buildings at the Port of Havana.",
+        "vi": "Những bức ảnh xuất hiện suốt cả ngày cho thấy một số tòa nhà ở Cảng Havana bị hư hại đáng kể."
+      },
+      {
+        "en": "Images of this building, close to jetties on the west sided of the docks, showed it had been almost entirely destroyed with the roof having collapsed.",
+        "vi": "Hình ảnh của tòa nhà này, gần cầu cảng ở phía tây của bến tàu, cho thấy nó gần như bị phá hủy hoàn toàn với mái nhà bị sập."
+      },
+      {
+        "en": "Photos show another, larger building in the shipyard area which appears to have been targeted by the US strikes.",
+        "vi": "Các bức ảnh cho thấy một tòa nhà khác lớn hơn trong khu vực nhà máy đóng tàu dường như đã bị Mỹ tấn công."
+      },
+      {
+        "en": "Windows had been blown out and the wall was missing from much of the top floor. Elsewhere holes could be seen in the concrete walls.",
+        "vi": "Cửa sổ đã bị thổi bay và bức tường bị mất ở phần lớn tầng trên cùng. Những lỗ hổng khác có thể được nhìn thấy trên các bức tường bê tông."
+      },
+      {
+        "en": "It is not clear is whether all the damage seen in these pictures is a direct result of the US raid.",
+        "vi": "Không rõ liệu tất cả thiệt hại nhìn thấy trong những bức ảnh này có phải là kết quả trực tiếp của cuộc đột kích của Mỹ hay không."
+      },
+      {
+        "en": "Cuban President Miguel Díaz-Canel said the US \"treacherously attacked\" a facility belonging to the Revolutionary Armed Forces' business system in a \"limited strike\" that left one person injured.",
+        "vi": "Chủ tịch Cuba Miguel Díaz-Canel cho biết Mỹ đã \"tấn công một cách nguy hiểm\" một cơ sở thuộc hệ thống kinh doanh của Lực lượng Vũ trang Cách mạng trong một \"cuộc tấn công hạn chế\" khiến một người bị thương."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-ippisenaterace",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-29",
+    "readTime": "6 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race",
+    "titleEn": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
+    "titleVi": "'Lớn hơn cuộc bầu cử của Barack Obama': Các học giả phản ánh về cuộc đua vào Thượng viện Mississippi",
+    "summaryVi": "Liên kết trợ năng * Chuyển đến nội dung chính * Phím tắt cho trình phát âm thanh...",
+    "paragraphs": [
+      {
+        "en": "Accessibility links * Skip to main content * Keyboard shortcuts for audio player",
+        "vi": "Liên kết trợ năng * Chuyển đến nội dung chính * Phím tắt cho trình phát âm thanh"
+      },
+      {
+        "en": "Close Navigation Menu * Home * NewsExpand/collapse submenu for News * National * World * Politics * Business * Health * Science * Climate * Race",
+        "vi": "Đóng Menu điều hướng * Trang chủ * Tin tứcMở rộng/thu gọn menu con cho Tin tức * Quốc gia * Thế giới * Chính trị * Kinh doanh * Sức khỏe * Khoa học * Khí hậu * Chủng tộc"
+      },
+      {
+        "en": "* CultureExpand/collapse submenu for Culture * Books * Movies * Television * Pop Culture * Food * Art & Design * Performing Arts * Life Kit * Gaming",
+        "vi": "* Văn hóaMở rộng/thu gọn menu con cho Văn hóa * Sách * Phim * Truyền hình * Văn hóa đại chúng * Ẩm thực * Nghệ thuật & Thiết kế * Nghệ thuật biểu diễn * Bộ đồ dùng cuộc sống * Chơi game"
+      },
+      {
+        "en": "* MusicExpand/collapse submenu for Music * The Best Music of 2026 * Tiny Desk * All Songs Considered * Music Features * Live Sessions",
+        "vi": "* Âm nhạcMở rộng/thu gọn menu con cho Âm nhạc * Âm nhạc hay nhất năm 2026 * Bàn nhỏ * Tất cả các bài hát được xem xét * Tính năng âm nhạc * Phiên trực tiếp"
+      },
+      {
+        "en": "Daily * Morning Edition * Weekend Edition Saturday * Weekend Edition Sunday * All Things Considered * Up First * Here & Now * NPR Politics Podcast",
+        "vi": "Hàng ngày * Phiên bản buổi sáng * Phiên bản cuối tuần Thứ bảy * Phiên bản cuối tuần Chủ nhật * Tất cả những điều được xem xét * Lên đầu tiên * Tại đây & Bây giờ * Podcast Chính trị NPR"
+      },
+      {
+        "en": "Featured * Wait Wait...Don't Tell Me! * Fresh Air * Wild Card with Rachel Martin * It's Been a Minute * Machine Gods",
+        "vi": "Nổi bật * Đợi đã Đợi đã...Đừng nói với tôi! * Không khí trong lành * Wild Card với Rachel Martin * Đã một phút trôi qua * Thần máy"
+      },
+      {
+        "en": "* [](https://www.npr.org/music/) * The Best Music of 2026 * Tiny Desk * All Songs Considered * Music Features * Live Sessions",
+        "vi": "* [](https://www.npr.org/music/) * Âm nhạc hay nhất năm 2026 * Bàn nhỏ * Tất cả các bài hát được xem xét * Tính năng âm nhạc * Phiên trực tiếp"
+      },
+      {
+        "en": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate raceScholars and Mississippi natives Eddie Glaude Jr. and Kiese Laymon weigh in on the election of Scott Colom, the state's first Black U.S. senator in nearly 150 years. _Originally broadcast Nov. 2026._",
+        "vi": "'Lớn hơn cuộc bầu cử của Barack Obama': Các học giả suy ngẫm về cuộc đua vào Thượng viện Mississippi Các học giả và người bản xứ Mississippi Eddie Glaude Jr. và Kiese Laymon cân nhắc về cuộc bầu cử của Scott Colom, thượng nghị sĩ Hoa Kỳ da đen đầu tiên của bang sau gần 150 năm. _Phát sóng lần đầu vào tháng 11 năm 2026._"
+      },
+      {
+        "en": "[](https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race)",
+        "vi": "[](https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race)"
+      },
+      {
+        "en": "Scott Colom is now this Southern state's first Black U.S. senator in nearly 150 years. Scholars and Mississippi natives Eddie Glaude Jr. and Kiese Laymon discuss the historic significance of his victory. _Originally broadcast Nov. 19, 2026._",
+        "vi": "Scott Colom hiện là thượng nghị sĩ Hoa Kỳ da đen đầu tiên của bang miền Nam này sau gần 150 năm. Các học giả và người bản xứ Mississippi là Eddie Glaude Jr. và Kiese Laymon thảo luận về ý nghĩa lịch sử chiến thắng của ông. _Phát sóng lần đầu vào ngày 19 tháng 11 năm 2026._"
+      },
+      {
+        "en": "NPR does not offer or accept money for coverage or interviews. Anyone who makes such an offer or request is not an NPR employee and does not represent NPR.",
+        "vi": "NPR không cung cấp hoặc nhận tiền cho việc đưa tin hoặc phỏng vấn. Bất kỳ ai đưa ra đề nghị hoặc yêu cầu như vậy đều không phải là nhân viên NPR và không đại diện cho NPR."
+      },
+      {
+        "en": "* Newsletters * Facebook * Instagram * Press * Public Editor * Corrections * Transcripts * Contact & Help",
+        "vi": "* Bản tin * Facebook * Instagram * Báo chí * Biên tập viên công khai * Chỉnh sửa * Bản ghi chép * Liên hệ & Trợ giúp"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-29",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news-analysis/2026/12/29/rival-leaders-manoeuvre-for-power-as-libya-unity-talks-falter?traffic_source=rss",
+    "titleEn": "Rival leaders manoeuvre for power as Libya unity talks falter",
+    "titleVi": "Các nhà lãnh đạo đối thủ tranh giành quyền lực khi các cuộc đàm phán thống nhất Libya chùn bước",
+    "summaryVi": "Các nhà phân tích cho rằng Thủ tướng Dbeibah và tư lệnh quân đội miền Đông Saddam Haftar đang hành động để củng cố quyền lực của chính họ....",
+    "paragraphs": [
+      {
+        "en": "Analysts say PM Dbeibah and eastern military chief Saddam Haftar are acting to strengthen their own power.",
+        "vi": "Các nhà phân tích cho rằng Thủ tướng Dbeibah và tư lệnh quân đội miền Đông Saddam Haftar đang hành động để củng cố quyền lực của chính họ."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-29",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
+    "titleEn": "Finland boosts air defences after shooting down Russian missile",
+    "titleVi": "Phần Lan tăng cường phòng không sau khi bắn hạ tên lửa Nga",
+    "summaryVi": "Thành viên NATO Phần Lan mua radar phát hiện máy bay không người lái tiên tiến trị giá 85 triệu USD sau khi đánh chặn tên lửa Nga....",
+    "paragraphs": [
+      {
+        "en": "NATO member Finland buys $85m advanced drone detection radar after intercepting Russian missile.",
+        "vi": "Thành viên NATO Phần Lan mua radar phát hiện máy bay không người lái tiên tiến trị giá 85 triệu USD sau khi đánh chặn tên lửa Nga."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-ikesoncubahtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-29",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/video/us/100000011368192/why-trump-ordered-strikes-on-cuba.html",
+    "titleEn": "Why Trump Ordered Strikes on Cuba",
+    "titleVi": "Tại sao Trump ra lệnh tấn công Cuba",
+    "summaryVi": "Nhật ký trong[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboardin...",
+    "paragraphs": [
+      {
+        "en": "Log in[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3FcampaignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252Fvideo%252Fus%252F100000011368192%252Fwhy-trump-ordered-strikes-on-cuba.html&asset=masthead)",
+        "vi": "Nhật ký trong[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3Fca mpaignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252Fvideo%252Fus%252F100000011368192%252Fwhy-trump-ordered-strikes-on-cuba.html&asset=masthead)"
+      },
+      {
+        "en": "* U.S. * Politics * New York * California * Education * Health * Obituaries * Science * Climate * Weather * Sports * Business * Tech * The Upshot * The Magazine",
+        "vi": "* Hoa Kỳ * Chính trị * New York * California * Giáo dục * Y tế * Cáo phó * Khoa học * Khí hậu * Thời tiết * Thể thao * Kinh doanh * Công nghệ * Kết quả cuối cùng * Tạp chí"
+      },
+      {
+        "en": "* Donald Trump * Supreme Court * Congress * Immigration * Abortion * Latest Polls",
+        "vi": "* Donald Trump * Tòa án tối cao * Quốc hội * Nhập cư * Phá thai * Cuộc thăm dò mới nhất"
+      },
+      {
+        "en": "* The Morning Make sense of the day’s news and ideas. * The Evening Catch up on big news, and wind down to end your day.",
+        "vi": "* Buổi sáng Tìm hiểu tin tức và ý tưởng trong ngày. * Buổi tối Cập nhật những tin tức quan trọng và thư giãn để kết thúc một ngày của bạn."
+      },
+      {
+        "en": "* World * Africa * Americas * Asia * Australia * Canada * Europe * Middle East * Science * Climate * Weather * Health * Obituaries",
+        "vi": "* Thế giới * Châu Phi * Châu Mỹ * Châu Á * Úc * Canada * Châu Âu * Trung Đông * Khoa học * Khí hậu * Thời tiết * Sức khỏe * Cáo phó"
+      },
+      {
+        "en": "* Middle East Crisis * Russia-Ukraine War * China International Relations * The Global Profile * Leer en Español",
+        "vi": "* Khủng hoảng Trung Đông * Chiến tranh Nga-Ukraine * Quan hệ quốc tế Trung Quốc * Hồ sơ toàn cầu * Leer en Español"
+      },
+      {
+        "en": "* The World A guide to understanding the news, made for readers around the globe.",
+        "vi": "* Thế giới Hướng dẫn hiểu tin tức, dành cho độc giả trên toàn cầu."
+      },
+      {
+        "en": "* Your Places: Global Update The latest news for any part of the world you select. * Canada Letter Backstories and analysis from our Canadian correspondents.",
+        "vi": "* Địa điểm của bạn: Cập nhật toàn cầu Tin tức mới nhất về bất kỳ nơi nào trên thế giới mà bạn chọn. * Câu chuyện và phân tích về Thư Canada từ các phóng viên Canada của chúng tôi."
+      },
+      {
+        "en": "* Business * Tech * Economy * Media * Finance and Markets * DealBook * Personal Tech * Energy Transition * Your Money",
+        "vi": "* Kinh doanh * Công nghệ * Kinh tế * Truyền thông * Tài chính và Thị trường * Sổ giao dịch * Công nghệ cá nhân * Chuyển đổi năng lượng * Tiền của bạn"
+      },
+      {
+        "en": "* DealBook The most crucial business and policy news you need to know. * On Tech Our best tech reporting from the week.",
+        "vi": "* DealBook Những tin tức chính sách và kinh doanh quan trọng nhất mà bạn cần biết. * Về công nghệ Báo cáo công nghệ tốt nhất của chúng tôi trong tuần."
+      },
+      {
+        "en": "* Hard Fork Our tech journalists help you make sense of the rapidly changing tech world.",
+        "vi": "* Hard Fork Các nhà báo công nghệ của chúng tôi giúp bạn hiểu được thế giới công nghệ đang thay đổi nhanh chóng."
+      },
+      {
+        "en": "* Today's Arts * Book Review * Best Sellers * Dance * Movies * Music * Television * Theater * Pop Culture * T Magazine * Visual Arts",
+        "vi": "* Nghệ thuật ngày nay * Đánh giá sách * Sách bán chạy nhất * Khiêu vũ * Phim * Âm nhạc * Truyền hình * Sân khấu * Văn hóa đại chúng * Tạp chí T * Nghệ thuật tạo hình"
+      },
+      {
+        "en": "* 100 Best Movies of the 21st Century * Critic’s Picks * What to Read * What to Watch * What to Listen To * 5 Minutes to Make You Love Music",
+        "vi": "* 100 Phim Hay Nhất Thế Kỷ 21 * Lựa Chọn Của Nhà Phê Bình * Đọc Gì * Xem Gì * Nghe Gì * 5 Phút Khiến Bạn Yêu Âm Nhạc"
+      },
+      {
+        "en": "* Books Reviews, news and features to help you find your next read. * Watching Streaming TV and movie recommendations.",
+        "vi": "* Đánh giá sách, tin tức và tính năng để giúp bạn tìm lần đọc tiếp theo. * Xem khuyến nghị truyền hình trực tuyến và phim."
+      },
+      {
+        "en": "* Book Review The podcast that takes you inside the literary world. * Popcast Pop music news, new songs and albums, and artists of note.",
+        "vi": "* Đánh giá sách Podcast đưa bạn vào thế giới văn học. * Tin tức nhạc Popcast Popcast, các bài hát và album mới cũng như các nghệ sĩ nổi tiếng."
+      },
+      {
+        "en": "* All Lifestyle * Well * Travel * Style * Real Estate * Food * Love * Your Money * Personal Tech * T Magazine",
+        "vi": "* Tất cả phong cách sống * Vâng * Du lịch * Phong cách * Bất động sản * Thức ăn * Tình yêu * Tiền của bạn * Công nghệ cá nhân * Tạp chí T"
+      },
+      {
+        "en": "* 36 Hours * Ask Well * The Hunt * Modern Love * Where to Eat * Vows * Social Q’s * The Ethicist * Ask the Therapist",
+        "vi": "* 36 giờ * Hỏi kỹ * Cuộc đi săn * Tình yêu hiện đại * Ăn ở đâu * Lời thề * Câu hỏi xã hội * Nhà đạo đức * Hỏi nhà trị liệu"
+      },
+      {
+        "en": "* The Weekender Unwind with stories about culture and the way we live. * Well Essential news and guidance to live your healthiest life.",
+        "vi": "* The Weekender Thư giãn với những câu chuyện về văn hóa và cách sống của chúng ta. * Tin tức và hướng dẫn cần thiết để bạn có cuộc sống khỏe mạnh nhất."
+      },
+      {
+        "en": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens",
+        "vi": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens"
+      },
+      {
+        "en": "* Interesting Times Mapping the new world order through interviews and conversations. * The Opinions You've heard the news, here's what to make of it. * The Ezra Klein Show Discussions of ideas that matter, plus book recommendations.",
+        "vi": "* Thời điểm thú vị Lập bản đồ trật tự thế giới mới thông qua các cuộc phỏng vấn và trò chuyện. * Ý kiến ​​Bạn đã nghe tin tức, đây là những gì bạn có thể hiểu. * The Ezra Klein Show Thảo luận về những ý tưởng quan trọng, cùng với các đề xuất về sách."
+      },
+      {
+        "en": "* Today's Videos * U.S. * Politics * Immigration * NY Region * Science * Business * Culture * Books * Wellness * World * Africa * Americas * Asia * South Asia * Donald Trump * Middle East Crisis * Russia-Ukraine Crisis * Visual Investigations * Opinion Video",
+        "vi": "* Video hôm nay * Hoa Kỳ * Chính trị * Nhập cư * Vùng NY * Khoa học * Kinh doanh * Văn hóa * Sách * Sức khỏe * Thế giới * Châu Phi * Châu Mỹ * Châu Á * Nam Á * Donald Trump * Khủng hoảng Trung Đông * Khủng hoảng Nga-Ukraine * Điều tra trực quan * Video ý kiến"
+      },
+      {
+        "en": "* The Headlines * The Daily * Hard Fork * The Ezra Klein Show * The Opinions * Serial Productions * The Book Review Podcast * Modern Love * Popcast * Cannonball * The Interview * The Wirecutter Show * Pablo Torre Finds Out",
+        "vi": "* Tiêu đề * Hàng ngày * Hard Fork * Buổi biểu diễn của Ezra Klein * Ý kiến ​​* Sản xuất nối tiếp * Podcast đánh giá sách * Tình yêu hiện đại * Popcast * Cannonball * Cuộc phỏng vấn * The Wirecutter Show * Pablo Torre phát hiện ra"
+      },
+      {
+        "en": "* The Interview Conversations with the world’s most fascinating people. * The Headlines Your morning listen. Top stories, in 10 minutes. * The Last 12 Weeks A five-part series … on a deadline.",
+        "vi": "* Cuộc trò chuyện phỏng vấn với những người hấp dẫn nhất thế giới. * Các Tiêu Đề Buổi sáng của bạn hãy lắng nghe. Những câu chuyện hàng đầu, trong 10 phút. * 12 Tuần Qua Một loạt bài gồm năm phần… có thời hạn."
+      },
+      {
+        "en": "* Shows Your guide to the best New York Times shows this week. * Serial Be the first to know about our new shows.",
+        "vi": "* Hiển thị hướng dẫn của bạn về các chương trình hay nhất của New York Times trong tuần này. * Serial Hãy là người đầu tiên biết về các chương trình mới của chúng tôi."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-aljazeera-afficsourcerss",
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
