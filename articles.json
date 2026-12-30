@@ -1,5 +1,121 @@
 [
   {
+    "id": "bot-npr-ilemiamicheers",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-30",
+    "readTime": "6 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+    "titleEn": "UN Condemns U.S. Strikes while Miami cheers",
+    "titleVi": "LHQ lên án các cuộc đình công của Mỹ trong khi Miami cổ vũ",
+    "summaryVi": "Liên kết trợ năng * Chuyển đến nội dung chính * Phím tắt cho trình phát âm thanh...",
+    "paragraphs": [
+      {
+        "en": "Accessibility links * Skip to main content * Keyboard shortcuts for audio player",
+        "vi": "Liên kết trợ năng * Chuyển đến nội dung chính * Phím tắt cho trình phát âm thanh"
+      },
+      {
+        "en": "Close Navigation Menu * Home * NewsExpand/collapse submenu for News * National * World * Politics * Business * Health * Science * Climate * Race",
+        "vi": "Đóng Menu điều hướng * Trang chủ * Tin tứcMở rộng/thu gọn menu con cho Tin tức * Quốc gia * Thế giới * Chính trị * Kinh doanh * Sức khỏe * Khoa học * Khí hậu * Chủng tộc"
+      },
+      {
+        "en": "* CultureExpand/collapse submenu for Culture * Books * Movies * Television * Pop Culture * Food * Art & Design * Performing Arts * Life Kit * Gaming",
+        "vi": "* Văn hóaMở rộng/thu gọn menu con cho Văn hóa * Sách * Phim * Truyền hình * Văn hóa đại chúng * Ẩm thực * Nghệ thuật & Thiết kế * Nghệ thuật biểu diễn * Bộ đồ dùng cuộc sống * Chơi game"
+      },
+      {
+        "en": "* MusicExpand/collapse submenu for Music * The Best Music of 2026 * Tiny Desk * All Songs Considered * Music Features * Live Sessions",
+        "vi": "* Âm nhạcMở rộng/thu gọn menu con cho Âm nhạc * Âm nhạc hay nhất năm 2026 * Bàn nhỏ * Tất cả các bài hát được xem xét * Tính năng âm nhạc * Phiên trực tiếp"
+      },
+      {
+        "en": "Daily * Morning Edition * Weekend Edition Saturday * Weekend Edition Sunday * All Things Considered * Up First * Here & Now * NPR Politics Podcast",
+        "vi": "Hàng ngày * Phiên bản buổi sáng * Phiên bản cuối tuần Thứ bảy * Phiên bản cuối tuần Chủ nhật * Tất cả những điều được xem xét * Lên đầu tiên * Tại đây & Bây giờ * Podcast Chính trị NPR"
+      },
+      {
+        "en": "Featured * Wait Wait...Don't Tell Me! * Fresh Air * Wild Card with Rachel Martin * It's Been a Minute * Machine Gods",
+        "vi": "Nổi bật * Đợi đã Đợi đã...Đừng nói với tôi! * Không khí trong lành * Wild Card với Rachel Martin * Đã một phút trôi qua * Thần máy"
+      },
+      {
+        "en": "* [](https://www.npr.org/music/) * The Best Music of 2026 * Tiny Desk * All Songs Considered * Music Features * Live Sessions",
+        "vi": "* [](https://www.npr.org/music/) * Âm nhạc hay nhất năm 2026 * Bàn nhỏ * Tất cả các bài hát được xem xét * Tính năng âm nhạc * Phiên trực tiếp"
+      },
+      {
+        "en": "UN Condemns U.S. Strikes while Miami cheersInternational criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.",
+        "vi": "LHQ lên án các cuộc đình công của Mỹ trong khi cổ vũ Miami Sự chỉ trích quốc tế về các cuộc đình công của Mỹ nhằm vào Cuba ngày càng gia tăng, trong khi phản ứng từ Havana và Miami phản ánh những quan điểm khác nhau rõ ràng về hành động của Washington."
+      },
+      {
+        "en": "[](https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers)",
+        "vi": "[](https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers)"
+      },
+      {
+        "en": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.",
+        "vi": "Sự chỉ trích quốc tế về các cuộc tấn công của Mỹ vào Cuba ngày càng gia tăng, trong khi phản ứng từ Havana và Miami phản ánh những quan điểm khác biệt rõ rệt về hành động của Washington."
+      },
+      {
+        "en": "NPR does not offer or accept money for coverage or interviews. Anyone who makes such an offer or request is not an NPR employee and does not represent NPR.",
+        "vi": "NPR không cung cấp hoặc nhận tiền cho việc đưa tin hoặc phỏng vấn. Bất kỳ ai đưa ra đề nghị hoặc yêu cầu như vậy đều không phải là nhân viên NPR và không đại diện cho NPR."
+      },
+      {
+        "en": "* Newsletters * Facebook * Instagram * Press * Public Editor * Corrections * Transcripts * Contact & Help",
+        "vi": "* Bản tin * Facebook * Instagram * Báo chí * Biên tập viên công khai * Chỉnh sửa * Bản ghi chép * Liên hệ & Trợ giúp"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-30",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
+    "titleEn": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+    "titleVi": "Người Ả Rập Mahamid chạy trốn khỏi Niger làm gia tăng căng thẳng dọc biên giới Nigeria",
+    "summaryVi": "Cư dân biên giới cân nhắc mối lo ngại về an ninh trước mối quan hệ gia đình và sinh kế....",
+    "paragraphs": [
+      {
+        "en": "Border residents weigh security concerns against family ties and livelihoods.",
+        "vi": "Cư dân biên giới cân nhắc mối lo ngại về an ninh trước mối quan hệ gia đình và sinh kế."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-30",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+    "titleEn": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+    "titleVi": "Trực tiếp chiến tranh Iran: Trump nói Tehran 'tuyệt vọng' về thỏa thuận; Giao tranh Yemen diễn ra ác liệt",
+    "summaryVi": "Tổng thống Mỹ nói rằng Iran 'kiềm chế' trước các mối đe dọa 'trả thù' của đảng Dân chủ sau khi đảng này chiếm Quốc hội vào ngày 3 tháng 1....",
+    "paragraphs": [
+      {
+        "en": "US president says Iran 'holding out' over Democratic 'retribution' threats once the party takes Congress on January 3.",
+        "vi": "Tổng thống Mỹ nói rằng Iran 'kiềm chế' trước các mối đe dọa 'trả thù' của đảng Dân chủ sau khi đảng này chiếm Quốc hội vào ngày 3 tháng 1."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-bbc-Satcampaignrss",
     "source": "BBC News",
     "sourceKey": "bbc",
