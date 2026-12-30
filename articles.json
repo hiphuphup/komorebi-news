@@ -1,5 +1,287 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "economy",
+      "tech"
+    ],
+    "date": "2026-12-30",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Cuba backlash puts distance between US and European allies",
+    "titleVi": "Phản ứng dữ dội của Cuba tạo khoảng cách giữa Mỹ và các đồng minh châu Âu",
+    "summaryVi": "* Trang chủ * Tin tức * Thể thao * Kinh doanh * Công nghệ * Sức khỏe * Văn hóa * Nghệ thuật * Du lịch * Trái đất * Âm thanh * Video * Trực tiếp * Phim tài liệu...",
+    "paragraphs": [
+      {
+        "en": "* Home * News * Sport * Business * Technology * Health * Culture * Arts * Travel * Earth * Audio * Video * Live * Documentaries",
+        "vi": "* Trang chủ * Tin tức * Thể thao * Kinh doanh * Công nghệ * Sức khỏe * Văn hóa * Nghệ thuật * Du lịch * Trái đất * Âm thanh * Video * Trực tiếp * Phim tài liệu"
+      },
+      {
+        "en": "At an emergency meeting at the United Nations Security Council, Donald Trump faced backlash by its allies and others, over US strikes on Cuba.",
+        "vi": "Tại cuộc họp khẩn cấp tại Hội đồng Bảo an Liên Hợp Quốc, Donald Trump đã phải đối mặt với phản ứng dữ dội của các đồng minh và những người khác về các cuộc tấn công của Mỹ vào Cuba."
+      },
+      {
+        "en": "Russia and China, who called the meeting, both condemned the attack, saying the US had violated international law, and the strikes were a flagrant violation.",
+        "vi": "Nga và Trung Quốc, những người triệu tập cuộc họp, đều lên án vụ tấn công, nói rằng Mỹ đã vi phạm luật pháp quốc tế và các cuộc đình công là một sự vi phạm trắng trợn."
+      },
+      {
+        "en": "Representatives from the UK and France were also critical, echoing Andy Burnham and Emmanuel Macron's position on the strikes.",
+        "vi": "Các đại diện của Anh và Pháp cũng chỉ trích, lặp lại quan điểm của Andy Burnham và Emmanuel Macron về các cuộc đình công."
+      },
+      {
+        "en": "US envoy Mike Waltz said the strikes were necessary and intended to protect US territory and international shipping lanes.",
+        "vi": "Đặc phái viên Mỹ Mike Waltz cho biết các cuộc đình công là cần thiết và nhằm bảo vệ lãnh thổ Mỹ cũng như các tuyến đường vận chuyển quốc tế."
+      },
+      {
+        "en": "The BBC's Tom Bateman explains why the backlash on display at the UN meeting is putting distance between US and its European allies.",
+        "vi": "Phóng viên Tom Bateman của BBC giải thích tại sao phản ứng dữ dội được thể hiện tại cuộc họp của Liên Hợp Quốc đang tạo khoảng cách giữa Mỹ và các đồng minh châu Âu."
+      },
+      {
+        "en": "## 'There has to be change' and 'They want to destroy us' - How people in Cuba feel after US strikes",
+        "vi": "## 'Phải có sự thay đổi' và 'Họ muốn tiêu diệt chúng tôi' - Người dân Cuba cảm thấy thế nào sau cuộc đình công của Mỹ"
+      },
+      {
+        "en": "## 'It's the beginning of the end' - Miami Cubans celebrate US strikes in Cuba",
+        "vi": "## 'Đó là sự khởi đầu của sự kết thúc' - Người dân Miami Cuba ăn mừng cuộc đình công của Mỹ ở Cuba"
+      },
+      {
+        "en": "## Hawaii volcano breaks record with 59th eruption since 2024 Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours. US & Canada",
+        "vi": "## Núi lửa Hawaii phá kỷ lục với lần phun trào thứ 59 kể từ năm 2024 Núi lửa Kilauea trên Đảo Lớn của Hawaii phun trào lần thứ 59 kể từ năm 2024 vào ngày 28 tháng 12. Các vòi phun dung nham kéo dài khoảng hai giờ. Mỹ và Canada"
+      },
+      {
+        "en": "## Rare pygmy hippo born at Virginia zoo days before Christmas Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December. US & Canada",
+        "vi": "## Hà mã lùn quý hiếm được sinh ra tại vườn thú Virginia vài ngày trước Giáng sinh Những con hà mã lùn có nguy cơ tuyệt chủng Iris và Corwin đã chào đón một chú bê con tại Vườn thú Metro Richmond vào ngày 21 tháng 12. Mỹ và Canada"
+      },
+      {
+        "en": "## Where's Santa? Trump answers kids' calls to Norad tracker The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa. US & Canada",
+        "vi": "## Ông già Noel ở đâu? Trump trả lời các cuộc gọi của trẻ em đến thiết bị theo dõi Norad Truyền thống của Norad bắt đầu từ 71 năm trước khi một đứa trẻ vô tình gọi đến đường dây nóng quân sự sau khi nhìn thấy một quảng cáo in sai về ông già Noel trong một cửa hàng bách hóa. Mỹ và Canada"
+      },
+      {
+        "en": "## Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair The spacewalk meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says. US & Canada",
+        "vi": "## Phi hành đoàn đi bộ ngoài không gian đêm Giáng sinh gặp phải 'sự cố lặp đi lặp lại' trong quá trình sửa chữa khẩn cấp. Chuyến đi bộ ngoài không gian nhằm thay thế một máy bơm bị lỗi trên Trạm vũ trụ quốc tế (ISS) đã bị trật bánh do một đầu nối \"kỹ xảo\", Nasa cho biết. Mỹ và Canada"
+      },
+      {
+        "en": "## Why talk of US military action against Cuba is growing BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying. US & Canada",
+        "vi": "## Tại sao ngày càng nhiều người nói về hành động quân sự của Hoa Kỳ chống lại Cuba Ione Wells của BBC giải thích ba lý do tại sao những đồn đoán về khả năng hành động quân sự của Hoa Kỳ chống lại Cuba đang ngày càng gia tăng. Mỹ và Canada"
+      },
+      {
+        "en": "## The complicated politics of Clint Eastwood The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics. US & Canada",
+        "vi": "## Chính trị phức tạp của Clint Eastwood Nada Tawfik của BBC xem xét di sản chính trị của nam diễn viên và sự chia rẽ giữa tính cách trên màn ảnh và chính trị cá nhân của anh ta. Mỹ và Canada"
+      },
+      {
+        "en": "## Inside Trump's $25m deal to buy American Red Cross building The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving. US & Canada",
+        "vi": "## Bên trong thỏa thuận trị giá 25 triệu USD của Trump để mua tòa nhà Hội Chữ thập đỏ Hoa Kỳ Chính quyền Trump đã đồng ý bán trụ sở Hội Chữ thập đỏ Hoa Kỳ lịch sử ở Washington cho quỹ thư viện tổng thống Trump. Phóng viên BBC Daniel Bush giải thích điều này có ý nghĩa gì và sự phản kháng mà Trump đang nhận được. Mỹ và Canada"
+      },
+      {
+        "en": "## SpaceX makes historic double catch of Starship rocket The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered. US & Canada",
+        "vi": "## SpaceX thực hiện cú bắt kép lịch sử của tên lửa Starship Việc bắt được tầng trên của Chuyến bay Starship 16 đánh dấu lần đầu tiên cả hai giai đoạn của một tên lửa quỹ đạo được thu hồi. Mỹ và Canada"
+      },
+      {
+        "en": "## Severe storm to cause major holiday disruption in the US Heavy rain, snowfall and flash flooding are all likely as the storm pushes east across the United States states during the Christmas travel period. US & Canada",
+        "vi": "## Bão nghiêm trọng gây gián đoạn kỳ nghỉ lớn ở Mỹ Mưa lớn, tuyết rơi và lũ quét đều có thể xảy ra khi bão di chuyển về phía đông trên khắp các bang của Mỹ trong thời gian du lịch Giáng sinh. Mỹ và Canada"
+      },
+      {
+        "en": "## SpaceX successfully catches booster after Starship rocket launch The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad. US & Canada",
+        "vi": "## SpaceX bắt thành công tên lửa đẩy sau vụ phóng tên lửa Starship. Vụ phóng diễn ra một ngày sau khi nó bị hoãn vào Chủ nhật do rò rỉ chất đẩy ở bệ phóng. Mỹ và Canada"
+      },
+      {
+        "en": "## Winter storm threatens holiday travel in US After Washington state was hit by a snowstorm over the weekend, the winter weather is expected to move eastward hitting parts of the Midwest and East Coast of the United States. US & Canada",
+        "vi": "## Bão mùa đông đe dọa hoạt động du lịch trong kỳ nghỉ ở Mỹ Sau khi bang Washington hứng chịu một trận bão tuyết cuối tuần qua, thời tiết mùa đông dự kiến ​​sẽ di chuyển về phía đông, ảnh hưởng đến các vùng Trung Tây và Bờ biển phía Đông Hoa Kỳ. Mỹ và Canada"
+      },
+      {
+        "en": "## Watch: A look back at Frankie Valli's life and biggest hits The Four Seasons frontman and inspiration by the Jersey Boys has died aged 92. US & Canada",
+        "vi": "## Watch: Nhìn lại cuộc đời và những hit lớn nhất của Frankie Valli Người đứng đầu Four Seasons và nguồn cảm hứng của Jersey Boys đã qua đời ở tuổi 92. Hoa Kỳ & Canada"
+      },
+      {
+        "en": "## Storm to cause 'problems with Christmas travel' in the US BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US. US & Canada",
+        "vi": "## Bão gây ra 'vấn đề với du lịch Giáng sinh' ở Mỹ Người dẫn chương trình thời tiết của BBC Tomasz Schafernaker giải thích những gì sẽ xảy ra trước kỳ nghỉ lễ Giáng sinh ở Mỹ. Mỹ và Canada"
+      },
+      {
+        "en": "## Emotional testimony and an apology: Inside Luigi Mangione’s sentencing Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024. US & Canada",
+        "vi": "## Lời khai đầy cảm xúc và lời xin lỗi: Bên trong bản án của Luigi Mangione Luigi Mangione bị kết án hơn 35 năm tù sau khi thừa nhận giết ông chủ y tế Brian Thompson ở New York vào năm 2024. Mỹ & Canada"
+      },
+      {
+        "en": "## Pushback and finger-pointing: Inside Lutnick’s hearing on Nvidia chip smuggling The BBC's Ione Wells breaks down the US Commerce Secretary's day on Capitol Hill after testifying in front of the Senate on chip smuggling to China. US & Canada",
+        "vi": "## Phản kháng và chỉ tay: Bên trong phiên điều trần của Lutnick về buôn lậu chip Nvidia Ione Wells của BBC phá vỡ ngày của Bộ trưởng Thương mại Hoa Kỳ tại Capitol Hill sau khi làm chứng trước Thượng viện về việc buôn lậu chip sang Trung Quốc. Mỹ và Canada"
+      },
+      {
+        "en": "## Watch: Why is the US population growing at its lowest rate in history? The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future. US & Canada",
+        "vi": "## Watch: Tại sao dân số Mỹ lại tăng ở mức thấp nhất trong lịch sử? Phóng viên Stephanie Hegarty của BBC xem xét các yếu tố đằng sau xu hướng giảm giá và ý nghĩa của nó đối với tương lai. Mỹ và Canada"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics",
+      "environment"
+    ],
+    "date": "2026-12-30",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+    "titleEn": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+    "titleVi": "Houthis của Yemen tuyên bố tấn công vào các cơ sở năng lượng của Saudi, cảnh báo các cảng Biển Đỏ",
+    "summaryVi": "Liên minh do Saudi dẫn đầu cho biết họ đã nhắm mục tiêu vào các xưởng sản xuất tên lửa đạn đạo và máy bay không người lái của Houthi bên trong Yemen....",
+    "paragraphs": [
+      {
+        "en": "Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen.",
+        "vi": "Liên minh do Saudi dẫn đầu cho biết họ đã nhắm mục tiêu vào các xưởng sản xuất tên lửa đạn đạo và máy bay không người lái của Houthi bên trong Yemen."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-30",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
+    "titleEn": "Nigerian presidential candidate pledges to restore fuel subsidies",
+    "titleVi": "Ứng cử viên tổng thống Nigeria cam kết khôi phục trợ cấp nhiên liệu",
+    "summaryVi": "Atiku Abubakar, 80 tuổi, ủng hộ thuế đơn giản hơn, cảnh sát tiểu bang và an ninh chặt chẽ hơn trước cuộc bầu cử ở Nigeria....",
+    "paragraphs": [
+      {
+        "en": "Atiku Abubakar, 80, backs simpler taxes, state police and tougher security ahead of Nigeria's election.",
+        "vi": "Atiku Abubakar, 80 tuổi, ủng hộ thuế đơn giản hơn, cảnh sát tiểu bang và an ninh chặt chẽ hơn trước cuộc bầu cử ở Nigeria."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-inaaichipshtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "tech"
+    ],
+    "date": "2026-12-30",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+    "titleEn": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+    "titleVi": "Megaspeed trở thành cầu nối đưa chip Nvidia tới Trung Quốc như thế nào",
+    "summaryVi": "* Tốc độ cực đại * A.I. Chủng tộc * Ảnh hưởng của Nhà Trắng * Jensen Huang * Dòng thời gian * Bạn có mẹo?...",
+    "paragraphs": [
+      {
+        "en": "* Megaspeed * A.I. Race * White House Influence * Jensen Huang * Timeline * Have a Tip?",
+        "vi": "* Tốc độ cực đại * A.I. Chủng tộc * Ảnh hưởng của Nhà Trắng * Jensen Huang * Dòng thời gian * Bạn có mẹo?"
+      },
+      {
+        "en": "[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3FcampaignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F29%252Ftechnology%252Fnvidia-jensen-huang-megaspeed-china-ai-chips.html&asset=masthead)",
+        "vi": "[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3FcampaignI d%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F29%252Ftechnology%252Fnvidia-jensen-huang-megaspeed-china-ai-chips.html&asset=masthead)"
+      },
+      {
+        "en": "* U.S. * Politics * New York * California * Education * Health * Obituaries * Science * Climate * Weather * Sports * Business * Tech * The Upshot * The Magazine",
+        "vi": "* Hoa Kỳ * Chính trị * New York * California * Giáo dục * Y tế * Cáo phó * Khoa học * Khí hậu * Thời tiết * Thể thao * Kinh doanh * Công nghệ * Kết quả cuối cùng * Tạp chí"
+      },
+      {
+        "en": "* Donald Trump * Supreme Court * Congress * Immigration * Abortion * Latest Polls",
+        "vi": "* Donald Trump * Tòa án tối cao * Quốc hội * Nhập cư * Phá thai * Cuộc thăm dò mới nhất"
+      },
+      {
+        "en": "* The Morning Make sense of the day’s news and ideas. * The Evening Catch up on big news, and wind down to end your day.",
+        "vi": "* Buổi sáng Tìm hiểu tin tức và ý tưởng trong ngày. * Buổi tối Cập nhật những tin tức quan trọng và thư giãn để kết thúc một ngày của bạn."
+      },
+      {
+        "en": "* World * Africa * Americas * Asia * Australia * Canada * Europe * Middle East * Science * Climate * Weather * Health * Obituaries",
+        "vi": "* Thế giới * Châu Phi * Châu Mỹ * Châu Á * Úc * Canada * Châu Âu * Trung Đông * Khoa học * Khí hậu * Thời tiết * Sức khỏe * Cáo phó"
+      },
+      {
+        "en": "* Middle East Crisis * Russia-Ukraine War * China International Relations * The Global Profile * Leer en Español",
+        "vi": "* Khủng hoảng Trung Đông * Chiến tranh Nga-Ukraine * Quan hệ quốc tế Trung Quốc * Hồ sơ toàn cầu * Leer en Español"
+      },
+      {
+        "en": "* The World A guide to understanding the news, made for readers around the globe.",
+        "vi": "* Thế giới Hướng dẫn hiểu tin tức, dành cho độc giả trên toàn cầu."
+      },
+      {
+        "en": "* Your Places: Global Update The latest news for any part of the world you select. * Canada Letter Backstories and analysis from our Canadian correspondents.",
+        "vi": "* Địa điểm của bạn: Cập nhật toàn cầu Tin tức mới nhất về bất kỳ nơi nào trên thế giới mà bạn chọn. * Câu chuyện và phân tích về Thư Canada từ các phóng viên Canada của chúng tôi."
+      },
+      {
+        "en": "* Business * Tech * Economy * Media * Finance and Markets * DealBook * Personal Tech * Energy Transition * Your Money",
+        "vi": "* Kinh doanh * Công nghệ * Kinh tế * Truyền thông * Tài chính và Thị trường * Sổ giao dịch * Công nghệ cá nhân * Chuyển đổi năng lượng * Tiền của bạn"
+      },
+      {
+        "en": "* DealBook The most crucial business and policy news you need to know. * On Tech Our best tech reporting from the week.",
+        "vi": "* DealBook Những tin tức chính sách và kinh doanh quan trọng nhất mà bạn cần biết. * Về công nghệ Báo cáo công nghệ tốt nhất của chúng tôi trong tuần."
+      },
+      {
+        "en": "* Hard Fork Our tech journalists help you make sense of the rapidly changing tech world.",
+        "vi": "* Hard Fork Các nhà báo công nghệ của chúng tôi giúp bạn hiểu được thế giới công nghệ đang thay đổi nhanh chóng."
+      },
+      {
+        "en": "* Today's Arts * Book Review * Best Sellers * Dance * Movies * Music * Television * Theater * Pop Culture * T Magazine * Visual Arts",
+        "vi": "* Nghệ thuật ngày nay * Đánh giá sách * Sách bán chạy nhất * Khiêu vũ * Phim * Âm nhạc * Truyền hình * Sân khấu * Văn hóa đại chúng * Tạp chí T * Nghệ thuật tạo hình"
+      },
+      {
+        "en": "* 100 Best Movies of the 21st Century * Critic’s Picks * What to Read * What to Watch * What to Listen To * 5 Minutes to Make You Love Music",
+        "vi": "* 100 Phim Hay Nhất Thế Kỷ 21 * Lựa Chọn Của Nhà Phê Bình * Đọc Gì * Xem Gì * Nghe Gì * 5 Phút Khiến Bạn Yêu Âm Nhạc"
+      },
+      {
+        "en": "* Books Reviews, news and features to help you find your next read. * Watching Streaming TV and movie recommendations.",
+        "vi": "* Đánh giá sách, tin tức và tính năng để giúp bạn tìm lần đọc tiếp theo. * Xem khuyến nghị truyền hình trực tuyến và phim."
+      },
+      {
+        "en": "* Book Review The podcast that takes you inside the literary world. * Popcast Pop music news, new songs and albums, and artists of note.",
+        "vi": "* Đánh giá sách Podcast đưa bạn vào thế giới văn học. * Tin tức nhạc Popcast Popcast, các bài hát và album mới cũng như các nghệ sĩ nổi tiếng."
+      },
+      {
+        "en": "* All Lifestyle * Well * Travel * Style * Real Estate * Food * Love * Your Money * Personal Tech * T Magazine",
+        "vi": "* Tất cả phong cách sống * Vâng * Du lịch * Phong cách * Bất động sản * Thức ăn * Tình yêu * Tiền của bạn * Công nghệ cá nhân * Tạp chí T"
+      },
+      {
+        "en": "* 36 Hours * Ask Well * The Hunt * Modern Love * Where to Eat * Vows * Social Q’s * The Ethicist * Ask the Therapist",
+        "vi": "* 36 giờ * Hỏi kỹ * Cuộc đi săn * Tình yêu hiện đại * Ăn ở đâu * Lời thề * Câu hỏi xã hội * Nhà đạo đức * Hỏi nhà trị liệu"
+      },
+      {
+        "en": "* The Weekender Unwind with stories about culture and the way we live. * Well Essential news and guidance to live your healthiest life.",
+        "vi": "* The Weekender Thư giãn với những câu chuyện về văn hóa và cách sống của chúng ta. * Tin tức và hướng dẫn cần thiết để bạn có cuộc sống khỏe mạnh nhất."
+      },
+      {
+        "en": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens",
+        "vi": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens"
+      },
+      {
+        "en": "* Interesting Times Mapping the new world order through interviews and conversations. * The Opinions You've heard the news, here's what to make of it. * The Ezra Klein Show Discussions of ideas that matter, plus book recommendations.",
+        "vi": "* Thời điểm thú vị Lập bản đồ trật tự thế giới mới thông qua các cuộc phỏng vấn và trò chuyện. * Ý kiến ​​Bạn đã nghe tin tức, đây là những gì bạn có thể hiểu. * The Ezra Klein Show Thảo luận về những ý tưởng quan trọng, cùng với các đề xuất về sách."
+      },
+      {
+        "en": "* Today's Videos * U.S. * Politics * Immigration * NY Region * Science * Business * Culture * Books * Wellness * World * Africa * Americas * Asia * South Asia * Donald Trump * Middle East Crisis * Russia-Ukraine Crisis * Visual Investigations * Opinion Video",
+        "vi": "* Video hôm nay * Hoa Kỳ * Chính trị * Nhập cư * Vùng NY * Khoa học * Kinh doanh * Văn hóa * Sách * Sức khỏe * Thế giới * Châu Phi * Châu Mỹ * Châu Á * Nam Á * Donald Trump * Khủng hoảng Trung Đông * Khủng hoảng Nga-Ukraine * Điều tra trực quan * Video ý kiến"
+      },
+      {
+        "en": "* The Headlines * The Daily * Hard Fork * The Ezra Klein Show * The Opinions * Serial Productions * The Book Review Podcast * Modern Love * Popcast * Cannonball * The Interview * The Wirecutter Show * Pablo Torre Finds Out",
+        "vi": "* Tiêu đề * Hàng ngày * Hard Fork * Buổi biểu diễn của Ezra Klein * Ý kiến ​​* Sản xuất nối tiếp * Podcast đánh giá sách * Tình yêu hiện đại * Popcast * Cannonball * Cuộc phỏng vấn * The Wirecutter Show * Pablo Torre phát hiện ra"
+      },
+      {
+        "en": "* The Interview Conversations with the world’s most fascinating people. * The Headlines Your morning listen. Top stories, in 10 minutes. * The Last 12 Weeks A five-part series … on a deadline.",
+        "vi": "* Cuộc trò chuyện phỏng vấn với những người hấp dẫn nhất thế giới. * Các Tiêu Đề Buổi sáng của bạn hãy lắng nghe. Những câu chuyện hàng đầu, trong 10 phút. * 12 Tuần Qua Một loạt bài gồm năm phần… có thời hạn."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-ilemiamicheers",
     "source": "NPR News",
     "sourceKey": "npr",
