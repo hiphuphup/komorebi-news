@@ -1,5 +1,145 @@
 [
   {
+    "id": "bot-npr-extremeweather",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-30",
+    "readTime": "9 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
+    "titleEn": "California will ring in the New Year with heavy rain and snow",
+    "titleVi": "California sẽ đón năm mới với mưa lớn và tuyết rơi",
+    "summaryVi": "Một người dọn dẹp cửa hàng sau cơn bão ở San Anselmo hôm thứ Tư. Chú thích của Ethan Swope/APhide...",
+    "paragraphs": [
+      {
+        "en": "A person cleans up a shop following a storm in San Anselmo on Wednesday. Ethan Swope/APhide caption",
+        "vi": "Một người dọn dẹp cửa hàng sau cơn bão ở San Anselmo hôm thứ Tư. Chú thích của Ethan Swope/APhide"
+      },
+      {
+        "en": "_For all the latest news, follow NPR member stations,LAistandKQEDin California._",
+        "vi": "_Để biết tất cả tin tức mới nhất, hãy theo dõi các đài thành viên NPR,LAistandKQEDở California._"
+      },
+      {
+        "en": "The New Years holiday could be memorable for many in California, but not because of the festivities: a massive winter storm is pounding the state with high winds and powerful coastal surf. It began in earnest on Tuesday and is already causing heavy flooding in the San Francisco Bay area and near-record snowfall in the north, and is forecast to bring more in the coming days.",
+        "vi": "Kỳ nghỉ Năm Mới có thể đáng nhớ đối với nhiều người ở California, nhưng không phải vì những lễ hội: một cơn bão mùa đông lớn đang tấn công bang với gió lớn và sóng ven biển mạnh. Nó bắt đầu nghiêm trọng vào thứ Ba và đã gây ra lũ lụt nặng nề ở khu vực Vịnh San Francisco và lượng tuyết rơi gần kỷ lục ở phía bắc, đồng thời được dự báo sẽ còn gây ra nhiều lũ lụt hơn trong những ngày tới."
+      },
+      {
+        "en": "The National Weather Service issued severe weather warnings for much of California on Wednesday, from blizzard and winter storm warnings for the Nevada border, flood warnings for coastal areas near San Francisco, and gale warnings that extend nearly as far south as Los Angeles.",
+        "vi": "Cơ quan Thời tiết Quốc gia đã đưa ra cảnh báo thời tiết khắc nghiệt cho phần lớn California vào thứ Tư, từ cảnh báo bão tuyết và bão mùa đông cho biên giới Nevada, cảnh báo lũ lụt cho các khu vực ven biển gần San Francisco và cảnh báo gió giật kéo dài gần như về phía nam tới tận Los Angeles."
+      },
+      {
+        "en": "The weather phenomenon, known as an atmospheric river, is being driven in part by El Niño, experts say, while 2026 is likely to close as the hottest year on record in the continental U.S., according to the National Oceanic and Atmospheric Administration.",
+        "vi": "Theo Cơ quan Khí quyển và Đại dương Quốc gia, hiện tượng thời tiết, được gọi là dòng sông khí quyển, một phần là do El Niño thúc đẩy, trong khi năm 2026 có thể sẽ khép lại với tư cách là năm nóng kỷ lục ở lục địa Hoa Kỳ."
+      },
+      {
+        "en": "Posts on social media Wednesday from Marin and Sonoma counties north of San Francisco, showed video from overnight of a river of water running through the streets that picked up trash containers and other debris and inundated vehicles.",
+        "vi": "Các bài đăng trên mạng xã hội hôm thứ Tư từ các quận Marin và Sonoma phía bắc San Francisco, cho thấy video quay qua đêm về một dòng sông nước chảy qua các đường phố cuốn theo các thùng rác và các mảnh vụn khác cũng như làm ngập các phương tiện."
+      },
+      {
+        "en": "People clean a coffee shop following a storm in San Anselmo, Calif., Wednesday, Dec. 30, 2026. Ethan Swope/APhide caption",
+        "vi": "Mọi người dọn dẹp một quán cà phê sau cơn bão ở San Anselmo, California, Thứ Tư, ngày 30 tháng 12 năm 2026. Chú thích của Ethan Swope / APhide"
+      },
+      {
+        "en": "As floodwaters rose in the Bay area Tuesday night, several people were rescued but there were no reports of deaths or serious injuries.",
+        "vi": "Khi nước lũ dâng cao ở vùng Vịnh vào tối thứ Ba, một số người đã được cứu nhưng không có báo cáo về trường hợp tử vong hoặc bị thương nghiêm trọng."
+      },
+      {
+        "en": "Marin County briefly issued an evacuation order for residents near San Anselmo Creek Tuesday evening, warning of an \"immediate threat\" to life. In the town of Fairfax, police activated a flood siren and warned residents to shelter in place, while some areas were also under evacuation orders.",
+        "vi": "Quận Marin đã nhanh chóng ban hành lệnh sơ tán cho cư dân gần Lạch San Anselmo vào tối thứ Ba, cảnh báo về “mối đe dọa ngay lập tức” đối với tính mạng. Tại thị trấn Fairfax, cảnh sát đã kích hoạt còi báo lũ và cảnh báo người dân trú ẩn tại chỗ, trong khi một số khu vực cũng được lệnh sơ tán."
+      },
+      {
+        "en": "The National Weather Service reported that nearly six inches of rain had fallen in parts of Santa Cruz County overnight Tuesday to Wednesday. At San Francisco International Airport, dozens of flights were canceled and hundreds delayed as of Wednesday morning, FlightAware reports. Forecasters warned that wind gusts could reach near-hurricane force in parts of the Bay Area through Jan. 2.",
+        "vi": "Cơ quan Thời tiết Quốc gia báo cáo rằng lượng mưa gần 6 inch đã rơi ở nhiều khu vực của Quận Santa Cruz từ đêm thứ Ba đến thứ Tư. Tại sân bay quốc tế San Francisco, hàng chục chuyến bay đã bị hủy và hàng trăm chuyến bay bị hoãn tính đến sáng thứ Tư, FlightAware đưa tin. Các nhà dự báo cảnh báo rằng gió giật có thể đạt tới sức mạnh gần như bão ở các khu vực của Vùng Vịnh cho đến ngày 2 tháng Giêng."
+      },
+      {
+        "en": "Snow piles up under a mailbox after a storm on Wednesday, Dec. 30, 2026, in Truckee, Calif. Brooke Hess-Homeier/APhide caption",
+        "vi": "Tuyết chất đống dưới hộp thư sau cơn bão vào thứ Tư, ngày 30 tháng 12 năm 2026, ở Truckee, California. Brooke Hess-Homeier/APhide chú thích"
+      },
+      {
+        "en": "The highest elevations in the Sierra Nevada mountains are forecast to see snow totals of 6 to 12 feet Wednesday, according to Zack Taylor, a meteorologist at the National Weather Service. In the Eastern Sierra, an avalanche watch was issued.",
+        "vi": "Theo Zack Taylor, nhà khí tượng học tại Cơ quan Thời tiết Quốc gia, những nơi cao nhất ở vùng núi Sierra Nevada được dự báo sẽ có tổng lượng tuyết từ 6 đến 12 feet vào thứ Tư. Ở Đông Sierra, cảnh báo tuyết lở đã được ban hành."
+      },
+      {
+        "en": "\"That is a lot of snow, even for areas that are accustomed to atmospheric rivers and winter storms,\" he said. It will bring \"near zero visibility and impossible travel conditions\" to those mountain passes, he said.",
+        "vi": "Ông nói: “Tuyết rơi rất nhiều, ngay cả đối với những khu vực đã quen với khí quyển sông ngòi và bão mùa đông”. Ông nói, nó sẽ mang lại \"tầm nhìn gần như bằng không và điều kiện di chuyển bất khả thi\" cho những con đèo đó."
+      },
+      {
+        "en": "In the Lake Tahoe area, residents were stocking up in preparation for blizzard conditions, the Associated Press reports.",
+        "vi": "Hãng tin AP đưa tin, tại khu vực Lake Tahoe, người dân đang tích trữ đồ để chuẩn bị cho tình trạng bão tuyết."
+      },
+      {
+        "en": "Taylor said the amount and intensity of the rainfall could trigger mudslides and debris flows in Southern California, especially in areas with \"burn scars\" left over from annual wildfires. \"The key distinction with this is that it's a long duration system. So this is going to continue over several days. And so that will compound the impacts over time,\" he said.",
+        "vi": "Taylor cho biết lượng và cường độ mưa có thể gây ra lở đất và dòng mảnh vụn ở Nam California, đặc biệt là ở những khu vực có \"vết bỏng\" còn sót lại do cháy rừng hàng năm. Ông nói: “Điểm khác biệt chính của hệ thống này là đây là một hệ thống có thời gian dài. Vì vậy, điều này sẽ tiếp tục trong vài ngày. Và do đó, điều đó sẽ tạo ra các tác động phức tạp theo thời gian”."
+      },
+      {
+        "en": "El Niño is a driving factor, according to John Fasullo, a climate scientist with the National Center for Atmospheric Research in Boulder, Colorado. El Nino increases the amount of heat and moisture in the atmosphere, causing more evaporation in the tropics that then moves toward the U.S.",
+        "vi": "Theo John Fasullo, nhà khoa học khí hậu thuộc Trung tâm Nghiên cứu Khí quyển Quốc gia ở Boulder, Colorado, El Niño là một yếu tố thúc đẩy. El Nino làm tăng lượng nhiệt và độ ẩm trong khí quyển, gây ra sự bốc hơi nhiều hơn ở vùng nhiệt đới, sau đó di chuyển về phía Hoa Kỳ."
+      },
+      {
+        "en": "\"With the long term warming trend that we see driven by greenhouse gases, the total moisture in the atmosphere goes up and the proportion that falls as rain versus snow increases,\" he said. \"So we get more rainfall in winter than we would otherwise get.\"",
+        "vi": "Ông nói: “Với xu hướng ấm lên lâu dài mà chúng ta thấy do khí nhà kính gây ra, tổng độ ẩm trong khí quyển tăng lên và tỷ lệ giảm khi mưa so với tuyết tăng lên”. \"Vì vậy, chúng ta nhận được nhiều lượng mưa vào mùa đông hơn những gì chúng ta có thể nhận được.\""
+      },
+      {
+        "en": "Fasullo said El Niño conditions also steer some storms toward the southern half of the U.S. that would normally go to the north.",
+        "vi": "Fasullo cho biết điều kiện El Niño cũng tạo điều kiện cho một số cơn bão hướng về nửa phía nam nước Mỹ mà thông thường sẽ di chuyển về phía bắc."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-30",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
+    "titleEn": "New Ukraine peace talks possible in January, Kremlin says",
+    "titleVi": "Điện Kremlin cho biết các cuộc đàm phán hòa bình mới ở Ukraine có thể diễn ra vào tháng 1",
+    "summaryVi": "Tổng thống Vladimir Putin đã gọi điện cho Tổng thống Trump để nói với ông rằng ông muốn một giải pháp 'toàn diện' chứ không chỉ là tạm dừng....",
+    "paragraphs": [
+      {
+        "en": "President Vladimir Putin called President Trump to tell him he wants a 'comprehensive' settlement, not just a pause.",
+        "vi": "Tổng thống Vladimir Putin đã gọi điện cho Tổng thống Trump để nói với ông rằng ông muốn một giải pháp 'toàn diện' chứ không chỉ là tạm dừng."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-30",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss",
+    "titleEn": "In Lebanon’s capital, one crisis bleeds into the next",
+    "titleVi": "Tại thủ đô của Lebanon, cuộc khủng hoảng này nối tiếp cuộc khủng hoảng tiếp theo",
+    "summaryVi": "Ali Hashem đang mong có một buổi tối yên tĩnh. Sự hỗn loạn diễn ra đã làm nổi bật đất nước mà Lebanon đã trở thành....",
+    "paragraphs": [
+      {
+        "en": "Ali Hashem was hoping for a quiet evening. The chaos that unfolded highlighted the country Lebanon has turned into.",
+        "vi": "Ali Hashem đang mong có một buổi tối yên tĩnh. Sự hỗn loạn diễn ra đã làm nổi bật đất nước mà Lebanon đã trở thành."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-bbc-Satcampaignrss",
     "source": "BBC News",
     "sourceKey": "bbc",
