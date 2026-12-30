@@ -1,5 +1,309 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-30",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+    "titleVi": "Lệnh ngừng bắn 48 giờ thứ hai giữa Ukraine và Nga có hiệu lực",
+    "summaryVi": "Lệnh ngừng bắn giữa Moscow và Kiev đã có hiệu lực và sẽ kéo dài đến tối ngày 1/1....",
+    "paragraphs": [
+      {
+        "en": "A ceasefire between Moscow and Kyiv has taken effect and is due to last until the evening of 1 January.",
+        "vi": "Lệnh ngừng bắn giữa Moscow và Kiev đã có hiệu lực và sẽ kéo dài đến tối ngày 1/1."
+      },
+      {
+        "en": "The truce - which took effect at 23:00 on Wednesday (21:00 GMT) - followed a series of deadly strikes from both sides as well as Russian attacks on Ukrainian energy infrastructure.",
+        "vi": "Thỏa thuận ngừng bắn - có hiệu lực lúc 23:00 ngày thứ Tư (21:00 GMT) - diễn ra sau một loạt cuộc tấn công chết người từ cả hai phía cũng như các cuộc tấn công của Nga vào cơ sở hạ tầng năng lượng của Ukraine."
+      },
+      {
+        "en": "Eighteen people were killed, including a four-year-old child, and 40 injured in a Ukrainian drone strike on the town of Lgov in Russia's border region of Kursk, the regional governor said.",
+        "vi": "Thống đốc khu vực cho biết 18 người đã thiệt mạng, trong đó có một trẻ em 4 tuổi và 40 người bị thương trong cuộc tấn công bằng máy bay không người lái của Ukraine vào thị trấn Lgov ở khu vực biên giới Kursk của Nga."
+      },
+      {
+        "en": "A large-scale attack by Moscow overnight killed one person in Kyiv and injured several more, as well as knocking out power and water supply for thousands.",
+        "vi": "Một cuộc tấn công quy mô lớn của Moscow trong đêm đã giết chết một người ở Kiev và làm bị thương nhiều người khác, đồng thời làm mất điện và nước cho hàng ngàn người."
+      },
+      {
+        "en": "Meanwhile, the first phase of a prisoner swap which will see 1,400 prisoners exchanged over two days took place in Belarus.",
+        "vi": "Trong khi đó, giai đoạn đầu tiên của quá trình trao đổi tù nhân sẽ chứng kiến ​​1.400 tù nhân được trao đổi trong hai ngày đã diễn ra tại Belarus."
+      },
+      {
+        "en": "A total of 700 men were swapped, with more due to follow suit on Thursday. Another exchange of 500 prisoners has already been agreed for early January, Ukrainian authorities said.",
+        "vi": "Tổng cộng có 700 người đàn ông đã được trao đổi, và sẽ có thêm nhiều người nữa vào thứ Năm. Chính quyền Ukraina cho biết một cuộc trao đổi khác với 500 tù nhân đã được thống nhất vào đầu tháng 1."
+      },
+      {
+        "en": "The temporary truce is the second of three planned ceasefires over Christmas and New Year's.",
+        "vi": "Lệnh ngừng bắn tạm thời là lệnh ngừng bắn thứ hai trong ba lệnh ngừng bắn được lên kế hoạch vào dịp Giáng sinh và Năm mới."
+      },
+      {
+        "en": "A first 48-hour ceasefire took place last week on 24 and 25 December, and largely held without any major violations.",
+        "vi": "Lệnh ngừng bắn đầu tiên kéo dài 48 giờ diễn ra vào ngày 24 và 25 tháng 12 vào tuần trước và phần lớn được thực hiện mà không có bất kỳ vi phạm lớn nào."
+      },
+      {
+        "en": "However, some Ukrainians are beginning to question the benefit these ceasefires can deliver - 48 hours of relative calm bookended by days of more intense attacks.",
+        "vi": "Tuy nhiên, một số người Ukraina bắt đầu đặt câu hỏi về lợi ích mà các lệnh ngừng bắn này có thể mang lại - 48 giờ tương đối yên tĩnh bị bao phủ bởi những ngày xảy ra các cuộc tấn công dữ dội hơn."
+      },
+      {
+        "en": "\"We were in peace for Christmas\", Myroslava Terychna, 18, said, but as soon as the ceasefire finished, \"they started the bombing again\".",
+        "vi": "Myroslava Terychna, 18 tuổi, cho biết: “Chúng tôi đã yên bình trong dịp Giáng sinh”, nhưng ngay khi lệnh ngừng bắn kết thúc, “họ lại bắt đầu ném bom”."
+      },
+      {
+        "en": "\"I don't know how to hope for the best. I'm trying but it's pretty hard in this situation,\" she added.",
+        "vi": "\"Tôi không biết làm thế nào để hy vọng điều tốt nhất. Tôi đang cố gắng nhưng khá khó khăn trong hoàn cảnh này\", cô nói thêm."
+      },
+      {
+        "en": "Fedir Dovhopol, 19, told the BBC that during the last truce over Christmas, he and his girlfriend \"only had one hour of electricity\" and were not able to cook a meal in order to celebrate.",
+        "vi": "Fedir Dovhopol, 19 tuổi, nói với BBC rằng trong thời gian đình chiến cuối cùng vào dịp Giáng sinh, anh và bạn gái \"chỉ có một giờ điện\" và không thể nấu một bữa ăn để ăn mừng."
+      },
+      {
+        "en": "\"The holiday was ruined for most people and the Russians tried to ruin it as much as they could,\" he added.",
+        "vi": "Ông nói thêm: “Kỳ nghỉ đã bị hủy hoại đối với hầu hết mọi người và người Nga đã cố gắng phá hỏng nó nhiều nhất có thể”."
+      },
+      {
+        "en": "In Kyiv, the air raid alerts have felt relentless over the past day and night. Millions are enduring electricity shortages at home. Many businesses are struggling to operate, as is public transport. A short ceasefire does not bring back life as normal.",
+        "vi": "Tại Kiev, các cảnh báo về cuộc không kích liên tục diễn ra suốt ngày đêm qua. Hàng triệu người đang phải chịu đựng tình trạng thiếu điện ở nhà. Nhiều doanh nghiệp đang gặp khó khăn trong hoạt động, giao thông công cộng cũng vậy. Một lệnh ngừng bắn ngắn ngủi không mang lại cuộc sống như bình thường."
+      },
+      {
+        "en": "There may be small acts of celebration across Ukraine in the next two days, but they know it will not last.",
+        "vi": "Có thể sẽ có những hoạt động ăn mừng nhỏ trên khắp Ukraina trong hai ngày tới, nhưng họ biết nó sẽ không kéo dài."
+      },
+      {
+        "en": "In the hours preceding the temporary truce, Russian President Vladimir Putin and US President Donald Trump held a phone call - the eighth this year - and discussed holding a new round of negotiations in Abu Dhabi in January on ending the war in Ukraine.",
+        "vi": "Vài giờ trước lệnh ngừng bắn tạm thời, Tổng thống Nga Vladimir Putin và Tổng thống Mỹ Donald Trump đã có cuộc điện đàm - lần thứ tám trong năm nay - và thảo luận về việc tổ chức một vòng đàm phán mới tại Abu Dhabi vào tháng 1 về việc chấm dứt chiến tranh ở Ukraine."
+      },
+      {
+        "en": "Putin praised Trump's \"personal efforts\" to resolve the conflict in Ukraine and US involvement in arranging ceasefires over the festive period, Kremlin aide Yury Ushakov said.",
+        "vi": "Trợ lý Điện Kremlin Yury Ushakov cho biết ông Putin ca ngợi \"những nỗ lực cá nhân\" của Trump trong việc giải quyết xung đột ở Ukraine và sự tham gia của Mỹ trong việc dàn xếp các lệnh ngừng bắn trong thời gian nghỉ lễ."
+      },
+      {
+        "en": "He added the two presidents had also \"exchanged New Year and Christmas greetings, wishing each other and the peoples of both countries prosperity and all the best\".",
+        "vi": "Ông nói thêm rằng hai tổng thống cũng đã “trao đổi lời chúc mừng năm mới và Giáng sinh, chúc nhau và người dân hai nước thịnh vượng và mọi điều tốt đẹp nhất”."
+      },
+      {
+        "en": "Later on Wednesday, Zelensky rejected the suggestion made by Trump in his post about the call that Putin \"would like to end the war\" in Ukraine.",
+        "vi": "Cuối ngày thứ Tư, Zelensky đã bác bỏ đề xuất của Trump trong bài đăng của mình về lời kêu gọi rằng Putin \"muốn chấm dứt chiến tranh\" ở Ukraine."
+      },
+      {
+        "en": "\"All he actually wants is to inflict pain on Ukraine and Ukrainians,\" Zelensky wrote on social media.",
+        "vi": "“Tất cả những gì ông ấy thực sự muốn là gây đau đớn cho Ukraine và người Ukraine”, Zelensky viết trên mạng xã hội."
+      },
+      {
+        "en": "He added: \"All the statements that disguise Russia's intentions DO NOT actually help bring peace. They only help none other than Russia to divert the world's attention away from the war.\"",
+        "vi": "Ông nói thêm: \"Tất cả những tuyên bố che giấu ý định của Nga KHÔNG thực sự giúp mang lại hòa bình. Chúng chỉ giúp không ai khác ngoài Nga chuyển hướng sự chú ý của thế giới khỏi cuộc chiến.\""
+      },
+      {
+        "en": "As the US president and his Russian counterpart are discussing further peace talks, the Ukrainians cannot afford to look obstinate.",
+        "vi": "Khi tổng thống Mỹ và người đồng cấp Nga đang thảo luận về các cuộc đàm phán hòa bình tiếp theo, người Ukraine không thể tỏ ra ngoan cố."
+      },
+      {
+        "en": "But many in Kyiv suspect the Kremlin is making moves purely in its own interests, agreeing ceasefires to bring relief to the Russian people, to win credit with the White House and to allow the resupply of its troops.",
+        "vi": "Nhưng nhiều người ở Kyiv nghi ngờ Điện Kremlin đang thực hiện những động thái hoàn toàn vì lợi ích riêng của mình, đồng ý ngừng bắn để mang lại sự cứu trợ cho người dân Nga, để giành được tín nhiệm với Nhà Trắng và cho phép tiếp tế cho quân đội của mình."
+      },
+      {
+        "en": "They believe Russia's real intentions are shown in its relentless missile and drone strikes targeting homes, transport networks and energy infrastructure - the things that make life unsustainable with or without bombing.",
+        "vi": "Họ tin rằng ý định thực sự của Nga được thể hiện qua các cuộc tấn công không ngừng bằng tên lửa và máy bay không người lái nhằm vào nhà cửa, mạng lưới giao thông và cơ sở hạ tầng năng lượng - những thứ khiến cuộc sống không thể bền vững dù có hoặc không có bom."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-30",
+    "readTime": "6 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
+    "titleEn": "Sudan presents UN with evidence of drone attacks from Ethiopia",
+    "titleVi": "Sudan trình bày cho Liên Hợp Quốc bằng chứng về các cuộc tấn công bằng máy bay không người lái từ Ethiopia",
+    "summaryVi": "Đăng kýLàm phong phú trải nghiệm Al Jazeera của bạn bằng cách đăng nhập hoặc tạo tài khoản....",
+    "paragraphs": [
+      {
+        "en": "Sign upEnrich your Al Jazeera experience by signing in or creating an account.",
+        "vi": "Đăng kýLàm phong phú trải nghiệm Al Jazeera của bạn bằng cách đăng nhập hoặc tạo tài khoản."
+      },
+      {
+        "en": "* Middle East * Africa * Asia * US & Canada * Latin America * Europe * Asia Pacific",
+        "vi": "* Trung Đông * Châu Phi * Châu Á * Mỹ & Canada * Châu Mỹ Latinh * Châu Âu * Châu Á Thái Bình Dương"
+      },
+      {
+        "en": "* Explained * Sport * Opinion * Video * Interactives * More Show more sections",
+        "vi": "* Giải thích * Thể thao * Ý kiến ​​* Video * Tương tác * Thêm Hiển thị nhiều phần hơn"
+      },
+      {
+        "en": "* Originals * Features * Economy * Human Rights * Climate Crisis * Investigations * In Pictures * Science & Technology * Podcasts * Travel * Sponsored Content",
+        "vi": "* Bản gốc * Tính năng * Kinh tế * Nhân quyền * Khủng hoảng khí hậu * Điều tra * Bằng hình ảnh * Khoa học & Công nghệ * Podcast * Du lịch * Nội dung được tài trợ"
+      },
+      {
+        "en": "* US-Israel war on Iran * US strikes Cuba * Middle East * Africa * Asia * Asia Pacific * Europe * Latin America * US & Canada",
+        "vi": "* Chiến tranh Mỹ-Israel với Iran * Mỹ tấn công Cuba * Trung Đông * Châu Phi * Châu Á * Châu Á Thái Bình Dương * Châu Âu * Châu Mỹ Latinh * Mỹ & Canada"
+      },
+      {
+        "en": "Sudan’s foreign minister, in an exclusive interview with Al Jazeera, has accused Ethiopia of allowing its territory to be used for attacks by the paramilitary Rapid Support Forces (RSF). Mohieddin Salem says Sudan has presented the UN Security Council with evidence he claims show drones originated in Ethiopia.",
+        "vi": "Ngoại trưởng Sudan, trong một cuộc phỏng vấn độc quyền với Al Jazeera, đã cáo buộc Ethiopia cho phép Lực lượng hỗ trợ nhanh bán quân sự (RSF) sử dụng lãnh thổ của mình để tấn công. Mohieddin Salem cho biết Sudan đã trình bày với Hội đồng Bảo an Liên hợp quốc những bằng chứng mà ông tuyên bố cho thấy máy bay không người lái có nguồn gốc từ Ethiopia."
+      },
+      {
+        "en": "[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Faje.news%2Fj95zx4)[](https://twitter.com/intent/tweet?text=Sudan%20presents%20UN%20with%20evidence%20of%20drone%20attacks%20from%20Ethiopia&source=sharethiscom&related=sharethis&via=AJEnglish&url=https%3A%2F%2Faje.news%2Fj95zx4)[](whatsapp://send?text=https%3A%2F%2Faje.news%2Fj95zx4)[](https://aje.news/j95zx4)",
+        "vi": "[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Faje.news%2Fj95zx4)[](https://twitter.com/intent/tweet?text=Sudan%20 Presents%20UN%20with%20evidence%20of%20drone%20Attack%20 từ%20Ethiopia&source=sharethiscom&similar=sharethis&via=AJEnglish&url=https%3A%2F%2Faje.news%2Fj95zx4)[](whatsapp://send?text=https%3A%2F%2Faje.news%2Fj95zx4)[](https://aje.news/j95zx4)"
+      },
+      {
+        "en": "* ### Jerusalem Daily: Israel joins UNICEF after killing children in Gaza Video Duration 03 minutes 28 seconds 03:28 * ### Trump’s proposed Somalia remittance ban threatens a vital lifeline Video Duration 01 minutes 46 seconds 01:46 * ### Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire Video Duration 00 minutes 36 seconds 00:36 * ### Germany questions legality of US strikes on Cuba Video Duration 00 minutes 34 seconds 00:34 * ### Tourist bypasses security and parachutes from Tower of Pisa Video Duration 00 minutes 32 seconds 00:32 * ### Israel joining UNICEF board despite killing more than 20,000 children Video Duration 02 minutes 05 seconds 02:05 * ### Train crashes into SUV stuck on railway tracks in New York Video Duration 00 minutes 21 seconds 00:21",
+        "vi": "* ### Jerusalem Daily: Israel gia nhập UNICEF sau khi giết trẻ em ở Gaza Thời lượng video 03 phút 28 giây 03:28 * ### Lệnh cấm chuyển tiền từ Somalia do Trump đề xuất đe dọa huyết mạch quan trọng Thời lượng video 01 phút 46 giây 01:46 * ### Nga tấn công Kyiv, gây thiệt hại cho trường mẫu giáo trước lệnh ngừng bắn đầu năm mới Thời lượng video 00 phút 36 giây 00:36 * ### Đức đặt câu hỏi về tính hợp pháp của các cuộc tấn công của Mỹ vào Cuba Thời lượng video 00 phút 34 giây 00:34 * ### Du khách vượt qua an ninh và nhảy dù từ Tháp Pisa Video Thời lượng 00 phút 32 giây 00:32 * ### Israel tham gia hội đồng UNICEF mặc dù đã giết chết hơn 20.000 trẻ em Thời lượng video 02 phút 05 giây 02:05 * ### Tàu đâm vào chiếc SUV mắc kẹt trên đường ray ở New York Thời lượng video 00 phút 21 giây 00:21"
+      },
+      {
+        "en": "* About Us * Code of Ethics * Terms and Conditions * EU/EEA Regulatory Notice * Privacy Policy * Cookie Policy * Cookie Preferences * Accessibility Statement * Sitemap * Work for us",
+        "vi": "* Giới thiệu về chúng tôi * Quy tắc đạo đức * Điều khoản và điều kiện * Thông báo quy định của EU/EEA * Chính sách quyền riêng tư * Chính sách cookie * Tùy chọn cookie * Tuyên bố về khả năng truy cập * Sơ đồ trang web * Làm việc cho chúng tôi"
+      },
+      {
+        "en": "* Contact Us * User Accounts Help * Advertise with us * Stay Connected * Newsletters * Channel Finder * TV Schedule * Podcasts * Submit a Tip * Paid Partner Content",
+        "vi": "* Liên hệ với chúng tôi * Trợ giúp tài khoản người dùng * Quảng cáo với chúng tôi * Luôn kết nối * Bản tin * Công cụ tìm kênh * Lịch truyền hình * Podcast * Gửi mẹo * Nội dung đối tác trả phí"
+      },
+      {
+        "en": "* Al Jazeera Arabic * Al Jazeera English * Al Jazeera Investigative Unit * Al Jazeera Mubasher * Al Jazeera Documentary * Al Jazeera Balkans * AJ+",
+        "vi": "* Tiếng Ả Rập Al Jazeera * Tiếng Anh Al Jazeera * Đơn vị Điều tra Al Jazeera * Al Jazeera Mubasher * Phim tài liệu Al Jazeera * Al Jazeera Balkans * AJ+"
+      },
+      {
+        "en": "* Al Jazeera Centre for Studies * Al Jazeera Media Institute * Learn Arabic * Al Jazeera Centre for Public Liberties & Human Rights * Al Jazeera Forum * Al Jazeera Hotel Partners",
+        "vi": "* Trung tâm Nghiên cứu Al Jazeera * Viện Truyền thông Al Jazeera * Học tiếng Ả Rập * Trung tâm Tự do Công cộng và Nhân quyền Al Jazeera * Diễn đàn Al Jazeera * Đối tác Khách sạn Al Jazeera"
+      },
+      {
+        "en": "* [](https://www.facebook.com/aljazeera) * [](https://twitter.com/ajenglish) * [](https://www.youtube.com/aljazeeraenglish) * [](https://www.instagram.com/aljazeeraenglish/?hl=en) * [](https://www.aljazeera.com/xml/rss/all.xml) * [](https://bsky.app/profile/aljazeera.com) * [](https://www.tiktok.com/@aljazeeraenglish)",
+        "vi": "* [](https://www.facebook.com/aljazeera) * [](https://twitter.com/ajenglish) * [](https://www.youtube.com/aljazeeraenglish) * [](https://www.instagram.com/aljazeeraenglish/?hl=en) * [](https://www.aljazeera.com/xml/rss/all.xml) * [](https://bsky.app/profile/aljazeera.com) * [](https://www.tiktok.com/@aljazeeraenglish)"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-30",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
+    "titleEn": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
+    "titleVi": "'Một trò đùa buồn, bệnh hoạn': Schumer chọn Fetterman thân Israel vào ban lãnh đạo Thượng viện",
+    "summaryVi": "Thượng nghị sĩ Hoa Kỳ John Fetterman, một trong những người ủng hộ Israel thẳng thắn nhất của Đảng Dân chủ, đã được bổ nhiệm vào Ủy ban Đối ngoại Thượng viện đầ...",
+    "paragraphs": [
+      {
+        "en": "United States Senator John Fetterman, one of the Democratic Party’s most outspoken supporters of Israel, has been appointed to the powerful Senate Foreign Relations Committee, a decision that could further expose divisions within the party over US support for the Israeli government.",
+        "vi": "Thượng nghị sĩ Hoa Kỳ John Fetterman, một trong những người ủng hộ Israel thẳng thắn nhất của Đảng Dân chủ, đã được bổ nhiệm vào Ủy ban Đối ngoại Thượng viện đầy quyền lực, một quyết định có thể làm bộc lộ thêm sự chia rẽ trong nội bộ đảng về sự hỗ trợ của Hoa Kỳ dành cho chính phủ Israel."
+      },
+      {
+        "en": "Incoming Senate Majority Leader Chuck Schumer announced the committee assignments on Tuesday, placing the Pennsylvania lawmaker on the panel alongside 11 other Democrats as the party prepares to take control of the Senate on January 3.",
+        "vi": "Lãnh đạo Đa số Thượng viện sắp tới Chuck Schumer đã công bố nhiệm vụ của ủy ban vào thứ Ba, đưa nhà lập pháp Pennsylvania vào hội đồng cùng với 11 thành viên Đảng Dân chủ khác khi đảng này chuẩn bị nắm quyền kiểm soát Thượng viện vào ngày 3 tháng 1."
+      },
+      {
+        "en": "list of 3 items * list 1 of 3What could Democrats do with their expanding congressional majority? * list 2 of 3After Ocasio-Cortez passes on White House, what do US progressives do now? * list 3 of 3‘Dangerous escalation’: US members of Congress react to Trump striking Cuba",
+        "vi": "danh sách 3 mục * danh sách 1 trên 3 Đảng Dân chủ có thể làm gì với thế đa số trong quốc hội ngày càng mở rộng của họ? * danh sách 2 trong số 3Sau khi Ocasio-Cortez qua Nhà Trắng, những người cấp tiến ở Hoa Kỳ làm gì bây giờ? * danh sách 3 trong 3'Leo thang nguy hiểm': Các thành viên Quốc hội Hoa Kỳ phản ứng trước việc Trump tấn công Cuba"
+      },
+      {
+        "en": "end of list Schumer, a staunch supporter of Israel who announced earlier this month that he would not seek re-election in 2028, said in a statement that each Democratic member had “earned” their committee assignments.",
+        "vi": "Cuối danh sách Schumer, một người ủng hộ trung thành của Israel, người đã tuyên bố hồi đầu tháng rằng ông sẽ không tái tranh cử vào năm 2028, cho biết trong một tuyên bố rằng mỗi thành viên Đảng Dân chủ đã “hoàn thành” nhiệm vụ trong ủy ban của họ."
+      },
+      {
+        "en": "“Every member of this caucus has an important role to play,” he said before adding that it was up to Democrats to deliver “results” to voters who gave the party its largest majority in the chamber since 2009.",
+        "vi": "Ông nói: “Mỗi thành viên trong cuộc họp kín này đều có một vai trò quan trọng”, trước khi nói thêm rằng đảng Dân chủ có trách nhiệm mang lại “kết quả” cho những cử tri đã mang lại cho đảng này đa số lớn nhất trong phòng kể từ năm 2009."
+      },
+      {
+        "en": "The appointment gives Fetterman a prominent role in helping to shape US foreign policy, including decisions involving Israel, at a time when growing numbers of Democratic voters have called for curbing military assistance to the country.",
+        "vi": "Việc bổ nhiệm này mang lại cho Fetterman một vai trò nổi bật trong việc giúp định hình chính sách đối ngoại của Hoa Kỳ, bao gồm các quyết định liên quan đến Israel, vào thời điểm ngày càng nhiều cử tri Đảng Dân chủ kêu gọi hạn chế hỗ trợ quân sự cho nước này."
+      },
+      {
+        "en": "It also comes at the expense of Senator-elect Abdul El-Sayed, the incoming Democratic lawmaker from Michigan who had publicly expressed interest in joining the committee.",
+        "vi": "Nó cũng gây thiệt hại cho Thượng nghị sĩ đắc cử Abdul El-Sayed, nhà lập pháp mới của đảng Dân chủ đến từ Michigan, người đã công khai bày tỏ sự quan tâm đến việc tham gia ủy ban."
+      },
+      {
+        "en": "El-Sayed, a prominent critic of US support for Israel’s genocidal war on Gaza, had identified the Foreign Relations Committee as one of three panels he hoped to join during an August interview with the Breakfast Club radio show.",
+        "vi": "El-Sayed, một nhà phê bình nổi tiếng về sự hỗ trợ của Hoa Kỳ đối với cuộc chiến diệt chủng của Israel ở Gaza, đã xác định Ủy ban Đối ngoại là một trong ba ủy ban mà ông hy vọng được tham gia trong cuộc phỏng vấn vào tháng 8 với chương trình phát thanh Câu lạc bộ Bữa sáng."
+      },
+      {
+        "en": "“When I say Foreign Relations, people are like, ‘Well, that’s about something that happened over there.’ I’m like, ‘No’,” El-Sayed said. “Every dollar that they send over there to drop a bomb on a child over there is a dollar they are not spending here to provide schools for your own kids.”",
+        "vi": "El-Sayed nói: “Khi tôi nói về Quan hệ đối ngoại, mọi người sẽ nói, 'Chà, đó là về chuyện gì đó đã xảy ra ở đó.' Tôi nói, 'Không',\" El-Sayed nói. “Mỗi đô la họ gửi sang đó để ném bom vào một đứa trẻ ở đó là một đô la họ không chi ở đây để cung cấp trường học cho con cái của bạn.”"
+      },
+      {
+        "en": "Spokespersons for Fetterman, Schumer and El-Sayed did not respond to Al Jazeera’s requests for comment.",
+        "vi": "Người phát ngôn của Fetterman, Schumer và El-Sayed đã không trả lời yêu cầu bình luận của Al Jazeera."
+      },
+      {
+        "en": "Get instant alerts and updates based on your interests. Be the first to know when big stories happen.",
+        "vi": "Nhận thông báo và cập nhật tức thì dựa trên sở thích của bạn. Hãy là người đầu tiên biết khi nào những câu chuyện lớn xảy ra."
+      },
+      {
+        "en": "The decision to give Fetterman a seat has drawn intense criticism from progressive Democrats and foreign policy advocates, who contend the new committee’s membership does not reflect the party’s changing attitudes towards Israel or the growing opposition to US military intervention abroad.",
+        "vi": "Quyết định trao cho Fetterman một ghế đã vấp phải sự chỉ trích dữ dội từ các đảng viên Đảng Dân chủ tiến bộ và những người ủng hộ chính sách đối ngoại, những người cho rằng tư cách thành viên của ủy ban mới không phản ánh thái độ đang thay đổi của đảng đối với Israel hoặc sự phản đối ngày càng tăng đối với sự can thiệp của quân đội Mỹ ở nước ngoài."
+      },
+      {
+        "en": "“It’s a sad, sick joke and an insult to Democratic voters, an insult to the 75,000 Palestinians who’ve been killed in this genocide,” Arab American Institute President James Zogby told Al Jazeera. “And it shows that Chuck Schumer is completely out of touch with where Democratic voters are”.",
+        "vi": "Chủ tịch Viện người Mỹ gốc Ả Rập James Zogby nói với Al Jazeera: “Đó là một trò đùa buồn bã, bệnh hoạn và là một sự xúc phạm đối với các cử tri Đảng Dân chủ, một sự xúc phạm đối với 75.000 người Palestine đã thiệt mạng trong nạn diệt chủng này”. “Và nó cho thấy Chuck Schumer hoàn toàn mất liên lạc với vị trí của các cử tri Đảng Dân chủ”."
+      },
+      {
+        "en": "Senator John Fetterman, centre, speaks with reporters at the US Capitol in Washington, DC \\[Mariam Zuhaib/AP Photo\\]",
+        "vi": "Thượng nghị sĩ John Fetterman, ở giữa, nói chuyện với các phóng viên tại Tòa nhà Quốc hội Hoa Kỳ ở Washington, DC \\[Mariam Zuhaib/AP Photo\\]"
+      },
+      {
+        "en": "Fetterman has repeatedly broken with his party over its approach to Israel, maintaining strong support for the Israeli government and its recently ousted prime minister, Benjamin Netanyahu.",
+        "vi": "Fetterman đã nhiều lần đoạn tuyệt với đảng của mình về cách tiếp cận với Israel, duy trì sự ủng hộ mạnh mẽ đối với chính phủ Israel và thủ tướng vừa bị lật đổ, Benjamin Netanyahu."
+      },
+      {
+        "en": "He has also opposed efforts to condition or restrict US military assistance to Israel. During a reported meeting with the pro-Israel advocacy group J Street in May 2025, Fetterman reportedly said Israel should “kill them all” when discussing a proposed ceasefire in Gaza.",
+        "vi": "Ông cũng phản đối những nỗ lực nhằm tạo điều kiện hoặc hạn chế viện trợ quân sự của Mỹ cho Israel. Trong cuộc họp được báo cáo với nhóm vận động ủng hộ Israel J Street vào tháng 5 năm 2025, Fetterman được cho là đã nói rằng Israel nên \"giết tất cả\" khi thảo luận về đề xuất ngừng bắn ở Gaza."
+      },
+      {
+        "en": "Fetterman has rejected that characterisation and disputed New York Magazine’s account of the remarks.",
+        "vi": "Fetterman đã bác bỏ mô tả đó và phản đối lời nhận xét của Tạp chí New York."
+      },
+      {
+        "en": "He has similarly broken with Democrats over US military action against Iran, voting against efforts to constrain President Donald Trump’s use of military force.",
+        "vi": "Tương tự, ông cũng bất đồng với các đảng viên Đảng Dân chủ về hành động quân sự của Mỹ chống lại Iran, bỏ phiếu chống lại những nỗ lực hạn chế việc Tổng thống Donald Trump sử dụng lực lượng quân sự."
+      },
+      {
+        "en": "Representative Ro Khanna, a California Democrat who is a likely contender for the White House in 2028, also criticised the exclusion of El-Sayed and other incoming lawmakers who have called Israel’s actions in Gaza a genocide.",
+        "vi": "Đại diện Ro Khanna, một đảng viên Đảng Dân chủ California, người có khả năng là ứng cử viên cho Nhà Trắng vào năm 2028, cũng chỉ trích việc loại trừ El-Sayed và các nhà lập pháp sắp nhậm chức khác, những người đã gọi hành động của Israel ở Gaza là một cuộc diệt chủng."
+      },
+      {
+        "en": "“You want to stop the wars in Iran, Cuba, Gaza, Yemen? Put real anti-war voices on these committees,” Khanna said in a Wednesday post on X.",
+        "vi": "\"Bạn muốn ngăn chặn các cuộc chiến tranh ở Iran, Cuba, Gaza, Yemen? Hãy đưa những tiếng nói phản chiến thực sự vào các ủy ban này\", Khanna nói trong một bài đăng hôm thứ Tư trên X."
+      },
+      {
+        "en": "The incoming committee will be chaired by Senator Chris Coons of Delaware, who on Tuesday welcomed the new members in a statement on social media.",
+        "vi": "Ủy ban sắp tới sẽ do Thượng nghị sĩ Chris Coons của Delaware làm chủ tịch, người hôm thứ Ba đã chào đón các thành viên mới trong một tuyên bố trên mạng xã hội."
+      },
+      {
+        "en": "![Image 2: Coons listens during an interview, Washington, DC, December 18, 2026 \\[Evelyn Hockstein/Reuters\\]](https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b329f33-1798479667.jpg?w=770&resize=770%2C514&quality=80)",
+        "vi": "![Hình ảnh 2: Coons lắng nghe trong cuộc phỏng vấn, Washington, DC, ngày 18 tháng 12 năm 2026 \\[Evelyn Hockstein/Reuters\\]](https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b329f33-1798479667.jpg?w=770&resize=770%2C514&quality=80)"
+      },
+      {
+        "en": "US Senator Chris Coons listens during an interview in Washington, DC, on Saturday \\[Evelyn Hockstein/Reuters\\]",
+        "vi": "Thượng nghị sĩ Hoa Kỳ Chris Coons lắng nghe trong cuộc phỏng vấn ở Washington, DC, vào thứ Bảy \\[Evelyn Hockstein/Reuters\\]"
+      },
+      {
+        "en": "“Trump and his administration have led us down a corrupt and chaotic path over two years,” Coons wrote. “Together, we’ll work to put us on the right one – advance American interests, strengthen our alliances, and tackle the foreign policy challenges ahead.”",
+        "vi": "Coons viết: “Trump và chính quyền của ông ấy đã dẫn chúng ta vào con đường tham nhũng và hỗn loạn trong hơn hai năm. “Cùng nhau, chúng ta sẽ làm việc để đưa chúng ta đi đúng hướng - thúc đẩy lợi ích của Mỹ, củng cố các liên minh của chúng ta và giải quyết các thách thức chính sách đối ngoại phía trước.”"
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-extremeweather",
     "source": "NPR News",
     "sourceKey": "npr",
