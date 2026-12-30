@@ -1,5 +1,217 @@
 [
   {
+    "id": "bot-npr-ormscalifornia",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-30",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california",
+    "titleEn": "Monster storms take aim at California with huge amounts of rain and snow possible",
+    "titleVi": "Monster storms take aim at California with huge amounts of rain and snow possible",
+    "summaryVi": "People walk past a snow mound at a Tesla charging station during a winter storm on Tuesday, Dec. 29, 2026, in Truckee, Calif. Brooke Hess-Homeier/APhide caption...",
+    "paragraphs": [
+      {
+        "en": "People walk past a snow mound at a Tesla charging station during a winter storm on Tuesday, Dec. 29, 2026, in Truckee, Calif. Brooke Hess-Homeier/APhide caption",
+        "vi": "People walk past a snow mound at a Tesla charging station during a winter storm on Tuesday, Dec. 29, 2026, in Truckee, Calif. Brooke Hess-Homeier/APhide caption"
+      },
+      {
+        "en": "LOS ANGELES — A series of monster storms forecast to bring several days of soaking rains and extraordinary amounts of snow bore down on California on Tuesday while the East Coast continued to dig out from a nor'easter that left residents from North Carolina to Maine reeling from power outages, floods and hours spent on frozen highways.",
+        "vi": "LOS ANGELES — A series of monster storms forecast to bring several days of soaking rains and extraordinary amounts of snow bore down on California on Tuesday while the East Coast continued to dig out from a nor'easter that left residents from North Carolina to Maine reeling from power outages, floods and hours spent on frozen highways."
+      },
+      {
+        "en": "The system that moved from the U.S. Northeast into the Canadian Maritimes left at least five people dead. Hundreds of thousands of customers remained without power, including many in Virginia, where Gov. Abigail Spanberger declared a state of emergency.",
+        "vi": "The system that moved from the U.S. Northeast into the Canadian Maritimes left at least five people dead. Hundreds of thousands of customers remained without power, including many in Virginia, where Gov. Abigail Spanberger declared a state of emergency."
+      },
+      {
+        "en": "Parts of New England states and New York were also still struggling with downed electrical lines, while high water remained in New Jersey, where flash floods inundated some communities Monday.",
+        "vi": "Parts of New England states and New York were also still struggling with downed electrical lines, while high water remained in New Jersey, where flash floods inundated some communities Monday."
+      },
+      {
+        "en": "In California, an incoming cavalcade of atmospheric rivers threatened to disrupt travel and rearrange New Year's plans.",
+        "vi": "In California, an incoming cavalcade of atmospheric rivers threatened to disrupt travel and rearrange New Year's plans."
+      },
+      {
+        "en": "The annual celebration in downtown Los Angeles set for Thursday night was canceled after organizers said Tuesday that the forecast of heavy rain and lightning could make for unsafe conditions.",
+        "vi": "The annual celebration in downtown Los Angeles set for Thursday night was canceled after organizers said Tuesday that the forecast of heavy rain and lightning could make for unsafe conditions."
+      },
+      {
+        "en": "But officials in Pasadena, just 10 miles (16 kilometers) to the northeast, said there were no plans to cancel the 138th Rose Parade and the Rose Bowl Game on New Year's Day.",
+        "vi": "But officials in Pasadena, just 10 miles (16 kilometers) to the northeast, said there were no plans to cancel the 138th Rose Parade and the Rose Bowl Game on New Year's Day."
+      },
+      {
+        "en": "Snow began falling Tuesday in Northern California, where up to 3 inches (7.6 centimeters) per hour was predicted to create blizzard conditions across the Sierra Nevada over several days. By the time it is done late this week, some places could see 6 to 12 feet (1.8 to 3.7 meters), ensuring the closure of mountain passes and other roads, the National Weather Service warned.",
+        "vi": "Snow began falling Tuesday in Northern California, where up to 3 inches (7.6 centimeters) per hour was predicted to create blizzard conditions across the Sierra Nevada over several days. By the time it is done late this week, some places could see 6 to 12 feet (1.8 to 3.7 meters), ensuring the closure of mountain passes and other roads, the National Weather Service warned."
+      },
+      {
+        "en": "\"Because of the amount of snow and the long duration of it, some of these mountain communities will be effectively cut off for a week after the storm,\" said Zack Taylor, a weather service meteorologist. An avalanche watch was in effect for the eastern Sierra.",
+        "vi": "\"Because of the amount of snow and the long duration of it, some of these mountain communities will be effectively cut off for a week after the storm,\" said Zack Taylor, a weather service meteorologist. An avalanche watch was in effect for the eastern Sierra."
+      },
+      {
+        "en": "Wind gusts reaching 90 mph (144 kph) were possible in the San Francisco Bay Area, where rainfall rates at more than half an inch (1.2 centimeters) per hour could trigger flash flooding.",
+        "vi": "Wind gusts reaching 90 mph (144 kph) were possible in the San Francisco Bay Area, where rainfall rates at more than half an inch (1.2 centimeters) per hour could trigger flash flooding."
+      },
+      {
+        "en": "A truck drives along a flooded road during a storm in Bloomfield, Calif., Tuesday, Dec. 29, 2026. Josh Edelson/APhide caption",
+        "vi": "A truck drives along a flooded road during a storm in Bloomfield, Calif., Tuesday, Dec. 29, 2026. Josh Edelson/APhide caption"
+      },
+      {
+        "en": "There will be a considerable flood risk along the central coast and in Southern California, where up to 7 inches (17.8 centimeters) of rain was predicted. Mudslides also were possible along hillsides hit by past wildfires, Taylor said.",
+        "vi": "There will be a considerable flood risk along the central coast and in Southern California, where up to 7 inches (17.8 centimeters) of rain was predicted. Mudslides also were possible along hillsides hit by past wildfires, Taylor said."
+      },
+      {
+        "en": "State transportation officials closed a nearly 50-mile (80-kilometer) stretch of Highway 1 in the scenic Big Sur area due to high winds and the likelihood of mudslides.",
+        "vi": "State transportation officials closed a nearly 50-mile (80-kilometer) stretch of Highway 1 in the scenic Big Sur area due to high winds and the likelihood of mudslides."
+      },
+      {
+        "en": "New Los Angeles Mayor Nithya Raman said evacuation warnings were being issued for the Palisades, Hurst and Sunset fire burn areas, while residents of 200 \"particularly vulnerable\" properties would be ordered to leave.",
+        "vi": "New Los Angeles Mayor Nithya Raman said evacuation warnings were being issued for the Palisades, Hurst and Sunset fire burn areas, while residents of 200 \"particularly vulnerable\" properties would be ordered to leave."
+      },
+      {
+        "en": "Among the places under a flood watch was Death Valley National Park. The area could see severe winds, freezing temperatures and 1 to 2 inches (2.5 to 5 centimeters) of rain. The annual average precipitation is about 2.2 inches (5.6 centimeters). The park said on social media that visitors were \"strongly encouraged\" to leave the area before Wednesday night.",
+        "vi": "Among the places under a flood watch was Death Valley National Park. The area could see severe winds, freezing temperatures and 1 to 2 inches (2.5 to 5 centimeters) of rain. The annual average precipitation is about 2.2 inches (5.6 centimeters). The park said on social media that visitors were \"strongly encouraged\" to leave the area before Wednesday night."
+      },
+      {
+        "en": "On Monday, just north of the Northern California town of Weed, high winds caused about a dozen empty railcars to derail, and several toppled off a bridge. No one was injured.",
+        "vi": "On Monday, just north of the Northern California town of Weed, high winds caused about a dozen empty railcars to derail, and several toppled off a bridge. No one was injured."
+      },
+      {
+        "en": "Grocery store shelves were emptying out Tuesday near the town of Truckee, California, near the north edge of Lake Tahoe, where residents were preparing for up to 18 inches (45 centimeters) of snow.",
+        "vi": "Grocery store shelves were emptying out Tuesday near the town of Truckee, California, near the north edge of Lake Tahoe, where residents were preparing for up to 18 inches (45 centimeters) of snow."
+      },
+      {
+        "en": "Empty shelves are seen inside a supermarket ahead of a winter storm on Monday, Dec. 28, 2026, in Truckee, Calif. Brooke Hess-Homeier/APhide caption",
+        "vi": "Empty shelves are seen inside a supermarket ahead of a winter storm on Monday, Dec. 28, 2026, in Truckee, Calif. Brooke Hess-Homeier/APhide caption"
+      },
+      {
+        "en": "South of Tahoe in the mountain town of Kirkwood, California, owners Gwen and Mike Niccoli were welcoming guests for the New Year's holiday to their Caples Lake Resort. It was part of a large area under a blizzard warning through early Saturday.",
+        "vi": "South of Tahoe in the mountain town of Kirkwood, California, owners Gwen and Mike Niccoli were welcoming guests for the New Year's holiday to their Caples Lake Resort. It was part of a large area under a blizzard warning through early Saturday."
+      },
+      {
+        "en": "The off-grid resort has its own well and uses diesel generators for electricity and propane gas for heat. Plows were ready to remove snow.",
+        "vi": "The off-grid resort has its own well and uses diesel generators for electricity and propane gas for heat. Plows were ready to remove snow."
+      },
+      {
+        "en": "Most holiday week guests were already on the property, \"so they'll hunker down and wait until the storm passes,\" Niccoli said.",
+        "vi": "Most holiday week guests were already on the property, \"so they'll hunker down and wait until the storm passes,\" Niccoli said."
+      },
+      {
+        "en": "\"I'm used to this,\" she said. \"We're in the mountains, and we have a business in the mountains. We know what we need to do to be safe. We took precautions ahead of time.\"",
+        "vi": "\"I'm used to this,\" she said. \"We're in the mountains, and we have a business in the mountains. We know what we need to do to be safe. We took precautions ahead of time.\""
+      },
+      {
+        "en": "The East Coast storm left at least five people dead — three in Virginia, one in New York and one in West Virginia — from falling trees. In West Virginia a highways worker removing trees obstructing a road was pinned to the ground Tuesday by a tree he was cutting, the Pendleton County Office of Emergency Management said.",
+        "vi": "The East Coast storm left at least five people dead — three in Virginia, one in New York and one in West Virginia — from falling trees. In West Virginia a highways worker removing trees obstructing a road was pinned to the ground Tuesday by a tree he was cutting, the Pendleton County Office of Emergency Management said."
+      },
+      {
+        "en": "In states hit by more than 20 inches (51 centimeters) of snow, most interstates and primary roads were cleared by Monday night, but wet roads refroze early Tuesday, especially on bridges and overpasses. While much of the region was through the worst of the weather, several inches of additional snow were possible by Wednesday morning in portions of Maryland, North Carolina, Virginia and West Virginia.",
+        "vi": "In states hit by more than 20 inches (51 centimeters) of snow, most interstates and primary roads were cleared by Monday night, but wet roads refroze early Tuesday, especially on bridges and overpasses. While much of the region was through the worst of the weather, several inches of additional snow were possible by Wednesday morning in portions of Maryland, North Carolina, Virginia and West Virginia."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "economy"
+    ],
+    "date": "2026-12-30",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/sports/2026/12/30/bryson-dechambeau-forfeiting-bankruptcy-claims-liv-golf-saudi-arabia?traffic_source=rss",
+    "titleEn": "Bryson DeChambeau forfeits bankruptcy claims against troubled LIV Golf",
+    "titleVi": "Bryson DeChambeau forfeits bankruptcy claims against troubled LIV Golf",
+    "summaryVi": "LIV Golf, launched with the financial muscle of PIF, filed for bankruptcy protection in New Jersey in September....",
+    "paragraphs": [
+      {
+        "en": "LIV Golf, launched with the financial muscle of PIF, filed for bankruptcy protection in New Jersey in September.",
+        "vi": "LIV Golf, launched with the financial muscle of PIF, filed for bankruptcy protection in New Jersey in September."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-30",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/30/residents-in-indias-lakshadweep-protest-as-cargo-curbs-empty-shop-shelves?traffic_source=rss",
+    "titleEn": "Residents in India’s Lakshadweep protest as cargo curbs empty shop shelves",
+    "titleVi": "Residents in India’s Lakshadweep protest as cargo curbs empty shop shelves",
+    "summaryVi": "BJP-appointed administrator imposes regulations mandating additional clearance for boats carrying goods to the islands....",
+    "paragraphs": [
+      {
+        "en": "BJP-appointed administrator imposes regulations mandating additional clearance for boats carrying goods to the islands.",
+        "vi": "BJP-appointed administrator imposes regulations mandating additional clearance for boats carrying goods to the islands."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-weaknesseshtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-30",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
+    "titleEn": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
+    "titleVi": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
+    "summaryVi": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t f...",
+    "paragraphs": [
+      {
+        "en": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”",
+        "vi": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-chinatrumphtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-30",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
+    "titleEn": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
+    "titleVi": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
+    "summaryVi": "The president’s desire to bond with Vladimir Putin and Xi Jinping makes for a whiplashing foreign policy, raising risks....",
+    "paragraphs": [
+      {
+        "en": "The president’s desire to bond with Vladimir Putin and Xi Jinping makes for a whiplashing foreign policy, raising risks.",
+        "vi": "The president’s desire to bond with Vladimir Putin and Xi Jinping makes for a whiplashing foreign policy, raising risks."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-aljazeera-afficsourcerss",
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
