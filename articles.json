@@ -1,5 +1,53 @@
 [
   {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-30",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss",
+    "titleEn": "At least 41 killed in truck crash in central Nigeria",
+    "titleVi": "Ít nhất 41 người thiệt mạng trong vụ tai nạn xe tải ở miền Trung Nigeria",
+    "summaryVi": "Ít nhất 41 người thiệt mạng sau khi một chiếc xe tải chở gia súc, hàng hóa và hơn 100 người gặp nạn....",
+    "paragraphs": [
+      {
+        "en": "At least 41 people have been killed after a truck carrying livestock, goods and more than 100 people crashed.",
+        "vi": "Ít nhất 41 người thiệt mạng sau khi một chiếc xe tải chở gia súc, hàng hóa và hơn 100 người gặp nạn."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-30",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona?traffic_source=rss",
+    "titleEn": "Two F-16 fighter jets collide on tarmac at US airport in Arizona",
+    "titleVi": "Hai máy bay chiến đấu F-16 va chạm trên đường băng tại sân bay Mỹ ở Arizona",
+    "summaryVi": "Lực lượng Không quân Hoa Kỳ cho biết cả hai phi công đều trốn thoát mà không bị thương rõ ràng sau khi một chiếc F-16 tông vào một chiếc F-16 khác trên mặt đất....",
+    "paragraphs": [
+      {
+        "en": "US Air Force says both pilots escaped with no apparent injuries after one F-16 rear-ended another on the ground.",
+        "vi": "Lực lượng Không quân Hoa Kỳ cho biết cả hai phi công đều trốn thoát mà không bị thương rõ ràng sau khi một chiếc F-16 tông vào một chiếc F-16 khác trên mặt đất."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-bbc-Satcampaignrss",
     "source": "BBC News",
     "sourceKey": "bbc",
