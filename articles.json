@@ -1,5 +1,102 @@
 [
   {
+    "id": "bot-npr-ratombaltimore",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-30",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/30/nx-s1-6091343/smoke-shops-vaping-youth-smoking-nicotine-marijuana-kratom-baltimore",
+    "titleEn": "Smoke shops seem to be popping up everywhere, as cities try to fight back",
+    "titleVi": "Các cửa hàng khói dường như mọc lên khắp nơi khi các thành phố cố gắng chống trả",
+    "summaryVi": "Các quan chức địa phương đang cố gắng kiềm chế các cửa hàng bán lẻ thuốc lá ở các thành phố như Baltimore, nơi có khoảng 15 cửa hàng bán lẻ trên một dặm vuông. ...",
+    "paragraphs": [
+      {
+        "en": "Local officials are trying to rein in retail smoke shops in cities like Baltimore, which has about 15 per square mile. Residents say they're nuisances that promote underage smoking and other drug use.",
+        "vi": "Các quan chức địa phương đang cố gắng kiềm chế các cửa hàng bán lẻ thuốc lá ở các thành phố như Baltimore, nơi có khoảng 15 cửa hàng bán lẻ trên một dặm vuông. Người dân cho biết đây là những mối phiền toái khiến trẻ vị thành niên hút thuốc và sử dụng ma túy khác."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-lthcareglasses",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-30",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/30/g-s1-157064/solutions-fixes-problems-fertilizer-healthcare-glasses",
+    "titleEn": "Fish, post offices and DIY fertilizer are part of the solution in 2026",
+    "titleVi": "Cá, bưu điện và phân bón tự chế là một phần của giải pháp vào năm 2026",
+    "summaryVi": "Những người sáng suốt đang suy nghĩ kỹ về những điều không ổn - và cố gắng làm cho chúng trở nên đúng đắn. Các giải pháp liên quan đến cá, bưu điện và phân bón ...",
+    "paragraphs": [
+      {
+        "en": "Insightful humans are thinking hard about things that are going wrong — and trying to make them go right. The solutions involve fish, post offices and do-it-yourself fertilizer.",
+        "vi": "Những người sáng suốt đang suy nghĩ kỹ về những điều không ổn - và cố gắng làm cho chúng trở nên đúng đắn. Các giải pháp liên quan đến cá, bưu điện và phân bón tự làm."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-30",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
+    "titleEn": "Amsterdam protesters condemn US military strikes on Cuba",
+    "titleVi": "Người biểu tình ở Amsterdam lên án cuộc tấn công quân sự của Mỹ vào Cuba",
+    "summaryVi": "Amsterdam trở thành thành phố mới nhất chứng kiến ​​các cuộc biểu tình phản đối sự can thiệp quân sự của Mỹ vào Cuba...",
+    "paragraphs": [
+      {
+        "en": "Amsterdam became the latest city to see protests against US military intervention in Cuba",
+        "vi": "Amsterdam trở thành thành phố mới nhất chứng kiến ​​các cuộc biểu tình phản đối sự can thiệp quân sự của Mỹ vào Cuba"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics",
+      "society"
+    ],
+    "date": "2026-12-30",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
+    "titleEn": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
+    "titleVi": "LHQ cảnh báo mưa lớn làm khủng hoảng Gaza trở nên tồi tệ hơn khi lều ngập lụt trong ngày thứ hai",
+    "summaryVi": "Lũ lụt tại 16 địa điểm di dời ảnh hưởng đến hơn 3.100 người khi các đội cứu hộ phải vật lộn với tình trạng thiếu máy bơm và nhiên liệu....",
+    "paragraphs": [
+      {
+        "en": "Flooding at 16 displacement sites affects more than 3,100 people as crews struggle with shortages of pumps and fuel.",
+        "vi": "Lũ lụt tại 16 địa điểm di dời ảnh hưởng đến hơn 3.100 người khi các đội cứu hộ phải vật lộn với tình trạng thiếu máy bơm và nhiên liệu."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-aljazeera-afficsourcerss",
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
