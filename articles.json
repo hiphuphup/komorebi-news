@@ -1,5 +1,257 @@
 [
   {
+    "id": "bot-npr-americanallies",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-30",
+    "readTime": "10 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+    "titleEn": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+    "titleVi": "Trump hứa hẹn một 'Cuba tự do' tại cuộc họp với các đồng minh Mỹ Latinh",
+    "summaryVi": "Tổng thống Donald Trump, ngồi cạnh Tổng thống El Salvador Nayib Bukele, trái, và Tổng thống Argentina Javier Milei, phải, trong cuộc gặp \"Lá chắn châu Mỹ\" tại M...",
+    "paragraphs": [
+      {
+        "en": "President Donald Trump, sits next to El Salvador's President Nayib Bukele, left, and Argentina's President Javier Milei, right, during a \"Shield of the Americas\" meeting at Mar-a-Lago, Tuesday, Dec. 29, 2026, in Palm Beach, Fla. Alex Brandon/APhide caption",
+        "vi": "Tổng thống Donald Trump, ngồi cạnh Tổng thống El Salvador Nayib Bukele, trái, và Tổng thống Argentina Javier Milei, phải, trong cuộc gặp \"Lá chắn châu Mỹ\" tại Mar-a-Lago, Thứ Ba, ngày 29 tháng 12 năm 2026, ở Palm Beach, Fla. Alex Brandon/APhide chú thích"
+      },
+      {
+        "en": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
+        "vi": "Tổng thống Trump thề sẽ \"đuổi Chủ nghĩa Cộng sản ra khỏi bán cầu của chúng ta\" tại cuộc họp với các đồng minh Mỹ Latinh vào tối thứ Ba, một ngày sau khi Mỹ tiến hành các cuộc tấn công vào Cuba."
+      },
+      {
+        "en": "Having been widely condemned for the strikes by allies and adversaries alike at an emergency U.N. Security Council meeting earlier in the day, Trump found a more receptive audience in the Shield of the Americas group.",
+        "vi": "Bị lên án rộng rãi vì các cuộc tấn công của các đồng minh cũng như đối thủ tại cuộc họp khẩn cấp của Hội đồng Bảo an Liên hợp quốc trước đó trong ngày, Trump đã tìm thấy một lượng khán giả dễ tiếp thu hơn trong nhóm Lá chắn châu Mỹ."
+      },
+      {
+        "en": "That Trump-aligned regional security alliance includes Argentina, Colombia, and El Salvador, among others, all of which have right-wing governments. Left-wing Brazil – which has criticized the Cuba attack – is not part of the group.",
+        "vi": "Liên minh an ninh khu vực liên kết với Trump bao gồm Argentina, Colombia và El Salvador, cùng với những quốc gia khác, tất cả đều có chính phủ cánh hữu. Brazil cánh tả - quốc gia đã chỉ trích cuộc tấn công ở Cuba - không nằm trong nhóm."
+      },
+      {
+        "en": "The U.S. launched what it said were \"precision strikes\" against a drone and missile program in Havana early Monday , saying the strikes were necessary to protect the U.S.",
+        "vi": "Hoa Kỳ đã tiến hành cái mà họ gọi là \"các cuộc tấn công chính xác\" nhằm vào chương trình máy bay không người lái và tên lửa ở Havana vào sáng sớm thứ Hai, nói rằng các cuộc tấn công là cần thiết để bảo vệ Hoa Kỳ."
+      },
+      {
+        "en": "Cuban President Miguel Díaz-Canel has condemned the attack, calling it \"completely unjustified,\" and said the country had never acquired or developed offensive weapons to attack U.S. territory.",
+        "vi": "Chủ tịch Cuba Miguel Díaz-Canel đã lên án vụ tấn công, gọi nó là \"hoàn toàn phi lý\" và cho biết nước này chưa bao giờ mua hoặc phát triển vũ khí tấn công để tấn công lãnh thổ Hoa Kỳ."
+      },
+      {
+        "en": "The U.S. strikes were also condemned at the U.N. by European allies as well as China and Russia.",
+        "vi": "Các cuộc tấn công của Mỹ cũng bị các đồng minh châu Âu cũng như Trung Quốc và Nga lên án tại Liên hợp quốc."
+      },
+      {
+        "en": "But at Tuesday's event, Trump reiterated that the Cuban government had \"very powerful\" weapons that he said could have come from Iran. He also said they could have been sold to cartels in Latin American countries or been used to \"knock out our sea lanes.\"",
+        "vi": "Nhưng tại sự kiện hôm thứ Ba, ông Trump nhắc lại rằng chính phủ Cuba có vũ khí \"rất mạnh\" mà ông cho rằng có thể đến từ Iran. Ông cũng cho biết chúng có thể đã được bán cho các tập đoàn ở các nước Mỹ Latinh hoặc được sử dụng để “chặn đứt các tuyến đường biển của chúng tôi”."
+      },
+      {
+        "en": "Independent analysts have questioned the administration's claims that Cuba poses any kind of a threat, pointing out that the impoverished island's military is much reduced.",
+        "vi": "Các nhà phân tích độc lập đã đặt câu hỏi về tuyên bố của chính quyền rằng Cuba đặt ra bất kỳ mối đe dọa nào, chỉ ra rằng quân đội của hòn đảo nghèo khó này đã suy giảm nhiều."
+      },
+      {
+        "en": "Trump also mentioned President John F. Kennedy's \"unsuccessful event\" in Cuba – referring to the botched Bay of Pigs invasion in 1961. \"But we had a very successful event,\" he said, promising to continue until there's \"a free Cuba.\"",
+        "vi": "Trump cũng đề cập đến \"sự kiện không thành công\" của Tổng thống John F. Kennedy ở Cuba - ám chỉ cuộc xâm lược Vịnh Con lợn thất bại năm 1961. \"Nhưng chúng tôi đã có một sự kiện rất thành công\", ông nói, đồng thời hứa sẽ tiếp tục cho đến khi có \"một Cuba tự do\"."
+      },
+      {
+        "en": "Argentina's leader Javier Milei said: \"I offer my full support for the actions that have been taken by President Trump in Cuba.\"",
+        "vi": "Tổng thống Argentina Javier Milei cho biết: \"Tôi hoàn toàn ủng hộ những hành động mà Tổng thống Trump đã thực hiện ở Cuba\"."
+      },
+      {
+        "en": "Trump lauded his recent actions in Latin America, including the capture of Venezuelan leader Nicolás Maduro earlier this year in what he called \"a 48-minute war.\"",
+        "vi": "Trump ca ngợi những hành động gần đây của ông ở Mỹ Latinh, bao gồm cả việc bắt giữ nhà lãnh đạo Venezuela Nicolás Maduro hồi đầu năm nay trong cái mà ông gọi là \"cuộc chiến kéo dài 48 phút\"."
+      },
+      {
+        "en": "President Donald Trump arrives to a dinner following a \"Shield of the Americas\" meeting at his Mar-a-Lago club, Tuesday, Dec. 29, 2026, in Palm Beach, Fla. Alex Brandon/APhide caption",
+        "vi": "Tổng thống Donald Trump đến dự bữa tối sau cuộc họp \"Shield of the Americas\" tại câu lạc bộ Mar-a-Lago của ông, Thứ Ba, ngày 29 tháng 12 năm 2026, ở Palm Beach, Fla. Alex Brandon/APhide chú thích"
+      },
+      {
+        "en": "Trump said Secretary of State Marco Rubio was having \"very good talks\" with the Cuban government, which expelled U.S. diplomats after the strikes.",
+        "vi": "Trump cho biết Ngoại trưởng Marco Rubio đang có \"cuộc đàm phán rất tốt\" với chính phủ Cuba, nước đã trục xuất các nhà ngoại giao Mỹ sau cuộc đình công."
+      },
+      {
+        "en": "\"He's been dispatched to deliver our terms and he's been speaking to them on a daily basis, an hourly basis,\" said Trump.",
+        "vi": "Trump nói: “Ông ấy được cử đến để đưa ra các điều khoản của chúng tôi và ông ấy đã nói chuyện với họ hàng ngày, hàng giờ”."
+      },
+      {
+        "en": "In his remarks at the Shield of the Americas gathering, Rubio said \"we don't want dominion, we don't want domination,\" in Cuba, but that the goal is democracy.",
+        "vi": "Trong bài phát biểu của mình tại buổi họp mặt Lá chắn Châu Mỹ, Rubio nói \"chúng tôi không muốn thống trị, chúng tôi không muốn thống trị\" ở Cuba, nhưng mục tiêu là dân chủ."
+      },
+      {
+        "en": "While Rubio and Defense Secretary Pete Hegseth were in attendance at the event, Vice President JD Vance was absent.",
+        "vi": "Trong khi Rubio và Bộ trưởng Quốc phòng Pete Hegseth tham dự sự kiện thì Phó Tổng thống JD Vance vắng mặt."
+      },
+      {
+        "en": "When asked by a reporter if Vance had been opposed to the strikes, Trump said: \"No, not at all.\"",
+        "vi": "Khi được phóng viên hỏi liệu Vance có phản đối cuộc tấn công hay không, Trump nói: \"Không, hoàn toàn không.\""
+      },
+      {
+        "en": "But despite the welcome reception Trump got from the Latin American leaders, elsewhere opposition to any further U.S. action is mounting.",
+        "vi": "Nhưng bất chấp sự đón tiếp nồng nhiệt mà Trump nhận được từ các nhà lãnh đạo Mỹ Latinh, sự phản đối ở những nơi khác đối với bất kỳ hành động tiếp theo nào của Mỹ vẫn đang gia tăng."
+      },
+      {
+        "en": "On Wednesday, Pope Leo XIV said he was following events with \"deep concern.\"",
+        "vi": "Hôm thứ Tư, Giáo hoàng Leo XIV cho biết ông đang theo dõi các sự kiện với “mối quan tâm sâu sắc”."
+      },
+      {
+        "en": "\"It is more urgent than ever that the authorities of the United States of America and Cuba engage in a sincere and constructive dialogue to avert any action that could further worsen the difficult conditions of a people already severely tested by a serious economic crisis,\" he said.",
+        "vi": "Ông nói: “Điều cấp bách hơn bao giờ hết là chính quyền Hoa Kỳ và Cuba phải tham gia vào một cuộc đối thoại chân thành và mang tính xây dựng để ngăn chặn bất kỳ hành động nào có thể làm xấu đi thêm tình trạng khó khăn của một dân tộc vốn đã bị thử thách nghiêm trọng bởi một cuộc khủng hoảng kinh tế nghiêm trọng”."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-tvmoviesdigger",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-30",
+    "readTime": "7 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/30/nx-s1-6095111/2026-in-review-you-can-see-everything-reality-tv-movies-digger",
+    "titleEn": "In 2026, filmmaking turned to the artifice of storytelling",
+    "titleVi": "Năm 2026, việc làm phim chuyển sang nghệ thuật kể chuyện",
+    "summaryVi": "Stassi Schroeder trong _Nhà của Stassi_; Cho Yeo-jeong vai Ye-ji trong _Possible Love_; Tom Cruise trong _Digger_; Elizabeth Holmes trong _Bạn có thể nhìn thấy ...",
+    "paragraphs": [
+      {
+        "en": "Stassi Schroeder in _House of Stassi_; Cho Yeo-jeong as Ye-ji in _Possible Love_; Tom Cruise in _Digger_; Elizabeth Holmes in _You Can See Everything._Freeform; Joo Jae-bum/Netflix; Warner Bros. Pictures; A24hide caption",
+        "vi": "Stassi Schroeder trong _Nhà của Stassi_; Cho Yeo-jeong vai Ye-ji trong _Possible Love_; Tom Cruise trong _Digger_; Elizabeth Holmes trong _Bạn có thể nhìn thấy mọi thứ._Freeform; Joo Jae-bum/Netflix; Hình ảnh của Warner Bros.; A24ẩn chú thích"
+      },
+      {
+        "en": "When the once-\"canceled\" reality star and influencer Stassi Schroeder premiered her new series _House of Stassi_ in July, she left zero illusions about her goals.",
+        "vi": "Khi ngôi sao truyền hình thực tế và người có ảnh hưởng Stassi Schroeder từng bị \"hủy bỏ\" ra mắt loạt phim mới _House of Stassi_ vào tháng 7, cô ấy đã không để lại ảo tưởng nào về mục tiêu của mình."
+      },
+      {
+        "en": "\"I just wanna be Kris Jenner,\" she declares more than once in the premiere episode. The reality TV space is littered with Jenner-Kardashian wannabes, so this wasn't a novel revelation. More curious was the show's naked approach to futzing with its fourth wall; Schroeder doesn't just narrate her life's meticulously staged goings-on, she draws attention to the staging, like a puppet remarking on its own strings. \"Oh my gosh, this background! Are you joking — is that a _fog machine_?!\" she gushes to the off-camera production crew while settling down for her opening confessional. \"S*'s premium, over at Disney.\" (_House of Stassi_ streams on Hulu, which is owned by Disney.)",
+        "vi": "“Tôi chỉ muốn trở thành Kris Jenner,” cô tuyên bố nhiều lần trong tập đầu tiên. Không gian truyền hình thực tế tràn ngập những người theo phong cách Jenner-Kardashian, vì vậy đây không phải là một tiết lộ mới lạ. Điều gây tò mò hơn là cách tiếp cận trần trụi của chương trình để trang trí bức tường thứ tư; Schroeder không chỉ thuật lại những diễn biến được dàn dựng tỉ mỉ trong cuộc đời mình, cô ấy còn thu hút sự chú ý vào cách dàn dựng, giống như một con rối nhận xét trên dây của chính nó. \"Ôi chúa ơi, cái nền này! Bạn đang đùa à — đó có phải là _máy tạo sương mù_ không?!\" cô ấy nói chuyện với đội ngũ sản xuất ngoài máy quay trong khi chuẩn bị cho buổi xưng tội mở đầu của mình. \"S*'s premium, ở Disney.\" (_House of Stassi_ phát trực tuyến trên Hulu, thuộc sở hữu của Disney.)"
+      },
+      {
+        "en": "Schroeder suggests they kick off the premiere with the test shoot — footage captured to pitch the show's concept to the network — even though, as a crew member notes, that footage \"wasn't even supposed to air\": \"People need backstory!\" she pushes back. \"Context, you know?\"",
+        "vi": "Schroeder đề nghị họ nên bắt đầu buổi ra mắt bằng cảnh quay thử - cảnh quay được quay để giới thiệu ý tưởng của chương trình lên mạng - mặc dù, như một thành viên trong đoàn lưu ý, cảnh quay đó \"thậm chí còn không được phát sóng\": \"Mọi người cần có cốt truyện!\" cô ấy đẩy lùi lại. \"Bối cảnh, bạn biết không?\""
+      },
+      {
+        "en": "The fourth wall is breaking down, and people are noticing. _House of Stassi_ is \"primarily interested in exploring the construction of reality TV itself,\" Louis Staples wrote recently in _The Cut._ Staples and Jessica Toomer in _Marie Claire_ both see _The Girls,_ Khloe Kardashian's new series, as part of this trend. Not unlike _House of Stassi_,_The Girls_ got weirdly self-referential; via voiceover, the Kardashian mogul annotates her bald attempts at manufacturing a friend group among her influencer besties who really don't like one another. (\"Producer Khloe wanted Natalie to open up,\" Kardashian narrates at one point in the first episode. \"Friend Khloe was suddenly very interested in minding my own business.\")",
+        "vi": "Bức tường thứ tư đang sụp đổ và mọi người đang chú ý. _House of Stassi_ \"chủ yếu quan tâm đến việc khám phá quá trình xây dựng truyền hình thực tế,\" Louis Staples đã viết gần đây trong _The Cut._ Staples và Jessica Toomer trong _Marie Claire_ đều coi _The Girls, loạt phim mới của _ Khloe Kardashian, là một phần của xu hướng này. Không giống như _House of Stassi_,_The Girls_ tự giới thiệu một cách kỳ lạ; thông qua lồng tiếng, bà trùm Kardashian chú thích những nỗ lực táo bạo của cô trong việc tạo dựng một nhóm bạn trong số những người bạn thân có tầm ảnh hưởng của cô, những người thực sự không thích nhau. (\"Nhà sản xuất Khloe muốn Natalie cởi mở,\" Kardashian kể lại tại một thời điểm trong tập đầu tiên. \"Bạn Khloe đột nhiên rất quan tâm đến việc lo việc kinh doanh của riêng tôi.\")"
+      },
+      {
+        "en": "It's awkwardly admirable that these stars are striving for the appearance of transparency even within their ultra-plastic corner of influencer-focused reality TV. Perhaps that's because in 2026, many things felt deceptively fake, especially online: tech oligarchs and their enablers continued pushing A.I. slop onto the rest of us like a leather-jacketed hoodlum pushing heroin on an innocent tween in a 1980s P.S.A. Platforms like Instagram's Threads spit out a destabilizing combination of viral stories presented as first-person experiences about, say, cheating husbands, frustrating landlord-tenant situations, or poor wedding etiquette — stories that turned out to be fictionalized engagement-bait posts leading to product links (on Amazon, or elsewhere), or anecdotes stolen, copied, and pasted wholesale from another social media user. Existing in the world and online meant learning to approach everything with a measure of suspicion and distrust — standup routines, a famously grieving widow, Usher.",
+        "vi": "Thật đáng ngưỡng mộ khi những ngôi sao này đang nỗ lực đạt được vẻ ngoài minh bạch ngay cả trong góc siêu dẻo của chương trình truyền hình thực tế tập trung vào người ảnh hưởng. Có lẽ đó là vì vào năm 2026, nhiều thứ có vẻ giả mạo, đặc biệt là trên mạng: các nhà tài phiệt công nghệ và những người hỗ trợ họ tiếp tục thúc đẩy A.I. lao vào phần còn lại của chúng tôi giống như một tên lưu manh mặc áo khoác da đẩy heroin vào một cô gái mười hai vô tội trong một P.S.A những năm 1980. Các nền tảng như Chủ đề của Instagram đưa ra một sự kết hợp gây bất ổn của các câu chuyện lan truyền được trình bày dưới dạng trải nghiệm của người đầu tiên về những người chồng lừa dối, các tình huống khiến chủ nhà-người thuê nhà bực bội hoặc nghi thức đám cưới kém — những câu chuyện hóa ra là các bài đăng thu hút sự tham gia hư cấu dẫn đến các liên kết sản phẩm (trên Amazon hoặc nơi khác) hoặc các giai thoại bị đánh cắp, sao chép và dán bán buôn từ một người dùng mạng xã hội khác. Tồn tại trên thế giới và trực tuyến có nghĩa là học cách tiếp cận mọi thứ với mức độ nghi ngờ và không tin tưởng - thói quen đứng lên, một góa phụ nổi tiếng đau buồn, Usher."
+      },
+      {
+        "en": "The tension between obscuring artifice and exposing it has grown more taught and fraught, and the only universal \"truth\" that might exist in 2026 is that everything's supremely disorienting. In the context of this great unmooring of reality, showing one's work has become a hot commodity. This lean toward meta-commentary isn't limited to reality TV: Films like _You Can See Everything_, _Possible Love_,and _Digger_ were each keenly interested in exposing and dissecting the artifice that goes into telling stories on screen.",
+        "vi": "Sự căng thẳng giữa việc che giấu sự giả tạo và phơi bày nó ngày càng được dạy dỗ và căng thẳng hơn, và \"sự thật\" phổ quát duy nhất có thể tồn tại vào năm 2026 là mọi thứ cực kỳ mất phương hướng. Trong bối cảnh thực tế không còn ràng buộc này, việc trưng bày tác phẩm của một người đã trở thành một mặt hàng nóng. Xu hướng siêu bình luận này không chỉ giới hạn ở truyền hình thực tế: Những bộ phim như _You Can See Everything_, _Possible Love_ và _Digger_ đều đặc biệt quan tâm đến việc phơi bày và mổ xẻ những mánh khóe dùng để kể chuyện trên màn ảnh."
+      },
+      {
+        "en": "_You Can See Everything_ is the splashiest of the bunch, and much of its draw is in how co-directors Lance Oppenheim and Nathan Fielder offer behind-the-scenes peeks of the sausage being made as they film Theranos co-founder and convicted felon Elizabeth Holmes with her husband Billy Evans at their beachfront property, mere weeks before she began her prison sentence for fraud.",
+        "vi": "_Bạn có thể thấy mọi thứ_ là bộ phim hấp dẫn nhất trong nhóm, và phần lớn sức hấp dẫn của nó là ở cách đồng đạo diễn Lance Oppenheim và Nathan Fielder đưa ra những cảnh hậu trường về quá trình làm xúc xích khi họ quay phim người đồng sáng lập Theranos và tội phạm bị kết án Elizabeth Holmes cùng với chồng cô ấy là Billy Evans tại cơ sở bên bờ biển của họ, chỉ vài tuần trước khi cô ấy bắt đầu ngồi tù vì tội lừa đảo."
+      },
+      {
+        "en": "The film's third act tips into surreality when actress Amanda Seyfried, who played Holmes in the miniseries _The Dropout_, enters the scene to portray Holmes once again, this time through re-enactments of interactions that Oppenheim and Fielder didn't film. One scene flashes back to early in the production, when Evans (played in these re-enactments by Christopher Abbott) asks Fielder and his team for a cut of the film's profits, a deal considered to be ethically compromising among documentary filmmakers. Fielder says he balked at this request, but reluctantly agreed to it to keep the project from being scrapped.",
+        "vi": "Cảnh thứ ba của bộ phim trở nên siêu thực khi nữ diễn viên Amanda Seyfried, người đóng vai Holmes trong loạt phim ngắn _The Dropout_, bước vào hiện trường để đóng vai Holmes một lần nữa, lần này thông qua việc tái hiện các tương tác mà Oppenheim và Fielder không quay. Một cảnh quay lại thời kỳ đầu của quá trình sản xuất, khi Evans (do Christopher Abbott đóng trong những cảnh tái hiện này) yêu cầu Fielder và nhóm của anh ấy cắt giảm lợi nhuận của bộ phim, một thỏa thuận được coi là thỏa hiệp về mặt đạo đức giữa các nhà làm phim tài liệu. Fielder cho biết ông đã từ chối yêu cầu này nhưng miễn cưỡng đồng ý để dự án không bị hủy bỏ."
+      },
+      {
+        "en": "An ending postscript states that Evans dropped the agreement prior to release, giving up his rights to the film's profits. So: Why do Oppenheim and Fielder devote as much time to this behind-the-scenes tidbit as they do? The filmmakers seem to know exactly what they're doing — rather than obscure a crucial, potentially damning facet of the process and risk details leaking later, they earn convenient credibility for being so forthcoming about their unsavory would-be deal. Plus, it makes for a good story — bringing the back-and-forth over profits to light further calls Holmes' and Evans' integrity into question. In presenting those unfilmed parts through staged re-enactment, an inherently theatrical storytelling device, it becomes even more obvious that every character involved, subject and filmmaker alike, has had a hand in manipulating this story.",
+        "vi": "Phần tái bút kết thúc nói rằng Evans đã hủy bỏ thỏa thuận trước khi phát hành, từ bỏ quyền thu lợi nhuận từ bộ phim. Vậy: Tại sao Oppenheim và Fielder lại dành nhiều thời gian cho mẩu tin hậu trường này như họ? Các nhà làm phim dường như biết chính xác những gì họ đang làm - thay vì che giấu một khía cạnh quan trọng, có khả năng gây tổn hại của quá trình và có nguy cơ các chi tiết bị rò rỉ sau này, họ có được sự tín nhiệm thuận tiện khi thẳng thắn về thỏa thuận khó chịu của họ. Thêm vào đó, nó tạo nên một câu chuyện hay - việc đưa lợi nhuận qua lại ra ánh sáng càng khiến tính chính trực của Holmes và Evans bị nghi ngờ. Khi trình bày những phần chưa được quay đó thông qua việc tái hiện theo dàn dựng, một thiết bị kể chuyện vốn có tính sân khấu, càng trở nên rõ ràng hơn rằng mọi nhân vật có liên quan, chủ đề cũng như nhà làm phim, đều đã nhúng tay vào việc thao túng câu chuyện này."
+      },
+      {
+        "en": "In Netflix's awards contender _Possible Love_, director Lee Chang-dong and co-writer Oh Jung-mi build an absorbing drama out of a similar tug-of-war over narrative control — this time in a story about a fictional documentary. The film is about a married couple devastated by mass layoffs at a Korean automaking plant who become the subjects of a wealthy documentarian's do-gooder project. Wife Mi-ok (Jeon Do-yeon) is as eager to share their story as the filmmaker Ye-ji (Cho Yeo-jeong) is to capture and shape it for her own project. The women form a close bond over this shared interest — unlike Mi-ok's depressed husband, who's reluctant even to speak with a therapist, much less a documentarian — but their bond will always be precarious, precisely because they stand to benefit for reasons stemming from their opposite social statuses. (In one of the best scenes, Mi-ok kindly teases the upper crust Ye-ji for trying too hard — and failing — to appear relatable to her working-class subjects.)",
+        "vi": "Trong ứng cử viên giải thưởng của Netflix _Possible Love_, đạo diễn Lee Chang-dong và đồng biên kịch Oh Jung-mi đã xây dựng một bộ phim truyền hình hấp dẫn từ một cuộc giằng co tương tự về kiểm soát tường thuật — lần này là một câu chuyện về một bộ phim tài liệu hư cấu. Bộ phim kể về một cặp vợ chồng bị tàn phá bởi tình trạng sa thải hàng loạt tại một nhà máy ô tô ở Hàn Quốc, họ trở thành đối tượng trong dự án làm việc tốt của một nhà làm phim tài liệu giàu có. Vợ Mi-ok (Jeon Do-yeon) háo hức chia sẻ câu chuyện của họ giống như nhà làm phim Ye-ji (Cho Yeo-jeong) đang nắm bắt và định hình nó cho dự án của riêng mình. Những người phụ nữ hình thành một mối liên kết chặt chẽ vì mối quan tâm chung này — không giống như người chồng trầm cảm của Mi Ok, người thậm chí miễn cưỡng nói chuyện với một nhà trị liệu, càng không phải là một nhà làm phim tài liệu — nhưng mối quan hệ của họ sẽ luôn bấp bênh, chính xác là vì họ được hưởng lợi vì những lý do xuất phát từ địa vị xã hội đối lập của họ. (Trong một trong những cảnh hay nhất, Mi-ok vui lòng trêu chọc Ye-ji lớp thượng lưu vì đã cố gắng quá mức — và thất bại — để tỏ ra phù hợp với đối tượng thuộc tầng lớp lao động của cô ấy.)"
+      },
+      {
+        "en": "It's worth noting that manipulating a narrative isn't inherently insidious in artistic application, as these examples prove; calibrating an audience's emotional response is part of the creative process. _Possible Love_, for instance,avoids villainizing any of its characters, and is instead curious about what might drive each of them to make the choices they do when given a chance to drive the documentary's narrative. As with _You Can See Everything_ and yes, even _House of Stassi_, embracing the shrewd nature of storytelling is a means of complicating it.",
+        "vi": "Cần lưu ý rằng việc vận dụng một câu chuyện vốn dĩ không phải là điều xảo quyệt trong ứng dụng nghệ thuật, như những ví dụ này đã chứng minh; điều chỉnh phản ứng cảm xúc của khán giả là một phần của quá trình sáng tạo. _ Ví dụ: Possible Love_ tránh coi thường bất kỳ nhân vật nào trong phim và thay vào đó tò mò về điều gì có thể thúc đẩy mỗi người trong số họ đưa ra những lựa chọn mà họ làm khi có cơ hội dẫn dắt câu chuyện của bộ phim tài liệu. Như với _Bạn có thể nhìn thấy mọi thứ_ và vâng, thậm chí cả _House of Stassi_, việc nắm bắt bản chất khôn ngoan của cách kể chuyện là một phương tiện để làm phức tạp nó."
+      },
+      {
+        "en": "And then there's Alejandro G. Iñárritu's _Digger_, which stands out as a curious oddity in its efforts to obscure its inner workings, at least at first. The film mimics the characteristic mayhem and unruliness of the last decade by dropping the viewer into an off-kilter world dominated by Tom Cruise's bombastic performance as a wealthy oil tycoon. The uncanny, otherworldly set design, not to mention a macabre and obviously fake cat that twitches and looks as if it should have been put out of its misery years ago, are presented as though they might be \"real\" within the film's story. We're pretty far into the runtime when Iñárritu reveals we've been watching the rehearsal of a splashy satirical play about climate change, a sleight of hand that's used to question the political effectiveness of art as well as challenge the viewer's discernment of reality. In typical Iñárritu style, _Digger_'s excruciating pace and the blunt force of the twist's message grates on the nerves more than it illuminates its subject. But what it lacks in emotional depth, it at least makes up for in its commitment to exposing artifice — it's a far more interesting exercise to argue about than to experience.",
+        "vi": "Và sau đó là _Digger_ của Alejandro G. Iñárritu, nổi bật như một sự kỳ quặc gây tò mò trong nỗ lực che giấu hoạt động bên trong của nó, ít nhất là lúc đầu. Bộ phim mô phỏng lại tình trạng hỗn loạn và ngang ngược đặc trưng của thập kỷ trước bằng cách đưa người xem vào một thế giới khác thường bị thống trị bởi màn trình diễn khoa trương của Tom Cruise trong vai một ông trùm dầu mỏ giàu có. Thiết kế kỳ lạ, lấy bối cảnh ở thế giới khác, chưa kể đến một con mèo giả rùng rợn và rõ ràng đang co giật và trông như thể lẽ ra nó đã được thoát khỏi cảnh khốn cùng từ nhiều năm trước, được trình bày như thể chúng có thể là \"có thật\" trong câu chuyện của bộ phim. Chúng ta đã đi khá xa vào thời gian chạy khi Iñárritu tiết lộ rằng chúng ta đang xem buổi diễn tập của một vở kịch châm biếm hấp dẫn về biến đổi khí hậu, một trò khéo léo được sử dụng để đặt câu hỏi về tính hiệu quả chính trị của nghệ thuật cũng như thách thức khả năng nhận thức của người xem về thực tế. Theo phong cách Iñárritu điển hình, tốc độ dồn dập của _Digger_ và sức mạnh dồn dập của thông điệp trong vòng xoắn khiến bạn lo lắng hơn là làm sáng tỏ chủ đề của nó. Nhưng những gì nó thiếu về chiều sâu cảm xúc, ít nhất nó cũng bù đắp được cam kết vạch trần sự giả tạo - đó là một bài tập thú vị hơn nhiều để tranh luận hơn là trải nghiệm."
+      },
+      {
+        "en": "The constant reminders of who's pulling the strings, or that anyone is pulling the strings at all, can be frustrating — even rage-inducing on their own. (To borrow a line from the new OpenAI origin story _Artificial_, \"We're all just NPCs in this cosmic videogame.\") But evidence of how stories have come together, even seemingly frictionless reality TV tales — and stories crafted _about_ story, like _Possible Love_ and even _Digger_— can also feel like a balm at a time when bots, scammers, and slop artists are gnawing away at our grip on reality. That is, to see \"everything\" is an opportunity to question everything, while we still can.",
+        "vi": "Những lời nhắc nhở liên tục về việc ai đang giật dây hoặc có ai đó đang giật dây có thể khiến họ bực bội - thậm chí khiến chính họ nổi cơn thịnh nộ. (Mượn một dòng từ câu chuyện nguồn gốc OpenAI mới _Artificial_, \"Tất cả chúng ta chỉ là NPC trong trò chơi điện tử vũ trụ này.\") Nhưng bằng chứng về cách các câu chuyện kết hợp với nhau, ngay cả những câu chuyện truyền hình thực tế dường như không có ma sát — và những câu chuyện được tạo ra _about_ câu chuyện, như _Possible Love_ và thậm chí _Digger_— cũng có thể giống như một liều thuốc xoa dịu vào thời điểm mà các bot, kẻ lừa đảo và nghệ sĩ cẩu thả đang gặm nhấm khả năng nắm bắt thực tế của chúng ta. Nghĩa là, nhìn thấy “mọi thứ” là cơ hội để đặt câu hỏi về mọi thứ, trong khi chúng ta còn có thể."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-30",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/30/why-is-israel-joining-unicefs-board-despite-killing-21000-children?traffic_source=rss",
+    "titleEn": "Why is Israel joining UNICEF’s board despite killing 21,000 children?",
+    "titleVi": "Tại sao Israel tham gia hội đồng UNICEF dù đã giết chết 21.000 trẻ em?",
+    "summaryVi": "Israel tham gia ban điều hành của bộ phận trẻ em của Liên hợp quốc, làm dấy lên sự phẫn nộ về những hành vi vi phạm nghiêm trọng đối với trẻ em ở Gaza....",
+    "paragraphs": [
+      {
+        "en": "Israel joins executive board of UN children's division, sparking outrage over grave violations against children in Gaza.",
+        "vi": "Israel tham gia ban điều hành của bộ phận trẻ em của Liên hợp quốc, làm dấy lên sự phẫn nộ về những hành vi vi phạm nghiêm trọng đối với trẻ em ở Gaza."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-30",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tensions-flare-in-beirut-as-hezbollah-supporters-block-major-roads?traffic_source=rss",
+    "titleEn": "Tensions flare in Beirut as Hezbollah supporters block major roads",
+    "titleVi": "Căng thẳng bùng phát ở Beirut khi những người ủng hộ Hezbollah chặn các con đường lớn",
+    "summaryVi": "Các con đường lớn ở Beirut đã mở cửa trở lại sau các cuộc biểu tình mới của những người ủng hộ Hezbollah....",
+    "paragraphs": [
+      {
+        "en": "Major roads in Beirut have reopened following renewed protests by Hezbollah supporters.",
+        "vi": "Các con đường lớn ở Beirut đã mở cửa trở lại sau các cuộc biểu tình mới của những người ủng hộ Hezbollah."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-tstatementhtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-30",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html",
+    "titleEn": "The D.S.A. Extols the Cuban Government, and Some Democrats Wince",
+    "titleVi": "D.S.A. Ca ngợi Chính phủ Cuba và một số đảng viên Đảng Dân chủ nhăn mặt",
+    "summaryVi": "Đảng Xã hội Dân chủ Mỹ cho rằng chính phủ Cuba là “tấm gương” cho thế giới. Một nghị sĩ đảng Dân chủ cho biết nhóm này “ngây thơ một cách vô lý”....",
+    "paragraphs": [
+      {
+        "en": "The Democratic Socialists of America said Cuba’s government was an “example” for the world. A Democratic congressman said the group was “absurdly naïve.”",
+        "vi": "Đảng Xã hội Dân chủ Mỹ cho rằng chính phủ Cuba là “tấm gương” cho thế giới. Một nghị sĩ đảng Dân chủ cho biết nhóm này “ngây thơ một cách vô lý”."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-ratombaltimore",
     "source": "NPR News",
     "sourceKey": "npr",
