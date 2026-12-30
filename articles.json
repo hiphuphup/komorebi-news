@@ -1,5 +1,469 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-30",
+    "readTime": "10 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+    "titleVi": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+    "summaryVi": "Cuban President Miguel Díaz-Canel has said his country \"will not kneel before the empire\" two days after the US military carried out an attack on a shipyard in ...",
+    "paragraphs": [
+      {
+        "en": "Cuban President Miguel Díaz-Canel has said his country \"will not kneel before the empire\" two days after the US military carried out an attack on a shipyard in the Cuban capital, Havana.",
+        "vi": "Cuban President Miguel Díaz-Canel has said his country \"will not kneel before the empire\" two days after the US military carried out an attack on a shipyard in the Cuban capital, Havana."
+      },
+      {
+        "en": "Díaz-Canel said the strikes had created more unity and stoked \"anti-imperialist feelings\" among Cuba's people.",
+        "vi": "Díaz-Canel said the strikes had created more unity and stoked \"anti-imperialist feelings\" among Cuba's people."
+      },
+      {
+        "en": "The defiant interview was broadcast on state-run Radio Rebelde just hours after President Donald Trump said that the US was holding \"extremely good talks\" with Cuban figures.",
+        "vi": "The defiant interview was broadcast on state-run Radio Rebelde just hours after President Donald Trump said that the US was holding \"extremely good talks\" with Cuban figures."
+      },
+      {
+        "en": "The US attack has drawn fierce international criticism not just from Cuba's traditional allies Russia and China but also from UN Secretary-General Antonio Guterres, who said the strikes were in \"violation of international law\".",
+        "vi": "The US attack has drawn fierce international criticism not just from Cuba's traditional allies Russia and China but also from UN Secretary-General Antonio Guterres, who said the strikes were in \"violation of international law\"."
+      },
+      {
+        "en": "US officials justified the attack by accusing Cuba of \"covertly building, developing and testing\" weapons at the targeted site.",
+        "vi": "US officials justified the attack by accusing Cuba of \"covertly building, developing and testing\" weapons at the targeted site."
+      },
+      {
+        "en": "At a hastily convened UN Security Council meeting, US ambassador Mike Waltz defended the US's actions, saying that \"there is zero reason to have an arsenal of one-way suicide attack drones...to be developed right off our shores\".",
+        "vi": "At a hastily convened UN Security Council meeting, US ambassador Mike Waltz defended the US's actions, saying that \"there is zero reason to have an arsenal of one-way suicide attack drones...to be developed right off our shores\"."
+      },
+      {
+        "en": "On Wednesday, Germany joined the ranks of those who have questioned the justification presented by the US for the attack and its legality.",
+        "vi": "On Wednesday, Germany joined the ranks of those who have questioned the justification presented by the US for the attack and its legality."
+      },
+      {
+        "en": "\"Based on the information presented so far, the German government does not conclude that the United States' military strike was carried out in accordance with international law,\" a spokesperson said at a news conference in Berlin.",
+        "vi": "\"Based on the information presented so far, the German government does not conclude that the United States' military strike was carried out in accordance with international law,\" a spokesperson said at a news conference in Berlin."
+      },
+      {
+        "en": "During his weekly general audience, Pope Leo called on both Cuba and the US to engage in \"sincere and constructive dialogue\".",
+        "vi": "During his weekly general audience, Pope Leo called on both Cuba and the US to engage in \"sincere and constructive dialogue\"."
+      },
+      {
+        "en": "In his radio interview, the Cuban president highlighted the international criticism that Tuesday's strikes triggered and thanked leaders who had called him in the wake of the attack, including Mexico's Claudia Sheinbaum and Russia's Vladimir Putin.",
+        "vi": "In his radio interview, the Cuban president highlighted the international criticism that Tuesday's strikes triggered and thanked leaders who had called him in the wake of the attack, including Mexico's Claudia Sheinbaum and Russia's Vladimir Putin."
+      },
+      {
+        "en": "He dismissed Colombia and Argentina, whose governments backed the Trump administration's actions, as \"lackey states\" siding with \"barbarism and crime\".",
+        "vi": "He dismissed Colombia and Argentina, whose governments backed the Trump administration's actions, as \"lackey states\" siding with \"barbarism and crime\"."
+      },
+      {
+        "en": "The Cuban president also said that the pictures of drones shown by US officials to justify the strikes had been \"ridiculed by experts from the whole world\" and stressed again that they did not present any threat to the US.",
+        "vi": "The Cuban president also said that the pictures of drones shown by US officials to justify the strikes had been \"ridiculed by experts from the whole world\" and stressed again that they did not present any threat to the US."
+      },
+      {
+        "en": "He went on to allege that the part of the sites hit was being used to make kitchen appliances and \"pots and pans\", accusing the Trump administration of spreading \"lies and slander\".",
+        "vi": "He went on to allege that the part of the sites hit was being used to make kitchen appliances and \"pots and pans\", accusing the Trump administration of spreading \"lies and slander\"."
+      },
+      {
+        "en": "Díaz-Canel also asked why the US would take such an interest \"in this small island\", and then proceeded to answer his own question by accusing \"a business elite of wanting to seize Cuba's resources\".",
+        "vi": "Díaz-Canel also asked why the US would take such an interest \"in this small island\", and then proceeded to answer his own question by accusing \"a business elite of wanting to seize Cuba's resources\"."
+      },
+      {
+        "en": "While Díaz-Canel did not specify what resources he was referring to, the island produces and exports nickel, cobalt, zinc and zeolites.",
+        "vi": "While Díaz-Canel did not specify what resources he was referring to, the island produces and exports nickel, cobalt, zinc and zeolites."
+      },
+      {
+        "en": "Cobalt is an important component of lithium-ion batteries found in phones and zeolites are mostly used for water purification.",
+        "vi": "Cobalt is an important component of lithium-ion batteries found in phones and zeolites are mostly used for water purification."
+      },
+      {
+        "en": "The Trump administration has not yet reacted to Díaz-Canel's remarks, but on Tuesday evening, Trump insisted the Communist-run island represented a threat to the US.",
+        "vi": "The Trump administration has not yet reacted to Díaz-Canel's remarks, but on Tuesday evening, Trump insisted the Communist-run island represented a threat to the US."
+      },
+      {
+        "en": "Without providing evidence, he suggested that Iran could have supplied some of the weaponry that was targeted in the US strikes.",
+        "vi": "Without providing evidence, he suggested that Iran could have supplied some of the weaponry that was targeted in the US strikes."
+      },
+      {
+        "en": "The US president also accused the Cuban government of \"subjecting its people to decades of misery and suffering\" and turning the country \"into a prison camp\".",
+        "vi": "The US president also accused the Cuban government of \"subjecting its people to decades of misery and suffering\" and turning the country \"into a prison camp\"."
+      },
+      {
+        "en": "Secretary of State Marco Rubio has said the attack on Cuba was not about \"dominion or domination\".",
+        "vi": "Secretary of State Marco Rubio has said the attack on Cuba was not about \"dominion or domination\"."
+      },
+      {
+        "en": "\"We're not even looking to interfere,\" he said on Tuesday, adding that the people of Cuba deserve \"the ability to determine who leads them and the direction their country can go\".",
+        "vi": "\"We're not even looking to interfere,\" he said on Tuesday, adding that the people of Cuba deserve \"the ability to determine who leads them and the direction their country can go\"."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-yourlifein2027",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-30",
+    "readTime": "6 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/30/nx-s1-6095450/27-ways-to-change-your-life-in-2027",
+    "titleEn": "27 ways to change your life in 2027",
+    "titleVi": "27 ways to change your life in 2027",
+    "summaryVi": "Clockwise from left: Beck Harlan for NPR; Andee Tagle/NPR; Beck Harlan for NPR; Andee Tagle/NPR...",
+    "paragraphs": [
+      {
+        "en": "Clockwise from left: Beck Harlan for NPR; Andee Tagle/NPR; Beck Harlan for NPR; Andee Tagle/NPR",
+        "vi": "Clockwise from left: Beck Harlan for NPR; Andee Tagle/NPR; Beck Harlan for NPR; Andee Tagle/NPR"
+      },
+      {
+        "en": "Maybe you want to turn an acquaintance into a real friend. Maybe you want to become a more optimistic person. Or maybe you're tired of feeling tired and want to find ways to boost your natural energy.",
+        "vi": "Maybe you want to turn an acquaintance into a real friend. Maybe you want to become a more optimistic person. Or maybe you're tired of feeling tired and want to find ways to boost your natural energy."
+      },
+      {
+        "en": "[](https://www.npr.org/2026/12/11/nx-s1-6065514/life-changing-advice-npr-most-popular-self-help-stories-2026) Life Kit",
+        "vi": "[](https://www.npr.org/2026/12/11/nx-s1-6065514/life-changing-advice-npr-most-popular-self-help-stories-2026) Life Kit"
+      },
+      {
+        "en": "Whatever your goal is, Life Kit is here to support you. Here's a mix of ideas from episodes from the past year to help you move forward in the coming months.",
+        "vi": "Whatever your goal is, Life Kit is here to support you. Here's a mix of ideas from episodes from the past year to help you move forward in the coming months."
+      },
+      {
+        "en": "Each story comes with clear, practical advice on how to achieve the objective. Ready to take action? Got your target set? Let's go!",
+        "vi": "Each story comes with clear, practical advice on how to achieve the objective. Ready to take action? Got your target set? Let's go!"
+      },
+      {
+        "en": "* Improve my agility * Gain more energy * Create a restful bedtime routine * Find a good skin care routine * Boost my fertility",
+        "vi": "* Improve my agility * Gain more energy * Create a restful bedtime routine * Find a good skin care routine * Boost my fertility"
+      },
+      {
+        "en": "* Work on my self-esteem * Overcome procrastination * Stop obsessing about my appearance * Turn off my work brain * Be more optimistic * Manage my anxiety",
+        "vi": "* Work on my self-esteem * Overcome procrastination * Stop obsessing about my appearance * Turn off my work brain * Be more optimistic * Manage my anxiety"
+      },
+      {
+        "en": "* Be a better neighbor * Turn an acquaintance into a friend * Manage my mom rage * Fight better with my loved ones * Lighten my mental load",
+        "vi": "* Be a better neighbor * Turn an acquaintance into a friend * Manage my mom rage * Fight better with my loved ones * Lighten my mental load"
+      },
+      {
+        "en": "* Find joy in what I already own * Buy good quality clothes * Deal with financial guilt",
+        "vi": "* Find joy in what I already own * Buy good quality clothes * Deal with financial guilt"
+      },
+      {
+        "en": "* Go on a solo trip * Go on a \"say no\" retreat * Get the haircut of my dreams * Go on a side quest * Convert my lawn into a garden * Spend more time in the real world",
+        "vi": "* Go on a solo trip * Go on a \"say no\" retreat * Get the haircut of my dreams * Go on a side quest * Convert my lawn into a garden * Spend more time in the real world"
+      },
+      {
+        "en": "[](https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again) Life Kit",
+        "vi": "[](https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again) Life Kit"
+      },
+      {
+        "en": "Struggling to restart an old habit? Sign up for Life Kit's Guide to Trying Again",
+        "vi": "Struggling to restart an old habit? Sign up for Life Kit's Guide to Trying Again"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-30",
+    "readTime": "5 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss",
+    "titleEn": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
+    "titleVi": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
+    "summaryVi": "_The deal would have given Naver control over the issuance, distribution and payments of stablecoins, the regulator said._...",
+    "paragraphs": [
+      {
+        "en": "_The deal would have given Naver control over the issuance, distribution and payments of stablecoins, the regulator said._",
+        "vi": "_The deal would have given Naver control over the issuance, distribution and payments of stablecoins, the regulator said._"
+      },
+      {
+        "en": "South Korea has blocked internet company Naver from an $11bn takeover of cryptocurrency exchange operator Dunamu, citing competition risks.",
+        "vi": "South Korea has blocked internet company Naver from an $11bn takeover of cryptocurrency exchange operator Dunamu, citing competition risks."
+      },
+      {
+        "en": "On Wednesday, the Fair Trade Commission (FTC) prevented Naver Financial, Naver’s financial arm, from buying Dunamu, which operates the country’s largest cryptocurrency exchange, Upbit.",
+        "vi": "On Wednesday, the Fair Trade Commission (FTC) prevented Naver Financial, Naver’s financial arm, from buying Dunamu, which operates the country’s largest cryptocurrency exchange, Upbit."
+      },
+      {
+        "en": "list of 3 items * list 1 of 3Asia’s stock markets climb, shrugging off US strikes on Cuba * list 2 of 3Iran warns Seoul over expanding naval operations near Strait of Hormuz * list 3 of 3North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
+        "vi": "list of 3 items * list 1 of 3Asia’s stock markets climb, shrugging off US strikes on Cuba * list 2 of 3Iran warns Seoul over expanding naval operations near Strait of Hormuz * list 3 of 3North Korea stole record $7bn in crypto in 2026, Seoul spy agency says"
+      },
+      {
+        "en": "Naver is one of South Korea’s most dominant internet companies, with significant market share in online search and digital payments – at about 60 percent each – as well as in e-commerce and cloud computing.",
+        "vi": "Naver is one of South Korea’s most dominant internet companies, with significant market share in online search and digital payments – at about 60 percent each – as well as in e-commerce and cloud computing."
+      },
+      {
+        "en": "The FTC said allowing Naver and Dunamu to merge could create a business that dominates the won-based stablecoin market by controlling issuance, distribution and payments.",
+        "vi": "The FTC said allowing Naver and Dunamu to merge could create a business that dominates the won-based stablecoin market by controlling issuance, distribution and payments."
+      },
+      {
+        "en": "The company would have an early lead in South Korea’s yet-to-be-established won-denominated stablecoin market, the FTC said. It could have, for example, controlled which competing stablecoins South Koreans could buy on Upbit, or which they could spend through Naver’s payment business.",
+        "vi": "The company would have an early lead in South Korea’s yet-to-be-established won-denominated stablecoin market, the FTC said. It could have, for example, controlled which competing stablecoins South Koreans could buy on Upbit, or which they could spend through Naver’s payment business."
+      },
+      {
+        "en": "Stablecoins are cryptocurrencies tied to the value of real-world commodities, such as the US dollar or gold.",
+        "vi": "Stablecoins are cryptocurrencies tied to the value of real-world commodities, such as the US dollar or gold."
+      },
+      {
+        "en": "During the year that the FTC was assessing the merger, the two companies proposed restrictions on certain business practices and ⁠pledged not to discriminate against competitors. The FTC, however, said the measures ⁠would not effectively prevent abuses.",
+        "vi": "During the year that the FTC was assessing the merger, the two companies proposed restrictions on certain business practices and ⁠pledged not to discriminate against competitors. The FTC, however, said the measures ⁠would not effectively prevent abuses."
+      },
+      {
+        "en": "In a joint statement responding to the FTC’s ruling, Naver, Naver Financial and Dunamu said they regretted the decision and warned that it limited their ability to compete globally.",
+        "vi": "In a joint statement responding to the FTC’s ruling, Naver, Naver Financial and Dunamu said they regretted the decision and warned that it limited their ability to compete globally."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-30",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
+    "titleEn": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
+    "titleVi": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
+    "summaryVi": "After days of tensions between Baghdad and Kataib Hezbollah, one of Iraq’s most powerful Iran-backed armed groups, officials say that there has been progress to...",
+    "paragraphs": [
+      {
+        "en": "After days of tensions between Baghdad and Kataib Hezbollah, one of Iraq’s most powerful Iran-backed armed groups, officials say that there has been progress towards a deal that would see the group fulfil its commitment to put its weapons and fighters under state control.",
+        "vi": "After days of tensions between Baghdad and Kataib Hezbollah, one of Iraq’s most powerful Iran-backed armed groups, officials say that there has been progress towards a deal that would see the group fulfil its commitment to put its weapons and fighters under state control."
+      },
+      {
+        "en": "The announcement comes less than a week after Kataib Hezbollah threatened to escalate its standoff with Prime Minister Ali al-Zaidi’s government after he ordered the detention of its members and the disbanding of its formations within Iraq’s security apparatus, prompting Iraq to put its security and military forces on high alert.",
+        "vi": "The announcement comes less than a week after Kataib Hezbollah threatened to escalate its standoff with Prime Minister Ali al-Zaidi’s government after he ordered the detention of its members and the disbanding of its formations within Iraq’s security apparatus, prompting Iraq to put its security and military forces on high alert."
+      },
+      {
+        "en": "list of 3 items * list 1 of 3Can Iraq’s PM bring armed factions under government control? * list 2 of 3Iran sees ‘misunderstandings’ with Baghdad on militia control * list 3 of 3Iraq says progress made in al-Zaidi’s talks with Iran-aligned armed group",
+        "vi": "list of 3 items * list 1 of 3Can Iraq’s PM bring armed factions under government control? * list 2 of 3Iran sees ‘misunderstandings’ with Baghdad on militia control * list 3 of 3Iraq says progress made in al-Zaidi’s talks with Iran-aligned armed group"
+      },
+      {
+        "en": "end of list But on Wednesday, Sabah al-Numan, al-Zaidi’s military spokesman, said that the government had “achieved important milestones” in the integration of Kataib Hezbollah into Iraq’s state-run Popular Mobilisation Forces (PMF). Al-Numan hailed a meeting on Tuesday between the Iraqi prime minister and the head of Kataib Hezbollah, Abu Hussein al-Hamidawi, as a big step forward that puts al-Zaidi’s campaign to rein in Iraq’s non-state militias ahead of schedule.",
+        "vi": "end of list But on Wednesday, Sabah al-Numan, al-Zaidi’s military spokesman, said that the government had “achieved important milestones” in the integration of Kataib Hezbollah into Iraq’s state-run Popular Mobilisation Forces (PMF). Al-Numan hailed a meeting on Tuesday between the Iraqi prime minister and the head of Kataib Hezbollah, Abu Hussein al-Hamidawi, as a big step forward that puts al-Zaidi’s campaign to rein in Iraq’s non-state militias ahead of schedule."
+      },
+      {
+        "en": "An Iraqi source told Al Jazeera that the meeting had Iranian support – an apparent reversal after weeks of strained Iraq-Iran relations resulting from the standoff.",
+        "vi": "An Iraqi source told Al Jazeera that the meeting had Iranian support – an apparent reversal after weeks of strained Iraq-Iran relations resulting from the standoff."
+      },
+      {
+        "en": "Analysts told Al Jazeera that the talks are a breakthrough for Baghdad’s disarmament drive and the result of months of efforts to rein in the militia, along with Tehran’s desire to maintain its political influence in Iraq despite its changing security landscape.",
+        "vi": "Analysts told Al Jazeera that the talks are a breakthrough for Baghdad’s disarmament drive and the result of months of efforts to rein in the militia, along with Tehran’s desire to maintain its political influence in Iraq despite its changing security landscape."
+      },
+      {
+        "en": "Since taking office in May, al-Zaidi has sought to disarm factions that operate independently of the state, even as several have embroiled themselves in the US-Israel war on Iran, fighting in support of Tehran and launching attacks on US and Gulf targets across the region.",
+        "vi": "Since taking office in May, al-Zaidi has sought to disarm factions that operate independently of the state, even as several have embroiled themselves in the US-Israel war on Iran, fighting in support of Tehran and launching attacks on US and Gulf targets across the region."
+      },
+      {
+        "en": "Al-Zaidi initially set a deadline for Iraq’s militias to hand over their arms to the state by the end of September. Several, including Kataib Hezbollah, signed an agreement with Baghdad to do that in exchange for an end to the presence of foreign forces in the country. Subsequent talks stalled, and the deadline was then pushed to June 30, 2027.",
+        "vi": "Al-Zaidi initially set a deadline for Iraq’s militias to hand over their arms to the state by the end of September. Several, including Kataib Hezbollah, signed an agreement with Baghdad to do that in exchange for an end to the presence of foreign forces in the country. Subsequent talks stalled, and the deadline was then pushed to June 30, 2027."
+      },
+      {
+        "en": "In the weeks that followed, attacks by Iran-aligned actors within Iraq complicated Baghdad’s efforts to keep the country out of the Iran war and strained its relations with Gulf neighbours. Added to that has been pressure from Washington to disarm the militias, many of whom it has designated as terrorist groups.",
+        "vi": "In the weeks that followed, attacks by Iran-aligned actors within Iraq complicated Baghdad’s efforts to keep the country out of the Iran war and strained its relations with Gulf neighbours. Added to that has been pressure from Washington to disarm the militias, many of whom it has designated as terrorist groups."
+      },
+      {
+        "en": "Analysts say that Tuesday’s meeting had come at a difficult time for Kataib Hezbollah.",
+        "vi": "Analysts say that Tuesday’s meeting had come at a difficult time for Kataib Hezbollah."
+      },
+      {
+        "en": "Get instant alerts and updates based on your interests. Be the first to know when big stories happen.",
+        "vi": "Get instant alerts and updates based on your interests. Be the first to know when big stories happen."
+      },
+      {
+        "en": "“Previously, it had considerable room for manoeuvre to evade its commitments,” Majid Qaisi, an Iraqi military expert, told Al Jazeera. “Now, the political and security environment has changed, and the continued existence of weapons outside state control poses challenges for Iraq’s sovereignty and foreign relations.”",
+        "vi": "“Previously, it had considerable room for manoeuvre to evade its commitments,” Majid Qaisi, an Iraqi military expert, told Al Jazeera. “Now, the political and security environment has changed, and the continued existence of weapons outside state control poses challenges for Iraq’s sovereignty and foreign relations.”"
+      },
+      {
+        "en": "Over the past three months, Iraq has forced Kataib Hezbollah to relinquish control over its oil-rich stronghold Jurf al-Sakhar, gone after its military equipment, and disbanded groups linked to it within the PMF. A strike on the Kataib Hezbollah widely attributed to the US this month reportedly killed a senior commander, along with three Iranian nationals.",
+        "vi": "Over the past three months, Iraq has forced Kataib Hezbollah to relinquish control over its oil-rich stronghold Jurf al-Sakhar, gone after its military equipment, and disbanded groups linked to it within the PMF. A strike on the Kataib Hezbollah widely attributed to the US this month reportedly killed a senior commander, along with three Iranian nationals."
+      },
+      {
+        "en": "Mourners attend a funeral for Iranians killed in a drone attack on a vehicle in a suspected US strike in southern Iraq December 22, 2026 \\[Essam Al-Sudani/Reuters\\]",
+        "vi": "Mourners attend a funeral for Iranians killed in a drone attack on a vehicle in a suspected US strike in southern Iraq December 22, 2026 \\[Essam Al-Sudani/Reuters\\]"
+      },
+      {
+        "en": "Ghalib al-Daami, an Iraqi academic and political analyst, told Al Jazeera that successive setbacks have left the group without the power, military and economic capacities it possessed when it first signed up to disarm.",
+        "vi": "Ghalib al-Daami, an Iraqi academic and political analyst, told Al Jazeera that successive setbacks have left the group without the power, military and economic capacities it possessed when it first signed up to disarm."
+      },
+      {
+        "en": "However, Mahjoob Zweiri, a senior political analyst specialising in Iran and Middle East politics, told Al Jazeera that Kataib Hezbollah was likely seeking to “weather the storm”, and that noncompliance with Baghdad would come with greater costs.",
+        "vi": "However, Mahjoob Zweiri, a senior political analyst specialising in Iran and Middle East politics, told Al Jazeera that Kataib Hezbollah was likely seeking to “weather the storm”, and that noncompliance with Baghdad would come with greater costs."
+      },
+      {
+        "en": "“The US strike \\[on Kataib Hezbollah\\] was not pointless. There was a clear message,” he said, telling the group that if it failed to comply, it might face consequences from actors other than Baghdad.",
+        "vi": "“The US strike \\[on Kataib Hezbollah\\] was not pointless. There was a clear message,” he said, telling the group that if it failed to comply, it might face consequences from actors other than Baghdad."
+      },
+      {
+        "en": "In addition to US support, there was also “huge interest” in the broader region to see Iraq’s central government assert its sovereignty over the country and reduce or eliminate the role being played by non-state actors and militias. “So that also gives al-Zaidi, I think, more strength for what he is doing,” Zweiri said.",
+        "vi": "In addition to US support, there was also “huge interest” in the broader region to see Iraq’s central government assert its sovereignty over the country and reduce or eliminate the role being played by non-state actors and militias. “So that also gives al-Zaidi, I think, more strength for what he is doing,” Zweiri said."
+      },
+      {
+        "en": "Al-Numan said progress made during the talks marked a big step forward that put the disarmament campaign ahead of schedule.",
+        "vi": "Al-Numan said progress made during the talks marked a big step forward that put the disarmament campaign ahead of schedule."
+      },
+      {
+        "en": "“On the issue of restricting and regulating weapons, we have made very considerable progress and are, God willing, approaching the conclusion of this matter,” he said at a news conference on Wednesday. “Perhaps even June 30 is far too late, because we will conclude this matter sooner than that.”",
+        "vi": "“On the issue of restricting and regulating weapons, we have made very considerable progress and are, God willing, approaching the conclusion of this matter,” he said at a news conference on Wednesday. “Perhaps even June 30 is far too late, because we will conclude this matter sooner than that.”"
+      },
+      {
+        "en": "![Image 2: Sabah al-Numan, spokesperson for the commander-in-chief of the Iraqi Armed Forces, speaks during a press conference in Baghdad, Iraq, December 30, 2026 \\[Ahmed Saad/Reuters\\]](https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-30T102154Z_1651443913_RC2AIPAPCGSC_RTRMADP_3_IRAQ-SECURITY-1798636820.jpg?w=770&resize=770%2C499&quality=80)",
+        "vi": "![Image 2: Sabah al-Numan, spokesperson for the commander-in-chief of the Iraqi Armed Forces, speaks during a press conference in Baghdad, Iraq, December 30, 2026 \\[Ahmed Saad/Reuters\\]](https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-30T102154Z_1651443913_RC2AIPAPCGSC_RTRMADP_3_IRAQ-SECURITY-1798636820.jpg?w=770&resize=770%2C499&quality=80)"
+      },
+      {
+        "en": "Sabah al-Numan, spokesman for the commander-in-chief of the Iraqi Armed Forces, speaks during a news conference in Baghdad, Iraq, December 30, 2026 \\[Ahmed Saad/Reuters\\]",
+        "vi": "Sabah al-Numan, spokesman for the commander-in-chief of the Iraqi Armed Forces, speaks during a news conference in Baghdad, Iraq, December 30, 2026 \\[Ahmed Saad/Reuters\\]"
+      },
+      {
+        "en": "Kataib Hezbollah, for its part, issued a statement reiterating its commitment to the previous September agreement. “Defending popular sovereignty is a principle that we will not deviate from, even if visions differ or brothers have conflicting beliefs,” it read.",
+        "vi": "Kataib Hezbollah, for its part, issued a statement reiterating its commitment to the previous September agreement. “Defending popular sovereignty is a principle that we will not deviate from, even if visions differ or brothers have conflicting beliefs,” it read."
+      },
+      {
+        "en": "However, it added that the weapons of the “Islamic Resistance” belonged in the hands of the Iraqi people and the PMF.",
+        "vi": "However, it added that the weapons of the “Islamic Resistance” belonged in the hands of the Iraqi people and the PMF."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-halelawyerhtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-30",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html",
+    "titleEn": "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex",
+    "titleVi": "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex",
+    "summaryVi": "$1/week for your first yearLog in[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubs...",
+    "paragraphs": [
+      {
+        "en": "$1/week for your first yearLog in[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3FcampaignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F30%252Fus%252Fpolitics%252Fchina-spying-wilmerhale-lawyer.html&asset=masthead)",
+        "vi": "$1/week for your first yearLog in[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3FcampaignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F30%252Fus%252Fpolitics%252Fchina-spying-wilmerhale-lawyer.html&asset=masthead)"
+      },
+      {
+        "en": "* U.S. * Politics * New York * California * Education * Health * Obituaries * Science * Climate * Weather * Sports * Business * Tech * The Upshot * The Magazine",
+        "vi": "* U.S. * Politics * New York * California * Education * Health * Obituaries * Science * Climate * Weather * Sports * Business * Tech * The Upshot * The Magazine"
+      },
+      {
+        "en": "* Donald Trump * Supreme Court * Congress * Immigration * Abortion * Latest Polls",
+        "vi": "* Donald Trump * Supreme Court * Congress * Immigration * Abortion * Latest Polls"
+      },
+      {
+        "en": "* The Morning Make sense of the day’s news and ideas. * The Evening Catch up on big news, and wind down to end your day.",
+        "vi": "* The Morning Make sense of the day’s news and ideas. * The Evening Catch up on big news, and wind down to end your day."
+      },
+      {
+        "en": "* World * Africa * Americas * Asia * Australia * Canada * Europe * Middle East * Science * Climate * Weather * Health * Obituaries",
+        "vi": "* World * Africa * Americas * Asia * Australia * Canada * Europe * Middle East * Science * Climate * Weather * Health * Obituaries"
+      },
+      {
+        "en": "* Middle East Crisis * Russia-Ukraine War * China International Relations * The Global Profile * Leer en Español",
+        "vi": "* Middle East Crisis * Russia-Ukraine War * China International Relations * The Global Profile * Leer en Español"
+      },
+      {
+        "en": "* The World A guide to understanding the news, made for readers around the globe.",
+        "vi": "* The World A guide to understanding the news, made for readers around the globe."
+      },
+      {
+        "en": "* Your Places: Global Update The latest news for any part of the world you select. * Canada Letter Backstories and analysis from our Canadian correspondents.",
+        "vi": "* Your Places: Global Update The latest news for any part of the world you select. * Canada Letter Backstories and analysis from our Canadian correspondents."
+      },
+      {
+        "en": "* Business * Tech * Economy * Media * Finance and Markets * DealBook * Personal Tech * Energy Transition * Your Money",
+        "vi": "* Business * Tech * Economy * Media * Finance and Markets * DealBook * Personal Tech * Energy Transition * Your Money"
+      },
+      {
+        "en": "* DealBook The most crucial business and policy news you need to know. * On Tech Our best tech reporting from the week.",
+        "vi": "* DealBook The most crucial business and policy news you need to know. * On Tech Our best tech reporting from the week."
+      },
+      {
+        "en": "* Hard Fork Our tech journalists help you make sense of the rapidly changing tech world.",
+        "vi": "* Hard Fork Our tech journalists help you make sense of the rapidly changing tech world."
+      },
+      {
+        "en": "* Today's Arts * Book Review * Best Sellers * Dance * Movies * Music * Television * Theater * Pop Culture * T Magazine * Visual Arts",
+        "vi": "* Today's Arts * Book Review * Best Sellers * Dance * Movies * Music * Television * Theater * Pop Culture * T Magazine * Visual Arts"
+      },
+      {
+        "en": "* 100 Best Movies of the 21st Century * Critic’s Picks * What to Read * What to Watch * What to Listen To * 5 Minutes to Make You Love Music",
+        "vi": "* 100 Best Movies of the 21st Century * Critic’s Picks * What to Read * What to Watch * What to Listen To * 5 Minutes to Make You Love Music"
+      },
+      {
+        "en": "* Books Reviews, news and features to help you find your next read. * Watching Streaming TV and movie recommendations.",
+        "vi": "* Books Reviews, news and features to help you find your next read. * Watching Streaming TV and movie recommendations."
+      },
+      {
+        "en": "* Book Review The podcast that takes you inside the literary world. * Popcast Pop music news, new songs and albums, and artists of note.",
+        "vi": "* Book Review The podcast that takes you inside the literary world. * Popcast Pop music news, new songs and albums, and artists of note."
+      },
+      {
+        "en": "* All Lifestyle * Well * Travel * Style * Real Estate * Food * Love * Your Money * Personal Tech * T Magazine",
+        "vi": "* All Lifestyle * Well * Travel * Style * Real Estate * Food * Love * Your Money * Personal Tech * T Magazine"
+      },
+      {
+        "en": "* 36 Hours * Ask Well * The Hunt * Modern Love * Where to Eat * Vows * Social Q’s * The Ethicist * Ask the Therapist",
+        "vi": "* 36 Hours * Ask Well * The Hunt * Modern Love * Where to Eat * Vows * Social Q’s * The Ethicist * Ask the Therapist"
+      },
+      {
+        "en": "* The Weekender Unwind with stories about culture and the way we live. * Well Essential news and guidance to live your healthiest life.",
+        "vi": "* The Weekender Unwind with stories about culture and the way we live. * Well Essential news and guidance to live your healthiest life."
+      },
+      {
+        "en": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens",
+        "vi": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens"
+      },
+      {
+        "en": "* Interesting Times Mapping the new world order through interviews and conversations. * The Opinions You've heard the news, here's what to make of it. * The Ezra Klein Show Discussions of ideas that matter, plus book recommendations.",
+        "vi": "* Interesting Times Mapping the new world order through interviews and conversations. * The Opinions You've heard the news, here's what to make of it. * The Ezra Klein Show Discussions of ideas that matter, plus book recommendations."
+      },
+      {
+        "en": "* Today's Videos * U.S. * Politics * Immigration * NY Region * Science * Business * Culture * Books * Wellness * World * Africa * Americas * Asia * South Asia * Donald Trump * Middle East Crisis * Russia-Ukraine Crisis * Visual Investigations * Opinion Video",
+        "vi": "* Today's Videos * U.S. * Politics * Immigration * NY Region * Science * Business * Culture * Books * Wellness * World * Africa * Americas * Asia * South Asia * Donald Trump * Middle East Crisis * Russia-Ukraine Crisis * Visual Investigations * Opinion Video"
+      },
+      {
+        "en": "* The Headlines * The Daily * Hard Fork * The Ezra Klein Show * The Opinions * Serial Productions * The Book Review Podcast * Modern Love * Popcast * Cannonball * The Interview * The Wirecutter Show * Pablo Torre Finds Out",
+        "vi": "* The Headlines * The Daily * Hard Fork * The Ezra Klein Show * The Opinions * Serial Productions * The Book Review Podcast * Modern Love * Popcast * Cannonball * The Interview * The Wirecutter Show * Pablo Torre Finds Out"
+      },
+      {
+        "en": "* The Interview Conversations with the world’s most fascinating people. * The Headlines Your morning listen. Top stories, in 10 minutes. * The Last 12 Weeks A five-part series … on a deadline.",
+        "vi": "* The Interview Conversations with the world’s most fascinating people. * The Headlines Your morning listen. Top stories, in 10 minutes. * The Last 12 Weeks A five-part series … on a deadline."
+      },
+      {
+        "en": "* Shows Your guide to the best New York Times shows this week. * Serial Be the first to know about our new shows.",
+        "vi": "* Shows Your guide to the best New York Times shows this week. * Serial Be the first to know about our new shows."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-missionmeeting",
     "source": "NPR News",
     "sourceKey": "npr",
