@@ -1,5 +1,153 @@
 [
   {
+    "id": "bot-npr-missionmeeting",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-30",
+    "readTime": "10 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
+    "titleEn": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
+    "titleVi": "Các nhà lập pháp đặt câu hỏi về mối đe dọa máy bay không người lái của Cuba Và các dự án ở D.C. của Trump",
+    "summaryVi": "* Tải xuống * Nhúng <iframe src=\"https://www.npr.org/player/embed/g-s1-161657/nx-s1-mx-6095995-1\" width=\"100%\" Height=\"290\" frameborder=\"0\" Scrolling=\"no\" title...",
+    "paragraphs": [
+      {
+        "en": "* Download * Embed <iframe src=\"https://www.npr.org/player/embed/g-s1-161657/nx-s1-mx-6095995-1\" width=\"100%\" height=\"290\" frameborder=\"0\" scrolling=\"no\" title=\"NPR embedded audio player\">",
+        "vi": "* Tải xuống * Nhúng <iframe src=\"https://www.npr.org/player/embed/g-s1-161657/nx-s1-mx-6095995-1\" width=\"100%\" Height=\"290\" frameborder=\"0\" Scrolling=\"no\" title=\"Trình phát âm thanh nhúng NPR\">"
+      },
+      {
+        "en": "_Good morning. You're reading the Up First newsletter._Subscribe_here to get it delivered to your inbox, and_listen_to the Up First podcast for all the news you need to start your day._",
+        "vi": "_Chào buổi sáng. Bạn đang đọc bản tin Up First._Đăng ký_tại đây để nhận bản tin này được gửi tới hộp thư đến của bạn và_nghe_podcast Up First để biết tất cả tin tức bạn cần để bắt đầu ngày mới._"
+      },
+      {
+        "en": "The U.S. intelligence community's March threat assessment for Cuba made no mention of drones — central to President Trump's justification for striking Havana. Trump said he learned of Cuba's drone efforts two months ago, though its program dates back more than a decade. Lawmakers are now questioning whether Cuba posed an imminent threat to the U.S.",
+        "vi": "Đánh giá mối đe dọa tháng 3 của cộng đồng tình báo Hoa Kỳ đối với Cuba không đề cập đến máy bay không người lái - trọng tâm trong lý do biện minh của Tổng thống Trump về việc tấn công Havana. Trump cho biết ông đã biết về những nỗ lực sử dụng máy bay không người lái của Cuba cách đây hai tháng, mặc dù chương trình của nước này đã có từ hơn một thập kỷ trước. Các nhà lập pháp hiện đang đặt câu hỏi liệu Cuba có phải là mối đe dọa sắp xảy ra đối với Mỹ hay không."
+      },
+      {
+        "en": "United States' ambassador to the United Nations, Michael Waltz, holds a copy of U.S Department of State report as he speaks during an emergency meeting of the United Nations Security Council at United Nations headquarters on Tuesday. Heather Khalifa/APhide caption",
+        "vi": "Đại sứ Hoa Kỳ tại Liên Hợp Quốc, Michael Waltz, cầm một bản sao báo cáo của Bộ Ngoại giao Hoa Kỳ khi ông phát biểu trong cuộc họp khẩn cấp của Hội đồng Bảo an Liên Hợp Quốc tại trụ sở Liên Hợp Quốc hôm thứ Ba. Chú thích của Heather Khalifa/APhide"
+      },
+      {
+        "en": "* 🎧 Drone experts tell NPR's Emily Feng that the dronespictured appear to use commercially available parts and likely have limited range. The White House released only four photos of the alleged weapons and has not disclosed how many drones and missiles Cuba had. * 🎧 U.S. Ambassador to the U.N. MikeWaltz insisted Trump \"was damn right\" to order the strikes. But Colombia was the only other Security Council member to fully support them, reporter Rebecca Rosman tells _Up First_. The emergency meeting ended without action. * 🎧What do Cubans on and offthe island want for its future? On _Morning Edition_, NPR's Leila Fadel asks Pulitzer Prize-winning historian Ada Ferrer. * ➡️ At least 61 Polymarket accounts created days before the Cuba strikes bet almost exclusively that they would happen, according to research firm BetInt, raising suspicions of insider trading.",
+        "vi": "* 🎧 Các chuyên gia về máy bay không người lái nói với Emily Feng của NPR rằng những chiếc máy bay không người lái trong ảnh dường như sử dụng các bộ phận có sẵn trên thị trường và có thể có phạm vi hoạt động hạn chế. Nhà Trắng chỉ công bố 4 bức ảnh về số vũ khí bị cáo buộc và không tiết lộ số lượng máy bay không người lái và tên lửa mà Cuba sở hữu. * 🎧 Đại sứ Hoa Kỳ tại Liên Hợp Quốc MikeWaltz khẳng định Trump \"đã đúng\" khi ra lệnh tấn công. Nhưng Colombia là thành viên duy nhất còn lại của Hội đồng Bảo an ủng hộ họ hoàn toàn, phóng viên Rebecca Rosman nói với _Up First_. Cuộc họp khẩn cấp kết thúc mà không có hành động gì. * 🎧Người dân Cuba trong và ngoài đảo mong muốn gì cho tương lai của hòn đảo này? Trên _Morning Edition_, Leila Fadel của NPR hỏi nhà sử học đoạt giải Pulitzer Ada Ferrer. * ➡️ Theo công ty nghiên cứu BetInt, ít nhất 61 tài khoản Polymarket được tạo vài ngày trước cuộc đình công ở Cuba hầu như chỉ đặt cược rằng chúng sẽ xảy ra, làm dấy lên nghi ngờ về giao dịch nội gián."
+      },
+      {
+        "en": "The Trump administration has deported nearly 1,400 Haitians to Haiti since August.This comes even as the State Department warns Americans against traveling to the country because of gang violence and a near-total collapse of the state. Roughly 1 million people from 15 nations, including Haitians, Syrians and Somalis, have lost or are about to lose their temporary protected status (TPS) and work permits.",
+        "vi": "Chính quyền Trump đã trục xuất gần 1.400 người Haiti về Haiti kể từ tháng 8. Điều này xảy ra ngay cả khi Bộ Ngoại giao cảnh báo người Mỹ không nên đến nước này vì bạo lực băng đảng và sự sụp đổ gần như hoàn toàn của bang. Khoảng 1 triệu người từ 15 quốc gia, bao gồm người Haiti, người Syria và người Somali, đã mất hoặc sắp mất tình trạng được bảo vệ tạm thời (TPS) và giấy phép lao động."
+      },
+      {
+        "en": "* 🎧Some policy experts tell NPR's Vanessa Romo they expect Democrats to push for narrow immigration reforms in 2027 to protect TPS holders. TPS holders could be particularly vulnerable to deportation because some have been updating their contact information with the government for years.",
+        "vi": "* 🎧Một số chuyên gia chính sách nói với Vanessa Romo của NPR rằng họ kỳ vọng đảng Dân chủ sẽ thúc đẩy các cải cách hạn chế về nhập cư vào năm 2027 để bảo vệ những người nắm giữ TPS. Những người có TPS có thể đặc biệt dễ bị trục xuất vì một số người đã cập nhật thông tin liên hệ của họ với chính phủ trong nhiều năm."
+      },
+      {
+        "en": "A federal planning commission is poised to vote on several of President Trump's D.C. construction projectsat an unusual New Year's Eve meeting, just days before Democrats take control of Congress. The leadership change will shift two seats on the 12-member panel from Republicans to Democrats, making future approvals more difficult. D.C. officials have sued to block final votes on the projects, arguing they are being rushed through before the commission's makeup changes.",
+        "vi": "Một ủy ban kế hoạch liên bang sẵn sàng bỏ phiếu về một số dự án xây dựng D.C. của Tổng thống Trump tại một cuộc họp bất thường vào đêm giao thừa, chỉ vài ngày trước khi đảng Dân chủ nắm quyền kiểm soát Quốc hội. Sự thay đổi lãnh đạo sẽ chuyển hai ghế trong hội đồng gồm 12 thành viên từ đảng Cộng hòa sang đảng Dân chủ, khiến việc phê duyệt trong tương lai trở nên khó khăn hơn. Các quan chức của D.C. đã kiện để ngăn chặn các cuộc bỏ phiếu cuối cùng đối với các dự án, cho rằng chúng đang được tiến hành gấp rút trước khi thành phần của ủy ban thay đổi."
+      },
+      {
+        "en": "Media witnesses recount the moments before the execution of Christa Pike was halted Wednesday, Sept. 30, 2026, in Nashville, Tenn. George Walker IV/APhide caption",
+        "vi": "Các nhân chứng truyền thông kể lại những khoảnh khắc trước khi vụ hành quyết Christa Pike bị tạm dừng vào thứ Tư, ngày 30 tháng 9 năm 2026, tại Nashville, Tenn. George Walker IV/APhide chú thích"
+      },
+      {
+        "en": "The U.S. carried out 42 executions in 2026. Meanwhile, a Gallup poll found public support for capital punishment dropped below 50% for the first time since 1971. Here are three developments that could shape its future in the U.S.:",
+        "vi": "Hoa Kỳ đã thực hiện 42 vụ hành quyết vào năm 2026. Trong khi đó, một cuộc thăm dò của Gallup cho thấy tỷ lệ ủng hộ của công chúng đối với hình phạt tử hình lần đầu tiên giảm xuống dưới 50% kể từ năm 1971. Dưới đây là ba diễn biến có thể định hình tương lai của nước này ở Hoa Kỳ:"
+      },
+      {
+        "en": "* ➡️ Christa Pike survived a lethal injection execution attempt in September, one of three 2026 execution attempts the Death Penalty Information Center, a nonprofit that tracks executions, considers \"botched.\" In all three, prison staff repeatedly struggled to insert IV lines, inflicting pain. Two of the executions were halted. * ➡️ The U.S. military carried out its first firing squad execution since 1945. Trump abandoned plans to livestream the execution of former Army psychiatrist Nidal Hasan following widespread condemnation. * ➡️ California Gov. Gavin Newsom announced plans to grant clemency to all 548 prisoners on the state's death row. It would be the largest mass commutation in U.S. history, but none of the commutations are final.",
+        "vi": "* ➡️ Christa Pike sống sót sau vụ hành quyết bằng tiêm thuốc độc vào tháng 9, một trong ba vụ hành quyết năm 2026 mà Trung tâm Thông tin Hình phạt Tử hình, một tổ chức phi lợi nhuận theo dõi các vụ hành quyết, coi là \"thất bại\". Ở cả ba nơi, nhân viên trại giam liên tục phải chật vật để đưa đường truyền tĩnh mạch vào, gây đau đớn. Hai trong số các cuộc hành quyết đã bị dừng lại. * ➡️ Quân đội Hoa Kỳ thực hiện vụ xử bắn đầu tiên kể từ năm 1945. Trump từ bỏ kế hoạch phát trực tiếp vụ hành quyết cựu bác sĩ tâm thần quân đội Nidal Hasan sau làn sóng lên án rộng rãi. * ➡️ Thống đốc California Gavin Newsom công bố kế hoạch khoan hồng cho tất cả 548 tù nhân đang bị kết án tử hình của bang. Đó sẽ là sự chuyển đổi lớn nhất trong lịch sử Hoa Kỳ, nhưng không có sự chuyển đổi nào là cuối cùng."
+      },
+      {
+        "en": "Clockwise from top left: Dawit Tamru heads the school of midwifery at a university hospital in Dire Dawa, Ethiopia. He was inspired to become a midwife when his mother experienced severe difficulties after delivering his younger sister — and midwives saved her life. Brothers Joseph, Alumbwe and Gift pray before sharing a meal. They have lived without adult supervision since their parents died of AIDS earlier this year. Pushmaya Tamang, left, had been an aid worker with a USAID-funded program before the agency was shuttered. After the floods — and losing her sister —she's taken up similar work. When the flood struck, Januka Dhital, right, rescued her son and later reunited with her husband and daughter, but lost their home. A caterer, Dhital has taken on a new mission: aid worker to help the survivors. Dr. Rupa Narra shares a before and after photo from Thursday's shift in an Ebola treatment unit in Butembo, Democratic Republic of the Congo. Narra and her colleagues are limited to about an hour at a time with patients in the unit due to the difficulty and risks of working in protective gear. Clockwise from top left: Ben de la Cruz/NPR; Andy Higgins for NPR; Family photos/LightRocket; Courtesy of Dr. Rupa Narra. Diptych by NPR.hide caption",
+        "vi": "Theo chiều kim đồng hồ từ trên cùng bên trái: Dawit Tamru đứng đầu trường hộ sinh tại một bệnh viện đại học ở Dire Dawa, Ethiopia. Anh được truyền cảm hứng để trở thành một nữ hộ sinh khi mẹ anh gặp khó khăn nghiêm trọng sau khi sinh em gái anh - và các nữ hộ sinh đã cứu mạng cô. Anh Joseph, Alumbwe và Gift cầu nguyện trước khi dùng bữa. Chúng đã sống mà không có sự giám sát của người lớn kể từ khi cha mẹ chúng qua đời vì bệnh AIDS vào đầu năm nay. Pushmaya Tamang, trái, từng là nhân viên cứu trợ của chương trình do USAID tài trợ trước khi cơ quan này đóng cửa. Sau lũ lụt - và mất đi em gái - cô ấy đã đảm nhận công việc tương tự. Khi lũ lụt ập đến, Januka Dhital (phải) đã cứu con trai và sau đó đoàn tụ với chồng và con gái nhưng họ đã mất nhà. Là một người cung cấp thực phẩm, Dhital đã đảm nhận một nhiệm vụ mới: nhân viên cứu trợ giúp đỡ những người sống sót. Tiến sĩ Rupa Narra chia sẻ bức ảnh trước và sau ca làm việc hôm thứ Năm tại một đơn vị điều trị Ebola ở Butembo, Cộng hòa Dân chủ Congo. Narra và các đồng nghiệp của cô bị giới hạn khoảng một giờ mỗi lần với bệnh nhân trong đơn vị do khó khăn và rủi ro khi làm việc trong trang bị bảo hộ. Theo chiều kim đồng hồ từ trên cùng bên trái: Ben de la Cruz/NPR; Andy Higgins cho NPR; Ảnh gia đình/LightRocket; Được phép của Tiến sĩ Rupa Narra. Chú thích Diptych của NPR.hide"
+      },
+      {
+        "en": "Clockwise from top left: Ben de la Cruz/NPR; Andy Higgins for NPR; Family photos/LightRocket; Courtesy of Dr. Rupa Narra. Diptych by NPR.",
+        "vi": "Theo chiều kim đồng hồ từ trên cùng bên trái: Ben de la Cruz/NPR; Andy Higgins cho NPR; Ảnh gia đình/LightRocket; Được phép của Tiến sĩ Rupa Narra. Diptych của NPR."
+      },
+      {
+        "en": "That's a question I struggled with after my wife's dementia diagnosis. Marsha passed in August. While caring for her, I often felt overwhelmed or just plain scared. I gained insights into what caregiving means from the inspiring profiles we published this year.",
+        "vi": "Đó là câu hỏi mà tôi trăn trở sau khi vợ tôi được chẩn đoán mắc bệnh sa sút trí tuệ. Marsha đã qua đời vào tháng Tám. Trong khi chăm sóc cô ấy, tôi thường cảm thấy choáng ngợp hoặc chỉ đơn giản là sợ hãi. Tôi đã hiểu rõ hơn về ý nghĩa của việc chăm sóc từ những hồ sơ đầy cảm hứng mà chúng tôi đã xuất bản trong năm nay."
+      },
+      {
+        "en": "Joseph was 17 when he lost both parents to AIDS early in 2026. He says they could no longer access HIV medication after disruptions to U.S. aid halted deliveries to their remote area in Zambia. Joseph left school to earn enough to rent a house and pay his younger brothers' school fees, sacrificing his own education.",
+        "vi": "Joseph mới 17 tuổi khi mất cả cha lẫn mẹ vì bệnh AIDS vào đầu năm 2026. Anh nói rằng họ không còn có thể tiếp cận thuốc điều trị HIV sau khi viện trợ của Hoa Kỳ bị gián đoạn đã khiến việc giao hàng đến khu vực xa xôi của họ ở Zambia bị gián đoạn. Joseph nghỉ học để kiếm đủ tiền thuê nhà và trả học phí cho các em trai, hy sinh việc học của bản thân."
+      },
+      {
+        "en": "American pediatrician Rupa Narra worked in the Democratic Republic of Congo during the ongoing Ebola outbreak. In her protective gear, she felt she could do little to comfort a frightened child. After one shift, she performed a Bollywood dance outside the window of a girl awaiting test results. \"And then, she was smiling, laughing and clapping,\" Narra laughs. (Bonus: The test results were negative!)",
+        "vi": "Bác sĩ nhi khoa người Mỹ Rupa Narra đã làm việc tại Cộng hòa Dân chủ Congo trong đợt bùng phát Ebola đang diễn ra. Trong bộ đồ bảo hộ, cô cảm thấy mình không thể làm gì nhiều để an ủi một đứa trẻ đang sợ hãi. Sau một ca, cô biểu diễn điệu nhảy Bollywood bên ngoài cửa sổ của một cô gái đang chờ kết quả xét nghiệm. “Và sau đó, cô ấy mỉm cười, cười lớn và vỗ tay,” Narra cười. (Phần thưởng: Kết quả xét nghiệm âm tính!)"
+      },
+      {
+        "en": "From editing these stories, I learned that just being there for someone, even in trying times, can fill your heart. And that sometimes it's worth doing something silly.",
+        "vi": "Từ việc biên tập những câu chuyện này, tôi học được rằng chỉ cần ở bên ai đó, ngay cả trong lúc khó khăn, cũng có thể lấp đầy trái tim bạn. Và đôi khi việc làm điều gì đó ngớ ngẩn cũng đáng làm."
+      },
+      {
+        "en": "Above all, don't dwell on the past. Move forward. Pushmaya Tamang's village in Nepal was devastated by floods. Yet she finds purpose in helping fellow survivors. \"What else can I do,\" she says. \"Life goes on, and we have to accept what nature has brought upon us.\"",
+        "vi": "Trên hết, đừng đắm chìm trong quá khứ. Tiến về phía trước. Ngôi làng của Pushmaya Tamang ở Nepal bị lũ lụt tàn phá. Tuy nhiên, cô tìm thấy mục đích trong việc giúp đỡ những người sống sót. \"Tôi có thể làm gì khác,\" cô nói. \"Cuộc sống vẫn tiếp diễn và chúng ta phải chấp nhận những gì thiên nhiên đã mang lại cho chúng ta.\""
+      },
+      {
+        "en": "CSA astronaut Joshua Kutryk is pictured during a spacewalk with the reflection of fellow spacewalker and NASA astronaut Anil Menon, who captured this photograph, appearing in his helmet visor on Dec. 27, 2026. NASA/Anil Menonhide caption",
+        "vi": "Phi hành gia CSA Joshua Kutryk được chụp ảnh trong một chuyến đi bộ ngoài không gian với hình ảnh phản chiếu của người đi bộ ngoài không gian đồng thời là phi hành gia NASA Anil Menon, người đã chụp bức ảnh này, xuất hiện trong tấm che mũ bảo hiểm của anh ta vào ngày 27 tháng 12 năm 2026. Chú thích của NASA/Anil Menonhide"
+      },
+      {
+        "en": "1. Two astronauts have completed a spacewalk to repair a cooling system that failed last week on the International Space Station. 2. NPR is remembering the singers, songwriters, instrumentalists and others we lost in 2026 whose art leaves a lasting imprint on us. 3. High, volatile fuel prices frustrated drivers in 2026 and helped drive voters to the polls in November. But the incoming Democratic Congress will have limited power to lower gas prices when it takes office in January.",
+        "vi": "1. Hai phi hành gia đã hoàn thành chuyến đi bộ ngoài không gian để sửa chữa hệ thống làm mát bị hỏng vào tuần trước trên Trạm vũ trụ quốc tế. 2. NPR đang tưởng nhớ những ca sĩ, nhạc sĩ, nhạc công và những người khác mà chúng ta đã mất vào năm 2026, những người có nghệ thuật để lại dấu ấn lâu dài trong chúng ta. 3. Giá nhiên liệu cao, không ổn định đã khiến các tài xế thất vọng vào năm 2026 và giúp thu hút cử tri đi bỏ phiếu vào tháng 11. Tuy nhiên, Quốc hội Đảng Dân chủ sắp nhậm chức sẽ có quyền hạn chế trong việc giảm giá xăng khi nhậm chức vào tháng Giêng."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "economy"
+    ],
+    "date": "2026-12-30",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss",
+    "titleEn": "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts",
+    "titleVi": "Các mức thuế của Trump đã 'thất bại nặng nề' trong việc đạt được bất kỳ mục tiêu nào: Các chuyên gia",
+    "summaryVi": "Sau gần hai năm áp dụng thuế quan, không có mục tiêu nào đã nêu về tăng thêm sản xuất, việc làm và thu thuế trở thành hiện thực....",
+    "paragraphs": [
+      {
+        "en": "After nearly two years of tariffs, none of the stated goals of more manufacturing, jobs and tax revenue have come true.",
+        "vi": "Sau gần hai năm áp dụng thuế quan, không có mục tiêu nào đã nêu về tăng thêm sản xuất, việc làm và thu thuế trở thành hiện thực."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-30",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tourist-bypasses-security-and-parachutes-from-tower-of-pisa?traffic_source=rss",
+    "titleEn": "Tourist bypasses security and parachutes from Tower of Pisa",
+    "titleVi": "Du khách vượt qua an ninh và nhảy dù từ Tháp Pisa",
+    "summaryVi": "Một người đàn ông đã sử dụng vé vào cửa tiêu chuẩn để vào Tháp nghiêng Pisa trước đây...",
+    "paragraphs": [
+      {
+        "en": "A man used a standard admission ticket to enter the Leaning Tower of Pisa before",
+        "vi": "Một người đàn ông đã sử dụng vé vào cửa tiêu chuẩn để vào Tháp nghiêng Pisa trước đây"
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-americanallies",
     "source": "NPR News",
     "sourceKey": "npr",
