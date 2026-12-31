@@ -4,6 +4,54 @@
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
     "topics": [
+      "politics"
+    ],
+    "date": "2026-12-31",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
+    "titleEn": "Israeli president condemns racist attacks against Arab minority",
+    "titleVi": "Israeli president condemns racist attacks against Arab minority",
+    "summaryVi": "Israeli President, Isaac Herzog, condemned racist attacks against Palestinian citizens of Israel....",
+    "paragraphs": [
+      {
+        "en": "Israeli President, Isaac Herzog, condemned racist attacks against Palestinian citizens of Israel.",
+        "vi": "Israeli President, Isaac Herzog, condemned racist attacks against Palestinian citizens of Israel."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-31",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss",
+    "titleEn": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
+    "titleVi": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
+    "summaryVi": "Despite the end of its mandate, UNIFIL will complete its withdrawal from Lebanon by the end of 2027....",
+    "paragraphs": [
+      {
+        "en": "Despite the end of its mandate, UNIFIL will complete its withdrawal from Lebanon by the end of 2027.",
+        "vi": "Despite the end of its mandate, UNIFIL will complete its withdrawal from Lebanon by the end of 2027."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
       "society"
     ],
     "date": "2026-12-31",
