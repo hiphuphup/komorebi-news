@@ -1,5 +1,101 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "economy"
+    ],
+    "date": "2026-12-31",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Trump signs legislation to ban Chinese cars from US market",
+    "titleVi": "Trump signs legislation to ban Chinese cars from US market",
+    "summaryVi": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs....",
+    "paragraphs": [
+      {
+        "en": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+        "vi": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-31",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/opinions/2026/12/31/cuba-is-no-venezuela?traffic_source=rss",
+    "titleEn": "Cuba is no Venezuela",
+    "titleVi": "Cuba is no Venezuela",
+    "summaryVi": "The Trump administration will find it hard to repeat the Venezuelan scenario in Havana....",
+    "paragraphs": [
+      {
+        "en": "The Trump administration will find it hard to repeat the Venezuelan scenario in Havana.",
+        "vi": "The Trump administration will find it hard to repeat the Venezuelan scenario in Havana."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-31",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/brazils-president-dismisses-us-claims-about-cubas-drone-programme?traffic_source=rss",
+    "titleEn": "Brazil’s president dismisses US claims about Cuba’s drone programme",
+    "titleVi": "Brazil’s president dismisses US claims about Cuba’s drone programme",
+    "summaryVi": "Brazil’s president dismisses US claims about Cuba’s drone programme...",
+    "paragraphs": [
+      {
+        "en": "Brazil’s president dismisses US claims about Cuba’s drone programme",
+        "vi": "Brazil’s president dismisses US claims about Cuba’s drone programme"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-theiranwarhtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-31",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html",
+    "titleEn": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+    "titleVi": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+    "summaryVi": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110....",
+    "paragraphs": [
+      {
+        "en": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.",
+        "vi": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-aljazeera-afficsourcerss",
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
