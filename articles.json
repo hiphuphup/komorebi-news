@@ -1,5 +1,237 @@
 [
   {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-31",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
+    "titleEn": "Indonesia’s Papua ‘trapped in a spiral of violence’, decades after Dutch rule",
+    "titleVi": "Papua của Indonesia 'bị mắc kẹt trong vòng xoáy bạo lực', nhiều thập kỷ sau khi Hà Lan cai trị",
+    "summaryVi": "Jayapura, Indonesia – Khi Chrisna Mikhayani và chồng nghe tin các cuộc biểu tình giận dữ đã nổ ra ở Wamena, một thành phố ở vùng cao nguyên thuộc vùng Papua của...",
+    "paragraphs": [
+      {
+        "en": "Jayapura, Indonesia – When Chrisna Mikhayani and her husband heard that angry protests had broken out in Wamena, a city in the highlands of Indonesia’s Papua region, they quickly closed the coffee kiosk at the front of their house. They did not know it would be for the last time.",
+        "vi": "Jayapura, Indonesia – Khi Chrisna Mikhayani và chồng nghe tin các cuộc biểu tình giận dữ đã nổ ra ở Wamena, một thành phố ở vùng cao nguyên thuộc vùng Papua của Indonesia, họ đã nhanh chóng đóng cửa quán cà phê trước cửa nhà mình. Họ không biết đó sẽ là lần cuối cùng."
+      },
+      {
+        "en": "It was December 2. Soon afterwards, the power went out and a mob descended on their area. In the dark, Mikhayani – who has light skin and straight hair and is originally from the island of Sumatra – grabbed clothes, documents and a little money.",
+        "vi": "Đó là ngày 2 tháng 12. Ngay sau đó, mất điện và một đám đông tràn vào khu vực của họ. Trong bóng tối, Mikhayani – người có nước da sáng, tóc thẳng, quê gốc đảo Sumatra – đã vơ vét quần áo, giấy tờ và một ít tiền."
+      },
+      {
+        "en": "list of 4 items * list 1 of 4Indonesia names Amran Sulaiman VP amid turmoil in political landscape * list 2 of 4Hundreds of Papuans protest in Indonesia, call for independence referendum * list 3 of 4Indonesia evacuates more than 3,600 from riot-hit city in Papua * list 4 of 4Indonesian police report at least 62 people killed in Papua unrest",
+        "vi": "danh sách 4 mục * danh sách 1 trong 4 cái tên Indonesia Amran Sulaiman VP trong bối cảnh chính trị hỗn loạn * danh sách 2 trong số 4 Hàng trăm người Papua biểu tình ở Indonesia, kêu gọi trưng cầu dân ý độc lập * danh sách 3 trong số 4 Indonesia sơ tán hơn 3.600 người khỏi thành phố bị bạo loạn ở Papua * danh sách 4 trên 4 Cảnh sát Indonesia báo cáo ít nhất 62 người thiệt mạng trong tình trạng bất ổn ở Papua"
+      },
+      {
+        "en": "end of list Outside their home, the crowd, made up of Indigenous Papuans, was shouting: “Burn, burn the one with the straight hair! Finish them off! Kill them!”, Mikhayani recounted. The couple fled through the backyard with their two daughters, aged four and seven. “Mom, where do we go? What is happening?” the elder girl asked. “Where must we run?”",
+        "vi": "Bên ngoài ngôi nhà của họ, đám đông, gồm những người Papua bản địa, đã hét lên: \"Đốt, đốt kẻ có mái tóc thẳng! Kết liễu chúng đi! Giết chúng đi!\", Mikhayani kể lại. Cặp vợ chồng chạy trốn qua sân sau cùng hai cô con gái, bốn và bảy tuổi. \"Mẹ ơi, chúng ta đi đâu đây? Chuyện gì đang xảy ra vậy?\" cô gái lớn hỏi. “Chúng ta phải chạy đi đâu đây?”"
+      },
+      {
+        "en": "As a police vehicle took them to safety, Mikhayani covered her daughters with her body to shield them from the rioters, who were throwing rocks and arrows. Behind them, the city where she had lived for four years was burning.",
+        "vi": "Khi xe cảnh sát đưa họ đến nơi an toàn, Mikhayani đã che thân cho các con gái của mình để che chắn cho chúng khỏi những kẻ bạo loạn đang ném đá và mũi tên. Phía sau họ, thành phố nơi cô đã sống bốn năm đang bốc cháy."
+      },
+      {
+        "en": "Some 39 people were killed in Wamena that day, most of them non-Papuans, according to the police. The victims included eight women and two children. Across Papua, at least 62 people were killed.",
+        "vi": "Theo cảnh sát, khoảng 39 người đã thiệt mạng ở Wamena ngày hôm đó, hầu hết đều không phải là người Papua. Các nạn nhân bao gồm 8 phụ nữ và 2 trẻ em. Trên khắp Papua, ít nhất 62 người đã thiệt mạng."
+      },
+      {
+        "en": "The unrest was triggered by an attack on a student dormitory in the city of Kendari, the capital of Southeast Sulawesi province, more than 1,800 kilometres (1,100 miles) away from Papua. The attack took place after Papuan students in the city had rallied to mark the anniversary of Papua’s 1961 declaration of independence. Indonesia, which took over the former Dutch colony in 1963, does not recognise the move.",
+        "vi": "Tình trạng bất ổn bùng phát sau vụ tấn công vào ký túc xá sinh viên ở thành phố Kendari, thủ phủ tỉnh Đông Nam Sulawesi, cách Papua hơn 1.800 km (1.100 dặm). Vụ tấn công xảy ra sau khi sinh viên Papua trong thành phố tập hợp để kỷ niệm ngày tuyên bố độc lập năm 1961 của Papua. Indonesia, nước tiếp quản thuộc địa cũ của Hà Lan vào năm 1963, không công nhận động thái này."
+      },
+      {
+        "en": "The police denied the claim as a “hoax” and said two had died, one of them a Papuan student. By then, anger was spreading through Papua. Riots broke out in cities including the capital Jayapura, Nabire, Manokwari, Mimika, Sorong and South Sorong. Rioters turned on non-Papuan residents and burned homes and vehicles.",
+        "vi": "Cảnh sát phủ nhận cáo buộc này là một \"trò lừa bịp\" và cho biết hai người đã chết, một trong số họ là sinh viên Papuan. Lúc đó, sự tức giận đã lan rộng khắp Papua. Bạo loạn nổ ra ở các thành phố bao gồm thủ đô Jayapura, Nabire, Manokwari, Mimika, Sorong và Nam Sorong. Những kẻ bạo loạn đã tấn công những cư dân không phải người Papua và đốt nhà và xe cộ."
+      },
+      {
+        "en": "Get instant alerts and updates based on your interests. Be the first to know when big stories happen.",
+        "vi": "Nhận thông báo và cập nhật tức thì dựa trên sở thích của bạn. Hãy là người đầu tiên biết khi nào những câu chuyện lớn xảy ra."
+      },
+      {
+        "en": "More than 11,000 people were displaced, many of them taking shelter in churches and in police and military buildings. The authorities sent about 1,900 additional police officers to the region and put 13,751 troops on standby. In Wamena, a state of emergency was declared, and more than 5,000 people were flown out of the city, including Mikhayani and her family, who returned to Medan.",
+        "vi": "Hơn 11.000 người phải sơ tán, nhiều người trong số họ phải trú ẩn trong các nhà thờ, các tòa nhà của cảnh sát và quân đội. Chính quyền đã cử thêm khoảng 1.900 cảnh sát tới khu vực và đưa 13.751 binh sĩ vào tình trạng sẵn sàng. Tại Wamena, tình trạng khẩn cấp đã được ban bố và hơn 5.000 người đã được sơ tán khỏi thành phố, bao gồm cả Mikhayani và gia đình cô, những người đã trở về Medan."
+      },
+      {
+        "en": "Veronika Kusumaryati, an anthropologist at the University of Wisconsin-Madison in the United States, said the riots could not be treated as an isolated event.",
+        "vi": "Veronika Kusumaryati, nhà nhân chủng học tại Đại học Wisconsin-Madison ở Hoa Kỳ, cho biết cuộc bạo loạn không thể được coi là một sự kiện biệt lập."
+      },
+      {
+        "en": "She said it must be seen as a part of the structural conflict between Indonesia and Papua that has been defined by violence from the very beginning, dating back to Indonesia’s first military operation in the territory in 1963.",
+        "vi": "Bà nói rằng nó phải được coi là một phần của cuộc xung đột mang tính cơ cấu giữa Indonesia và Papua vốn được xác định bằng bạo lực ngay từ đầu, kể từ hoạt động quân sự đầu tiên của Indonesia trên lãnh thổ này vào năm 1963."
+      },
+      {
+        "en": "“It is, in fact, a structural issue, a recurring pattern,” she said. “This explains why the violence keeps repeating: The root causes have never been addressed.”",
+        "vi": "Bà nói: “Trên thực tế, đây là một vấn đề mang tính cấu trúc, một mô hình lặp đi lặp lại. “Điều này giải thích tại sao bạo lực cứ lặp đi lặp lại: Nguyên nhân gốc rễ chưa bao giờ được giải quyết.”"
+      },
+      {
+        "en": "Papua occupies the western half of the island of New Guinea. Many of its Indigenous people are Melanesian, with a culture distinct from that of much of Indonesia. The region is home to one of the world’s largest gold and copper mines, yet it remains among the country’s poorest.",
+        "vi": "Papua chiếm nửa phía tây của đảo New Guinea. Nhiều người bản địa ở đây là người Melanesian, có nền văn hóa khác biệt với phần lớn Indonesia. Khu vực này là nơi có một trong những mỏ vàng và đồng lớn nhất thế giới nhưng vẫn nằm trong số những nơi nghèo nhất đất nước."
+      },
+      {
+        "en": "Indonesia took over the administration of Papua from the Netherlands in 1963. It formally annexed the territory after a 1969 vote overseen by the United Nations, called the Act of Free Choice, in which about 1,025 selected Papuans took part. Independence supporters reject the result, saying that an earlier agreement between Indonesia and the Netherlands had promised every adult a vote.",
+        "vi": "Indonesia tiếp quản chính quyền Papua từ Hà Lan vào năm 1963. Nước này chính thức sáp nhập lãnh thổ này sau cuộc bỏ phiếu năm 1969 do Liên Hợp Quốc giám sát, được gọi là Đạo luật Tự do Lựa chọn, trong đó có khoảng 1.025 người Papua được chọn tham gia. Những người ủng hộ độc lập bác bỏ kết quả này, nói rằng một thỏa thuận trước đó giữa Indonesia và Hà Lan đã hứa với mỗi người trưởng thành một phiếu bầu."
+      },
+      {
+        "en": "An armed uprising followed soon after, led by the Free Papua Movement. It remains active today, mostly in the highlands of Papua. The conflict has intensified in recent years, with rebel attacks and military operations displacing civilians.",
+        "vi": "Một cuộc nổi dậy vũ trang diễn ra ngay sau đó, do Phong trào Papua Tự do lãnh đạo. Nó vẫn hoạt động cho đến ngày nay, chủ yếu ở vùng cao nguyên Papua. Cuộc xung đột đã gia tăng trong những năm gần đây, với các cuộc tấn công của phiến quân và các hoạt động quân sự khiến dân thường phải di dời."
+      },
+      {
+        "en": "The Indonesian military, which maintains a heavy presence in Papua, says that armed groups committed 269 acts of violence over the past two years, killing 172 soldiers, police officers, civil servants and other civilians.",
+        "vi": "Quân đội Indonesia, nơi duy trì sự hiện diện đông đảo ở Papua, cho biết các nhóm vũ trang đã thực hiện 269 hành vi bạo lực trong hai năm qua, giết chết 172 binh sĩ, cảnh sát, công chức và thường dân khác."
+      },
+      {
+        "en": "Kusumaryati cited research by the Indonesian Institute of Sciences that identified four causes for the continuing unrest. They include disputes over how Papua became part of Indonesia, unresolved violence and human rights abuses by the state, discrimination against Indigenous Papuans, and the “failure of development” despite the region’s vast natural resources and special autonomy.",
+        "vi": "Kusumaryati trích dẫn nghiên cứu của Viện Khoa học Indonesia đã xác định bốn nguyên nhân khiến tình trạng bất ổn tiếp tục diễn ra. Chúng bao gồm các tranh chấp về việc làm thế nào Papua trở thành một phần của Indonesia, bạo lực chưa được giải quyết và vi phạm nhân quyền của nhà nước, phân biệt đối xử với người Papua bản địa và “sự thất bại trong phát triển” bất chấp nguồn tài nguyên thiên nhiên rộng lớn và quyền tự chủ đặc biệt của khu vực."
+      },
+      {
+        "en": "“Even when the government offers solutions, they are merely temporary ‘band-aids’; they fail to heal the underlying wounds, addressing only the surface-level problems,” she said.",
+        "vi": "Bà nói: “Ngay cả khi chính phủ đưa ra các giải pháp, chúng chỉ là những ‘viên cứu trợ’ tạm thời; chúng không thể chữa lành những vết thương tiềm ẩn mà chỉ giải quyết được những vấn đề ở cấp độ bề mặt."
+      },
+      {
+        "en": "Kusumaryati said hostility toward migrants has existed since Indonesia’s takeover of Papua. It grew in the 1970s, when the government ramped up a programme to relocate non-Papuans to the region, first to the coast and later to the highlands.",
+        "vi": "Kusumaryati cho biết sự thù địch đối với người di cư đã tồn tại kể từ khi Indonesia tiếp quản Papua. Nó phát triển vào những năm 1970, khi chính phủ đẩy mạnh chương trình di dời những người không phải người Papua đến khu vực này, đầu tiên là đến bờ biển và sau đó đến vùng cao nguyên."
+      },
+      {
+        "en": "Today, Indigenous Papuans appear to make up less than half of the region’s population. Government figures show that 2.28 million of the 5.8 million people registered as of May this year – or about 39 percent – were recorded as Indigenous Papuans. Officials say, however, that many Papuans have not yet been counted.",
+        "vi": "Ngày nay, người Papua bản địa dường như chỉ chiếm chưa đến một nửa dân số trong khu vực. Số liệu của chính phủ cho thấy 2,28 triệu trong số 5,8 triệu người đã đăng ký tính đến tháng 5 năm nay - hay khoảng 39% - được ghi nhận là người Papua bản địa. Tuy nhiên, các quan chức nói rằng nhiều người Papua vẫn chưa được thống kê."
+      },
+      {
+        "en": "The economic gap between the two communities is wide. In Jayawijaya, the regency that includes Wamena, migrants dominate local commerce, while a quarter of the people live below the poverty line, one of the highest rates in Indonesia.",
+        "vi": "Khoảng cách kinh tế giữa hai cộng đồng là rất lớn. Ở Jayawijaya, khu vực bao gồm Wamena, người di cư thống trị thương mại địa phương, trong khi 1/4 dân số sống dưới mức nghèo khổ, một trong những tỷ lệ cao nhất ở Indonesia."
+      },
+      {
+        "en": "La Mochtar Unu, a sociologist at Cendrawasih University in Jayapura, said the divide was starkest in the highlands. “People come with economic motives,” he said of the migrants. “When they arrive, a class divide emerges. They have cars, kiosks and houses.”",
+        "vi": "La Mochtar Unu, nhà xã hội học tại Đại học Cendrawasih ở Jayapura, cho biết sự phân chia rõ rệt nhất ở vùng cao nguyên. Ông nói về những người di cư: “Mọi người đến với động cơ kinh tế. \"Khi họ đến, sự phân chia giai cấp xuất hiện. Họ có ô tô, ki-ốt và nhà ở.\""
+      },
+      {
+        "en": "The attack in Kendari, he said, had also touched a nerve. “Whenever a sensitive issue related to racism comes up \\[elsewhere\\], Papuans feel disturbed, because they are part of it,” he said.",
+        "vi": "Ông nói, cuộc tấn công ở Kendari cũng đã gây chấn động. Ông nói: “Bất cứ khi nào một vấn đề nhạy cảm liên quan đến phân biệt chủng tộc xuất hiện \\[ở nơi khác\\], người dân Papua đều cảm thấy lo lắng vì họ là một phần trong đó."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-31",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
+    "titleEn": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request",
+    "titleVi": "Thẩm phán Tòa án Tối cao Brazil bác bỏ yêu cầu giảm án của Bolsonaro",
+    "summaryVi": "_Tư pháp Alexandre de Moraes từ chối yêu cầu giảm mức án từ 27 năm xuống 22 theo luật mới._...",
+    "paragraphs": [
+      {
+        "en": "_Justice Alexandre de Moraes denies request to reduce the sentence from 27 years to 22 under a new law._",
+        "vi": "_Tư pháp Alexandre de Moraes từ chối yêu cầu giảm mức án từ 27 năm xuống 22 theo luật mới._"
+      },
+      {
+        "en": "A Brazilian Supreme Court justice has denied a request from former President Jair Bolsonaro to have his 27-year prison sentence reduced.",
+        "vi": "Một thẩm phán Tòa án Tối cao Brazil đã từ chối yêu cầu giảm án 27 năm tù của cựu Tổng thống Jair Bolsonaro."
+      },
+      {
+        "en": "In a ruling obtained by news outlets on Wednesday, Justice Alexandre de Moraes wrote that he would uphold Bolsonaro’s full sentence after his 2025 conviction for plotting a coup.",
+        "vi": "Trong phán quyết mà các hãng tin đưa ra hôm thứ Tư, Thẩm phán Alexandre de Moraes đã viết rằng ông sẽ giữ nguyên bản án đầy đủ đối với Bolsonaro sau khi bị kết tội âm mưu đảo chính vào năm 2025."
+      },
+      {
+        "en": "list of 3 items * list 1 of 3Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence * list 2 of 3Brazil proposes tax on Big Tech companies * list 3 of 3Brazilian justice reduces sentences for dozens of Bolsonaro’s supporters",
+        "vi": "danh sách 3 mục * danh sách 1 trong 3 mục mà Tòa án tối cao Brazil ủng hộ luật có thể cắt giảm án tù của Bolsonaro * danh sách 2 trong số 3 mục Brazil đề xuất thuế đối với các công ty Công nghệ lớn * danh sách 3 trong số 3 công lý Brazil giảm án cho hàng chục người ủng hộ Bolsonaro"
+      },
+      {
+        "en": "end of list The decision comes weeks after the Supreme Court upheld the legality of the so-called Dosimetry Law, which creates a pathway for certain sentences to be shortened.",
+        "vi": "cuối danh sách Quyết định được đưa ra vài tuần sau khi Tòa án Tối cao giữ nguyên tính hợp pháp của cái gọi là Luật Đo liều, tạo ra lộ trình cho một số bản án được rút ngắn."
+      },
+      {
+        "en": "But de Moraes indicated at the time that the law would be applied on a case-by-case basis.",
+        "vi": "Nhưng de Moraes vào thời điểm đó chỉ ra rằng luật sẽ được áp dụng tùy theo từng trường hợp cụ thể."
+      },
+      {
+        "en": "“Because the legal requirements have not been met, I am upholding the sentence imposed on Jair Messias Bolsonaro in full,” de Moraes wrote in his Wednesday ruling.",
+        "vi": "“Bởi vì các yêu cầu pháp lý chưa được đáp ứng, tôi hoàn toàn giữ nguyên bản án dành cho Jair Messias Bolsonaro,” de Moraes viết trong phán quyết hôm thứ Tư."
+      },
+      {
+        "en": "The former far-right president is currently serving his 27-year sentence under house arrest after a Supreme Court panel found him guilty in September 2025 of attempting to stay in power after his 2022 election loss.",
+        "vi": "Cựu tổng thống cực hữu hiện đang thụ án 27 năm quản thúc tại gia sau khi hội đồng Tòa án Tối cao kết luận ông có tội vào tháng 9 năm 2025 vì cố gắng duy trì quyền lực sau thất bại trong cuộc bầu cử năm 2022."
+      },
+      {
+        "en": "In that race, he lost by a narrow margin to leftist rival Luiz Inacio Lula da Silva in a fiercely contested run-off. The presidential election results were considered Brazil’s tightest since its return to democracy.",
+        "vi": "Trong cuộc đua đó, anh đã thua đối thủ cánh tả Luiz Inacio Lula da Silva với tỷ số sít sao trong một cuộc tranh chấp quyết liệt. Kết quả bầu cử tổng thống được coi là chặt chẽ nhất Brazil kể từ khi trở lại chế độ dân chủ."
+      },
+      {
+        "en": "But Bolsonaro refused to publicly acknowledge defeat, and prosecutors accused him of planning with his allies to prevent Lula from taking office, including by provoking a military coup.",
+        "vi": "Nhưng Bolsonaro từ chối công khai thừa nhận thất bại và các công tố viên cáo buộc ông ta cùng các đồng minh lên kế hoạch ngăn cản Lula nhậm chức, bao gồm cả việc kích động một cuộc đảo chính quân sự."
+      },
+      {
+        "en": "Bolsonaro has denied any wrongdoing and has called his conviction politically motivated.",
+        "vi": "Bolsonaro đã phủ nhận mọi hành vi sai trái và gọi việc kết án của mình là có động cơ chính trị."
+      },
+      {
+        "en": "Bolsonaro’s imprisonment has become a rallying cry for supporters on the Brazilian right.",
+        "vi": "Việc Bolsonaro bị bỏ tù đã trở thành lời kêu gọi tập hợp cho những người ủng hộ cánh hữu Brazil."
+      },
+      {
+        "en": "US President Donald Trump has also taken up Bolsonaro’s cause. In 2025, he attempted to pressure Brazil into dropping its prosecution of Bolsonaro by placing tariffs on the country.",
+        "vi": "Tổng thống Mỹ Donald Trump cũng đã đưa ra quan điểm của Bolsonaro. Vào năm 2025, ông đã cố gắng gây áp lực buộc Brazil từ bỏ việc truy tố Bolsonaro bằng cách áp thuế đối với nước này."
+      },
+      {
+        "en": "Get instant alerts and updates based on your interests. Be the first to know when big stories happen.",
+        "vi": "Nhận thông báo và cập nhật tức thì dựa trên sở thích của bạn. Hãy là người đầu tiên biết khi nào những câu chuyện lớn xảy ra."
+      },
+      {
+        "en": "His administration briefly sanctioned de Moraes and stripped the Supreme Court justice of his US visa after he oversaw Bolsonaro’s criminal case.",
+        "vi": "Chính quyền của ông đã trừng phạt de Moraes trong thời gian ngắn và tước thị thực Hoa Kỳ của thẩm phán Tòa án Tối cao sau khi ông giám sát vụ án hình sự của Bolsonaro."
+      },
+      {
+        "en": "Bolsonaro’s allies in the Brazilian government have also continued to pursue legislative efforts to reduce his sentence, including the Dosimetry Law.",
+        "vi": "Các đồng minh của Bolsonaro trong chính phủ Brazil cũng tiếp tục theo đuổi các nỗ lực lập pháp để giảm án cho ông, bao gồm cả Luật Đo liều."
+      },
+      {
+        "en": "Passed by Brazil’s Congress in 2025 and enacted the following year, the law introduced more lenient standards for sentencing those convicted on coup-related charges.",
+        "vi": "Được Quốc hội Brazil thông qua vào năm 2025 và ban hành vào năm sau, luật này đưa ra các tiêu chuẩn khoan dung hơn để kết án những người bị kết án về các tội danh liên quan đến đảo chính."
+      },
+      {
+        "en": "Lula attempted to block the Dosimetry Law, but Congress overrode much of his veto. Still, the law has faced legal review.",
+        "vi": "Lula đã cố gắng ngăn chặn Luật Đo liều, nhưng Quốc hội đã bác bỏ phần lớn quyền phủ quyết của ông. Tuy nhiên, luật pháp đã phải đối mặt với sự xem xét pháp lý."
+      },
+      {
+        "en": "The Dosimetry Law would allow courts to recalculate certain sentences, including those related to crimes against Brazil’s democracy. Instead of adding together the penalties for separate but related crimes, the law paves the way for courts to combine them.",
+        "vi": "Luật Đo liều sẽ cho phép các tòa án tính toán lại một số bản án nhất định, bao gồm cả những bản án liên quan đến tội ác chống lại nền dân chủ của Brazil. Thay vì cộng các hình phạt cho các tội phạm riêng biệt nhưng có liên quan với nhau, luật lại mở đường cho các tòa án kết hợp chúng lại với nhau."
+      },
+      {
+        "en": "The measure is poised to benefit Bolsonaro supporters who took part in a violent riot in the capital of Brasilia on January 8, 2023, after Lula’s inauguration.",
+        "vi": "Biện pháp này sẵn sàng mang lại lợi ích cho những người ủng hộ Bolsonaro đã tham gia vào một cuộc bạo động bạo lực ở thủ đô Brasilia vào ngày 8 tháng 1 năm 2023, sau lễ nhậm chức của Lula."
+      },
+      {
+        "en": "Participants stormed government buildings in Brasilia’s Three Powers Plaza, causing millions of dollars in damage. The law has led to reduced sentences for about one-third of the 1,500 sentenced for their involvement in the riot.",
+        "vi": "Những người tham gia đã xông vào các tòa nhà chính phủ ở Three Powers Plaza ở Brasilia, gây thiệt hại hàng triệu đô la. Luật này đã giúp giảm án cho khoảng một phần ba trong số 1.500 người bị kết án vì liên quan đến cuộc bạo loạn."
+      },
+      {
+        "en": "But in Wednesday’s ruling, de Moraes determined that Bolsonaro did not qualify for relief under the law, in part because he led the coup attempt.",
+        "vi": "Nhưng trong phán quyết hôm thứ Tư, de Moraes xác định rằng Bolsonaro không đủ điều kiện để được giảm nhẹ theo luật, một phần vì ông ta đã lãnh đạo âm mưu đảo chính."
+      },
+      {
+        "en": "The 71-year-old Bolsonaro was granted permission to serve his sentence under house arrest due to health issues in March.",
+        "vi": "Bolsonaro, 71 tuổi, đã được phép chấp hành án dưới hình thức quản thúc tại gia do vấn đề sức khỏe vào tháng 3."
+      },
+      {
+        "en": "Lawyers for the far-right leader requested earlier this month that his sentence be reduced to 22 years.",
+        "vi": "Các luật sư của nhà lãnh đạo cực hữu hồi đầu tháng này đã yêu cầu giảm bản án của ông xuống còn 22 năm."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-xicozorroranch",
     "source": "NPR News",
     "sourceKey": "npr",
