@@ -1,5 +1,102 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "economy",
+      "politics"
+    ],
+    "date": "2026-12-31",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+    "titleVi": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+    "summaryVi": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday....",
+    "paragraphs": [
+      {
+        "en": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+        "vi": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-31",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss",
+    "titleEn": "New report on Epstein abuses at his Zorro Ranch: Key takeaways",
+    "titleVi": "New report on Epstein abuses at his Zorro Ranch: Key takeaways",
+    "summaryVi": "Revelations include that Epstein exploited sex offender registry loopholes....",
+    "paragraphs": [
+      {
+        "en": "Revelations include that Epstein exploited sex offender registry loopholes.",
+        "vi": "Revelations include that Epstein exploited sex offender registry loopholes."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-31",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss",
+    "titleEn": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
+    "titleVi": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
+    "summaryVi": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996...",
+    "paragraphs": [
+      {
+        "en": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
+        "vi": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-eskhameneihtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-31",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
+    "titleEn": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+    "titleVi": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+    "summaryVi": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110....",
+    "paragraphs": [
+      {
+        "en": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.",
+        "vi": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-ingooglehacker",
     "source": "NPR News",
     "sourceKey": "npr",
