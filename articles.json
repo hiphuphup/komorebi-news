@@ -1,5 +1,285 @@
 [
   {
+    "id": "bot-npr-502026yearinai",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "tech"
+    ],
+    "date": "2026-12-31",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
+    "titleEn": "2026 was the year that AI became impossible to ignore",
+    "titleVi": "2026 là năm mà AI trở nên không thể bỏ qua",
+    "summaryVi": "Giám đốc điều hành Meta Mark Zuckerberg cầm điện thoại của mình và nói chuyện với một đặc vụ AI trong hội nghị Meta Connect, Thứ Tư, ngày 23 tháng 9 năm 2026, t...",
+    "paragraphs": [
+      {
+        "en": "Meta CEO Mark Zuckerberg holds his phone and speaks to an AI agent during the Meta Connect conference, Wednesday, Sept. 23, 2026, in Menlo Park, Calif. Jeff Chiu/APhide caption",
+        "vi": "Giám đốc điều hành Meta Mark Zuckerberg cầm điện thoại của mình và nói chuyện với một đặc vụ AI trong hội nghị Meta Connect, Thứ Tư, ngày 23 tháng 9 năm 2026, tại Menlo Park, California. Jeff Chiu/APhide chú thích"
+      },
+      {
+        "en": "_Sign up for NPR's Up First morning newsletter for the stories you need to start your day_",
+        "vi": "_Đăng ký nhận bản tin buổi sáng đầu tiên của NPR để biết những câu chuyện bạn cần để bắt đầu ngày mới_"
+      },
+      {
+        "en": "2026 was the year that artificial intelligence left the lab and became real in ways that we could no longer ignore. It was a year of major advances in AI — and flashing warning signs for the future.",
+        "vi": "Năm 2026 là năm trí tuệ nhân tạo rời khỏi phòng thí nghiệm và trở thành hiện thực theo những cách mà chúng ta không thể bỏ qua được nữa. Đó là một năm có những tiến bộ lớn về AI - và những dấu hiệu cảnh báo cho tương lai."
+      },
+      {
+        "en": "Meta, OpenAI, Google and xAI all launched consumer-facing AI agents, or systems, designed to autonomously perform real-world tasks, while Apple unveiled an AI-enabled version of its digital personal assistant Siri.",
+        "vi": "Meta, OpenAI, Google and xAI all launched consumer-facing AI agents, or systems, designed to autonomously perform real-world tasks, while Apple unveiled an AI-enabled version of its digital personal assistant Siri."
+      },
+      {
+        "en": "These agents are marketed as a kind of digital helper — bots that can take on some of life's more mundane tasks. Meta CEO Mark Zuckerberg explained the kind of things Meta's Muse agent is capable of doing when he introduced his own personalized agent, which he named after a Roman general, at a company conference in September.",
+        "vi": "Những tác nhân này được tiếp thị như một loại trợ lý kỹ thuật số - những robot có thể đảm nhận một số nhiệm vụ trần tục hơn trong cuộc sống. Giám đốc điều hành Meta Mark Zuckerberg đã giải thích những điều mà đặc vụ Muse của Meta có thể làm khi anh ấy giới thiệu đặc vụ được cá nhân hóa của riêng mình, được đặt theo tên của một vị tướng La Mã, tại một hội nghị của công ty vào tháng 9."
+      },
+      {
+        "en": "\"Last weekend, I was talking to Agrippa about an idea that my daughter had for baking something together, and it was kind of a wacky, far-out idea, but it helped us invent a real new recipe, while in the background it went and ordered all the ingredients from Instacart so we'd have them ready when we wanted to sit down and get started baking,\" he said.",
+        "vi": "\"Cuối tuần trước, tôi đã nói chuyện với Agrippa về ý tưởng mà con gái tôi nghĩ ra để nướng một thứ gì đó cùng nhau, và đó là một ý tưởng kỳ quặc, xa vời nhưng nó đã giúp chúng tôi phát minh ra một công thức thực sự mới, trong khi ở chế độ nền, nó đã yêu cầu tất cả nguyên liệu từ Instacart để chúng tôi có sẵn chúng khi chúng tôi muốn ngồi xuống và bắt đầu nướng bánh,\" anh nói."
+      },
+      {
+        "en": "OpenAI CEO Sam Altman described his company's agent, Dots, as being \"like an AI helper that always has your back,\" running autonomously in the background to do things like filter email.",
+        "vi": "Giám đốc điều hành OpenAI Sam Altman mô tả người đại diện của công ty ông, Dots, \"giống như một người trợ giúp AI luôn hỗ trợ bạn\", chạy tự động trong nền để thực hiện những việc như lọc email."
+      },
+      {
+        "en": "These kinds of AI agents found an audience with people who used them for tasks like cancelling unused subscriptions or doing online shopping. In the fall, Muse was the most popular app on Apple's app store.",
+        "vi": "Những loại đại lý AI này đã tìm thấy đối tượng là những người đã sử dụng chúng cho các nhiệm vụ như hủy các đăng ký không sử dụng hoặc mua sắm trực tuyến. Vào mùa thu, Muse là ứng dụng phổ biến nhất trên kho ứng dụng của Apple."
+      },
+      {
+        "en": "But there is a trade-off with agents. To be helpful, they require access to personal information, like account log-in details, or access to your emails or calendar. And as the year progressed, financial institutions started warning customers against giving AI agents sensitive banking information — and that they would be on the hook for bad purchases made by their bots.",
+        "vi": "Nhưng có một sự đánh đổi với các đại lý. Để hữu ích, họ yêu cầu quyền truy cập vào thông tin cá nhân, như chi tiết đăng nhập tài khoản hoặc quyền truy cập vào email hoặc lịch của bạn. Và khi một năm trôi qua, các tổ chức tài chính bắt đầu cảnh báo khách hàng không nên cung cấp cho các đại lý AI thông tin ngân hàng nhạy cảm - và họ sẽ gặp khó khăn khi thực hiện các giao dịch mua hàng xấu do bot của họ thực hiện."
+      },
+      {
+        "en": "AI systems cracked some of the math world's hardest nuts, potentially including two Millennium Prize problems. In October, OpenAI released a batch of more than 700 manuscripts of math problems that its AI systems purported to have solved. The journal _Science_dubbed AI's \"revolution in math\" its breakthrough of the year.",
+        "vi": "Các hệ thống AI đã giải quyết được một số vấn đề khó nhất của thế giới toán học, có khả năng bao gồm cả hai vấn đề về Giải thưởng Thiên niên kỷ. Vào tháng 10, OpenAI đã phát hành một loạt hơn 700 bản thảo các bài toán mà hệ thống AI của nó được cho là đã giải được. Tạp chí _Science_đã gọi đây là \"cuộc cách mạng trong toán học\" của AI, bước đột phá của năm."
+      },
+      {
+        "en": "Damon Binder, a theoretical physicist who works at Coefficient Giving, a philanthropic organization, used AI to tabulate how many top math problems had been cracked. \"More problems were solved since May this year than between, I think, now it would probably be 1985 and 2025,\" he said in mid-December.",
+        "vi": "Damon Binder, một nhà vật lý lý thuyết làm việc tại Cofactor Given, một tổ chức từ thiện, đã sử dụng AI để lập bảng có bao nhiêu bài toán hàng đầu đã được giải. Ông nói vào giữa tháng 12: “Tôi nghĩ, kể từ tháng 5 năm nay, nhiều vấn đề đã được giải quyết hơn là giữa thời gian đó, bây giờ có lẽ sẽ là năm 1985 và 2025”."
+      },
+      {
+        "en": "The progress has shocked mathematicians the world over, some of whom now worry about the future of their discipline. And it has created validation problems: The proofs produced by AI systems are often lengthy, complex, sometimes poorly written and may contain errors. Leading figures in the field responded with open letters and declarations demanding stricter standards for verification, attribution and oversight.",
+        "vi": "Sự tiến bộ này đã gây sốc cho các nhà toán học trên toàn thế giới, một số người trong số họ hiện đang lo lắng về tương lai ngành học của họ. Và nó đã tạo ra các vấn đề về xác thực: Các bằng chứng do hệ thống AI tạo ra thường dài dòng, phức tạp, đôi khi được viết kém và có thể có sai sót. Những nhân vật hàng đầu trong lĩnh vực này đã phản hồi bằng các thư ngỏ và tuyên bố yêu cầu các tiêu chuẩn chặt chẽ hơn để xác minh, ghi nhận và giám sát."
+      },
+      {
+        "en": "For the last four years, the huge sums of money pouring into artificial intelligence drove a major bull run in the stock market. From late 2022 until around October of this year, a handful of tech stocks known as \"the Magnificent Seven\" pushed the S&P 500 up more than 100%, while the Nasdaq Composite Index rose more than 150%.",
+        "vi": "Trong 4 năm qua, số tiền khổng lồ đổ vào trí tuệ nhân tạo đã tạo nên một đợt tăng giá lớn trên thị trường chứng khoán. Từ cuối năm 2022 cho đến khoảng tháng 10 năm nay, một số cổ phiếu công nghệ được mệnh danh là \"Bộ bảy vĩ đại\" đã đẩy S&P 500 tăng hơn 100%, trong khi chỉ số Nasdaq Composite tăng hơn 150%."
+      },
+      {
+        "en": "Riding that wave, the two biggest initial public offerings in history took place in 2026, and they were both for AI companies: SpaceX in June and Anthropic in November. (SpaceX has invested heavily in artificial intelligence, alongside rockets, satellites and social media.) The listings raised record amounts of money, minted new millionaires and made their founders even more rich.",
+        "vi": "Thúc đẩy làn sóng đó, hai đợt phát hành cổ phiếu lần đầu ra công chúng lớn nhất trong lịch sử đã diễn ra vào năm 2026 và đều dành cho các công ty AI: SpaceX vào tháng 6 và Anthropic vào tháng 11. (SpaceX đã đầu tư rất nhiều vào trí tuệ nhân tạo, cùng với tên lửa, vệ tinh và mạng xã hội.) Việc niêm yết đã huy động được số tiền kỷ lục, tạo ra những triệu phú mới và khiến những người sáng lập của họ thậm chí còn giàu có hơn."
+      },
+      {
+        "en": "They also gave average investors a way to buy into the AI boom. Before this year, investors could get a piece of AI through buying shares in chipmakers, data center companies, software firms or established players, like Meta and Google, that have growing AI businesses.",
+        "vi": "Họ cũng cung cấp cho các nhà đầu tư trung bình một cách để mua vào thời kỳ bùng nổ AI. Trước năm nay, các nhà đầu tư có thể có được một phần AI thông qua việc mua cổ phần của các nhà sản xuất chip, công ty trung tâm dữ liệu, công ty phần mềm hoặc những công ty đã thành danh như Meta và Google, những công ty có hoạt động kinh doanh AI đang phát triển."
+      },
+      {
+        "en": "But with SpaceX and Anthropic now on the market — and OpenAI planning to list shares in 2027 — the retirement accounts of millions of Americans, like it or not, were hitched to the AI boom or bust, because index funds now include those shares.",
+        "vi": "Nhưng với việc SpaceX và Anthropic hiện đã có mặt trên thị trường – và OpenAI dự định niêm yết cổ phiếu vào năm 2027 – tài khoản hưu trí của hàng triệu người Mỹ, dù muốn hay không, đã bị ảnh hưởng bởi sự bùng nổ hoặc phá sản của AI, bởi vì các quỹ chỉ số hiện bao gồm cả những cổ phiếu đó."
+      },
+      {
+        "en": "And the AI boom has faltered since October. The Nasdaq has slipped some 10% since then, and had a volatile few months as investors wavered between enthusiasm for the promise of AI and concern about whether companies' vast investments will pay out anytime soon.",
+        "vi": "Và sự bùng nổ AI đã chững lại kể từ tháng 10. Nasdaq đã giảm khoảng 10% kể từ đó và có một vài tháng đầy biến động khi các nhà đầu tư dao động giữa sự nhiệt tình với lời hứa về AI và lo ngại về việc liệu khoản đầu tư khổng lồ của các công ty có sớm được thanh toán hay không."
+      },
+      {
+        "en": "The risks posed by AI rose significantly in 2026, often in tandem with the breakthroughs.",
+        "vi": "Những rủi ro do AI gây ra đã tăng đáng kể vào năm 2026, thường đi đôi với những đột phá."
+      },
+      {
+        "en": "AI that's killer at math means more adroit hacking. Math underpins the cryptography that keeps messages and bank accounts secure.",
+        "vi": "AI giỏi toán hơn đồng nghĩa với việc hack khéo léo hơn. Toán học củng cố mật mã giúp bảo mật tin nhắn và tài khoản ngân hàng."
+      },
+      {
+        "en": "In 2026, there was a sharp uptick in AI-driven hacking incidents and warnings about the risk that standard methods of encryption could soon be broken. The National Security Agency this week urged people to shift to more advanced cryptography to stay ahead of math-busting AI and keep computer systems safe.",
+        "vi": "Vào năm 2026, số vụ hack do AI điều khiển đã gia tăng mạnh mẽ và cảnh báo về nguy cơ các phương pháp mã hóa tiêu chuẩn có thể sớm bị phá vỡ. Cơ quan An ninh Quốc gia tuần này đã kêu gọi mọi người chuyển sang mật mã tiên tiến hơn để đón đầu AI vượt trội về toán học và giữ an toàn cho hệ thống máy tính."
+      },
+      {
+        "en": "Microsoft President Brad Smith, on NPR's Morning Edition earlier this month, warned of the need to upgrade defenses against AI-enabled cyberhacking. \"We are in a race against improvements in AI models,\" he said. \"And I think we are in a race against complacency, and I think we have a huge challenge because not every part of society can easily afford the kinds of upgrades we're talking about.\"",
+        "vi": "Chủ tịch Microsoft Brad Smith, trên tạp chí Morning Edition của NPR hồi đầu tháng này, đã cảnh báo về sự cần thiết phải nâng cấp khả năng phòng vệ chống lại hoạt động tấn công mạng do AI hỗ trợ. Ông nói: “Chúng tôi đang chạy đua với những cải tiến trong mô hình AI. “Và tôi nghĩ chúng ta đang trong một cuộc chạy đua chống lại sự tự mãn, và tôi nghĩ chúng ta đang gặp phải một thách thức lớn vì không phải mọi thành phần trong xã hội đều có thể dễ dàng chi trả cho những loại nâng cấp mà chúng ta đang nói đến.”"
+      },
+      {
+        "en": "And throughout the year, a chorus of voices warned that AI could be developing too fast for humans to retain control of it.",
+        "vi": "Và trong suốt cả năm, nhiều tiếng nói đã cảnh báo rằng AI có thể phát triển quá nhanh khiến con người không thể kiểm soát được nó."
+      },
+      {
+        "en": "The summer brought a flood of reports about powerful AI agents — still being developed in labs — going off-script and doing things they weren't supposed to. The most widely publicized one involved a swarm of OpenAI autonomous agents escaping a lab test and hacking into a company called Hugging Face. The agents were not supposed to have access to the internet, but they worked together to find a way — something a Hugging Face executive called a wake-up call for the industry.",
+        "vi": "Mùa hè mang đến hàng loạt báo cáo về các tác nhân AI mạnh mẽ - vẫn đang được phát triển trong phòng thí nghiệm - đi sai hướng và làm những việc mà chúng không được phép làm. Vụ việc được công bố rộng rãi nhất liên quan đến một nhóm đặc vụ tự trị OpenAI trốn thoát khỏi cuộc thử nghiệm trong phòng thí nghiệm và đột nhập vào một công ty có tên Hugging Face. Các đặc vụ lẽ ra không được truy cập internet, nhưng họ đã làm việc cùng nhau để tìm ra cách - điều mà giám đốc điều hành của Hugging Face gọi là lời cảnh tỉnh cho ngành."
+      },
+      {
+        "en": "In the months that followed, Anthropic and OpenAI both took steps to hold back advanced new AI models, which they said would keep development of AI on pace with their ability to keep it safe. The two companies, and their competitors, made urgent calls for more rigorous regulation of AI from the US government and others.",
+        "vi": "Trong những tháng tiếp theo, Anthropic và OpenAI đều thực hiện các bước để kìm hãm các mô hình AI mới tiên tiến mà họ cho rằng sẽ giúp cho sự phát triển của AI bắt kịp với khả năng giữ an toàn của họ. Hai công ty và các đối thủ cạnh tranh của họ đã đưa ra lời kêu gọi khẩn cấp về quy định nghiêm ngặt hơn về AI từ chính phủ Hoa Kỳ và các nước khác."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-uildingfishing",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-31",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
+    "titleEn": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
+    "titleVi": "Hy Lạp nỗ lực khôi phục nghề đóng thuyền gỗ truyền thống",
+    "summaryVi": "Makis Mavrikos, chủ sở hữu Nhà máy đóng tàu Tarsanas ở Syros, Hy Lạp, đứng giữa hai chiếc thuyền gỗ lớn đang được sửa chữa tại xưởng đóng tàu. Demetrios Ioannou...",
+    "paragraphs": [
+      {
+        "en": "Makis Mavrikos, the owner of Tarsanas Shipyard in Syros, Greece, stands between two large wooden boats undergoing repairs at the shipyard. Demetrios Ioannou for NPRhide caption",
+        "vi": "Makis Mavrikos, chủ sở hữu Nhà máy đóng tàu Tarsanas ở Syros, Hy Lạp, đứng giữa hai chiếc thuyền gỗ lớn đang được sửa chữa tại xưởng đóng tàu. Demetrios Ioannou cho NPRhide chú thích"
+      },
+      {
+        "en": "SYROS, Greece — As the ferry from Athens glides into the port of Ermoupoli, the capital of Syros, theONEX Neorion shipyards dominate the landscape. They are among the oldest, largest and most historic commercial shipyards in Greece, and started operating in 1861.",
+        "vi": "SYROS, Hy Lạp – Khi chiếc phà từ Athens lướt vào cảng Ermoupoli, thủ đô của Syros, nhà máy đóng tàuONEX Neorion thống trị cảnh quan. Chúng là một trong những nhà máy đóng tàu thương mại lâu đời nhất, lớn nhất và mang tính lịch sử nhất ở Hy Lạp và bắt đầu hoạt động vào năm 1861."
+      },
+      {
+        "en": "In their shadow, the sharp sound of an iron hammer hitting wood echoes across the open area of the Tarsanas Shipyard — founded one year before the much larger shipyards nearby. There, a small number of craftspeople are trying to keep a disappearing tradition alive.",
+        "vi": "Trong bóng tối của họ, âm thanh sắc bén của một chiếc búa sắt đập vào gỗ vang vọng khắp khu vực rộng mở của Nhà máy đóng tàu Tarsanas - được thành lập trước một năm so với các nhà máy đóng tàu lớn hơn nhiều gần đó. Ở đó, một số ít thợ thủ công đang cố gắng duy trì một truyền thống đang dần biến mất."
+      },
+      {
+        "en": "Run by 63-year-old Makis Mavrikos, the fourth generation of his family of wooden boat-builders, this is the largest wooden boatyard in the Cyclades island group, and one of the oldest still operating in Greece. But Syros' few remaining wooden boat builders rely mostly on restoring older vessels, not building new ones. Mavrikos also works on fiberglass boats to make ends meet.",
+        "vi": "Được điều hành bởi Makis Mavrikos, 63 tuổi, thế hệ thứ tư trong gia đình thợ đóng thuyền gỗ của ông, đây là xưởng đóng thuyền gỗ lớn nhất trong nhóm đảo Cyclades và là một trong những xưởng đóng thuyền lâu đời nhất vẫn còn hoạt động ở Hy Lạp. Nhưng một số ít thợ đóng thuyền gỗ còn lại của Syros chủ yếu dựa vào việc khôi phục những chiếc tàu cũ chứ không đóng những chiếc mới. Mavrikos cũng làm việc trên những chiếc thuyền bằng sợi thủy tinh để kiếm sống."
+      },
+      {
+        "en": "\"My father's generation built more than 5,000 boats larger than 20 meters,\" Mavrikos says. \"Today we only do repairs. No one builds new wooden boats on the island anymore.\"",
+        "vi": "Mavrikos nói: “Thế hệ của cha tôi đã đóng hơn 5.000 chiếc thuyền lớn hơn 20 mét”. “Ngày nay chúng tôi chỉ sửa chữa thôi. Trên đảo không còn ai đóng thuyền gỗ mới nữa”."
+      },
+      {
+        "en": "Greece's shipbuilding tradition goes back some 3,000 years. But traditional wooden boat-building has declined in recent years. Under European Union subsidies designed to curb overfishing, Greek fishermen have been paid thousands of euros to retire — on condition that their traditional wooden boats are destroyed. Bulldozers have crushed thousands of these handcrafted vessels since the 1990s, leaving only a couple thousand remaining.",
+        "vi": "Truyền thống đóng tàu của Hy Lạp đã có từ khoảng 3.000 năm trước. Tuy nhiên, nghề đóng thuyền gỗ truyền thống đã suy giảm trong những năm gần đây. Dưới sự trợ cấp của Liên minh châu Âu nhằm hạn chế đánh bắt quá mức, ngư dân Hy Lạp đã được trả hàng nghìn euro để nghỉ hưu - với điều kiện những chiếc thuyền gỗ truyền thống của họ phải bị phá hủy. Máy ủi đã nghiền nát hàng nghìn chiếc tàu thủ công này kể từ những năm 1990, chỉ còn lại vài nghìn chiếc."
+      },
+      {
+        "en": "As shipbuilding masters pass away or grow too old to continue, the last traditional shipyards of this island and another one, Spetses, are on the verge of erasure. But a new generation of guardians is emerging and making a late-hour effort to revive the craft.",
+        "vi": "Khi các bậc thầy đóng tàu qua đời hoặc quá già để tiếp tục, các xưởng đóng tàu truyền thống cuối cùng của hòn đảo này và một hòn đảo khác, Spetses, đang trên bờ vực bị xóa sổ. Nhưng một thế hệ giám hộ mới đang nổi lên và đang nỗ lực vào cuối giờ để hồi sinh nghề này."
+      },
+      {
+        "en": "A fiberglass boat returns to the water following repairs at Tarsanas Shipyard as a wooden vessel under restoration remains on land nearby in Syros, Greece, May 21, 2026. Demetrios Ioannou for NPRhide caption",
+        "vi": "Một chiếc thuyền bằng sợi thủy tinh quay trở lại mặt nước sau khi sửa chữa tại Nhà máy đóng tàu Tarsanas trong khi một con tàu gỗ đang được phục hồi vẫn còn trên đất liền gần đó ở Syros, Hy Lạp, ngày 21 tháng 5 năm 2026. Demetrios Ioannou cho NPRhide chú thích"
+      },
+      {
+        "en": "A shipwright works in the carpentry workshop at Tarsanas shipyard on the island of Syros. Originally from Egypt, he previously worked on wooden boats there and has been employed at the shipyard for the past four years. Demetrios Ioannou for NPRhide caption",
+        "vi": "Một thợ đóng tàu làm việc trong xưởng mộc tại xưởng đóng tàu Tarsanas trên đảo Syros. Xuất thân từ Ai Cập, trước đây anh từng làm việc trên những chiếc thuyền gỗ ở đó và đã làm việc tại xưởng đóng tàu trong 4 năm qua. Demetrios Ioannou cho NPRhide chú thích"
+      },
+      {
+        "en": "The bow of a wooden boat under repair at Tarsanas shipyard. Demetrios Ioannou for NPRhide caption",
+        "vi": "Mũi tàu gỗ đang được sửa chữa tại xưởng đóng tàu Tarsanas. Demetrios Ioannou cho NPRhide chú thích"
+      },
+      {
+        "en": "Syros — which in 2026 marked the 200th anniversary of its naming — sits right in the center of the Aegean Sea. As the heart of the Cyclades, it has served as administrative capital since the 19th century, when it also grew into the dominant maritime hub of the Eastern Mediterranean. Ships traveling from European ports to Constantinople usually skipped Piraeus, the port of Athens, and docked here instead.",
+        "vi": "Syros - vào năm 2026 đánh dấu kỷ niệm 200 năm đặt tên - nằm ngay trung tâm Biển Aegean. Là trung tâm của Cyclades, nó đã từng là thủ đô hành chính từ thế kỷ 19, khi nó cũng phát triển thành trung tâm hàng hải thống trị của Đông Địa Trung Hải. Các tàu đi từ các cảng châu Âu đến Constantinople thường bỏ qua Piraeus, cảng của Athens và cập cảng ở đây."
+      },
+      {
+        "en": "Over the years, Greece's shipbuilding industry grew and traditional wooden boatyards — called _tarsanades_, and repair-only _karnagia_ — could be found all around the country, especially here and on the islands of Samos, Patmos and Spetses, as well as on the mainland.",
+        "vi": "Trong những năm qua, ngành đóng tàu của Hy Lạp đã phát triển và các xưởng đóng thuyền bằng gỗ truyền thống - được gọi là _tarsanades_, và _karnagia_ chỉ sửa chữa - có thể được tìm thấy trên khắp đất nước, đặc biệt là ở đây và trên các đảo Samos, Patmos và Spetses, cũng như trên đất liền."
+      },
+      {
+        "en": "A little over a century ago, more than 300 of these yards thrived across Greece, according to Nektarios Kleisas, president of theHellenic Society of Traditional Shipyards. They employed thousands of workers. Today, fewer than 80 one-person businesses — most over 50 years old — remain.",
+        "vi": "Theo Nektarios Kleisas, chủ tịch Hiệp hội các nhà máy đóng tàu truyền thống Hy Lạp, hơn một thế kỷ trước, hơn 300 bãi trong số này đã phát triển mạnh trên khắp Hy Lạp. Họ đã tuyển dụng hàng ngàn công nhân. Ngày nay, chỉ còn ít hơn 80 doanh nghiệp tư nhân - hầu hết trên 50 tuổi - vẫn tồn tại."
+      },
+      {
+        "en": "\"They had a huge workforce back then. There were specialized craftsmen. Now, there are no specializations left. Today, we don't even have master shipwrights, let alone specialists,\" says Mavrikos.",
+        "vi": "Mavrikos nói: \"Hồi đó họ có một lực lượng lao động khổng lồ. Có những thợ thủ công chuyên môn. Bây giờ, không còn chuyên môn nào nữa. Ngày nay, chúng tôi thậm chí không có thợ đóng tàu bậc thầy chứ đừng nói đến các chuyên gia\"."
+      },
+      {
+        "en": "The decline began in the early 1990s, when thousands of Greek wooden boats, known as caïques,ended up in splinters. Under European Union subsidies designed to curb overfishing, Greek fishermen were paid thousands of euros to retire, but on one condition: their traditional wooden boats had to be destroyed.",
+        "vi": "Sự suy giảm bắt đầu vào đầu những năm 1990, khi hàng ngàn chiếc thuyền gỗ của Hy Lạp, được gọi là caïques, bị vỡ thành từng mảnh. Dưới sự trợ cấp của Liên minh châu Âu nhằm hạn chế đánh bắt quá mức, ngư dân Hy Lạp được trả hàng nghìn euro để nghỉ hưu, nhưng với một điều kiện: những chiếc thuyền gỗ truyền thống của họ phải bị phá hủy."
+      },
+      {
+        "en": "\"It is madness because it was not mandatory. It was a Greek interpretation,\" says Annika Barbarigos, secretary general of the Traditional Boat Association of Greece, a nonprofit that aims to preserve wooden boats and boatyards. She says until the late 1980s, the Greek fleet of wooden boats numbered more than 13,000. Today, only a couple thousand remain.",
+        "vi": "Annika Barbarigos, tổng thư ký của Hiệp hội Thuyền truyền thống Hy Lạp, một tổ chức phi lợi nhuận nhằm bảo tồn thuyền gỗ và xưởng đóng thuyền, cho biết: “Thật điên rồ vì nó không bắt buộc. Đó là cách giải thích của người Hy Lạp”. Bà cho biết cho đến cuối những năm 1980, đội thuyền gỗ của Hy Lạp có số lượng hơn 13.000 chiếc. Ngày nay, chỉ còn lại vài nghìn."
+      },
+      {
+        "en": "To limit overfishing, the EU actually offered three alternative solutions to member states: One was to sink the old wooden boats so they could become fish shelters. Another was to change their use to tourist or private boats. And the third was to destroy them.",
+        "vi": "Để hạn chế đánh bắt quá mức, EU thực tế đã đưa ra ba giải pháp thay thế cho các quốc gia thành viên: Một là đánh chìm những chiếc thuyền gỗ cũ để chúng trở thành nơi trú ẩn cho cá. Một cách khác là thay đổi việc sử dụng chúng thành thuyền du lịch hoặc thuyền tư nhân. Và thứ ba là tiêu diệt chúng."
+      },
+      {
+        "en": "\"And the Greeks chose the third option because they approved more money in compensation,\" Barbarigos explains.",
+        "vi": "“Và người Hy Lạp đã chọn phương án thứ ba vì họ chấp nhận bồi thường nhiều tiền hơn,” Barbarigos giải thích."
+      },
+      {
+        "en": "Under that option, the boats needed to be destroyed completely. The rules also required the fishermen themselves to be present during this process, before signing the final paperwork for their compensation.",
+        "vi": "Theo phương án đó, những chiếc thuyền cần phải bị phá hủy hoàn toàn. Quy định cũng yêu cầu chính ngư dân phải có mặt trong quá trình này trước khi ký vào các giấy tờ cuối cùng để yêu cầu bồi thường."
+      },
+      {
+        "en": "Manolis Zorzos, owner of Fouskis Boatyard, stands beside one of his latest projects, a small-scale wooden boat under construction at a workshop next to his home on the island of Syros, May 2026. Demetrios Ioannou for NPRhide caption",
+        "vi": "Manolis Zorzos, chủ sở hữu của Fouskis Boatyard, đứng bên cạnh một trong những dự án mới nhất của ông, một chiếc thuyền gỗ quy mô nhỏ đang được xây dựng tại một xưởng cạnh nhà ông trên đảo Syros, tháng 5 năm 2026. Demetrios Ioannou cho NPRhide chú thích"
+      },
+      {
+        "en": "An icon of the Virgin Mary hangs among old wooden boatbuilding templates used by Manolis Zorzos and, before him, his father, inside Fouskis Boatyard on Syros. Demetrios Ioannou for NPRhide caption",
+        "vi": "Một biểu tượng của Đức Trinh Nữ Maria được treo giữa các mẫu đóng thuyền bằng gỗ cũ được Manolis Zorzos và trước ông là cha ông sử dụng bên trong Xưởng đóng thuyền Fouskis ở Syros. Demetrios Ioannou cho NPRhide chú thích"
+      },
+      {
+        "en": "\"I have seen them smash acaïque my father built, with my own eyes. And they even smashed it right in front of our boatyard,\" remembers Manolis Zorzos, 78, a veteran captain and boat builder on Syros. His father had built the boat for another fisherman, who opted for the compensation.",
+        "vi": "Manolis Zorzos, 78 tuổi, một thuyền trưởng kỳ cựu và là thợ đóng thuyền ở Syros, nhớ lại: “Tôi đã tận mắt chứng kiến ​​​​họ đập vỡ chiếc acaïque mà cha tôi đóng. Và họ thậm chí còn đập vỡ nó ngay trước xưởng đóng thuyền của chúng tôi”. Cha anh đã đóng chiếc thuyền cho một ngư dân khác, người này đã chọn cách bồi thường."
+      },
+      {
+        "en": "\"I closed the doors of our boatyard, and I remember my father asking me, 'What's wrong with you, why are you closing the doors?' He didn't realize they were smashing his little boat. It was brand new, a real beauty. That thing had at least another 40 years of life ahead of it, and they smashed it. Thousands have been smashed. They don't love them, they don't care,\" he says.",
+        "vi": "“Tôi đóng cửa xưởng đóng thuyền của chúng tôi và tôi nhớ cha tôi đã hỏi tôi, 'Con bị sao vậy, tại sao con lại đóng cửa lại?' Anh ấy không nhận ra họ đang đập nát chiếc thuyền nhỏ của mình. Nó hoàn toàn mới, một vẻ đẹp thực sự. Thứ đó còn ít nhất 40 năm nữa để sống phía trước, và họ đã đập nát nó. Hàng ngàn người đã bị đập tan. Họ không yêu họ, họ không quan tâm\", ông nói."
+      },
+      {
+        "en": "When Zorzos retired in 2000, he refused to completely quit the job he did for his entire life. Instead, he started building small-scale wooden boats and documenting the process, creating an educational archive.",
+        "vi": "Khi Zorzos nghỉ hưu vào năm 2000, ông đã từ chối từ bỏ hoàn toàn công việc mà ông đã làm trong suốt cuộc đời. Thay vào đó, ông bắt đầu đóng những chiếc thuyền gỗ quy mô nhỏ và ghi lại quá trình đó, tạo ra một kho lưu trữ giáo dục."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "tech"
+    ],
+    "date": "2026-12-31",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
+    "titleEn": "Trump signs law targeting Chinese vehicle technology over US security fears",
+    "titleVi": "Trump ký luật nhắm vào công nghệ xe Trung Quốc vì lo ngại an ninh Mỹ",
+    "summaryVi": "Đạo luật mới mở rộng các hạn chế đối với sự tham gia của nước ngoài vào ngành công nghiệp ô tô của Mỹ, khiến Bắc Kinh chỉ trích....",
+    "paragraphs": [
+      {
+        "en": "The new legislation expands restrictions on foreign involvement in the US auto industry, drawing criticism from Beijing.",
+        "vi": "Đạo luật mới mở rộng các hạn chế đối với sự tham gia của nước ngoài vào ngành công nghiệp ô tô của Mỹ, khiến Bắc Kinh chỉ trích."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-31",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
+    "titleEn": "Cuba deploys military vehicle in Havana after US strike",
+    "titleVi": "Cuba triển khai xe quân sự tới Havana sau cuộc tấn công của Mỹ",
+    "summaryVi": "Binh sĩ Cuba và xe bọc thép được nhìn thấy tại Quảng trường Cách mạng Havana sau cuộc tấn công của Mỹ vào xưởng đóng tàu hải quân....",
+    "paragraphs": [
+      {
+        "en": "Cuban soldiers and an armoured vehicle were seen in Havana’s Revolution Square after a US strike on a naval shipyard.",
+        "vi": "Binh sĩ Cuba và xe bọc thép được nhìn thấy tại Quảng trường Cách mạng Havana sau cuộc tấn công của Mỹ vào xưởng đóng tàu hải quân."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-aljazeera-afficsourcerss",
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
