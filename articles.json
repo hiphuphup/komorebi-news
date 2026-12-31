@@ -1,5 +1,53 @@
 [
   {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-31",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
+    "titleEn": "Al Jazeera staff honour colleague killed in Sudan drone strike",
+    "titleVi": "Nhân viên Al Jazeera vinh danh đồng nghiệp thiệt mạng trong cuộc tấn công bằng máy bay không người lái ở Sudan",
+    "summaryVi": "Nhân viên của Al Jazeera đã bày tỏ lòng kính trọng đối với người quay phim Eltayib Hassan, người đã thiệt mạng trong một cuộc tấn công bằng máy bay không người ...",
+    "paragraphs": [
+      {
+        "en": "Al Jazeera staff have paid tribute to cameraman Eltayib Hassan, who was killed in a drone strike on a hotel in Gedaref,",
+        "vi": "Nhân viên của Al Jazeera đã bày tỏ lòng kính trọng đối với người quay phim Eltayib Hassan, người đã thiệt mạng trong một cuộc tấn công bằng máy bay không người lái vào một khách sạn ở Gedaref,"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-31",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
+    "titleEn": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+    "titleVi": "Nga, Ukraine cáo buộc nhau vi phạm lệnh ngừng bắn, trao đổi 700 tù nhân",
+    "summaryVi": "Nga báo cáo giao tranh dọc tiền tuyến đã giảm, nhưng nỗ lực chấm dứt chiến tranh vẫn bị đình trệ....",
+    "paragraphs": [
+      {
+        "en": "Russia reports a reduction in fighting along the front line, but efforts to end the war remain stalled.",
+        "vi": "Nga báo cáo giao tranh dọc tiền tuyến đã giảm, nhưng nỗ lực chấm dứt chiến tranh vẫn bị đình trệ."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-bbc-Satcampaignrss",
     "source": "BBC News",
     "sourceKey": "bbc",
