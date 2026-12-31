@@ -1,5 +1,483 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-31",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+    "titleEn": "'The toughest year for Cubans' - BBC reports from Havana",
+    "titleVi": "'Năm khó khăn nhất đối với người dân Cuba' - BBC đưa tin từ Havana",
+    "summaryVi": "Phóng viên Will Grant của BBC giải thích cảm giác trên đường phố Havana, Cuba, chỉ vài ngày sau khi Mỹ tiến hành các cuộc tấn công vào một cơ sở quân sự và xưởn...",
+    "paragraphs": [
+      {
+        "en": "The BBC's Will Grant explains how it feels in the streets of Havana, Cuba, just days after the US launched strikes on a military facility and naval shipyard. US President Donald Trump says the strikes targeted weapons that threatened the US, a claim Cuba denies.",
+        "vi": "Phóng viên Will Grant của BBC giải thích cảm giác trên đường phố Havana, Cuba, chỉ vài ngày sau khi Mỹ tiến hành các cuộc tấn công vào một cơ sở quân sự và xưởng đóng tàu hải quân. Tổng thống Mỹ Donald Trump nói rằng các cuộc tấn công nhắm vào vũ khí đe dọa Mỹ, một tuyên bố mà Cuba phủ nhận."
+      },
+      {
+        "en": "## Watch: Rose Parade volunteers react to historic postponement due to weather",
+        "vi": "## Xem: Tình nguyện viên Rose Parade phản ứng trước việc hoãn lịch sử do thời tiết"
+      },
+      {
+        "en": "## Powerful storm pummels California, flooding streets and submerging vehicles",
+        "vi": "## Bão mạnh tấn công California, ngập đường phố và nhấn chìm xe cộ"
+      },
+      {
+        "en": "## Watch: Two fighter jets catch fire after collision at Arizona airport tarmac",
+        "vi": "##Xem: Hai chiến đấu cơ bốc cháy sau va chạm trên đường băng sân bay Arizona"
+      },
+      {
+        "en": "## Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+        "vi": "## Cuba phải có 'dân chủ bằng mọi giá', con gái lưu vong của Fidel Castro nói với BBC"
+      },
+      {
+        "en": "## Cuba backlash at UN meeting puts distance between US and European allies",
+        "vi": "## Phản ứng dữ dội của Cuba tại cuộc họp LHQ tạo khoảng cách giữa Mỹ và các đồng minh châu Âu"
+      },
+      {
+        "en": "## 'There has to be change' and 'They want to destroy us' - How people in Cuba feel after US strikes",
+        "vi": "## 'Phải có sự thay đổi' và 'Họ muốn tiêu diệt chúng tôi' - Người dân Cuba cảm thấy thế nào sau cuộc đình công của Mỹ"
+      },
+      {
+        "en": "## 'It's the beginning of the end' - Miami Cubans celebrate US strikes in Cuba",
+        "vi": "## 'Đó là sự khởi đầu của sự kết thúc' - Người dân Miami Cuba ăn mừng cuộc đình công của Mỹ ở Cuba"
+      },
+      {
+        "en": "## People search through rubble at damaged shipyard in Havana Video shows people in uniforms searching through the rubble at the industrial complex known as Havana's Shipyard. Latin America",
+        "vi": "## Người dân tìm kiếm trong đống đổ nát tại xưởng đóng tàu bị hư hại ở Havana Video cho thấy những người mặc đồng phục tìm kiếm trong đống đổ nát tại khu phức hợp công nghiệp được gọi là Nhà máy đóng tàu Havana. Mỹ Latinh"
+      },
+      {
+        "en": "## Why has the US launched an attack on Cuba? BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next. Latin America",
+        "vi": "##Tại sao Mỹ lại tấn công Cuba? Phóng viên an ninh BBC Frank Gardner phân tích lý do Mỹ tấn công Cuba và điều gì xảy ra tiếp theo. Mỹ Latinh"
+      },
+      {
+        "en": "## Rescuers search for survivors after deadly Ecuador landslides At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says. Latin America",
+        "vi": "## Lực lượng cứu hộ tìm kiếm những người sống sót sau vụ lở đất chết người ở Ecuador Ít nhất 17 người đã thiệt mạng ở tỉnh Esmeraldas sau vụ lở đất do mưa xối xả, chính phủ nước này cho biết. Mỹ Latinh"
+      },
+      {
+        "en": "## Members of Maradona's medical team found guilty of contributing to his death BBC's Ione Wells explains the verdicts in the Diego Maradona death trial. Latin America",
+        "vi": "## Các thành viên đội ngũ y tế của Maradona bị kết tội góp phần gây ra cái chết của ông Ione Wells của BBC giải thích các phán quyết trong phiên tòa xử tử Diego Maradona. Mỹ Latinh"
+      },
+      {
+        "en": "## 'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter. Latin America",
+        "vi": "## 'Chúng mang lại cho chúng ta niềm vui' - Hàng triệu con bướm vua di cư đến Mexico. Những con bướm bắt đầu hành trình đến Canada từ cuối tháng 8 đến tháng 9 để thực hiện hành trình kéo dài hai tháng trước mùa đông. Mỹ Latinh"
+      },
+      {
+        "en": "## 'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94 The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s. Latin America",
+        "vi": "## 'Người bảo vệ Amazon' - Tộc trưởng Raoni Metuktire qua đời ở tuổi 94 Nhà lãnh đạo nổi tiếng của người bản địa Brazil lần đầu tiên đưa sự ủng hộ Amazon của mình ra thế giới khi ông đi lưu diễn cùng Sting vào những năm 1980. Mỹ Latinh"
+      },
+      {
+        "en": "## Why are Cubans scavenging for goods on a beach? The BBC's Will Grant explains what washed up and why - and how locals in the country's northwestern coast are responding. Latin America",
+        "vi": "## Tại sao người Cuba nhặt rác trên bãi biển? Phóng viên Will Grant của BBC giải thích điều gì đã trôi dạt và tại sao - cũng như cách người dân địa phương ở bờ biển phía tây bắc của đất nước phản ứng. Mỹ Latinh"
+      },
+      {
+        "en": "## Watch: Moment troops raid home and capture Mexican drug lord Newly-released bodycam footage shows the moment troops detained 'El Chapo Isidro', who had managed to evade capture for years. Latin America",
+        "vi": "## Xem: Khoảnh khắc quân đội đột kích vào nhà và bắt giữ trùm ma túy Mexico Đoạn phim quay trên cơ thể mới được công bố cho thấy khoảnh khắc quân đội bắt giữ 'El Chapo Isidro', kẻ đã tìm cách trốn tránh bị bắt trong nhiều năm. Mỹ Latinh"
+      },
+      {
+        "en": "## Pope Leo rides in helicopter cockpit during Peru trip The Pope took to the skies before arriving in Cusco on the penultimate day of his Latin America tour. Latin America",
+        "vi": "## Đức Thánh Cha Leo ngồi trong buồng lái trực thăng trong chuyến đi Peru Đức Giáo hoàng đã bay lên bầu trời trước khi đến Cusco vào ngày áp chót của chuyến tông du Châu Mỹ Latinh. Mỹ Latinh"
+      },
+      {
+        "en": "## Why Pope Leo’s visit 'home' to Peru is so significant Pope Leo XIV celebrated a huge Mass for hundreds of thousands of pilgrims in Chiclayo, where he once served as bishop. Latin America",
+        "vi": "## Tại sao chuyến viếng thăm 'quê hương' Peru của Đức Giáo hoàng Leo lại có ý nghĩa quan trọng đến vậy Đức Giáo hoàng Leo XIV đã cử hành một Thánh lễ lớn cho hàng trăm ngàn người hành hương ở Chiclayo, nơi ngài từng phục vụ với tư cách giám mục. Mỹ Latinh"
+      },
+      {
+        "en": "## Millions fill Buenos Aires streets to welcome Pope Leo XIV The Pope celebrated an outdoor Mass in Argentina's capital, the second stop on a 12-day tour of Latin America, just three weeks after having had surgery for lung cancer. Latin America",
+        "vi": "## Hàng triệu người đổ ra đường phố Buenos Aires để chào đón Giáo hoàng Leo XIV Giáo hoàng đã cử hành Thánh lễ ngoài trời tại thủ đô của Argentina, điểm dừng chân thứ hai trong chuyến công du 12 ngày tới Châu Mỹ Latinh, chỉ ba tuần sau khi phẫu thuật vì bệnh ung thư phổi. Mỹ Latinh"
+      },
+      {
+        "en": "## Watch: King Charles III caught in torrential downpour at Antigua and Barbuda parade King Charles III and Queen Camilla were standing in an open-air stadium when the rain came on. Latin America",
+        "vi": "## Xem: Vua Charles III gặp trận mưa xối xả tại cuộc diễu hành ở Antigua và Barbuda Vua Charles III và Hoàng hậu Camilla đang đứng trên một sân vận động ngoài trời thì trời đổ mưa. Mỹ Latinh"
+      },
+      {
+        "en": "## What do we know about Flávio Bolsonaro leaving Brazil? Sources have told the BBC that the defeated presidential candidate Flávio Bolsonaro is in the US, hours after Brazil cancelled his passports. Latin America",
+        "vi": "## Chúng ta biết gì về việc Flávio Bolsonaro rời Brazil? Các nguồn tin nói với BBC rằng ứng cử viên tổng thống bị đánh bại Flávio Bolsonaro đang ở Mỹ, vài giờ sau khi Brazil hủy hộ chiếu của ông. Mỹ Latinh"
+      },
+      {
+        "en": "## Did a WhatsApp channel help get Lula re-elected? The WhatsApp channel called \"Lula's Army\" gathered almost 11 million people and was led by Congressman André Janones, whom Lula thanked during his victory speech. Latin America",
+        "vi": "## Kênh WhatsApp có giúp Lula tái đắc cử không? Kênh WhatsApp có tên \"Lula's Army\" quy tụ gần 11 triệu người và được dẫn dắt bởi Nghị sĩ André Janones, người mà Lula đã cảm ơn trong bài phát biểu chiến thắng. Mỹ Latinh"
+      },
+      {
+        "en": "## Crowds welcome Venezuela's María Machado after months in exile The Venezuelan opposition leader spent more than 10 months in exile after escaping the country on a speedboat. Latin America",
+        "vi": "## Đám đông chào đón María Machado của Venezuela sau nhiều tháng sống lưu vong Thủ lĩnh phe đối lập Venezuela đã phải sống lưu vong hơn 10 tháng sau khi trốn khỏi đất nước bằng tàu cao tốc. Mỹ Latinh"
+      },
+      {
+        "en": "## Watch: How President Lula turned it around to beat Flávio Bolsonaro Brazil's left-wing President has been elected for a fourth term after narrowly beating right-wing Flávio Bolsonaro in a knife-edge vote. Latin America",
+        "vi": "## Xem: Tổng thống Lula lật ngược tình thế như thế nào để đánh bại Flávio Bolsonaro Tổng thống cánh tả của Brazil đã đắc cử nhiệm kỳ thứ tư sau khi đánh bại Flávio Bolsonaro cánh hữu sít sao trong một cuộc bỏ phiếu sắc bén. Mỹ Latinh"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-31",
+    "readTime": "7 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Trump says US working to get stranded Americans out of Cuba",
+    "titleVi": "Trump nói Mỹ đang nỗ lực đưa người Mỹ mắc kẹt ra khỏi Cuba",
+    "summaryVi": "Tổng thống Mỹ Donald Trump cho biết chính quyền của ông đang nỗ lực đưa những người Mỹ mắc kẹt ra khỏi Cuba sau khi Mỹ tiến hành một cuộc tấn công quân sự vào n...",
+    "paragraphs": [
+      {
+        "en": "US President Donald Trump has said his administration is working to get stranded Americans out of Cuba after the US launched a military strike in the country earlier this week.",
+        "vi": "Tổng thống Mỹ Donald Trump cho biết chính quyền của ông đang nỗ lực đưa những người Mỹ mắc kẹt ra khỏi Cuba sau khi Mỹ tiến hành một cuộc tấn công quân sự vào nước này hồi đầu tuần."
+      },
+      {
+        "en": "In the interview, Trump also said that he had been briefed on Israeli intelligence that Cuban drones could target his Mar-a-Lago estate in Florida - though former Israeli Prime Minister Benjamin Netanyahu has denied knowledge of the threat or speaking to Trump about it.",
+        "vi": "Trong cuộc phỏng vấn, Trump cũng nói rằng ông đã được thông báo ngắn gọn về tình báo Israel rằng máy bay không người lái của Cuba có thể nhắm mục tiêu vào khu bất động sản Mar-a-Lago của ông ở Florida - mặc dù cựu Thủ tướng Israel Benjamin Netanyahu đã phủ nhận việc biết về mối đe dọa hoặc nói chuyện với Trump về điều đó."
+      },
+      {
+        "en": "Trump has said the \"precision strike\" targeted Cuban drones and missiles that posed a threat to the US, though Cuba has denied this and accused the US of \"slander\".",
+        "vi": "Trump cho biết \"cuộc tấn công chính xác\" nhắm vào máy bay không người lái và tên lửa của Cuba gây ra mối đe dọa cho Mỹ, mặc dù Cuba đã phủ nhận điều này và cáo buộc Mỹ \"vu khống\"."
+      },
+      {
+        "en": "Trump's interview came shortly after multiple media outlets reported that US intelligence assessments have found that Cuban weapons were not capable of reaching the US, according to reporting by CBS, the BBC's US news partner.",
+        "vi": "Cuộc phỏng vấn với ông Trump diễn ra ngay sau khi nhiều phương tiện truyền thông đưa tin rằng các đánh giá tình báo của Mỹ đã phát hiện ra rằng vũ khí của Cuba không có khả năng đến được Mỹ, theo báo cáo của CBS, đối tác tin tức của Mỹ của BBC."
+      },
+      {
+        "en": "CNN was first to report on the intelligence assessment on Cuban weaponry, while sources also confirmed to outlets including Reuters that intelligence had not determined Cuban weapons could reach the US.",
+        "vi": "CNN là cơ quan đầu tiên đưa tin về đánh giá tình báo về vũ khí của Cuba, trong khi các nguồn tin cũng xác nhận với các cơ quan truyền thông bao gồm Reuters rằng tình báo chưa xác định được vũ khí của Cuba có thể đến Mỹ."
+      },
+      {
+        "en": "Two US officials told CBS News that a CIA assessment found that Cuban-made drones were not capable of reaching the US mainland, with Florida just 90 miles away. In response, the CIA said that it had compiled \"numerous intelligence products\" to the US Congress on Cuba's drone abilities and criticised the leaked information.",
+        "vi": "Hai quan chức Mỹ nói với CBS News rằng đánh giá của CIA cho thấy máy bay không người lái do Cuba sản xuất không có khả năng tiếp cận lục địa Mỹ, với Florida chỉ cách đó 90 dặm. Đáp lại, CIA cho biết họ đã biên soạn \"nhiều sản phẩm tình báo\" cho Quốc hội Hoa Kỳ về khả năng sử dụng máy bay không người lái của Cuba và chỉ trích thông tin bị rò rỉ."
+      },
+      {
+        "en": "\"Those who anonymously leak purported intelligence assessments in an effort to undermine or discredit legitimate national security concerns will be held accountable to the fullest extent of the law,\" an agency spokesperson said in a statement.",
+        "vi": "Một phát ngôn viên của cơ quan cho biết trong một tuyên bố: “Những người ẩn danh tiết lộ các đánh giá tình báo có mục đích nhằm nỗ lực làm suy yếu hoặc làm mất uy tín của các mối lo ngại chính đáng về an ninh quốc gia sẽ phải chịu trách nhiệm ở mức độ tối đa của pháp luật”."
+      },
+      {
+        "en": "Trump, in his interview with NBC News, confirmed being briefed that his Mar-a-Lago estate could be targeted by Cuba - but downplayed the threat.",
+        "vi": "Trump, trong cuộc phỏng vấn với NBC News, xác nhận đã được thông báo ngắn gọn rằng khu bất động sản Mar-a-Lago của ông có thể bị Cuba nhắm đến - nhưng đã hạ thấp mối đe dọa."
+      },
+      {
+        "en": "\"It's not dangerous as long as we know about it,\" he told the outlet. \"We have great defence. If we didn't know about it, it would have been dangerous. But we knew about it.\"",
+        "vi": "Ông nói với cửa hàng: “Nó không nguy hiểm miễn là chúng tôi biết về nó”. \"Chúng tôi có khả năng phòng thủ tuyệt vời. Nếu chúng tôi không biết về điều đó thì sẽ rất nguy hiểm. Nhưng chúng tôi đã biết về nó.\""
+      },
+      {
+        "en": "Netanyahu denied briefing Trump on any Cuban threat in a statement to the Times of Israel - but his office would not say whether any Israeli intelligence related to the subject reached the US.",
+        "vi": "Netanyahu phủ nhận đã thông báo cho Trump về bất kỳ mối đe dọa nào từ Cuba trong một tuyên bố với tờ Times of Israel - nhưng văn phòng của ông sẽ không cho biết liệu có bất kỳ thông tin tình báo nào của Israel liên quan đến chủ đề này đến được Mỹ hay không."
+      },
+      {
+        "en": "Cuban officials have denied seeking offensive weapons systems targeting the US, and the US strikes have sparked widespread international criticism.",
+        "vi": "Các quan chức Cuba đã phủ nhận việc tìm kiếm các hệ thống vũ khí tấn công nhắm vào Mỹ và các cuộc tấn công của Mỹ đã gây ra sự chỉ trích rộng rãi của quốc tế."
+      },
+      {
+        "en": "Cuban President Miguel Díaz-Canel has said that pictures of Cuban drones shown by US officials to justify the strikes had been \"ridiculed by experts from the whole world\". He accused the Trump administration of spreading \"lies and slander.\"",
+        "vi": "Chủ tịch Cuba Miguel Díaz-Canel nói rằng những bức ảnh về máy bay không người lái của Cuba do các quan chức Mỹ đưa ra để biện minh cho các cuộc tấn công đã bị \"các chuyên gia trên toàn thế giới chế giễu\". Ông cáo buộc chính quyền Trump truyền bá \"dối trá và vu khống\"."
+      },
+      {
+        "en": "* Trump said Cuba's drones and weapons were a threat - what do analysts believe? * US defends attack on Cuba after fierce criticism at emergency UN meeting",
+        "vi": "* Trump nói máy bay không người lái và vũ khí của Cuba là mối đe dọa - giới phân tích tin gì? * Mỹ bảo vệ cuộc tấn công vào Cuba sau những chỉ trích gay gắt tại cuộc họp khẩn cấp của Liên Hợp Quốc"
+      },
+      {
+        "en": "On Thursday, the Cuban president called for \"respectful, serious and responsible dialogue\" on a path forward. Writing on X on New Year's Eve, he said he had \"shared the immense challenges our people have faced in the year now ending\" and the efforts across the country to find solutions.",
+        "vi": "Hôm thứ Năm, Chủ tịch Cuba kêu gọi “đối thoại tôn trọng, nghiêm túc và có trách nhiệm” trên con đường phía trước. Viết trên X vào đêm giao thừa, ông cho biết ông đã “chia sẻ những thách thức to lớn mà người dân chúng tôi phải đối mặt trong một năm sắp kết thúc” và những nỗ lực trên khắp đất nước để tìm giải pháp."
+      },
+      {
+        "en": "Over the days since the early Monday strikes, Díaz-Canel said he has spoken with \"various leaders\" who have \"expressed their unequivocal solidarity ... in the face of this brutal aggression\".",
+        "vi": "Trong những ngày kể từ cuộc đình công vào đầu ngày thứ Hai, Díaz-Canel cho biết ông đã nói chuyện với \"nhiều nhà lãnh đạo khác nhau\", những người đã \"bày tỏ tinh thần đoàn kết rõ ràng ... trước sự xâm lược tàn bạo này\"."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-31",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+    "titleEn": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+    "titleVi": "LHQ lên án cuộc tấn công bằng máy bay không người lái giết chết nhà quay phim của Al Jazeera ở Sudan",
+    "summaryVi": "Người phát ngôn Liên Hợp Quốc Stephane Dujarric lên án vụ tấn công bằng máy bay không người lái vào một khách sạn ở Sudan khiến người quay phim của Al Jazeera t...",
+    "paragraphs": [
+      {
+        "en": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
+        "vi": "Người phát ngôn Liên Hợp Quốc Stephane Dujarric lên án vụ tấn công bằng máy bay không người lái vào một khách sạn ở Sudan khiến người quay phim của Al Jazeera thiệt mạng"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics",
+      "environment"
+    ],
+    "date": "2026-12-31",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
+    "titleEn": "Lula excludes former environment minister from new cabinet",
+    "titleVi": "Lula loại cựu bộ trưởng môi trường khỏi nội các mới",
+    "summaryVi": "Tổng thống Brazil cho biết nhà hoạt động môi trường Marina Silva đang 'mệt mỏi', một đánh giá mà bà phản đối....",
+    "paragraphs": [
+      {
+        "en": "The Brazilian president said environmentalist Marina Silva was 'tired', an assessment she disputes.",
+        "vi": "Tổng thống Brazil cho biết nhà hoạt động môi trường Marina Silva đang 'mệt mỏi', một đánh giá mà bà phản đối."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-ariffscarshtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "economy",
+      "politics"
+    ],
+    "date": "2026-12-31",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
+    "titleEn": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+    "titleVi": "Trump tăng thuế đối với ô tô Canada, khơi dậy chiến tranh thương mại",
+    "summaryVi": "$1/tuần cho năm đầu tiên của bạnNhật ký trong[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytime...",
+    "paragraphs": [
+      {
+        "en": "$1/week for your first yearLog in[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3FcampaignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F31%252Fbusiness%252Ftrump-canadian-tariffs-cars.html&asset=masthead)",
+        "vi": "$1/tuần cho năm đầu tiên của bạnNhật ký trong[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer% 3FcampaignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F31%252Fbusiness%252Ftrump-canadian-tariffs-cars.html&asset=masthead)"
+      },
+      {
+        "en": "* U.S. * Politics * New York * California * Education * Health * Obituaries * Science * Climate * Weather * Sports * Business * Tech * The Upshot * The Magazine",
+        "vi": "* Hoa Kỳ * Chính trị * New York * California * Giáo dục * Y tế * Cáo phó * Khoa học * Khí hậu * Thời tiết * Thể thao * Kinh doanh * Công nghệ * Kết quả cuối cùng * Tạp chí"
+      },
+      {
+        "en": "* Donald Trump * Supreme Court * Congress * Immigration * Abortion * Latest Polls",
+        "vi": "* Donald Trump * Tòa án tối cao * Quốc hội * Nhập cư * Phá thai * Cuộc thăm dò mới nhất"
+      },
+      {
+        "en": "* The Morning Make sense of the day’s news and ideas. * The Evening Catch up on big news, and wind down to end your day.",
+        "vi": "* Buổi sáng Tìm hiểu tin tức và ý tưởng trong ngày. * Buổi tối Cập nhật những tin tức quan trọng và thư giãn để kết thúc một ngày của bạn."
+      },
+      {
+        "en": "* World * Africa * Americas * Asia * Australia * Canada * Europe * Middle East * Science * Climate * Weather * Health * Obituaries",
+        "vi": "* Thế giới * Châu Phi * Châu Mỹ * Châu Á * Úc * Canada * Châu Âu * Trung Đông * Khoa học * Khí hậu * Thời tiết * Sức khỏe * Cáo phó"
+      },
+      {
+        "en": "* Middle East Crisis * Russia-Ukraine War * China International Relations * The Global Profile * Leer en Español",
+        "vi": "* Khủng hoảng Trung Đông * Chiến tranh Nga-Ukraine * Quan hệ quốc tế Trung Quốc * Hồ sơ toàn cầu * Leer en Español"
+      },
+      {
+        "en": "* The World A guide to understanding the news, made for readers around the globe.",
+        "vi": "* Thế giới Hướng dẫn hiểu tin tức, dành cho độc giả trên toàn cầu."
+      },
+      {
+        "en": "* Your Places: Global Update The latest news for any part of the world you select. * Canada Letter Backstories and analysis from our Canadian correspondents.",
+        "vi": "* Địa điểm của bạn: Cập nhật toàn cầu Tin tức mới nhất về bất kỳ nơi nào trên thế giới mà bạn chọn. * Câu chuyện và phân tích về Thư Canada từ các phóng viên Canada của chúng tôi."
+      },
+      {
+        "en": "* Business * Tech * Economy * Media * Finance and Markets * DealBook * Personal Tech * Energy Transition * Your Money",
+        "vi": "* Kinh doanh * Công nghệ * Kinh tế * Truyền thông * Tài chính và Thị trường * Sổ giao dịch * Công nghệ cá nhân * Chuyển đổi năng lượng * Tiền của bạn"
+      },
+      {
+        "en": "* DealBook The most crucial business and policy news you need to know. * On Tech Our best tech reporting from the week.",
+        "vi": "* DealBook Những tin tức chính sách và kinh doanh quan trọng nhất mà bạn cần biết. * Về công nghệ Báo cáo công nghệ tốt nhất của chúng tôi trong tuần."
+      },
+      {
+        "en": "* Hard Fork Our tech journalists help you make sense of the rapidly changing tech world.",
+        "vi": "* Hard Fork Các nhà báo công nghệ của chúng tôi giúp bạn hiểu được thế giới công nghệ đang thay đổi nhanh chóng."
+      },
+      {
+        "en": "* Today's Arts * Book Review * Best Sellers * Dance * Movies * Music * Television * Theater * Pop Culture * T Magazine * Visual Arts",
+        "vi": "* Nghệ thuật ngày nay * Đánh giá sách * Sách bán chạy nhất * Khiêu vũ * Phim * Âm nhạc * Truyền hình * Sân khấu * Văn hóa đại chúng * Tạp chí T * Nghệ thuật tạo hình"
+      },
+      {
+        "en": "* 100 Best Movies of the 21st Century * Critic’s Picks * What to Read * What to Watch * What to Listen To * 5 Minutes to Make You Love Music",
+        "vi": "* 100 Phim Hay Nhất Thế Kỷ 21 * Lựa Chọn Của Nhà Phê Bình * Đọc Gì * Xem Gì * Nghe Gì * 5 Phút Khiến Bạn Yêu Âm Nhạc"
+      },
+      {
+        "en": "* Books Reviews, news and features to help you find your next read. * Watching Streaming TV and movie recommendations.",
+        "vi": "* Đánh giá sách, tin tức và tính năng để giúp bạn tìm lần đọc tiếp theo. * Xem khuyến nghị truyền hình trực tuyến và phim."
+      },
+      {
+        "en": "* Book Review The podcast that takes you inside the literary world. * Popcast Pop music news, new songs and albums, and artists of note.",
+        "vi": "* Đánh giá sách Podcast đưa bạn vào thế giới văn học. * Tin tức nhạc Popcast Popcast, các bài hát và album mới cũng như các nghệ sĩ nổi tiếng."
+      },
+      {
+        "en": "* All Lifestyle * Well * Travel * Style * Real Estate * Food * Love * Your Money * Personal Tech * T Magazine",
+        "vi": "* Tất cả phong cách sống * Vâng * Du lịch * Phong cách * Bất động sản * Thức ăn * Tình yêu * Tiền của bạn * Công nghệ cá nhân * Tạp chí T"
+      },
+      {
+        "en": "* 36 Hours * Ask Well * The Hunt * Modern Love * Where to Eat * Vows * Social Q’s * The Ethicist * Ask the Therapist",
+        "vi": "* 36 giờ * Hỏi kỹ * Cuộc đi săn * Tình yêu hiện đại * Ăn ở đâu * Lời thề * Câu hỏi xã hội * Nhà đạo đức * Hỏi nhà trị liệu"
+      },
+      {
+        "en": "* The Weekender Unwind with stories about culture and the way we live. * Well Essential news and guidance to live your healthiest life.",
+        "vi": "* The Weekender Thư giãn với những câu chuyện về văn hóa và cách sống của chúng ta. * Tin tức và hướng dẫn cần thiết để bạn có cuộc sống khỏe mạnh nhất."
+      },
+      {
+        "en": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens",
+        "vi": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens"
+      },
+      {
+        "en": "* Interesting Times Mapping the new world order through interviews and conversations. * The Opinions You've heard the news, here's what to make of it. * The Ezra Klein Show Discussions of ideas that matter, plus book recommendations.",
+        "vi": "* Thời điểm thú vị Lập bản đồ trật tự thế giới mới thông qua các cuộc phỏng vấn và trò chuyện. * Ý kiến ​​Bạn đã nghe tin tức, đây là những gì bạn có thể hiểu. * The Ezra Klein Show Thảo luận về những ý tưởng quan trọng, cùng với các đề xuất về sách."
+      },
+      {
+        "en": "* Today's Videos * U.S. * Politics * Immigration * NY Region * Science * Business * Culture * Books * Wellness * World * Africa * Americas * Asia * South Asia * Donald Trump * Middle East Crisis * Russia-Ukraine Crisis * Visual Investigations * Opinion Video",
+        "vi": "* Video hôm nay * Hoa Kỳ * Chính trị * Nhập cư * Vùng NY * Khoa học * Kinh doanh * Văn hóa * Sách * Sức khỏe * Thế giới * Châu Phi * Châu Mỹ * Châu Á * Nam Á * Donald Trump * Khủng hoảng Trung Đông * Khủng hoảng Nga-Ukraine * Điều tra trực quan * Video ý kiến"
+      },
+      {
+        "en": "* The Headlines * The Daily * Hard Fork * The Ezra Klein Show * The Opinions * Serial Productions * The Book Review Podcast * Modern Love * Popcast * Cannonball * The Interview * The Wirecutter Show * Pablo Torre Finds Out",
+        "vi": "* Tiêu đề * Hàng ngày * Hard Fork * Buổi biểu diễn của Ezra Klein * Ý kiến ​​* Sản xuất nối tiếp * Podcast đánh giá sách * Tình yêu hiện đại * Popcast * Cannonball * Cuộc phỏng vấn * The Wirecutter Show * Pablo Torre phát hiện ra"
+      },
+      {
+        "en": "* The Interview Conversations with the world’s most fascinating people. * The Headlines Your morning listen. Top stories, in 10 minutes. * The Last 12 Weeks A five-part series … on a deadline.",
+        "vi": "* Cuộc trò chuyện phỏng vấn với những người hấp dẫn nhất thế giới. * Các Tiêu Đề Buổi sáng của bạn hãy lắng nghe. Những câu chuyện hàng đầu, trong 10 phút. * 12 Tuần Qua Một loạt bài gồm năm phần… có thời hạn."
+      },
+      {
+        "en": "* Shows Your guide to the best New York Times shows this week. * Serial Be the first to know about our new shows.",
+        "vi": "* Hiển thị hướng dẫn của bạn về các chương trình hay nhất của New York Times trong tuần này. * Serial Hãy là người đầu tiên biết về các chương trình mới của chúng tôi."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-nningboardhtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "politics"
+    ],
+    "date": "2026-12-31",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
+    "titleEn": "Federal Planning Board Meets to Rush Approval of Trump’s Construction Projects",
+    "titleVi": "Ban Kế hoạch Liên bang họp để gấp rút phê duyệt các dự án xây dựng của Trump",
+    "summaryVi": "$1/tuần cho năm đầu tiên của bạnNhật ký trong[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytime...",
+    "paragraphs": [
+      {
+        "en": "$1/week for your first yearLog in[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3FcampaignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F31%252Fus%252Fpolitics%252Ftrump-dc-construction-projects-planning-board.html&asset=masthead)",
+        "vi": "$1/tuần cho năm đầu tiên của bạnNhật ký trong[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3FcampaignId% 3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2026%252F12%252F31%252Fus%252Fpolitics%252Ftrump-dc-construction-projects-planning-board.html&asset=masthead)"
+      },
+      {
+        "en": "* U.S. * Politics * New York * California * Education * Health * Obituaries * Science * Climate * Weather * Sports * Business * Tech * The Upshot * The Magazine",
+        "vi": "* Hoa Kỳ * Chính trị * New York * California * Giáo dục * Y tế * Cáo phó * Khoa học * Khí hậu * Thời tiết * Thể thao * Kinh doanh * Công nghệ * Kết quả cuối cùng * Tạp chí"
+      },
+      {
+        "en": "* Donald Trump * Supreme Court * Congress * Immigration * Abortion * Latest Polls",
+        "vi": "* Donald Trump * Tòa án tối cao * Quốc hội * Nhập cư * Phá thai * Cuộc thăm dò mới nhất"
+      },
+      {
+        "en": "* The Morning Make sense of the day’s news and ideas. * The Evening Catch up on big news, and wind down to end your day.",
+        "vi": "* Buổi sáng Tìm hiểu tin tức và ý tưởng trong ngày. * Buổi tối Cập nhật những tin tức quan trọng và thư giãn để kết thúc một ngày của bạn."
+      },
+      {
+        "en": "* World * Africa * Americas * Asia * Australia * Canada * Europe * Middle East * Science * Climate * Weather * Health * Obituaries",
+        "vi": "* Thế giới * Châu Phi * Châu Mỹ * Châu Á * Úc * Canada * Châu Âu * Trung Đông * Khoa học * Khí hậu * Thời tiết * Sức khỏe * Cáo phó"
+      },
+      {
+        "en": "* Middle East Crisis * Russia-Ukraine War * China International Relations * The Global Profile * Leer en Español",
+        "vi": "* Khủng hoảng Trung Đông * Chiến tranh Nga-Ukraine * Quan hệ quốc tế Trung Quốc * Hồ sơ toàn cầu * Leer en Español"
+      },
+      {
+        "en": "* The World A guide to understanding the news, made for readers around the globe.",
+        "vi": "* Thế giới Hướng dẫn hiểu tin tức, dành cho độc giả trên toàn cầu."
+      },
+      {
+        "en": "* Your Places: Global Update The latest news for any part of the world you select. * Canada Letter Backstories and analysis from our Canadian correspondents.",
+        "vi": "* Địa điểm của bạn: Cập nhật toàn cầu Tin tức mới nhất về bất kỳ nơi nào trên thế giới mà bạn chọn. * Câu chuyện và phân tích về Thư Canada từ các phóng viên Canada của chúng tôi."
+      },
+      {
+        "en": "* Business * Tech * Economy * Media * Finance and Markets * DealBook * Personal Tech * Energy Transition * Your Money",
+        "vi": "* Kinh doanh * Công nghệ * Kinh tế * Truyền thông * Tài chính và Thị trường * Sổ giao dịch * Công nghệ cá nhân * Chuyển đổi năng lượng * Tiền của bạn"
+      },
+      {
+        "en": "* DealBook The most crucial business and policy news you need to know. * On Tech Our best tech reporting from the week.",
+        "vi": "* DealBook Những tin tức chính sách và kinh doanh quan trọng nhất mà bạn cần biết. * Về công nghệ Báo cáo công nghệ tốt nhất của chúng tôi trong tuần."
+      },
+      {
+        "en": "* Hard Fork Our tech journalists help you make sense of the rapidly changing tech world.",
+        "vi": "* Hard Fork Các nhà báo công nghệ của chúng tôi giúp bạn hiểu được thế giới công nghệ đang thay đổi nhanh chóng."
+      },
+      {
+        "en": "* Today's Arts * Book Review * Best Sellers * Dance * Movies * Music * Television * Theater * Pop Culture * T Magazine * Visual Arts",
+        "vi": "* Nghệ thuật ngày nay * Đánh giá sách * Sách bán chạy nhất * Khiêu vũ * Phim * Âm nhạc * Truyền hình * Sân khấu * Văn hóa đại chúng * Tạp chí T * Nghệ thuật tạo hình"
+      },
+      {
+        "en": "* 100 Best Movies of the 21st Century * Critic’s Picks * What to Read * What to Watch * What to Listen To * 5 Minutes to Make You Love Music",
+        "vi": "* 100 Phim Hay Nhất Thế Kỷ 21 * Lựa Chọn Của Nhà Phê Bình * Đọc Gì * Xem Gì * Nghe Gì * 5 Phút Khiến Bạn Yêu Âm Nhạc"
+      },
+      {
+        "en": "* Books Reviews, news and features to help you find your next read. * Watching Streaming TV and movie recommendations.",
+        "vi": "* Đánh giá sách, tin tức và tính năng để giúp bạn tìm lần đọc tiếp theo. * Xem khuyến nghị truyền hình trực tuyến và phim."
+      },
+      {
+        "en": "* Book Review The podcast that takes you inside the literary world. * Popcast Pop music news, new songs and albums, and artists of note.",
+        "vi": "* Đánh giá sách Podcast đưa bạn vào thế giới văn học. * Tin tức nhạc Popcast Popcast, các bài hát và album mới cũng như các nghệ sĩ nổi tiếng."
+      },
+      {
+        "en": "* All Lifestyle * Well * Travel * Style * Real Estate * Food * Love * Your Money * Personal Tech * T Magazine",
+        "vi": "* Tất cả phong cách sống * Vâng * Du lịch * Phong cách * Bất động sản * Thức ăn * Tình yêu * Tiền của bạn * Công nghệ cá nhân * Tạp chí T"
+      },
+      {
+        "en": "* 36 Hours * Ask Well * The Hunt * Modern Love * Where to Eat * Vows * Social Q’s * The Ethicist * Ask the Therapist",
+        "vi": "* 36 giờ * Hỏi kỹ * Cuộc đi săn * Tình yêu hiện đại * Ăn ở đâu * Lời thề * Câu hỏi xã hội * Nhà đạo đức * Hỏi nhà trị liệu"
+      },
+      {
+        "en": "* The Weekender Unwind with stories about culture and the way we live. * Well Essential news and guidance to live your healthiest life.",
+        "vi": "* The Weekender Thư giãn với những câu chuyện về văn hóa và cách sống của chúng ta. * Tin tức và hướng dẫn cần thiết để bạn có cuộc sống khỏe mạnh nhất."
+      },
+      {
+        "en": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens",
+        "vi": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens"
+      },
+      {
+        "en": "* Interesting Times Mapping the new world order through interviews and conversations. * The Opinions You've heard the news, here's what to make of it. * The Ezra Klein Show Discussions of ideas that matter, plus book recommendations.",
+        "vi": "* Thời điểm thú vị Lập bản đồ trật tự thế giới mới thông qua các cuộc phỏng vấn và trò chuyện. * Ý kiến ​​Bạn đã nghe tin tức, đây là những gì bạn có thể hiểu. * The Ezra Klein Show Thảo luận về những ý tưởng quan trọng, cùng với các đề xuất về sách."
+      },
+      {
+        "en": "* Today's Videos * U.S. * Politics * Immigration * NY Region * Science * Business * Culture * Books * Wellness * World * Africa * Americas * Asia * South Asia * Donald Trump * Middle East Crisis * Russia-Ukraine Crisis * Visual Investigations * Opinion Video",
+        "vi": "* Video hôm nay * Hoa Kỳ * Chính trị * Nhập cư * Vùng NY * Khoa học * Kinh doanh * Văn hóa * Sách * Sức khỏe * Thế giới * Châu Phi * Châu Mỹ * Châu Á * Nam Á * Donald Trump * Khủng hoảng Trung Đông * Khủng hoảng Nga-Ukraine * Điều tra trực quan * Video ý kiến"
+      },
+      {
+        "en": "* The Headlines * The Daily * Hard Fork * The Ezra Klein Show * The Opinions * Serial Productions * The Book Review Podcast * Modern Love * Popcast * Cannonball * The Interview * The Wirecutter Show * Pablo Torre Finds Out",
+        "vi": "* Tiêu đề * Hàng ngày * Hard Fork * Buổi biểu diễn của Ezra Klein * Ý kiến ​​* Sản xuất nối tiếp * Podcast đánh giá sách * Tình yêu hiện đại * Popcast * Cannonball * Cuộc phỏng vấn * The Wirecutter Show * Pablo Torre phát hiện ra"
+      },
+      {
+        "en": "* The Interview Conversations with the world’s most fascinating people. * The Headlines Your morning listen. Top stories, in 10 minutes. * The Last 12 Weeks A five-part series … on a deadline.",
+        "vi": "* Cuộc trò chuyện phỏng vấn với những người hấp dẫn nhất thế giới. * Các Tiêu Đề Buổi sáng của bạn hãy lắng nghe. Những câu chuyện hàng đầu, trong 10 phút. * 12 Tuần Qua Một loạt bài gồm năm phần… có thời hạn."
+      },
+      {
+        "en": "* Shows Your guide to the best New York Times shows this week. * Serial Be the first to know about our new shows.",
+        "vi": "* Hiển thị hướng dẫn của bạn về các chương trình hay nhất của New York Times trong tuần này. * Serial Hãy là người đầu tiên biết về các chương trình mới của chúng tôi."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-aljazeera-afficsourcerss",
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
