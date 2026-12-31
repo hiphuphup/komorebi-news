@@ -1,5 +1,407 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "politics",
+      "society"
+    ],
+    "date": "2026-12-31",
+    "readTime": "11 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Dozens feared dead after avalanche buries Kashmir village",
+    "titleVi": "Hàng chục người có thể đã chết sau trận tuyết lở chôn vùi ngôi làng Kashmir",
+    "summaryVi": "Người đứng đầu vùng Kashmir cho biết hàng chục người có thể đã thiệt mạng sau khi một trận tuyết lở lớn tấn công một ngôi làng hẻo lánh ở Kashmir do Ấn Độ quản ...",
+    "paragraphs": [
+      {
+        "en": "Dozens of people are feared dead after a massive avalanche struck a remote village in Indian-administered Kashmir, the region's chief minister has said.",
+        "vi": "Người đứng đầu vùng Kashmir cho biết hàng chục người có thể đã thiệt mạng sau khi một trận tuyết lở lớn tấn công một ngôi làng hẻo lánh ở Kashmir do Ấn Độ quản lý."
+      },
+      {
+        "en": "The avalanche buried a number of homes on Thursday in GG Sheikh village in the picturesque Gurez valley, a popular tourist destination that has seen exceptionally heavy snowfall in recent days.",
+        "vi": "Trận tuyết lở đã chôn vùi một số ngôi nhà hôm thứ Năm tại làng GG Sheikh ở thung lũng Gurez đẹp như tranh vẽ, một địa điểm du lịch nổi tiếng đã chứng kiến ​​tuyết rơi đặc biệt dày đặc trong những ngày gần đây."
+      },
+      {
+        "en": "Chief Minister Omar Abdullah said the exact death toll had yet to be established but preliminary indications suggested it could be around 60.",
+        "vi": "Bộ trưởng Omar Abdullah cho biết số người chết chính xác vẫn chưa được xác định nhưng dấu hiệu sơ bộ cho thấy con số này có thể vào khoảng 60."
+      },
+      {
+        "en": "\"Terrible news coming in from Gurez,\" he wrote on X, adding that teams from the National Disaster Response Force (NDRF) were being mobilised to reach the affected village.",
+        "vi": "“Tin khủng khiếp đến từ Gurez,” ông viết trên X, đồng thời cho biết thêm rằng các đội từ Lực lượng Ứng phó Thảm họa Quốc gia (NDRF) đang được huy động để tiếp cận ngôi làng bị ảnh hưởng."
+      },
+      {
+        "en": "Local media have reported that dozens of bodies have been recovered, with many more people still missing, although casualty figures remain unclear.",
+        "vi": "Truyền thông địa phương đưa tin hàng chục thi thể đã được tìm thấy và nhiều người khác vẫn mất tích, tuy nhiên con số thương vong vẫn chưa rõ ràng."
+      },
+      {
+        "en": "\"The entire village has come under an avalanche - there is no information if anyone is alive,\" Nazir Ahmad Khan, the lawmaker for Gurez, told the NDTV channel.",
+        "vi": "Nazir Ahmad Khan, nhà lập pháp của Gurez, nói với kênh NDTV: “Toàn bộ ngôi làng đã bị tuyết lở – không có thông tin gì về việc có ai còn sống hay không”."
+      },
+      {
+        "en": "The village had already been cut off by heavy snow for about a week before the avalanche struck, a local official told Reuters.",
+        "vi": "Một quan chức địa phương nói với Reuters rằng ngôi làng đã bị cô lập bởi tuyết dày khoảng một tuần trước khi trận tuyết lở xảy ra."
+      },
+      {
+        "en": "Blocked roads and poor communications have hampered rescue efforts, with authorities seeking help from the Indian Army.",
+        "vi": "Đường sá bị chặn và thông tin liên lạc kém đã cản trở nỗ lực cứu hộ, khiến chính quyền phải tìm kiếm sự giúp đỡ từ Quân đội Ấn Độ."
+      },
+      {
+        "en": "Police said efforts were under way to move the injured to a helipad in Usangam so they could be flown to Bandipora for treatment.",
+        "vi": "Cảnh sát cho biết những nỗ lực đang được tiến hành để chuyển những người bị thương đến sân bay trực thăng ở Usangam để họ có thể bay tới Bandipora để điều trị."
+      },
+      {
+        "en": "But heavy snowfall has made it impossible for helicopters to land, and police teams are trying to reach the village on foot.",
+        "vi": "Tuy nhiên, tuyết rơi dày khiến trực thăng không thể hạ cánh và các đội cảnh sát đang cố gắng đi bộ đến ngôi làng."
+      },
+      {
+        "en": "Disaster response teams, relief supplies and medicines will be flown in as soon as the weather improves, police said.",
+        "vi": "Cảnh sát cho biết các đội ứng phó thảm họa, hàng cứu trợ và thuốc men sẽ được điều động tới ngay khi thời tiết cải thiện."
+      },
+      {
+        "en": "For now, local residents and personnel from the Border Roads Organisation (BRO) are helping search for survivors and recover those killed in the disaster.",
+        "vi": "Hiện tại, người dân địa phương và nhân viên của Tổ chức Đường bộ Biên giới (BRO) đang giúp tìm kiếm những người sống sót và phục hồi những người thiệt mạng trong thảm họa."
+      },
+      {
+        "en": "Bodies recovered so far are being kept at safe locations within the village, police said, adding that the search would continue until all those missing had been accounted for.",
+        "vi": "Cảnh sát cho biết các thi thể được tìm thấy cho đến nay đang được giữ ở những địa điểm an toàn trong làng và cho biết thêm rằng cuộc tìm kiếm sẽ tiếp tục cho đến khi tất cả những người mất tích được tìm thấy."
+      },
+      {
+        "en": "The disaster follows a series of avalanches across the Himalayan region in recent days, triggered by successive spells of heavy snowfall.",
+        "vi": "Thảm họa xảy ra sau một loạt vụ tuyết lở trên khắp khu vực Himalaya trong những ngày gần đây, gây ra bởi những đợt tuyết rơi dày liên tiếp."
+      },
+      {
+        "en": "At least 23 people, including four Indian soldiers, have died in weather-related incidents across Jammu and Kashmir and neighbouring Ladakh before Thursday's avalanche.",
+        "vi": "Ít nhất 23 người, trong đó có 4 binh sĩ Ấn Độ, đã thiệt mạng trong các sự cố liên quan đến thời tiết trên khắp Jammu, Kashmir và vùng lân cận Ladakh trước trận tuyết lở hôm thứ Năm."
+      },
+      {
+        "en": "The extreme weather has also disrupted travel during Kashmir's busy winter tourist season, when thousands of visitors flock to its mountain resorts for New Year celebrations.",
+        "vi": "Thời tiết khắc nghiệt cũng làm gián đoạn hoạt động du lịch trong mùa du lịch mùa đông bận rộn của Kashmir, khi hàng nghìn du khách đổ về các khu nghỉ dưỡng trên núi để đón năm mới."
+      },
+      {
+        "en": "More than 1,000 tourists stranded in the resort town of Sonamarg have been evacuated, while temperatures in Gulmarg and Pahalgam have dropped to -13C.",
+        "vi": "Hơn 1.000 khách du lịch mắc kẹt tại thị trấn nghỉ mát Sonamarg đã được sơ tán, trong khi nhiệt độ ở Gulmarg và Pahalgam đã giảm xuống -13C."
+      },
+      {
+        "en": "Gurez lies high in the Himalayas, about 125km (78 miles) north of Srinagar, close to the Line of Control that divides Indian- and Pakistan-administered Kashmir.",
+        "vi": "Gurez nằm trên dãy Himalaya, cách Srinagar khoảng 125km về phía bắc, gần Đường kiểm soát phân chia Kashmir do Ấn Độ và Pakistan quản lý."
+      },
+      {
+        "en": "The valley's only road link with the rest of Kashmir runs through the Razdan Pass, more than 3,000m (9,840ft) above sea level.",
+        "vi": "Con đường duy nhất nối thung lũng với phần còn lại của Kashmir chạy qua Đèo Razdan, cao hơn 3.000m (9.840ft) so với mực nước biển."
+      },
+      {
+        "en": "Heavy snowfall often cuts off the valley for months during winter, forcing residents to stock up on food, fuel and other essential supplies before the onset of winter.",
+        "vi": "Tuyết rơi dày thường cắt đứt thung lũng trong nhiều tháng trong mùa đông, buộc người dân phải tích trữ lương thực, nhiên liệu và các nhu yếu phẩm khác trước khi mùa đông bắt đầu."
+      },
+      {
+        "en": "The valley, through which the Kishanganga river flows, is known for its traditional wooden houses and towering mountain peaks.",
+        "vi": "Thung lũng nơi sông Kishanganga chảy qua, nổi tiếng với những ngôi nhà gỗ truyền thống và những đỉnh núi cao chót vót."
+      },
+      {
+        "en": "Earlier this week, the Indian Army and Air Force evacuated 28 stranded civilians from Gurez and air-dropped essential supplies to nine villages that had become inaccessible.",
+        "vi": "Đầu tuần này, Quân đội và Không quân Ấn Độ đã sơ tán 28 dân thường mắc kẹt khỏi Gurez và thả các nhu yếu phẩm thiết yếu đến 9 ngôi làng không thể tiếp cận được."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-emembrance2026",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-31",
+    "readTime": "6 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026",
+    "titleEn": "Jazz historian Kevin Whitehead remembers a few musicians who died in 2026",
+    "titleVi": "Nhà sử học nhạc jazz Kevin Whitehead tưởng nhớ một số nhạc sĩ đã qua đời vào năm 2026",
+    "summaryVi": "Liên kết trợ năng * Chuyển đến nội dung chính * Phím tắt cho trình phát âm thanh...",
+    "paragraphs": [
+      {
+        "en": "Accessibility links * Skip to main content * Keyboard shortcuts for audio player",
+        "vi": "Liên kết trợ năng * Chuyển đến nội dung chính * Phím tắt cho trình phát âm thanh"
+      },
+      {
+        "en": "Close Navigation Menu * Home * NewsExpand/collapse submenu for News * National * World * Politics * Business * Health * Science * Climate * Race",
+        "vi": "Đóng Menu điều hướng * Trang chủ * Tin tứcMở rộng/thu gọn menu con cho Tin tức * Quốc gia * Thế giới * Chính trị * Kinh doanh * Sức khỏe * Khoa học * Khí hậu * Chủng tộc"
+      },
+      {
+        "en": "* CultureExpand/collapse submenu for Culture * Books * Movies * Television * Pop Culture * Food * Art & Design * Performing Arts * Life Kit * Gaming",
+        "vi": "* Văn hóaMở rộng/thu gọn menu con cho Văn hóa * Sách * Phim * Truyền hình * Văn hóa đại chúng * Ẩm thực * Nghệ thuật & Thiết kế * Nghệ thuật biểu diễn * Bộ đồ dùng cuộc sống * Chơi game"
+      },
+      {
+        "en": "* MusicExpand/collapse submenu for Music * The Best Music of 2026 * Tiny Desk * All Songs Considered * Music Features * Live Sessions",
+        "vi": "* Âm nhạcMở rộng/thu gọn menu con cho Âm nhạc * Âm nhạc hay nhất năm 2026 * Bàn nhỏ * Tất cả các bài hát được xem xét * Tính năng âm nhạc * Phiên trực tiếp"
+      },
+      {
+        "en": "Daily * Morning Edition * Weekend Edition Saturday * Weekend Edition Sunday * All Things Considered * Up First * Here & Now * NPR Politics Podcast",
+        "vi": "Hàng ngày * Phiên bản buổi sáng * Phiên bản cuối tuần Thứ bảy * Phiên bản cuối tuần Chủ nhật * Tất cả những điều được xem xét * Lên đầu tiên * Tại đây & Bây giờ * Podcast Chính trị NPR"
+      },
+      {
+        "en": "Featured * Wait Wait...Don't Tell Me! * Fresh Air * Wild Card with Rachel Martin * It's Been a Minute * Machine Gods",
+        "vi": "Nổi bật * Đợi đã Đợi đã...Đừng nói với tôi! * Không khí trong lành * Wild Card với Rachel Martin * Đã một phút trôi qua * Thần máy"
+      },
+      {
+        "en": "* [](https://www.npr.org/music/) * The Best Music of 2026 * Tiny Desk * All Songs Considered * Music Features * Live Sessions",
+        "vi": "* [](https://www.npr.org/music/) * Âm nhạc hay nhất năm 2026 * Bàn nhỏ * Tất cả các bài hát được xem xét * Tính năng âm nhạc * Phiên trực tiếp"
+      },
+      {
+        "en": "Jazz historian Kevin Whitehead remembers a few musicians who died in 2026We already covered the passing of Sonny Rollins, Abdullah Ibrahim and Cassandra Wilson. Now Whitehead remembers nine more, including three guitarists and the saxophone voice of The Pink Panther.",
+        "vi": "Nhà sử học nhạc jazz Kevin Whitehead tưởng nhớ một số nhạc sĩ đã qua đời vào năm 2026. Chúng tôi đã đưa tin về sự ra đi của Sonny Rollins, Abdullah Ibrahim và Cassandra Wilson. Bây giờ Whitehead còn nhớ thêm chín người nữa, trong đó có ba nghệ sĩ guitar và giọng saxophone của The Pink Panther."
+      },
+      {
+        "en": "[](https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026)",
+        "vi": "[](https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026)"
+      },
+      {
+        "en": "We already covered the passing of Sonny Rollins, Abdullah Ibrahim and Cassandra Wilson. Now Whitehead remembers nine more, including three guitarists and the saxophone voice of The Pink Panther.",
+        "vi": "Chúng tôi đã đưa tin về sự ra đi của Sonny Rollins, Abdullah Ibrahim và Cassandra Wilson. Bây giờ Whitehead còn nhớ thêm chín người nữa, trong đó có ba nghệ sĩ guitar và giọng saxophone của The Pink Panther."
+      },
+      {
+        "en": "NPR does not offer or accept money for coverage or interviews. Anyone who makes such an offer or request is not an NPR employee and does not represent NPR.",
+        "vi": "NPR không cung cấp hoặc nhận tiền cho việc đưa tin hoặc phỏng vấn. Bất kỳ ai đưa ra đề nghị hoặc yêu cầu như vậy đều không phải là nhân viên NPR và không đại diện cho NPR."
+      },
+      {
+        "en": "* Newsletters * Facebook * Instagram * Press * Public Editor * Corrections * Transcripts * Contact & Help",
+        "vi": "* Bản tin * Facebook * Instagram * Báo chí * Biên tập viên công khai * Chỉnh sửa * Bản ghi chép * Liên hệ & Trợ giúp"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-intoanoldhobby",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-31",
+    "readTime": "9 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/31/nx-s1-6095447/4-tiny-tweaks-to-help-you-get-back-into-an-old-hobby",
+    "titleEn": "4 tiny tweaks to help you get back into an old hobby",
+    "titleVi": "4 điều chỉnh nhỏ giúp bạn quay lại sở thích cũ",
+    "summaryVi": "Tán tỉnh với ý tưởng bắt đầu lại một sở thích cũ? Có lẽ bạn muốn chọn piano một lần nữa. Hoặc cuối cùng là hoàn thành một cuộc chạy marathon. Hoặc quay lại một ...",
+    "paragraphs": [
+      {
+        "en": "Flirting with the idea of restarting an old hobby? Maybe you want to pick up piano again. Or finally finish a marathon. Or get back into a good habit, like staying hydrated or eating healthier.",
+        "vi": "Tán tỉnh với ý tưởng bắt đầu lại một sở thích cũ? Có lẽ bạn muốn chọn piano một lần nữa. Hoặc cuối cùng là hoàn thành một cuộc chạy marathon. Hoặc quay lại một thói quen tốt, như uống đủ nước hoặc ăn uống lành mạnh hơn."
+      },
+      {
+        "en": "Try these small-but-mighty, science-backed tips. They can help you move past distractions, negativity and fear of failure — so you can finally hit that target you've been aiming for.",
+        "vi": "Hãy thử những mẹo nhỏ nhưng có tác dụng mạnh mẽ và được khoa học chứng minh này. Chúng có thể giúp bạn vượt qua những phiền nhiễu, tiêu cực và sợ thất bại - để cuối cùng bạn có thể đạt được mục tiêu mà bạn đang hướng tới."
+      },
+      {
+        "en": "👉 _This advice comes from__Life Kit's Guide to Trying Again__. It's a four-week newsletter series dedicated to helping you get back to a hobby you loved — but had to quit — because life got in the way.__Sign up for the 4-week newsletter series here__._",
+        "vi": "👉 _Lời khuyên này đến từ__Hướng dẫn thử lại của Life Kit__. Đó là loạt bản tin kéo dài bốn tuần nhằm giúp bạn quay lại với sở thích mà bạn yêu thích — nhưng phải từ bỏ — vì cuộc sống cản trở.__Đăng ký loạt bản tin 4 tuần tại đây__._"
+      },
+      {
+        "en": "So you want to bake the perfect loaf of sourdough bread, but all the bad batches you've made are haunting you. How do you move past your failures so you can focus on your success?",
+        "vi": "Vì vậy, bạn muốn nướng một ổ bánh mì bột chua hoàn hảo, nhưng tất cả những mẻ bánh mì dở tệ mà bạn làm đang ám ảnh bạn. Làm thế nào để bạn vượt qua những thất bại để có thể tập trung vào thành công của mình?"
+      },
+      {
+        "en": "Distance yourself from your mistakes, says Amy Edmondson, a professor of leadership and management at Harvard Business School and the author of _Right Kind of Wrong: The Science of Failing Well_.",
+        "vi": "Hãy tránh xa những sai lầm của mình, Amy Edmondson, giáo sư về lãnh đạo và quản lý tại Trường Kinh doanh Harvard và là tác giả của cuốn sách _Right Kind of Wrong: The Science of Failing Well_, cho biết."
+      },
+      {
+        "en": "Instead of asking yourself questions like \"Why am _I_ bad at this?\" she says to ask, \"What happened?\" As you recount your experience, refer to yourself in the third person.",
+        "vi": "Thay vì tự hỏi mình những câu hỏi như \"Tại sao _tôi_ lại tệ ở khoản này?\" cô ấy nói để hỏi, \"Chuyện gì đã xảy ra vậy?\" Khi bạn kể lại trải nghiệm của mình, hãy nhắc đến bản thân bạn ở ngôi thứ ba."
+      },
+      {
+        "en": "Research has shown this technique can minimize the negative emotions we feel about our past failures, and even make a challenging goal feel more attainable. It \"reduces emotional reactivity and improves analytical learning,\" Edmondson says.",
+        "vi": "Nghiên cứu đã chỉ ra rằng kỹ thuật này có thể giảm thiểu những cảm xúc tiêu cực mà chúng ta cảm thấy về những thất bại trong quá khứ và thậm chí khiến một mục tiêu đầy thách thức trở nên dễ đạt được hơn. Edmondson nói: “Nó làm giảm phản ứng cảm xúc và cải thiện khả năng phân tích”."
+      },
+      {
+        "en": "Want to keep your goal top of mind? Tweak your environment to your advantage, says psychologist Angela Duckworth. Duckworth's research suggests that doing so can weaken negative impulses and encourage positive ones.",
+        "vi": "Bạn muốn giữ mục tiêu của mình ở vị trí hàng đầu? Nhà tâm lý học Angela Duckworth cho biết, hãy điều chỉnh môi trường theo hướng có lợi cho bạn. Nghiên cứu của Duckworth cho thấy làm như vậy có thể làm suy yếu những xung động tiêu cực và khuyến khích những xung lực tích cực."
+      },
+      {
+        "en": "It especially matters what's within your view or reach, Duckworth says — for instance, at your desk, in your bedroom and wherever you spend the most time. Are the objects within clear sight reminding you of your goal or helping you get closer to it?",
+        "vi": "Duckworth nói, điều đặc biệt quan trọng là những gì nằm trong tầm nhìn hoặc tầm với của bạn - chẳng hạn như ở bàn làm việc, trong phòng ngủ và bất cứ nơi nào bạn dành nhiều thời gian nhất. Các vật thể trong tầm nhìn rõ ràng có nhắc nhở bạn về mục tiêu của bạn hay giúp bạn tiến gần hơn đến mục tiêu đó không?"
+      },
+      {
+        "en": "If your goal is to drink more water, keep a water bottle next to you so you remember to drink from it. If it's to eat healthier snacks, put a bowl of juicy ripe fruit within arm's reach on your desk.",
+        "vi": "Nếu mục tiêu của bạn là uống nhiều nước hơn, hãy để một chai nước bên cạnh để bạn nhớ uống nước. Nếu muốn ăn đồ ăn nhẹ lành mạnh hơn, hãy đặt một bát trái cây chín mọng nước trong tầm tay trên bàn làm việc của bạn."
+      },
+      {
+        "en": "Don't forget to keep distractions \"somewhere not in your line of sight,\" Duckworth says. Trying to get back to writing your novel, but can't stop looking at your phone? Keep your phone outside your office.",
+        "vi": "Đừng quên để những thứ gây xao lãng \"ở đâu đó không nằm trong tầm nhìn của bạn\", Duckworth nói. Bạn đang cố gắng quay lại viết tiểu thuyết nhưng không thể ngừng nhìn vào điện thoại? Giữ điện thoại của bạn bên ngoài văn phòng của bạn."
+      },
+      {
+        "en": "It can be frustrating to retry an old hobby. Maybe you're not as fast as you used to be on the drums, or feel less confident riding your old skateboard.",
+        "vi": "Việc thử lại một sở thích cũ có thể khiến bạn nản lòng. Có thể bạn không còn nhanh như trước khi đánh trống hoặc cảm thấy kém tự tin hơn khi lái chiếc ván trượt cũ của mình."
+      },
+      {
+        "en": "If you feel like giving up, be kind to yourself. \"When we have a compassionate inner voice, we dust ourselves off, learn from it and move on,\" says Chris Germer, a clinical psychologist and co-developer of the mindfulness program Mindful Self-Compassion.",
+        "vi": "Nếu bạn cảm thấy muốn bỏ cuộc, hãy tử tế với chính mình. Chris Germer, nhà tâm lý học lâm sàng và đồng phát triển chương trình chánh niệm Mindful Self-Compassion, cho biết: “Khi chúng ta có tiếng nói từ bi bên trong, chúng ta phủi bụi, học hỏi từ nó và bước tiếp”."
+      },
+      {
+        "en": "One way to practice self-compassion is to come up with a \"loving-kindness\" phrase you can repeat as you try again. This technique comes from loving-kindness meditation, a practice rooted in Buddhism and shown by researchers to effectively cultivate feelings of self-compassion.",
+        "vi": "Một cách để rèn luyện lòng từ bi với bản thân là nghĩ ra cụm từ \"lòng nhân ái\" mà bạn có thể lặp lại khi thử lại. Kỹ thuật này xuất phát từ thiền định về lòng từ bi, một phương pháp thực hành bắt nguồn từ Phật giáo và được các nhà nghiên cứu chứng minh là có tác dụng nuôi dưỡng cảm giác từ bi với bản thân một cách hiệu quả."
+      },
+      {
+        "en": "To create your own loving-kindness phrase, ask yourself: \"What would I love to hear a good friend whisper into my ear right now?\" Germer says. Say those words as many times as you need to help move past a tough moment.",
+        "vi": "Để tạo ra cụm từ yêu thương tử tế của riêng bạn, hãy tự hỏi: \"Tôi muốn nghe điều gì khi một người bạn tốt thì thầm vào tai tôi ngay bây giờ?\" Germer nói. Hãy nói những lời đó nhiều lần nếu bạn cần để giúp vượt qua thời điểm khó khăn."
+      },
+      {
+        "en": "When you try again, you will probably hit a snag. Get water up your nose when you're trying to swim. Forget how to say simple words in the language you're learning. Our inner critics tend to lob insults at us in these moments, like \"What's wrong with you?\" or \"You suck at this.\"",
+        "vi": "Khi bạn thử lại, có thể bạn sẽ gặp trở ngại. Hãy để nước tràn vào mũi khi bạn đang cố gắng bơi. Hãy quên cách nói những từ đơn giản bằng ngôn ngữ bạn đang học. Những người chỉ trích nội tâm của chúng ta có xu hướng lăng mạ chúng ta trong những thời điểm này, chẳng hạn như \"Bạn bị sao vậy?\" hoặc \"Bạn tệ ở khoản này.\""
+      },
+      {
+        "en": "Respond to that negativity with ferocity, like a mama bear protecting her cubs, Germer writes in his book, _Self-Compassion for Shame_. It's a technique called \"fierce compassion.\"",
+        "vi": "Phản ứng lại sự tiêu cực đó bằng sự hung dữ, giống như một con gấu mẹ bảo vệ đàn con của mình, Germer viết trong cuốn sách của mình, _Tự thương mình vì sự xấu hổ_. Đó là một kỹ thuật được gọi là \"lòng từ bi mãnh liệt\"."
+      },
+      {
+        "en": "You can tell yourself: \"You know what? I don't need this right now,\" he says. \"I am going to learn to swim. I am going to learn to speak Spanish.\" Basically, quiet down, negative Nancy! I'm doing this.",
+        "vi": "Bạn có thể tự nhủ: \"Bạn biết gì không? Tôi không cần thứ này ngay bây giờ\", anh ấy nói. \"Tôi sắp học bơi. Tôi sẽ học nói tiếng Tây Ban Nha.\" Về cơ bản, hãy im lặng đi, Nancy tiêu cực! Tôi đang làm việc này."
+      },
+      {
+        "en": "_Trying to get back into an old hobby in 2027? Sign up for our four-week__Guide to Trying Again__, and get more expert tips like these._",
+        "vi": "_Đang cố gắng quay lại sở thích cũ vào năm 2027? Đăng ký __Hướng dẫn thử lại__ kéo dài bốn tuần của chúng tôi và nhận thêm các mẹo chuyên môn như thế này._"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-31",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/gallery/2026/12/31/photos-new-year-2027-celebrations-around-the-world?traffic_source=rss",
+    "titleEn": "Photos: New Year 2027 celebrations around the world",
+    "titleVi": "Chùm ảnh: Lễ đón năm mới 2027 trên khắp thế giới",
+    "summaryVi": "Các thành phố trên toàn thế giới chào đón năm 2027 bằng những màn pháo hoa ngoạn mục, những màn trình diễn ánh sáng rực rỡ và những lễ kỷ niệm trên đường phố....",
+    "paragraphs": [
+      {
+        "en": "Cities worldwide welcomed 2027 with spectacular fireworks, dazzling light shows and street celebrations.",
+        "vi": "Các thành phố trên toàn thế giới chào đón năm 2027 bằng những màn pháo hoa ngoạn mục, những màn trình diễn ánh sáng rực rỡ và những lễ kỷ niệm trên đường phố."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2026-12-31",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues?traffic_source=rss",
+    "titleEn": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
+    "titleVi": "Nhà báo Al Jazeera bị sát hại ở Sudan: Tưởng nhớ 25 đồng nghiệp đã hy sinh",
+    "summaryVi": "Al Jazeera đã mất 25 đồng nghiệp, thiệt mạng khi làm nhiệm vụ kể từ khi chúng tôi bắt đầu phát sóng vào năm 1996....",
+    "paragraphs": [
+      {
+        "en": "Al Jazeera has lost 25 colleagues, killed in the line of duty since we started broadcasting in 1996.",
+        "vi": "Al Jazeera đã mất 25 đồng nghiệp, thiệt mạng khi làm nhiệm vụ kể từ khi chúng tôi bắt đầu phát sóng vào năm 1996."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-economist-adeepermalaise",
+    "source": "The Economist",
+    "sourceKey": "economist",
+    "topics": [
+      "economy",
+      "politics"
+    ],
+    "date": "2026-12-31",
+    "readTime": "7 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.economist.com/international/2026/12/30/the-uns-inability-to-pick-a-leader-shows-a-deeper-malaise",
+    "titleEn": "The UN’s inability to pick a leader shows a deeper malaise",
+    "titleVi": "Việc LHQ không thể chọn được người lãnh đạo cho thấy tình trạng bất ổn sâu sắc hơn",
+    "summaryVi": "Chủ đề hiện tại * Chiến tranh ở Trung Đông * Chiến tranh ở Ukraine * Địa chính trị * Biến đổi khí hậu * Nền kinh tế thế giới * Trí tuệ nhân tạo * Công cụ theo d...",
+    "paragraphs": [
+      {
+        "en": "Current topics * War in the Middle East * War in Ukraine * Geopolitics * Climate change * The world economy * Artificial intelligence * Trump approval tracker",
+        "vi": "Chủ đề hiện tại * Chiến tranh ở Trung Đông * Chiến tranh ở Ukraine * Địa chính trị * Biến đổi khí hậu * Nền kinh tế thế giới * Trí tuệ nhân tạo * Công cụ theo dõi phê duyệt của Trump"
+      },
+      {
+        "en": "* War in the Middle East * War in Ukraine * Geopolitics * Climate change * The world economy * Artificial intelligence * Trump approval tracker",
+        "vi": "* Chiến tranh ở Trung Đông * Chiến tranh ở Ukraine * Địa chính trị * Biến đổi khí hậu * Nền kinh tế thế giới * Trí tuệ nhân tạo * Công cụ theo dõi phê duyệt của Trump"
+      },
+      {
+        "en": "* The world this week * China * United States * Europe * Britain * Middle East * Africa * Asia * The Americas * International",
+        "vi": "* Thế giới tuần này * Trung Quốc * Hoa Kỳ * Châu Âu * Anh * Trung Đông * Châu Phi * Châu Á * Châu Mỹ * Quốc tế"
+      },
+      {
+        "en": "* Business * Finance & economics * Big Mac index * Economic & financial indicators",
+        "vi": "* Kinh doanh * Tài chính & kinh tế * Chỉ số Big Mac * Các chỉ số kinh tế & tài chính"
+      },
+      {
+        "en": "* Science & technology * Briefing * Graphic detail * Interactives * Special reports * Technology Quarterly * Essay * Primers * Schools brief",
+        "vi": "* Khoa học & công nghệ * Tóm tắt * Chi tiết đồ họa * Tương tác * Báo cáo đặc biệt * Công nghệ hàng quý * Tiểu luận * Sơ lược * Tóm tắt về trường học"
+      },
+      {
+        "en": "* Weekly edition * World in brief * World Ahead * Opinion * United States * Finance & economics * Business * China * Europe * Middle East * Artificial intelligence * Culture * Games",
+        "vi": "* Ấn bản hàng tuần * Tóm tắt về thế giới * World Ahead * Ý kiến ​​* Hoa Kỳ * Tài chính & kinh tế * Kinh doanh * Trung Quốc * Châu Âu * Trung Đông * Trí tuệ nhân tạo * Văn hóa * Trò chơi"
+      },
+      {
+        "en": "A GIANT KNOTTED gun dominates the grounds of the UN’s headquarters in New York, symbolising the world’s yearning for peace. But at a time of spreading armed conflicts—in Africa, the Middle East, Ukraine and now Cuba—the institution itself looks hopelessly tied up.",
+        "vi": "Một khẩu súng KHỔNG LỒ thống trị khuôn viên trụ sở Liên Hợp Quốc ở New York, tượng trưng cho khát vọng hòa bình của thế giới. Nhưng vào thời điểm các xung đột vũ trang đang lan rộng – ở Châu Phi, Trung Đông, Ukraine và bây giờ là Cuba – bản thân thể chế này dường như đã bị trói buộc một cách vô vọng."
+      },
+      {
+        "en": "Alex Turner, our defence editor, responds to readers in the final edition of 2026",
+        "vi": "Alex Turner, biên tập viên bào chữa của chúng tôi, trả lời độc giả trong ấn bản cuối cùng của năm 2026"
+      },
+      {
+        "en": "From world leaders to weekly columnists, everyone does better with a word limit",
+        "vi": "Từ các nhà lãnh đạo thế giới đến người phụ trách chuyên mục hàng tuần, mọi người đều làm tốt hơn nếu có giới hạn từ"
+      },
+      {
+        "en": "* [](https://www.linkedin.com/company/the-economist/) * [](https://www.instagram.com/theeconomist) * [](https://www.facebook.com/TheEconomist/) * [](https://x.com/theeconomist) * [](https://www.tiktok.com/@theeconomist) * [](https://www.youtube.com/user/economistmagazine) * [](https://www.whatsapp.com/channel/0029VacYweLAe5VlfOBglq3h)",
+        "vi": "* [](https://www.linkedin.com/company/the-economist/) * [](https://www.instagram.com/theeconomist) * [](https://www.facebook.com/TheEconomist/) * [](https://x.com/theeconomist) * [](https://www.tiktok.com/@theeconomist) * [](https://www.youtube.com/user/economistmagazine) * [](https://www.whatsapp.com/channel/0029VacYweLAe5VlfOBglq3h)"
+      },
+      {
+        "en": "* About * Reuse our content * Subscribe * Gift subscriptions * The Economist Pro * SecureDrop",
+        "vi": "* Giới thiệu * Tái sử dụng nội dung của chúng tôi * Đăng ký * Đăng ký quà tặng * The Economist Pro * SecureDrop"
+      },
+      {
+        "en": "* The Economist Group * Economist Enterprise * Economist Enterprise Events * Economist Education Courses",
+        "vi": "* The Economist Group * Economist Enterprise * Sự kiện của Economist Enterprise * Các khóa học giáo dục của Economist"
+      },
+      {
+        "en": "To enhance your experience and ensure our website runs smoothly, we use cookies and similar technologies.",
+        "vi": "Để nâng cao trải nghiệm của bạn và đảm bảo trang web của chúng tôi chạy trơn tru, chúng tôi sử dụng cookie và các công nghệ tương tự."
+      },
+      {
+        "en": "* Terms of use * Privacy * Cookie Policy * Accessibility * Modern Slavery Statement * Sitemap * Your Privacy Choices",
+        "vi": "* Điều khoản sử dụng * Quyền riêng tư * Chính sách cookie * Khả năng truy cập * Tuyên bố về chế độ nô lệ hiện đại * Sơ đồ trang web * Lựa chọn quyền riêng tư của bạn"
+      },
+      {
+        "en": "Registered in England and Wales. No. 236383 | Registered office: The Adelphi, 1-11 John Adam Street, London, WC2N 6HT | VAT Reg No: GB 340 436 876",
+        "vi": "Đã đăng ký ở Anh và xứ Wales. Số 236383 | Văn phòng đăng ký: The Adelphi, 1-11 John Adam Street, London, WC2N 6HT | Mã số VAT: GB 340 436 876"
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-aljazeera-afficsourcerss",
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
