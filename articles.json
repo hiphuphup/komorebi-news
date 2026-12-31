@@ -1,5 +1,54 @@
 [
   {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "economy"
+    ],
+    "date": "2026-12-31",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
+    "titleEn": "Oil prices spike after reports Trump considering new strikes on Iran",
+    "titleVi": "Giá dầu tăng vọt sau thông tin Trump xem xét tấn công mới vào Iran",
+    "summaryVi": "Dầu thô Brent tăng hơn 4% sau báo cáo chính quyền Trump có thể tiếp tục các hoạt động chiến đấu lớn....",
+    "paragraphs": [
+      {
+        "en": "Brent crude rises more than 4 percent following reports the Trump administration could resume major combat operations.",
+        "vi": "Dầu thô Brent tăng hơn 4% sau báo cáo chính quyền Trump có thể tiếp tục các hoạt động chiến đấu lớn."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "economy",
+      "politics"
+    ],
+    "date": "2026-12-31",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
+    "titleEn": "Hezbollah protesters block roads near Lebanon’s central bank",
+    "titleVi": "Người biểu tình Hezbollah chặn đường gần ngân hàng trung ương Lebanon",
+    "summaryVi": "Ngân hàng Trung ương Lebanon là trung tâm của cuộc tranh chấp đang diễn ra giữa Hezbollah và chính phủ....",
+    "paragraphs": [
+      {
+        "en": "The Central Bank of Lebanon has been at the heart of the ongoing dispute between Hezbollah and government.",
+        "vi": "Ngân hàng Trung ương Lebanon là trung tâm của cuộc tranh chấp đang diễn ra giữa Hezbollah và chính phủ."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-bbc-Satcampaignrss",
     "source": "BBC News",
     "sourceKey": "bbc",
