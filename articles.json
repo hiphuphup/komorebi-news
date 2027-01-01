@@ -1,5 +1,103 @@
 [
   {
+    "id": "bot-npr-throwsentences",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics",
+      "society"
+    ],
+    "date": "2027-01-01",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
+    "titleEn": "California high court rejects governor's request to commute hundreds of death row sentences",
+    "titleVi": "Tòa án tối cao California bác yêu cầu của thống đốc giảm hàng trăm án tử hình",
+    "summaryVi": "Quyết định này giáng một đòn mạnh vào Newsom, một đảng viên Đảng Dân chủ, người muốn ân xá cho tất cả 548 người bị tử hình ở California trước khi ông rời nhiệm ...",
+    "paragraphs": [
+      {
+        "en": "The decision deals a blow to Newsom, a Democrat, who wants to grant clemency to all 548 people on California's death row before he leaves office in January after eight years and as he considers a run for president.",
+        "vi": "Quyết định này giáng một đòn mạnh vào Newsom, một đảng viên Đảng Dân chủ, người muốn ân xá cho tất cả 548 người bị tử hình ở California trước khi ông rời nhiệm sở vào tháng 1 sau 8 năm và khi ông cân nhắc việc tranh cử tổng thống."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-aheadworld2027",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2027-01-01",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
+    "titleEn": "The year ahead: What the world can expect in 2027",
+    "titleVi": "Năm tới: Thế giới có thể mong đợi gì vào năm 2027",
+    "summaryVi": "Năm 2026 bắt đầu với một chiến dịch quân sự đầy kịch tính của Mỹ ở Venezuela, chấm dứt nhiệm kỳ tổng thống của Nicolás Maduro. Nó kết thúc bằng một sự can thiệp...",
+    "paragraphs": [
+      {
+        "en": "2026 began with a dramatic U.S. military operation in Venezuela, ending Nicolás Maduro's presidency. It closed with another U.S. military intervention in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?",
+        "vi": "Năm 2026 bắt đầu với một chiến dịch quân sự đầy kịch tính của Mỹ ở Venezuela, chấm dứt nhiệm kỳ tổng thống của Nicolás Maduro. Nó kết thúc bằng một sự can thiệp quân sự khác của Hoa Kỳ vào châu Mỹ Latinh, lần này nhắm vào Cuba. Khi một năm mới bắt đầu, điều gì tiếp theo sẽ xảy ra với thế giới?"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2027-01-01",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
+    "titleEn": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
+    "titleVi": "JJ Gabriel, cầu thủ 16 tuổi, gia nhập Real Madrid sau khi rời Man United",
+    "summaryVi": "Gabriel, được mệnh danh là siêu sao tương lai, dự kiến ​​sẽ gia nhập đội dự bị của Real Madrid, đội đang chơi ở giải hạng ba....",
+    "paragraphs": [
+      {
+        "en": "Gabriel, tipped a future superstar, is expected to join Real Madrid's reserve team, which plays in the third division.",
+        "vi": "Gabriel, được mệnh danh là siêu sao tương lai, dự kiến ​​sẽ gia nhập đội dự bị của Real Madrid, đội đang chơi ở giải hạng ba."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics",
+      "society"
+    ],
+    "date": "2027-01-01",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
+    "titleEn": "Putin hails war effort as Russians wish for peace",
+    "titleVi": "Putin ca ngợi nỗ lực chiến tranh khi người Nga mong muốn hòa bình",
+    "summaryVi": "Tổng thống Nga Vladimir Putin đã cảm ơn công chúng đã ủng hộ cuộc chiến ở Ukraine và tuyên bố chiến thắng....",
+    "paragraphs": [
+      {
+        "en": "Russian President Vladimir Putin has thanked the public for supporting the war in Ukraine and vowed victory.",
+        "vi": "Tổng thống Nga Vladimir Putin đã cảm ơn công chúng đã ủng hộ cuộc chiến ở Ukraine và tuyên bố chiến thắng."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-aljazeera-afficsourcerss",
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
