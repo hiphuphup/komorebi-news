@@ -1,5 +1,78 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "society"
+    ],
+    "date": "2027-01-01",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+    "titleEn": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+    "titleVi": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+    "summaryVi": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked....",
+    "paragraphs": [
+      {
+        "en": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
+        "vi": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2027-01-01",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/family-rush-to-rescue-coffin-as-floods-sweep-away-funeral-vehicle-in-peru?traffic_source=rss",
+    "titleEn": "Family rush to rescue coffin as floods sweep away funeral vehicle in Peru",
+    "titleVi": "Family rush to rescue coffin as floods sweep away funeral vehicle in Peru",
+    "summaryVi": "Relatives and neighbours waded through waist-deep floodwaters in Tambogrande, northern Peru, to retrieve a coffin...",
+    "paragraphs": [
+      {
+        "en": "Relatives and neighbours waded through waist-deep floodwaters in Tambogrande, northern Peru, to retrieve a coffin",
+        "vi": "Relatives and neighbours waded through waist-deep floodwaters in Tambogrande, northern Peru, to retrieve a coffin"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "economy",
+      "politics"
+    ],
+    "date": "2027-01-01",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
+    "titleEn": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+    "titleVi": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+    "summaryVi": "Parts once shielded by a trade deal will now be taxed, adding to the strain on Canada's struggling car plants....",
+    "paragraphs": [
+      {
+        "en": "Parts once shielded by a trade deal will now be taxed, adding to the strain on Canada's struggling car plants.",
+        "vi": "Parts once shielded by a trade deal will now be taxed, adding to the strain on Canada's struggling car plants."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-rldchanges2027",
     "source": "NPR News",
     "sourceKey": "npr",
