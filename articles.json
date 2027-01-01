@@ -1,5 +1,206 @@
 [
   {
+    "id": "bot-npr-olfcourseplans",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics",
+      "society"
+    ],
+    "date": "2027-01-01",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
+    "titleEn": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
+    "titleVi": "Ủy ban kế hoạch thúc đẩy các dự án của Trump trong cuộc họp đêm giao thừa kéo dài",
+    "summaryVi": "Ủy ban Kế hoạch Vốn Quốc gia đã thúc đẩy chương trình nghị sự xây dựng của Trump, bất chấp nhiều giờ phản đối của công chúng, chỉ vài ngày trước khi đảng Dân ch...",
+    "paragraphs": [
+      {
+        "en": "The National Capital Planning Commission advanced Trump's construction agenda, despite hours of public pushback, just days before Democrats gain seats on the panel and a majority in Congress.",
+        "vi": "Ủy ban Kế hoạch Vốn Quốc gia đã thúc đẩy chương trình nghị sự xây dựng của Trump, bất chấp nhiều giờ phản đối của công chúng, chỉ vài ngày trước khi đảng Dân chủ giành được ghế trong hội đồng và chiếm đa số trong Quốc hội."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-yearnewchapter",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2027-01-01",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2027/01/01/nx-s1-6087782/new-year-new-chapter",
+    "titleEn": "New year, new chapter",
+    "titleVi": "Năm mới, chương mới",
+    "summaryVi": "Vào ngày đầu năm mới này, StoryCorps trình bày hai câu chuyện về sự khởi đầu....",
+    "paragraphs": [
+      {
+        "en": "On this New Year's Day, StoryCorps presents two stories about beginnings.",
+        "vi": "Vào ngày đầu năm mới này, StoryCorps trình bày hai câu chuyện về sự khởi đầu."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2027-01-01",
+    "readTime": "6 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-protests-erupt-in-berlin-over-house-evictions?traffic_source=rss",
+    "titleEn": "New Year protests erupt in Berlin over house evictions",
+    "titleVi": "Biểu tình năm mới nổ ra ở Berlin phản đối việc nhà bị trục xuất",
+    "summaryVi": "Đăng kýLàm phong phú trải nghiệm Al Jazeera của bạn bằng cách đăng nhập hoặc tạo tài khoản....",
+    "paragraphs": [
+      {
+        "en": "Sign upEnrich your Al Jazeera experience by signing in or creating an account.",
+        "vi": "Đăng kýLàm phong phú trải nghiệm Al Jazeera của bạn bằng cách đăng nhập hoặc tạo tài khoản."
+      },
+      {
+        "en": "* Middle East * Africa * Asia * US & Canada * Latin America * Europe * Asia Pacific",
+        "vi": "* Trung Đông * Châu Phi * Châu Á * Mỹ & Canada * Châu Mỹ Latinh * Châu Âu * Châu Á Thái Bình Dương"
+      },
+      {
+        "en": "* Explained * Sport * Opinion * Video * Interactives * More Show more sections",
+        "vi": "* Giải thích * Thể thao * Ý kiến ​​* Video * Tương tác * Thêm Hiển thị nhiều phần hơn"
+      },
+      {
+        "en": "* Originals * Features * Economy * Human Rights * Climate Crisis * Investigations * In Pictures * Science & Technology * Podcasts * Travel * Sponsored Content",
+        "vi": "* Bản gốc * Tính năng * Kinh tế * Nhân quyền * Khủng hoảng khí hậu * Điều tra * Bằng ảnh * Khoa học & Công nghệ * Podcast * Du lịch * Nội dung được tài trợ"
+      },
+      {
+        "en": "* US-Israel war on Iran * US strikes Cuba * Middle East * Africa * Asia * Asia Pacific * Europe * Latin America * US & Canada",
+        "vi": "* Chiến tranh Mỹ-Israel với Iran * Mỹ tấn công Cuba * Trung Đông * Châu Phi * Châu Á * Châu Á Thái Bình Dương * Châu Âu * Châu Mỹ Latinh * Mỹ & Canada"
+      },
+      {
+        "en": "Protesters torched vehicles and set off firecrackers during New Year’s Eve demonstrations in Germany’s capital, over the eviction of people from a long-running squatter site.",
+        "vi": "Người biểu tình đốt xe cộ và đốt pháo trong các cuộc biểu tình đêm giao thừa ở thủ đô nước Đức, phản đối việc trục xuất người dân khỏi một địa điểm chiếm đất lâu năm."
+      },
+      {
+        "en": "[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Faje.news%2F4kose4)[](https://twitter.com/intent/tweet?text=New%20Year%20protests%20erupt%20in%20Berlin%20over%20house%20evictions&source=sharethiscom&related=sharethis&via=AJEnglish&url=https%3A%2F%2Faje.news%2F4kose4)[](whatsapp://send?text=https%3A%2F%2Faje.news%2F4kose4)[](https://aje.news/4kose4)",
+        "vi": "[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Faje.news%2F4kose4)[](https://twitter.com/intent/tweet?text=New%20Year%20protests%20erupt%20in%20Berlin%20over%20house%2 0evictions&source=sharethiscom& Concern=sharethis&via=AJEnglish&url=https%3A%2F%2Faje.news%2F4kose4)[](whatsapp://send?text=https%3A%2F%2Faje.news%2F4kose4)[](https://aje.news/4kose4)"
+      },
+      {
+        "en": "* ### From Havana: Cuba on edge amid fears of another US attack Video Duration 01 minutes 48 seconds 01:48 * ### Nigerian capital welcomes 2027 with first New Year fireworks Video Duration 00 minutes 32 seconds 00:32 * ### Hezbollah supporters protest disarmament on New Year’s Eve in Beirut Video Duration 00 minutes 42 seconds 00:42 * ### Putin hails war effort as Russians wish for peace Video Duration 01 minutes 20 seconds 01:20 * ### Ukraine’s Zelenskyy urges country to stand strong against Russia Video Duration 00 minutes 59 seconds 00:59 * ### Tesla showcases humanoids amid growing fears over AI-related job losseds Video Duration 00 minutes 53 seconds 00:53 * ### Gaza families live in dire conditions as world ushers in New Year Video Duration 01 minutes 18 seconds 01:18",
+        "vi": "* ### Từ Havana: Cuba đang đứng trước nguy cơ bị Mỹ tấn công khác Thời lượng video 01 phút 48 giây 01:48 * ### Thủ đô Nigeria chào đón năm 2027 bằng màn bắn pháo hoa mừng năm mới đầu tiên Thời lượng video 00 phút 32 giây 00:32 * ### Những người ủng hộ Hezbollah phản đối giải giáp vũ khí vào đêm giao thừa ở Beirut Video Thời lượng 00 phút 42 giây 00:42 * ### Putin ca ngợi nỗ lực chiến tranh như người Nga cầu mong hòa bình Thời lượng video 01 phút 20 giây 01:20 * ### Zelenskyy của Ukraine kêu gọi đất nước đứng vững chống lại Nga Thời lượng video 00 phút 59 giây 00:59 * ### Tesla giới thiệu hình người trong bối cảnh lo ngại ngày càng tăng về tình trạng mất việc làm liên quan đến AI Thời lượng video 00 phút 53 giây 00:53 * ### Các gia đình ở Gaza sống trong điều kiện khắc nghiệt khi thế giới bắt đầu Năm mới Video Duration 01 phút 18 giây 01:18"
+      },
+      {
+        "en": "* About Us * Code of Ethics * Terms and Conditions * EU/EEA Regulatory Notice * Privacy Policy * Cookie Policy * Cookie Preferences * Accessibility Statement * Sitemap * Work for us",
+        "vi": "* Giới thiệu về chúng tôi * Quy tắc đạo đức * Điều khoản và Điều kiện * Thông báo quy định của EU/EEA * Chính sách quyền riêng tư * Chính sách cookie * Tùy chọn cookie * Tuyên bố về khả năng truy cập * Sơ đồ trang web * Làm việc cho chúng tôi"
+      },
+      {
+        "en": "* Contact Us * User Accounts Help * Advertise with us * Stay Connected * Newsletters * Channel Finder * TV Schedule * Podcasts * Submit a Tip * Paid Partner Content",
+        "vi": "* Liên hệ với chúng tôi * Trợ giúp tài khoản người dùng * Quảng cáo với chúng tôi * Luôn kết nối * Bản tin * Công cụ tìm kênh * Lịch truyền hình * Podcast * Gửi mẹo * Nội dung đối tác trả phí"
+      },
+      {
+        "en": "* Al Jazeera Arabic * Al Jazeera English * Al Jazeera Investigative Unit * Al Jazeera Mubasher * Al Jazeera Documentary * Al Jazeera Balkans * AJ+",
+        "vi": "* Tiếng Ả Rập Al Jazeera * Tiếng Anh Al Jazeera * Đơn vị Điều tra Al Jazeera * Al Jazeera Mubasher * Phim tài liệu Al Jazeera * Al Jazeera Balkans * AJ+"
+      },
+      {
+        "en": "* Al Jazeera Centre for Studies * Al Jazeera Media Institute * Learn Arabic * Al Jazeera Centre for Public Liberties & Human Rights * Al Jazeera Forum * Al Jazeera Hotel Partners",
+        "vi": "* Trung tâm Nghiên cứu Al Jazeera * Viện Truyền thông Al Jazeera * Học tiếng Ả Rập * Trung tâm Tự do Công cộng và Nhân quyền Al Jazeera * Diễn đàn Al Jazeera * Đối tác Khách sạn Al Jazeera"
+      },
+      {
+        "en": "* [](https://www.facebook.com/aljazeera) * [](https://twitter.com/ajenglish) * [](https://www.youtube.com/aljazeeraenglish) * [](https://www.instagram.com/aljazeeraenglish/?hl=en) * [](https://www.aljazeera.com/xml/rss/all.xml) * [](https://bsky.app/profile/aljazeera.com) * [](https://www.tiktok.com/@aljazeeraenglish)",
+        "vi": "* [](https://www.facebook.com/aljazeera) * [](https://twitter.com/ajenglish) * [](https://www.youtube.com/aljazeeraenglish) * [](https://www.instagram.com/aljazeeraenglish/?hl=en) * [](https://www.aljazeera.com/xml/rss/all.xml) * [](https://bsky.app/profile/aljazeera.com) * [](https://www.tiktok.com/@aljazeeraenglish)"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2027-01-01",
+    "readTime": "7 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss",
+    "titleEn": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
+    "titleVi": "Luật đột phá nhằm tạo ra thế hệ 'không khói thuốc' ở Anh có hiệu lực",
+    "summaryVi": "_Bằng cách cấm bán thuốc lá cho bất kỳ ai sinh từ năm 2009 trở đi, Vương quốc Anh đã đưa ra một trong những luật chống hút thuốc nghiêm khắc nhất thế giới._...",
+    "paragraphs": [
+      {
+        "en": "_By banning tobacco sales to anyone born from 2009 onwards, the UK has introduced one of the world’s toughest anti-smoking laws._",
+        "vi": "_Bằng cách cấm bán thuốc lá cho bất kỳ ai sinh từ năm 2009 trở đi, Vương quốc Anh đã đưa ra một trong những luật chống hút thuốc nghiêm khắc nhất thế giới._"
+      },
+      {
+        "en": "At the stroke of midnight for the New Year, Britain enacted a landmark law imposing a lifelong ban on buying cigarettes for an entire generation, with the restriction extending to those who come after them.",
+        "vi": "Vào lúc nửa đêm của năm mới, nước Anh đã ban hành một đạo luật mang tính bước ngoặt áp đặt lệnh cấm mua thuốc lá suốt đời cho cả một thế hệ, với hạn chế áp dụng cho những người đến sau họ."
+      },
+      {
+        "en": "The law bans the sale of tobacco to anyone born after December 31, 2008, which means that anyone who is under-18 on January 1 will face a lifetime ban on buying cigarettes, even after they turn 18.",
+        "vi": "Luật cấm bán thuốc lá cho bất kỳ ai sinh sau ngày 31 tháng 12 năm 2008, điều đó có nghĩa là bất kỳ ai dưới 18 tuổi vào ngày 1 tháng 1 sẽ phải đối mặt với lệnh cấm mua thuốc lá suốt đời, ngay cả khi họ đã đủ 18 tuổi."
+      },
+      {
+        "en": "list of 4 items * list 1 of 4UK battles Hamas in court over ‘terror group’ designation * list 2 of 4Sixth man jailed for sexual abuse of British woman in Pelicot-like case * list 3 of 4UK PM ‘can’t support’ but avoids condemning US attack on Cuba * list 4 of 4UK bans a generation of children from smoking: How it works",
+        "vi": "danh sách 4 mục * danh sách 1 trong số 4UK đấu tranh với Hamas trước tòa về việc bị chỉ định là 'nhóm khủng bố' * danh sách 2 trong số 4 người đàn ông thứ sáu bị bỏ tù vì lạm dụng tình dục phụ nữ Anh trong vụ giống Pelicot * danh sách 3 trong số 4 Thủ tướng Anh 'không thể ủng hộ' nhưng tránh lên án cuộc tấn công của Mỹ vào Cuba * danh sách 4 trong số 4UK cấm một thế hệ trẻ em hút thuốc: Cách thức hoạt động"
+      },
+      {
+        "en": "end of list The Tobacco and Vapes Act 2026, which passed overwhelmingly in parliament with cross-party support in April, requires shops to post a sign about the new requirement and take steps to establish the age of customers. Local authorities will enforce the law.",
+        "vi": "cuối danh sách Đạo luật Thuốc lá và Vapes 2026, được thông qua với tỷ lệ áp đảo tại quốc hội với sự ủng hộ của nhiều đảng vào tháng 4, yêu cầu các cửa hàng phải dán biển báo về yêu cầu mới và thực hiện các bước để xác định độ tuổi của khách hàng. Chính quyền địa phương sẽ thực thi pháp luật."
+      },
+      {
+        "en": "The minimum age to buy all tobacco, herbal smoking products and cigarette wrapping papers will rise each year.",
+        "vi": "Độ tuổi tối thiểu để mua tất cả các loại thuốc lá, sản phẩm thuốc lá thảo dược và giấy gói thuốc lá sẽ tăng lên mỗi năm."
+      },
+      {
+        "en": "“Smoking has claimed millions of lives in our country and left millions more addicted,” Health Secretary Yvette Cooper said. “Ending the sale of tobacco to anyone born after the end of 2008 means stopping addiction before it starts for a new generation.”",
+        "vi": "Bộ trưởng Y tế Yvette Cooper cho biết: “Hút thuốc đã cướp đi sinh mạng của hàng triệu người ở đất nước chúng ta và khiến hàng triệu người nghiện thêm”. “Việc chấm dứt việc bán thuốc lá cho bất kỳ ai sinh sau năm 2008 có nghĩa là chấm dứt tình trạng nghiện thuốc trước khi nó bắt đầu xảy ra đối với thế hệ mới.”"
+      },
+      {
+        "en": "The UK is the first nation in Europe – and only the second worldwide – to implement a similar law to the Maldives. It is also similar to the one New Zealand legislators passed in 2022, but that was repealed by a subsequent government.",
+        "vi": "Vương quốc Anh là quốc gia đầu tiên ở châu Âu – và là quốc gia thứ hai trên toàn thế giới – thực thi luật tương tự như Maldives. Nó cũng tương tự như dự luật mà các nhà lập pháp New Zealand thông qua vào năm 2022, nhưng đã bị chính phủ sau đó bãi bỏ."
+      },
+      {
+        "en": "A previous law made it illegal to sell cigarettes or tobacco products to under-18s. Now, the UK has one of the toughest anti-smoking measures anywhere in the world.",
+        "vi": "Luật trước đây quy định việc bán thuốc lá hoặc các sản phẩm thuốc lá cho người dưới 18 tuổi là bất hợp pháp. Giờ đây, Vương quốc Anh có một trong những biện pháp chống hút thuốc lá cứng rắn nhất trên thế giới."
+      },
+      {
+        "en": "University College London estimated that 360 adults aged 18 to 25 take up smoking every day in the UK, more than 130,000 a year.",
+        "vi": "Đại học College London ước tính có 360 người trưởng thành từ 18 đến 25 tuổi hút thuốc mỗi ngày ở Anh, hơn 130.000 người mỗi năm."
+      },
+      {
+        "en": "The study published on Wednesday in the journal Nicotine and Tobacco Research found the figure was similar to a 2024 estimate, indicating that young people are still starting to smoke at the same rate, despite overall declines in smoking.",
+        "vi": "Nghiên cứu được công bố hôm thứ Tư trên tạp chí Nicotine and Tobacco Research cho thấy con số này tương tự như ước tính vào năm 2024, cho thấy rằng những người trẻ tuổi vẫn bắt đầu hút thuốc với tỷ lệ như nhau, mặc dù tỷ lệ hút thuốc nhìn chung đã giảm."
+      },
+      {
+        "en": "The UK’s population is about 70 million and the number of people who smoke has declined by about two-thirds since the 1970s. But five million adults, or about 10 percent, still light up, according to official figures.",
+        "vi": "Dân số Vương quốc Anh khoảng 70 triệu người và số người hút thuốc đã giảm khoảng 2/3 kể từ những năm 1970. Nhưng theo số liệu chính thức, 5 triệu người lớn, tương đương khoảng 10%, vẫn thắp sáng."
+      },
+      {
+        "en": "Get instant alerts and updates based on your interests. Be the first to know when big stories happen.",
+        "vi": "Nhận thông báo và cập nhật tức thì dựa trên sở thích của bạn. Hãy là người đầu tiên biết khi nào những câu chuyện lớn xảy ra."
+      },
+      {
+        "en": "Authorities say smoking causes about 80,000 deaths a year in the UK and remains the top preventable cause of death, disability and poor health.",
+        "vi": "Các nhà chức trách cho biết hút thuốc gây ra khoảng 80.000 ca tử vong mỗi năm ở Anh và vẫn là nguyên nhân hàng đầu gây tử vong, tàn tật và sức khỏe kém có thể phòng ngừa được."
+      },
+      {
+        "en": "“Smoking has been the greatest preventable health disaster short of war over the last 150 years,” said England’s chief medical officer Chris Whitty. “Lives have been cut short and a massive epidemic of bad pregnancy outcomes, multiple cancers, heart disease, stroke, lung disease and dementia have occurred due to wealthy companies addicting young people.”",
+        "vi": "Giám đốc y tế của Anh Chris Whitty cho biết: “Hút thuốc là thảm họa sức khỏe có thể ngăn ngừa được lớn nhất trong vòng 150 năm qua”. “Cuộc sống bị cắt ngắn và một đại dịch lớn về kết quả thai kỳ tồi tệ, nhiều bệnh ung thư, bệnh tim, đột quỵ, bệnh phổi và chứng mất trí nhớ đã xảy ra do các công ty giàu có gây nghiện cho giới trẻ.”"
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-bbc-Satcampaignrss",
     "source": "BBC News",
     "sourceKey": "bbc",
