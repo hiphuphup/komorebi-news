@@ -1,5 +1,77 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "politics"
+    ],
+    "date": "2027-01-01",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+    "titleEn": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+    "titleVi": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+    "summaryVi": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression....",
+    "paragraphs": [
+      {
+        "en": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+        "vi": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2027-01-01",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
+    "titleEn": "Israeli attacks in Gaza kill 14, including two children",
+    "titleVi": "Israeli attacks in Gaza kill 14, including two children",
+    "summaryVi": "The dead include seven members of the same family, who were cousins of a Gaza-based Al Jazeera correspondent....",
+    "paragraphs": [
+      {
+        "en": "The dead include seven members of the same family, who were cousins of a Gaza-based Al Jazeera correspondent.",
+        "vi": "The dead include seven members of the same family, who were cousins of a Gaza-based Al Jazeera correspondent."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2027-01-01",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss",
+    "titleEn": "From Havana: Cuba on edge amid fears of another US attack",
+    "titleVi": "From Havana: Cuba on edge amid fears of another US attack",
+    "summaryVi": "Cubans face uncertainty after a US strike on Havana, amid unconfirmed reports of possible further attacks....",
+    "paragraphs": [
+      {
+        "en": "Cubans face uncertainty after a US strike on Havana, amid unconfirmed reports of possible further attacks.",
+        "vi": "Cubans face uncertainty after a US strike on Havana, amid unconfirmed reports of possible further attacks."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-throwsentences",
     "source": "NPR News",
     "sourceKey": "npr",
