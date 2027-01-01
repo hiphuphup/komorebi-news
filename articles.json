@@ -1,5 +1,77 @@
 [
   {
+    "id": "bot-npr-ekennedycenter",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2027-01-01",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
+    "titleEn": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
+    "titleVi": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
+    "summaryVi": "A year ago, the Kennedy Center was still hosting some performances. As the year closes out, the main building sits dark with no renovation date on the horizon....",
+    "paragraphs": [
+      {
+        "en": "A year ago, the Kennedy Center was still hosting some performances. As the year closes out, the main building sits dark with no renovation date on the horizon.",
+        "vi": "A year ago, the Kennedy Center was still hosting some performances. As the year closes out, the main building sits dark with no renovation date on the horizon."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2027-01-01",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss",
+    "titleEn": "Franklin expedition wreck dives paused: What it means for the mystery",
+    "titleVi": "Franklin expedition wreck dives paused: What it means for the mystery",
+    "summaryVi": "Canada has paused dives on the lost Arctic ships as storms and thinning ice threaten the wrecks....",
+    "paragraphs": [
+      {
+        "en": "Canada has paused dives on the lost Arctic ships as storms and thinning ice threaten the wrecks.",
+        "vi": "Canada has paused dives on the lost Arctic ships as storms and thinning ice threaten the wrecks."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2027-01-01",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics?traffic_source=rss",
+    "titleEn": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics",
+    "titleVi": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics",
+    "summaryVi": "Al Jazeera examines what to expect in the year ahead as the US girds for a new era in politics and looks ahead to 2028....",
+    "paragraphs": [
+      {
+        "en": "Al Jazeera examines what to expect in the year ahead as the US girds for a new era in politics and looks ahead to 2028.",
+        "vi": "Al Jazeera examines what to expect in the year ahead as the US girds for a new era in politics and looks ahead to 2028."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-bbc-Satcampaignrss",
     "source": "BBC News",
     "sourceKey": "bbc",
