@@ -1,5 +1,299 @@
 [
   {
+    "id": "bot-npr-terscalifornia",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2027-01-01",
+    "readTime": "10 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
+    "titleEn": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+    "titleVi": "Bão năm mới tấn công California với mưa lớn hơn và bão tuyết trên núi",
+    "summaryVi": "Một con đường bị ngập gần Trung tâm Thể thao Hjelte vào Thứ Năm, ngày 31 tháng 12 năm 2026, ở khu Encino của Los Angeles. Chú thích của David Swanson/AP Photohi...",
+    "paragraphs": [
+      {
+        "en": "A road is flooded next to the Hjelte Sports Center Thursday, Dec. 31, 2026, in the Encino neighborhood of Los Angeles. David Swanson/AP Photohide caption",
+        "vi": "Một con đường bị ngập gần Trung tâm Thể thao Hjelte vào Thứ Năm, ngày 31 tháng 12 năm 2026, ở khu Encino của Los Angeles. Chú thích của David Swanson/AP Photohide"
+      },
+      {
+        "en": "LOS ANGELES — Another powerful winter stormbattered California on New Year's Day with downpours flooding streets, unleashing mudslides across southern areas and releasing so much snow during a blizzard in the mountains that it was being measured in feet rather than inches.",
+        "vi": "LOS ANGELES – Một cơn bão mùa đông mạnh khác tấn công California vào ngày đầu năm mới với những trận mưa như trút nước làm ngập đường phố, gây ra lở đất khắp các khu vực phía nam và tạo ra nhiều tuyết trong một trận bão tuyết ở vùng núi đến mức nó được đo bằng feet chứ không phải inch."
+      },
+      {
+        "en": "After a brief respite following three days of thunderstorms, meteorologists warned thatthe heaviest rain was falling through much of Friday. Tornados dangled as a prospect, and rain of 1 to 2 inches (2.5 to 5 centimeters) was expected in places that normally don't see that much precipitation in a year.",
+        "vi": "Sau thời gian nghỉ ngơi ngắn ngủi sau ba ngày giông bão, các nhà khí tượng học cảnh báo rằng trận mưa lớn nhất sẽ xảy ra trong phần lớn ngày thứ Sáu. Lốc xoáy rình rập như một viễn cảnh và dự kiến ​​sẽ có mưa từ 1 đến 2 inch (2,5 đến 5 cm) ở những nơi thường không có lượng mưa lớn như vậy trong một năm."
+      },
+      {
+        "en": "\"Residents across this region need to stay weather aware and be prepared to move to higher ground!\" the National Weather Service warned on its website, advising residents to ensure they had a way to receive weather alerts.",
+        "vi": "\"Cư dân trên toàn khu vực này cần lưu ý về thời tiết và chuẩn bị di chuyển đến vùng đất cao hơn!\" Cơ quan Thời tiết Quốc gia đã cảnh báo trên trang web của mình, khuyên người dân đảm bảo họ có cách nhận thông báo thời tiết."
+      },
+      {
+        "en": "Los Angeles area residents braced for up to 10 inches (25 centimeters) of rain in the city, and as much as 16 inches (41 centimeters) at higher elevations. Wind gusts could reach 60 mph (96 kph) and forecasters warned tornadoes were possible across coastal Southern California from Santa Barbara southward to San Diego.",
+        "vi": "Người dân khu vực Los Angeles chuẩn bị đón lượng mưa lên tới 10 inch (25 cm) trong thành phố và lên tới 16 inch (41 cm) ở những nơi cao hơn. Gió giật có thể đạt tốc độ 60 dặm/giờ (96 km/giờ) và các nhà dự báo cảnh báo lốc xoáy có thể xảy ra trên khắp vùng ven biển Nam California từ Santa Barbara về phía nam đến San Diego."
+      },
+      {
+        "en": "Clouds hang over the Los Angeles skyline, Los Angeles, Friday, Jan. 1, 2027. David Swanson/AP Photohide caption",
+        "vi": "Những đám mây lơ lửng trên bầu trời Los Angeles, Los Angeles, Thứ Sáu, ngày 1 tháng 1 năm 2027. Chú thích của David Swanson / AP Photohide"
+      },
+      {
+        "en": "The weather service confirmed that a tornado with 75 mph (120 kph) winds touched down Thursday in Altadena, northeast of Los Angeles. Resident Neil Smith had no doubt it was a twister, after the trailer he was in flew through the air and landed upside down on his neighbor's property. He crawled out of the wreckage unscathed, but shaken up.",
+        "vi": "Cơ quan thời tiết xác nhận rằng một cơn lốc xoáy với sức gió 75 dặm/giờ (120 km/giờ) đã ập xuống Altadena, phía đông bắc Los Angeles hôm thứ Năm. Cư dân Neil Smith không nghi ngờ gì rằng đó là một cơn lốc xoáy, sau khi chiếc xe kéo mà anh ta ở trong đó bay lên không trung và lộn ngược xuống khu nhà của người hàng xóm. Anh ta bò ra khỏi đống đổ nát mà không bị tổn thương gì, nhưng bị chấn động."
+      },
+      {
+        "en": "\"I had to, you know, find my bearings,\" Smith said. \"I'm glad to be walking.\"",
+        "vi": "Smith nói: “Bạn biết đấy, tôi phải tìm ra hướng đi của mình. \"Tôi rất vui được đi dạo.\""
+      },
+      {
+        "en": "Across Los Angeles County in Topanga Canyon, near Malibu, fire department crews rescued several families after a landslide and rising floodwaters trapped them in their homes.",
+        "vi": "Trên khắp Quận Los Angeles ở Hẻm núi Topanga, gần Malibu, đội cứu hỏa đã giải cứu một số gia đình sau khi một trận lở đất và nước lũ dâng cao khiến họ mắc kẹt trong nhà."
+      },
+      {
+        "en": "Officials took the unprecedented step of postponing the 138th Rose Parade in Pasadena, near Los Angeles. The festivities, which usually draw hundreds of thousands of spectators on New Year's Day, will now take place Saturday, although the Rose Bowl college football game is still set for Friday evening.",
+        "vi": "Các quan chức đã thực hiện bước đi chưa từng có là hoãn Cuộc diễu hành Hoa hồng lần thứ 138 ở Pasadena, gần Los Angeles. Lễ hội thường thu hút hàng trăm nghìn khán giả vào ngày đầu năm mới giờ đây sẽ diễn ra vào thứ Bảy, mặc dù trận bóng đá của trường đại học Rose Bowl vẫn diễn ra vào tối thứ Sáu."
+      },
+      {
+        "en": "Major outdoor New Year's Eve celebrations were scrubbed, including one at a downtown LA park.",
+        "vi": "Các lễ đón giao thừa lớn ngoài trời đã bị hủy bỏ, trong đó có một lễ ở công viên trung tâm thành phố LA."
+      },
+      {
+        "en": "A flood alert is displayed on a roadside sign during a rainy morning in Los Angeles, Friday, Jan. 1, 2027. David Swanson/AP Photohide caption",
+        "vi": "Cảnh báo lũ lụt hiển thị trên biển báo ven đường trong một buổi sáng mưa ở Los Angeles, Thứ Sáu, ngày 1 tháng 1 năm 2027. Chú thích của David Swanson / AP Photohide"
+      },
+      {
+        "en": "This year's especially strong El Niño, which temporarily warms much of the central Pacific, is contributing to stormy weather across the country, experts say.",
+        "vi": "Các chuyên gia cho biết El Niño đặc biệt mạnh trong năm nay, tạm thời làm ấm phần lớn khu vực trung tâm Thái Bình Dương, đang góp phần gây ra thời tiết bão tố trên khắp đất nước."
+      },
+      {
+        "en": "The newly elected mayor of Los Angeles, Nithya Raman, urged residents to avoid unnecessary travel and steer clear of flooded streets.",
+        "vi": "Thị trưởng mới đắc cử của Los Angeles, Nithya Raman, kêu gọi người dân tránh đi lại không cần thiết và tránh xa những con phố ngập nước."
+      },
+      {
+        "en": "Helicopter crews, search and rescue teams, and heavy equipment for clearing debris were ready to deploy, city officials said.",
+        "vi": "Các quan chức thành phố cho biết các đội trực thăng, đội tìm kiếm cứu nạn và thiết bị hạng nặng để dọn dẹp các mảnh vỡ đã sẵn sàng được triển khai."
+      },
+      {
+        "en": "Mudslides were possible along hillsides hit by past wildfires. Mandatory evacuation orders remained in place for more than 200 vulnerable properties, the mayor said.",
+        "vi": "Có thể xảy ra lở đất dọc theo các sườn đồi bị ảnh hưởng bởi các vụ cháy rừng trước đây. Thị trưởng cho biết lệnh sơ tán bắt buộc vẫn được áp dụng đối với hơn 200 ngôi nhà dễ bị tổn thương."
+      },
+      {
+        "en": "In Ventura County, several feet of mud swept down a slope that burned in 2024, inundating roads and properties early Thursday. About a dozen homes were evacuated, although fire officials said nobody was hurt.",
+        "vi": "Tại Quận Ventura, bùn dày vài feet đã cuốn xuống một con dốc bị đốt cháy vào năm 2024, làm ngập đường và tài sản vào sáng sớm thứ Năm. Khoảng chục ngôi nhà đã được sơ tán, mặc dù các quan chức cứu hỏa cho biết không ai bị thương."
+      },
+      {
+        "en": "Trees were down and water was rising in the same neighborhoods of Ventura and Los Angeles counties that were flooded by another major storm earlier this month.",
+        "vi": "Cây cối đổ rạp và nước dâng cao tại các khu vực lân cận của quận Ventura và Los Angeles, nơi đã bị ngập lụt bởi một cơn bão lớn khác hồi đầu tháng này."
+      },
+      {
+        "en": "To the north, unrelenting snowfall caused multiple spinouts on Interstate 80 in the Sierra Nevada and prompted officials to close the road over Donner Summit to the Nevada state line, the California transportation department said.",
+        "vi": "Ở phía bắc, tuyết rơi không ngớt đã gây ra nhiều vụ tắc nghẽn trên Xa lộ Liên tiểu bang 80 ở Sierra Nevada và khiến các quan chức phải đóng đường từ Donner Summit đến ranh giới bang Nevada, bộ giao thông vận tải California cho biết."
+      },
+      {
+        "en": "Several ski resorts were closed Thursday or had limited terrain because of heavy snow and wind. Forecasters warned that some mountain areas may be cut off by power outages, downed trees and massive snowfall.",
+        "vi": "Một số khu trượt tuyết đã đóng cửa hôm thứ Năm hoặc có địa hình hạn chế vì tuyết và gió dày đặc. Các nhà dự báo cảnh báo rằng một số khu vực miền núi có thể bị cô lập do mất điện, cây đổ và tuyết rơi dày."
+      },
+      {
+        "en": "Some areas could see 6 to 12 feet (1.8 to 3.7 meters) by the end of the week, the weather service said. The Sierra Avalanche Center issued an extreme avalanche warning due to heavy snow loading atop weaker layers.",
+        "vi": "Cơ quan thời tiết cho biết một số khu vực có thể thấy mực nước cao từ 6 đến 12 feet (1,8 đến 3,7 mét) vào cuối tuần. Trung tâm Sierra Avalanche đã đưa ra cảnh báo tuyết lở nghiêm trọng do tuyết rơi dày đặc trên các lớp yếu hơn."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2027-01-01",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
+    "titleEn": "Cuba relying on China to develop drones, US intel assessment claims",
+    "titleVi": "Cuba dựa vào Trung Quốc để phát triển máy bay không người lái, tuyên bố đánh giá tình báo của Mỹ",
+    "summaryVi": "Báo cáo mới tiết lộ mối quan hệ quân sự ngày càng tăng của Havana với Bắc Kinh trong bối cảnh ngày càng có nhiều nghi vấn về cuộc tấn công của Mỹ....",
+    "paragraphs": [
+      {
+        "en": "The new report reveals Havana's growing military ties with Beijing amid growing questions over the US attack.",
+        "vi": "Báo cáo mới tiết lộ mối quan hệ quân sự ngày càng tăng của Havana với Bắc Kinh trong bối cảnh ngày càng có nhiều nghi vấn về cuộc tấn công của Mỹ."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics",
+      "society"
+    ],
+    "date": "2027-01-01",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
+    "titleEn": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
+    "titleVi": "Cuộc giải cứu tiếp tục khi 72 người chết trong hai trận tuyết lở ở Kashmir do Ấn Độ quản lý",
+    "summaryVi": "Nhiều người vẫn mất tích sau khi tuyết lở khiến làng Gund Gul Sheikh và Abdulahan bị cô lập....",
+    "paragraphs": [
+      {
+        "en": "Many people remain missing after avalanches left Gund Gul Sheikh and Abdulahan villages cut off.",
+        "vi": "Nhiều người vẫn mất tích sau khi tuyết lở khiến làng Gund Gul Sheikh và Abdulahan bị cô lập."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-entertrumphtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "society"
+    ],
+    "date": "2027-01-01",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html",
+    "titleEn": "The Role of Trump’s Trustees in the Kennedy Center Chaos",
+    "titleVi": "Vai trò của những người được ủy thác của Trump trong sự hỗn loạn của Trung tâm Kennedy",
+    "summaryVi": "Theo luật, hội đồng quản trị của Trung tâm Kennedy duy trì và bảo vệ tổ chức này. Thay vào đó, trung tâm biểu diễn nghệ thuật và hội đồng quản trị của nó đang t...",
+    "paragraphs": [
+      {
+        "en": "By law, the Kennedy Center’s board of trustees maintains and protects the institution. Instead the performing arts center and its board are in shambles.",
+        "vi": "Theo luật, hội đồng quản trị của Trung tâm Kennedy duy trì và bảo vệ tổ chức này. Thay vào đó, trung tâm biểu diễn nghệ thuật và hội đồng quản trị của nó đang trong tình trạng hỗn loạn."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-adotrailerhtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "economy",
+      "politics"
+    ],
+    "date": "2027-01-01",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html",
+    "titleEn": "During California Storm, Altadena Tornado Flips a Trailer With Its Owner Still Inside",
+    "titleVi": "Trong cơn bão California, Altadena Tornado lật xe kéo khi chủ nhân vẫn ở bên trong",
+    "summaryVi": "* Hoa Kỳ * Chính trị * New York * California * Giáo dục * Y tế * Cáo phó * Khoa học * Khí hậu * Thời tiết * Thể thao * Kinh doanh * Công nghệ * Kết quả cuối cùn...",
+    "paragraphs": [
+      {
+        "en": "* U.S. * Politics * New York * California * Education * Health * Obituaries * Science * Climate * Weather * Sports * Business * Tech * The Upshot * The Magazine",
+        "vi": "* Hoa Kỳ * Chính trị * New York * California * Giáo dục * Y tế * Cáo phó * Khoa học * Khí hậu * Thời tiết * Thể thao * Kinh doanh * Công nghệ * Kết quả cuối cùng * Tạp chí"
+      },
+      {
+        "en": "* Donald Trump * Supreme Court * Congress * Immigration * Abortion * Latest Polls",
+        "vi": "* Donald Trump * Tòa án tối cao * Quốc hội * Nhập cư * Phá thai * Cuộc thăm dò mới nhất"
+      },
+      {
+        "en": "* The Morning Make sense of the day’s news and ideas. * The Evening Catch up on big news, and wind down to end your day.",
+        "vi": "* Buổi sáng Tìm hiểu tin tức và ý tưởng trong ngày. * Buổi tối Cập nhật những tin tức quan trọng và thư giãn để kết thúc một ngày của bạn."
+      },
+      {
+        "en": "* World * Africa * Americas * Asia * Australia * Canada * Europe * Middle East * Science * Climate * Weather * Health * Obituaries",
+        "vi": "* Thế giới * Châu Phi * Châu Mỹ * Châu Á * Úc * Canada * Châu Âu * Trung Đông * Khoa học * Khí hậu * Thời tiết * Sức khỏe * Cáo phó"
+      },
+      {
+        "en": "* Middle East Crisis * Russia-Ukraine War * China International Relations * The Global Profile * Leer en Español",
+        "vi": "* Khủng hoảng Trung Đông * Chiến tranh Nga-Ukraine * Quan hệ quốc tế Trung Quốc * Hồ sơ toàn cầu * Leer en Español"
+      },
+      {
+        "en": "* The World A guide to understanding the news, made for readers around the globe.",
+        "vi": "* Thế giới Hướng dẫn hiểu tin tức, dành cho độc giả trên toàn cầu."
+      },
+      {
+        "en": "* Your Places: Global Update The latest news for any part of the world you select. * Canada Letter Backstories and analysis from our Canadian correspondents.",
+        "vi": "* Địa điểm của bạn: Cập nhật toàn cầu Tin tức mới nhất về bất kỳ nơi nào trên thế giới mà bạn chọn. * Câu chuyện và phân tích về Thư Canada từ các phóng viên Canada của chúng tôi."
+      },
+      {
+        "en": "* Business * Tech * Economy * Media * Finance and Markets * DealBook * Personal Tech * Energy Transition * Your Money",
+        "vi": "* Kinh doanh * Công nghệ * Kinh tế * Truyền thông * Tài chính và Thị trường * Sổ giao dịch * Công nghệ cá nhân * Chuyển đổi năng lượng * Tiền của bạn"
+      },
+      {
+        "en": "* DealBook The most crucial business and policy news you need to know. * On Tech Our best tech reporting from the week.",
+        "vi": "* DealBook Những tin tức chính sách và kinh doanh quan trọng nhất mà bạn cần biết. * Về công nghệ Báo cáo công nghệ tốt nhất của chúng tôi trong tuần."
+      },
+      {
+        "en": "* Hard Fork Our tech journalists help you make sense of the rapidly changing tech world.",
+        "vi": "* Hard Fork Các nhà báo công nghệ của chúng tôi giúp bạn hiểu được thế giới công nghệ đang thay đổi nhanh chóng."
+      },
+      {
+        "en": "* Today's Arts * Book Review * Best Sellers * Dance * Movies * Music * Television * Theater * Pop Culture * T Magazine * Visual Arts",
+        "vi": "* Nghệ thuật ngày nay * Đánh giá sách * Sách bán chạy nhất * Khiêu vũ * Phim * Âm nhạc * Truyền hình * Sân khấu * Văn hóa đại chúng * Tạp chí T * Nghệ thuật tạo hình"
+      },
+      {
+        "en": "* 100 Best Movies of the 21st Century * Critic’s Picks * What to Read * What to Watch * What to Listen To * 5 Minutes to Make You Love Music",
+        "vi": "* 100 Phim Hay Nhất Thế Kỷ 21 * Lựa Chọn Của Nhà Phê Bình * Đọc Gì * Xem Gì * Nghe Gì * 5 Phút Khiến Bạn Yêu Âm Nhạc"
+      },
+      {
+        "en": "* Books Reviews, news and features to help you find your next read. * Watching Streaming TV and movie recommendations.",
+        "vi": "* Đánh giá sách, tin tức và tính năng để giúp bạn tìm lần đọc tiếp theo. * Xem khuyến nghị truyền hình trực tuyến và phim."
+      },
+      {
+        "en": "* Book Review The podcast that takes you inside the literary world. * Popcast Pop music news, new songs and albums, and artists of note.",
+        "vi": "* Đánh giá sách Podcast đưa bạn vào thế giới văn học. * Tin tức nhạc Popcast Popcast, các bài hát và album mới cũng như các nghệ sĩ nổi tiếng."
+      },
+      {
+        "en": "* All Lifestyle * Well * Travel * Style * Real Estate * Food * Love * Your Money * Personal Tech * T Magazine",
+        "vi": "* Tất cả phong cách sống * Vâng * Du lịch * Phong cách * Bất động sản * Thức ăn * Tình yêu * Tiền của bạn * Công nghệ cá nhân * Tạp chí T"
+      },
+      {
+        "en": "* 36 Hours * Ask Well * The Hunt * Modern Love * Where to Eat * Vows * Social Q’s * The Ethicist * Ask the Therapist",
+        "vi": "* 36 giờ * Hỏi kỹ * Cuộc đi săn * Tình yêu hiện đại * Ăn ở đâu * Lời thề * Câu hỏi xã hội * Nhà đạo đức * Hỏi nhà trị liệu"
+      },
+      {
+        "en": "* The Weekender Unwind with stories about culture and the way we live. * Well Essential news and guidance to live your healthiest life.",
+        "vi": "* The Weekender Thư giãn với những câu chuyện về văn hóa và cách sống của chúng ta. * Tin tức và hướng dẫn cần thiết để bạn có cuộc sống khỏe mạnh nhất."
+      },
+      {
+        "en": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens",
+        "vi": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens"
+      },
+      {
+        "en": "* Interesting Times Mapping the new world order through interviews and conversations. * The Opinions You've heard the news, here's what to make of it. * The Ezra Klein Show Discussions of ideas that matter, plus book recommendations.",
+        "vi": "* Thời điểm thú vị Lập bản đồ trật tự thế giới mới thông qua các cuộc phỏng vấn và trò chuyện. * Ý kiến ​​Bạn đã nghe tin tức, đây là những gì bạn có thể hiểu. * The Ezra Klein Show Thảo luận về những ý tưởng quan trọng, cùng với các đề xuất về sách."
+      },
+      {
+        "en": "* Today's Videos * U.S. * Politics * Immigration * NY Region * Science * Business * Culture * Books * Wellness * World * Africa * Americas * Asia * South Asia * Donald Trump * Middle East Crisis * Russia-Ukraine Crisis * Visual Investigations * Opinion Video",
+        "vi": "* Video hôm nay * Hoa Kỳ * Chính trị * Nhập cư * Vùng NY * Khoa học * Kinh doanh * Văn hóa * Sách * Sức khỏe * Thế giới * Châu Phi * Châu Mỹ * Châu Á * Nam Á * Donald Trump * Khủng hoảng Trung Đông * Khủng hoảng Nga-Ukraine * Điều tra trực quan * Video ý kiến"
+      },
+      {
+        "en": "* The Headlines * The Daily * Hard Fork * The Ezra Klein Show * The Opinions * Serial Productions * The Book Review Podcast * Modern Love * Popcast * Cannonball * The Interview * The Wirecutter Show * Pablo Torre Finds Out",
+        "vi": "* Tiêu đề * Hàng ngày * Hard Fork * Buổi biểu diễn của Ezra Klein * Ý kiến ​​* Sản xuất nối tiếp * Podcast đánh giá sách * Tình yêu hiện đại * Popcast * Cannonball * Cuộc phỏng vấn * The Wirecutter Show * Pablo Torre phát hiện ra"
+      },
+      {
+        "en": "* The Interview Conversations with the world’s most fascinating people. * The Headlines Your morning listen. Top stories, in 10 minutes. * The Last 12 Weeks A five-part series … on a deadline.",
+        "vi": "* Cuộc trò chuyện phỏng vấn với những người hấp dẫn nhất thế giới. * Các Tiêu Đề Buổi sáng của bạn hãy lắng nghe. Những câu chuyện hàng đầu, trong 10 phút. * 12 Tuần Qua Một loạt bài gồm năm phần… có thời hạn."
+      },
+      {
+        "en": "* Shows Your guide to the best New York Times shows this week. * Serial Be the first to know about our new shows.",
+        "vi": "* Hiển thị hướng dẫn của bạn về các chương trình hay nhất của New York Times trong tuần này. * Serial Hãy là người đầu tiên biết về các chương trình mới của chúng tôi."
+      },
+      {
+        "en": "Word games, logic puzzles and crosswords, including an extensive archive. Go to Games",
+        "vi": "Trò chơi chữ, câu đố logic và trò chơi ô chữ, bao gồm một kho lưu trữ phong phú. Đi tới Trò chơi"
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-ekennedycenter",
     "source": "NPR News",
     "sourceKey": "npr",
