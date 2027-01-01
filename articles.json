@@ -1,5 +1,53 @@
 [
   {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2027-01-01",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+    "titleEn": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+    "titleVi": "Kim Jong Un kêu gọi Cuba 'bảo vệ chủ quyền' sau các cuộc tấn công của Mỹ",
+    "summaryVi": "Nhà lãnh đạo Triều Tiên ủng hộ Havana sau cuộc tấn công của Mỹ và ca ngợi những tiến bộ trong khả năng phòng thủ tên lửa của Bình Nhưỡng....",
+    "paragraphs": [
+      {
+        "en": "North Korean leader backs Havana after US attack and praises advances in Pyongyang’s missile defence capabilities.",
+        "vi": "Nhà lãnh đạo Triều Tiên ủng hộ Havana sau cuộc tấn công của Mỹ và ca ngợi những tiến bộ trong khả năng phòng thủ tên lửa của Bình Nhưỡng."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2027-01-01",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
+    "titleEn": "Gaza families live in dire conditions as world ushers in New Year",
+    "titleVi": "Các gia đình ở Gaza sống trong điều kiện khắc nghiệt khi thế giới bước vào năm mới",
+    "summaryVi": "Hàng ngàn gia đình Palestine phải di dời ở Gaza tiếp tục sống trong điều kiện vô cùng tuyệt vọng....",
+    "paragraphs": [
+      {
+        "en": "Thousands of displaced Palestinian families in Gaza continue living in extremely desperate conditions.",
+        "vi": "Hàng ngàn gia đình Palestine phải di dời ở Gaza tiếp tục sống trong điều kiện vô cùng tuyệt vọng."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-bbc-Satcampaignrss",
     "source": "BBC News",
     "sourceKey": "bbc",
