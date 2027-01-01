@@ -4,6 +4,130 @@
     "source": "BBC News",
     "sourceKey": "bbc",
     "topics": [
+      "society"
+    ],
+    "date": "2027-01-01",
+    "readTime": "7 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+    "titleEn": "At least 60 dead after avalanche buries Kashmir village",
+    "titleVi": "Ít nhất 60 người chết sau trận tuyết lở chôn vùi ngôi làng Kashmir",
+    "summaryVi": "Lực lượng Không quân Ấn Độ đăng bức ảnh này lên mạng cho thấy các hoạt động cứu hộ ở khu vực Gurez và Sonarwein...",
+    "paragraphs": [
+      {
+        "en": "The Indian Air Force posted this picture online showing rescue operations in the Gurez and Sonarwein areas",
+        "vi": "Lực lượng Không quân Ấn Độ đăng bức ảnh này lên mạng cho thấy các hoạt động cứu hộ ở khu vực Gurez và Sonarwein"
+      },
+      {
+        "en": "At least 60 people have been killed by a massive avalanche that struck a remote village in Indian-administered Kashmir in recent days, reports say.",
+        "vi": "Ít nhất 60 người đã thiệt mạng trong một trận tuyết lở lớn tấn công một ngôi làng hẻo lánh ở Kashmir do Ấn Độ quản lý trong những ngày gần đây, các báo cáo cho biết."
+      },
+      {
+        "en": "Federal minister Jitendra Singh put the death toll at 65, adding that the recovery of bodies \"is proving difficult\" because of extreme weather conditions.",
+        "vi": "Bộ trưởng liên bang Jitendra Singh cho biết số người chết là 65, đồng thời nói thêm rằng việc tìm kiếm các thi thể \"đang tỏ ra khó khăn\" vì điều kiện thời tiết khắc nghiệt."
+      },
+      {
+        "en": "The avalanche buried a number of homes in GG Sheikh village in the scenic Gurez valley, a popular tourist destination close to the Line of Control separating Indian- and Pakistan-administered Kashmir.",
+        "vi": "Trận tuyết lở đã chôn vùi một số ngôi nhà ở làng GG Sheikh trong thung lũng Gurez tuyệt đẹp, một địa điểm du lịch nổi tiếng gần Đường kiểm soát ngăn cách Kashmir do Ấn Độ và Pakistan quản lý."
+      },
+      {
+        "en": "Roads have been blocked and heavy snowfall is preventing helicopters from landing, while the Himalayas is expected to receive more snowfall in the coming days. One child has been found alive so far.",
+        "vi": "Các con đường đã bị phong tỏa và tuyết rơi dày khiến trực thăng không thể hạ cánh, trong khi dãy Himalaya dự kiến ​​sẽ có thêm tuyết rơi trong những ngày tới. Cho đến nay, một đứa trẻ đã được tìm thấy còn sống."
+      },
+      {
+        "en": "\"The moment weather improves, the authorities are also preparing to shift other inhabitants of the area to safer places in view of the bad weather forecast over the next few days,\" Singh said in an X post on Thursday night.",
+        "vi": "Singh cho biết trong một bài đăng X vào tối thứ Năm: “Khi thời tiết được cải thiện, chính quyền cũng đang chuẩn bị di chuyển những cư dân khác trong khu vực đến những nơi an toàn hơn do dự báo thời tiết xấu trong vài ngày tới”."
+      },
+      {
+        "en": "The military and the National Disaster Response Force have been coordinating rescue efforts.",
+        "vi": "Quân đội và Lực lượng ứng phó thiên tai quốc gia đang phối hợp nỗ lực cứu hộ."
+      },
+      {
+        "en": "Police said efforts were under way to move the injured to a helipad in Usangam so they could be flown to Bandipora for treatment.",
+        "vi": "Cảnh sát cho biết những nỗ lực đang được tiến hành để chuyển những người bị thương đến sân bay trực thăng ở Usangam để họ có thể bay tới Bandipora để điều trị."
+      },
+      {
+        "en": "But with helicopters unable to land, police teams are trying to reach the village on foot.",
+        "vi": "Nhưng do trực thăng không thể hạ cánh nên các đội cảnh sát đang cố gắng đi bộ đến ngôi làng."
+      },
+      {
+        "en": "The avalanche was first reported on Thursday, but regional authorities have not yet established when exactly it happened. Communications have been disrupted by the avalanche.",
+        "vi": "Vụ tuyết lở được báo cáo lần đầu tiên hôm thứ Năm, nhưng chính quyền khu vực vẫn chưa xác định chính xác thời điểm nó xảy ra. Thông tin liên lạc đã bị gián đoạn bởi trận tuyết lở."
+      },
+      {
+        "en": "The disaster follows a series of avalanches across the Himalayan region in recent days, triggered by successive spells of heavy snowfall.",
+        "vi": "Thảm họa xảy ra sau một loạt vụ tuyết lở trên khắp khu vực Himalaya trong những ngày gần đây, gây ra bởi những đợt tuyết rơi dày liên tiếp."
+      },
+      {
+        "en": "At least 23 people, including four Indian soldiers, had died in weather-related incidents across Jammu and Kashmir and neighbouring Ladakh before the latest avalanche.",
+        "vi": "Ít nhất 23 người, trong đó có 4 binh sĩ Ấn Độ, đã thiệt mạng trong các sự cố liên quan đến thời tiết trên khắp Jammu, Kashmir và vùng lân cận Ladakh trước trận tuyết lở mới nhất."
+      },
+      {
+        "en": "The extreme weather has also disrupted travel during Kashmir's busy winter tourist season, when thousands of visitors flock to its mountain resorts for New Year celebrations.",
+        "vi": "Thời tiết khắc nghiệt cũng làm gián đoạn hoạt động du lịch trong mùa du lịch mùa đông bận rộn của Kashmir, khi hàng nghìn du khách đổ về các khu nghỉ dưỡng trên núi để đón năm mới."
+      },
+      {
+        "en": "More than 1,000 tourists stranded in the resort town of Sonamarg have been evacuated, while temperatures in Gulmarg and Pahalgam have dropped to -13C.",
+        "vi": "Hơn 1.000 khách du lịch mắc kẹt tại thị trấn nghỉ mát Sonamarg đã được sơ tán, trong khi nhiệt độ ở Gulmarg và Pahalgam đã giảm xuống -13C."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2027-01-01",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+    "titleEn": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+    "titleVi": "Trump kích hoạt luật chống cộng thời Chiến tranh Lạnh để nhắm vào mối quan hệ với Cuba",
+    "summaryVi": "Bản ghi nhớ của tổng thống cho biết Bộ trưởng Tư pháp Hoa Kỳ sẽ quyết định cách áp dụng Đạo luật Kiểm soát Cộng sản năm 1954....",
+    "paragraphs": [
+      {
+        "en": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.",
+        "vi": "Bản ghi nhớ của tổng thống cho biết Bộ trưởng Tư pháp Hoa Kỳ sẽ quyết định cách áp dụng Đạo luật Kiểm soát Cộng sản năm 1954."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "economy"
+    ],
+    "date": "2027-01-01",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+    "titleEn": "Trump announces 15 percent tariff on copper imports to US",
+    "titleVi": "Trump công bố mức thuế 15% đối với đồng nhập khẩu vào Mỹ",
+    "summaryVi": "Nhà Trắng cho biết thuế quan sẽ có hiệu lực từ thứ Sáu và tăng gấp đôi lên 30% vào tháng 1 năm 2028....",
+    "paragraphs": [
+      {
+        "en": "White House says tariff will take effect from Friday and double to 30 percent in January 2028.",
+        "vi": "Nhà Trắng cho biết thuế quan sẽ có hiệu lực từ thứ Sáu và tăng gấp đôi lên 30% vào tháng 1 năm 2028."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
       "economy",
       "politics"
     ],
