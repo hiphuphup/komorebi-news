@@ -4,6 +4,244 @@
     "source": "BBC News",
     "sourceKey": "bbc",
     "topics": [
+      "economy",
+      "politics"
+    ],
+    "date": "2027-01-01",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "titleVi": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "summaryVi": "* Home * News * Sport * Business * Technology * Health * Culture * Arts * Travel * Earth * Audio * Video * Live * Documentaries...",
+    "paragraphs": [
+      {
+        "en": "* Home * News * Sport * Business * Technology * Health * Culture * Arts * Travel * Earth * Audio * Video * Live * Documentaries",
+        "vi": "* Home * News * Sport * Business * Technology * Health * Culture * Arts * Travel * Earth * Audio * Video * Live * Documentaries"
+      },
+      {
+        "en": "Canadian Prime Minister Mark Carney called the tariffs approved by President Trump \"entirely unjustified\".",
+        "vi": "Canadian Prime Minister Mark Carney called the tariffs approved by President Trump \"entirely unjustified\"."
+      },
+      {
+        "en": "President Donald Trump has raised US tariffs on Canadian vehicles by another 10%, marking an escalation in a trade war between the two countries.",
+        "vi": "President Donald Trump has raised US tariffs on Canadian vehicles by another 10%, marking an escalation in a trade war between the two countries."
+      },
+      {
+        "en": "Trump signed a proclamation on Thursday hiking auto tariffs from 25% to 35%. It will go into effect in a week. Washington and Ottawa have both said that a trade deal felt within reach, but that they had yet to resolve some key issues.",
+        "vi": "Trump signed a proclamation on Thursday hiking auto tariffs from 25% to 35%. It will go into effect in a week. Washington and Ottawa have both said that a trade deal felt within reach, but that they had yet to resolve some key issues."
+      },
+      {
+        "en": "Experts say the levies could result in disruptions to North America's automotive sector - the second-largest in the world behind China - which is deeply integrated between Canada, the US and Mexico.",
+        "vi": "Experts say the levies could result in disruptions to North America's automotive sector - the second-largest in the world behind China - which is deeply integrated between Canada, the US and Mexico."
+      },
+      {
+        "en": "Trump previously threatened to hike auto tariffs to 50% after trade talks between Canada and the US collapsed in August.",
+        "vi": "Trump previously threatened to hike auto tariffs to 50% after trade talks between Canada and the US collapsed in August."
+      },
+      {
+        "en": "At the time, both US and Canadian officials accused the opposing side of making unreasonable last-minute demands, but negotiations remained ongoing.",
+        "vi": "At the time, both US and Canadian officials accused the opposing side of making unreasonable last-minute demands, but negotiations remained ongoing."
+      },
+      {
+        "en": "Those efforts appear to have failed, at least for now. The White House announced on Thursday that Trump signed a proclamation upping tariffs on Canadian passenger vehicles to 35%. Canadian core automobile parts will also face a 35% levy.",
+        "vi": "Those efforts appear to have failed, at least for now. The White House announced on Thursday that Trump signed a proclamation upping tariffs on Canadian passenger vehicles to 35%. Canadian core automobile parts will also face a 35% levy."
+      },
+      {
+        "en": "\"President Trump is taking action to protect our national security and address Canada's retaliatory tariffs targeting the American automotive industry,\" the White House said in a statement.",
+        "vi": "\"President Trump is taking action to protect our national security and address Canada's retaliatory tariffs targeting the American automotive industry,\" the White House said in a statement."
+      },
+      {
+        "en": "Canadian Prime Minister Mark Carney responded to the new levies on X, calling them \"entirely unjustified and directly violate U.S. obligations under the Canada–United States–Mexico Agreement\".",
+        "vi": "Canadian Prime Minister Mark Carney responded to the new levies on X, calling them \"entirely unjustified and directly violate U.S. obligations under the Canada–United States–Mexico Agreement\"."
+      },
+      {
+        "en": "\"If implemented, these new tariffs will harm the entire North American automotive industry, which directly employs 125,000 workers in Canada, 800,000 workers in Mexico, and 1 million workers in the United States,\" Carney wrote.",
+        "vi": "\"If implemented, these new tariffs will harm the entire North American automotive industry, which directly employs 125,000 workers in Canada, 800,000 workers in Mexico, and 1 million workers in the United States,\" Carney wrote."
+      },
+      {
+        "en": "The White House, though, accused Canada of retaliatory actions against the US and said the new levies were about \"leveling the playing field\".",
+        "vi": "The White House, though, accused Canada of retaliatory actions against the US and said the new levies were about \"leveling the playing field\"."
+      },
+      {
+        "en": "\"Canada was offered the most generous trade deal of any U.S. trading partner,\" spokesman Matthew Middleton said in a statement. \"Instead of accepting that deal, Canada decided to make its relationship to the United States even more unfair and one-sided by engaging in senseless retaliation.\"",
+        "vi": "\"Canada was offered the most generous trade deal of any U.S. trading partner,\" spokesman Matthew Middleton said in a statement. \"Instead of accepting that deal, Canada decided to make its relationship to the United States even more unfair and one-sided by engaging in senseless retaliation.\""
+      },
+      {
+        "en": "Canada has been in search of a trade deal that would lower US tariffs on its key sectors, including steel, aluminium and autos.",
+        "vi": "Canada has been in search of a trade deal that would lower US tariffs on its key sectors, including steel, aluminium and autos."
+      },
+      {
+        "en": "The Trump administration, meanwhile, had asked for more market access to American dairy farmers and for US alcohol products to be reinstated on liquor store shelves, after they were pulled by most provinces in retaliation to the ongoing trade war.",
+        "vi": "The Trump administration, meanwhile, had asked for more market access to American dairy farmers and for US alcohol products to be reinstated on liquor store shelves, after they were pulled by most provinces in retaliation to the ongoing trade war."
+      },
+      {
+        "en": "US tariffs on Canadian autos were already disrupting the sector and manufacturing on both sides of the border.",
+        "vi": "US tariffs on Canadian autos were already disrupting the sector and manufacturing on both sides of the border."
+      },
+      {
+        "en": "US automakers rely on parts that are made and assembled in Canada, and a car crosses the US-Canada-Mexico borders multiple times before it is ready to be sold.",
+        "vi": "US automakers rely on parts that are made and assembled in Canada, and a car crosses the US-Canada-Mexico borders multiple times before it is ready to be sold."
+      },
+      {
+        "en": "Canadian auto production fell by 5.4% after the first year of tariffs in 2025, according to a report from Canadian bank TD, while sales of cars in the US were down 2% this year.",
+        "vi": "Canadian auto production fell by 5.4% after the first year of tariffs in 2025, according to a report from Canadian bank TD, while sales of cars in the US were down 2% this year."
+      },
+      {
+        "en": "The slump has led Stellantis - the company behind models like the Jeep Wrangler and the Dodge Charger - to pause production at factories in Canada, the US and Mexico starting in January to manage costs.",
+        "vi": "The slump has led Stellantis - the company behind models like the Jeep Wrangler and the Dodge Charger - to pause production at factories in Canada, the US and Mexico starting in January to manage costs."
+      },
+      {
+        "en": "The company also idled a plant in Brampton, Ontario, and shifted production to the US due to tariff pressures.",
+        "vi": "The company also idled a plant in Brampton, Ontario, and shifted production to the US due to tariff pressures."
+      },
+      {
+        "en": "Economists say the slowdown in sales is due to inflation that is partially driven by tariffs.",
+        "vi": "Economists say the slowdown in sales is due to inflation that is partially driven by tariffs."
+      },
+      {
+        "en": "Trump has argued his tariff policy will help bring manufacturing jobs back to the US and protect key industries.",
+        "vi": "Trump has argued his tariff policy will help bring manufacturing jobs back to the US and protect key industries."
+      },
+      {
+        "en": "The Canadian government has tried to limit the impact of the levies on key sectors by offering financial help to companies directly hit.",
+        "vi": "The Canadian government has tried to limit the impact of the levies on key sectors by offering financial help to companies directly hit."
+      },
+      {
+        "en": "This includes Stellantis, which recently received a three year, C$159m per year deal to cover benefits for about 2,200 furloughed workers at its Brampton plant, as well as another C$60m in tariff relief.",
+        "vi": "This includes Stellantis, which recently received a three year, C$159m per year deal to cover benefits for about 2,200 furloughed workers at its Brampton plant, as well as another C$60m in tariff relief."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-issionapproval",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2027-01-01",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
+    "titleEn": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
+    "titleVi": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
+    "summaryVi": "A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 New Year's Eve vote. But the controversial project is still blocked by a fe...",
+    "paragraphs": [
+      {
+        "en": "A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 New Year's Eve vote. But the controversial project is still blocked by a federal judge.",
+        "vi": "A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 New Year's Eve vote. But the controversial project is still blocked by a federal judge."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-umpsdcprojects",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "politics"
+    ],
+    "date": "2027-01-01",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2026/12/31/nx-s1-6097409/a-federal-planning-panel-holds-a-new-years-eve-vote-on-trumps-d-c-projects",
+    "titleEn": "A federal planning panel holds a New Year's Eve vote on Trump's D.C. projects",
+    "titleVi": "A federal planning panel holds a New Year's Eve vote on Trump's D.C. projects",
+    "summaryVi": "The National Capital Planning Commission is holding an unusual gathering on the last day of the year to vote on some of President Trump's D.C. construction proj...",
+    "paragraphs": [
+      {
+        "en": "The National Capital Planning Commission is holding an unusual gathering on the last day of the year to vote on some of President Trump's D.C. construction projects.",
+        "vi": "The National Capital Planning Commission is holding an unusual gathering on the last day of the year to vote on some of President Trump's D.C. construction projects."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "economy"
+    ],
+    "date": "2027-01-01",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+    "titleEn": "US raises tariffs on Canadian autos from 25 to 35 percent",
+    "titleVi": "US raises tariffs on Canadian autos from 25 to 35 percent",
+    "summaryVi": "Trump says Canada has been 'ripping us off for years' as he ratchets up trade tensions with neighbouring trade partner....",
+    "paragraphs": [
+      {
+        "en": "Trump says Canada has been 'ripping us off for years' as he ratchets up trade tensions with neighbouring trade partner.",
+        "vi": "Trump says Canada has been 'ripping us off for years' as he ratchets up trade tensions with neighbouring trade partner."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2027-01-01",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+    "titleEn": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
+    "titleVi": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
+    "summaryVi": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran....",
+    "paragraphs": [
+      {
+        "en": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran.",
+        "vi": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-oustariffshtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "economy",
+      "politics"
+    ],
+    "date": "2027-01-01",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+    "titleEn": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
+    "titleVi": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
+    "summaryVi": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto indust...",
+    "paragraphs": [
+      {
+        "en": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.",
+        "vi": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
       "politics"
     ],
     "date": "2026-12-31",
