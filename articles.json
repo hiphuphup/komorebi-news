@@ -1,5 +1,169 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "society"
+    ],
+    "date": "2027-01-01",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Inside Havana shipyard targeted by US strikes",
+    "titleVi": "Bên trong xưởng đóng tàu Havana bị Mỹ tấn công",
+    "summaryVi": "Phóng viên Will Grant của BBC đưa tin về cơ sở quân sự và xưởng đóng tàu hải quân bị phá hủy ở Cuba, vài ngày sau khi Mỹ tiến hành cái mà họ mô tả là một \"cuộc ...",
+    "paragraphs": [
+      {
+        "en": "The BBC's Will Grant reports from the destroyed military facility and naval shipyard in Cuba, days after the US launched what it described as a \"precision strike\".",
+        "vi": "Phóng viên Will Grant của BBC đưa tin về cơ sở quân sự và xưởng đóng tàu hải quân bị phá hủy ở Cuba, vài ngày sau khi Mỹ tiến hành cái mà họ mô tả là một \"cuộc tấn công chính xác\"."
+      },
+      {
+        "en": "US President Donald Trump says the strikes targeted weapons that threatened the US, a claim Cuba denies.",
+        "vi": "Tổng thống Mỹ Donald Trump nói rằng các cuộc tấn công nhằm vào các loại vũ khí đe dọa Mỹ, một tuyên bố mà Cuba phủ nhận."
+      },
+      {
+        "en": "## Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+        "vi": "## Cuba phải có 'dân chủ bằng mọi giá', con gái lưu vong của Fidel Castro nói với BBC"
+      },
+      {
+        "en": "## Cuba backlash at UN meeting puts distance between US and European allies",
+        "vi": "## Phản ứng dữ dội của Cuba tại cuộc họp LHQ tạo khoảng cách giữa Mỹ và các đồng minh châu Âu"
+      },
+      {
+        "en": "## 'There has to be change' and 'They want to destroy us' - How people in Cuba feel after US strikes",
+        "vi": "## 'Phải có sự thay đổi' và 'Họ muốn tiêu diệt chúng tôi' - Người dân Cuba cảm thấy thế nào sau cuộc đình công của Mỹ"
+      },
+      {
+        "en": "## 'It's the beginning of the end' - Miami Cubans celebrate US strikes in Cuba",
+        "vi": "## 'Đó là sự khởi đầu của sự kết thúc' - Người dân Miami Cuba ăn mừng cuộc đình công của Mỹ ở Cuba"
+      },
+      {
+        "en": "## Watch: Rose Parade volunteers react to historic postponement due to weather Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history. US & Canada",
+        "vi": "## Xem: Các tình nguyện viên của Cuộc diễu hành Hoa hồng phản ứng với sự hoãn lại lịch sử do thời tiết Các quan chức đã hoãn Cuộc diễu hành Hoa hồng, một sự kiện được truyền hình toàn quốc ở California được hàng triệu người Mỹ theo dõi vào Ngày đầu năm mới, lần đầu tiên trong lịch sử 137 năm của nó. Mỹ và Canada"
+      },
+      {
+        "en": "## 'Tinder' for art: How a Montreal gallery is using swipes to connect collectors and artists The tool aims to make buying and commissioning art more accessible, while helping artists reach new audiences. US & Canada",
+        "vi": "## 'Tinder' dành cho nghệ thuật: Cách một phòng trưng bày ở Montreal sử dụng thao tác vuốt để kết nối các nhà sưu tập và nghệ sĩ. Công cụ này nhằm mục đích giúp việc mua và đặt mua tác phẩm nghệ thuật trở nên dễ tiếp cận hơn, đồng thời giúp các nghệ sĩ tiếp cận khán giả mới. Mỹ và Canada"
+      },
+      {
+        "en": "## Powerful storm pummels California, flooding streets and submerging vehicles Forecasters warn that heavy rain, strong winds and mountain snow could continue into the new year, disrupting travel and celebrations. US & Canada",
+        "vi": "## Bão mạnh tấn công California, làm ngập đường phố và nhấn chìm xe cộ Các nhà dự báo cảnh báo rằng mưa lớn, gió mạnh và tuyết trên núi có thể tiếp tục kéo dài sang năm mới, làm gián đoạn việc đi lại và lễ kỷ niệm. Mỹ và Canada"
+      },
+      {
+        "en": "## Watch: Two fighter jets catch fire after collision at Arizona airport tarmac Both pilots ejected the Taiwan-owned F-16 military planes without injuries but are undergoing further medical evaluation. US & Canada",
+        "vi": "## Xem: Hai máy bay chiến đấu bốc cháy sau vụ va chạm tại đường băng sân bay Arizona Cả hai phi công đều thoát khỏi máy bay quân sự F-16 của Đài Loan mà không bị thương nhưng đang được giám định y tế thêm. Mỹ và Canada"
+      },
+      {
+        "en": "## Car leaves path of destruction in Colorado craft store crash Local police released footage showing the vehicle inside the damaged store. US & Canada",
+        "vi": "## Chiếc ô tô rời khỏi con đường bị phá hủy trong vụ tai nạn tại cửa hàng thủ công ở Colorado Cảnh sát địa phương công bố đoạn phim cho thấy chiếc xe bên trong cửa hàng bị hư hại. Mỹ và Canada"
+      },
+      {
+        "en": "## Flooding and power outages as storms hit US coasts Powerful storms pelt the US coasts, toppling trees and power lines, bringing torrential rain and disrupting travel. US & Canada",
+        "vi": "## Lũ lụt và mất điện khi bão đổ bộ vào bờ biển Hoa Kỳ. Những cơn bão mạnh tấn công bờ biển Hoa Kỳ, làm đổ cây cối và đường dây điện, mang theo mưa xối xả và làm gián đoạn việc đi lại. Mỹ và Canada"
+      },
+      {
+        "en": "## Hawaii volcano breaks record with 59th eruption since 2024 Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours. US & Canada",
+        "vi": "## Núi lửa Hawaii phá kỷ lục với lần phun trào thứ 59 kể từ năm 2024 Núi lửa Kilauea trên Đảo Lớn của Hawaii phun trào lần thứ 59 kể từ năm 2024 vào ngày 28 tháng 12. Các vòi phun dung nham kéo dài khoảng hai giờ. Mỹ và Canada"
+      },
+      {
+        "en": "## Trump: US attacked Cuba to prevent 'direct threat to our homeland' Trump warned Cuba against retaliation, claiming that 'they will be met with a force like they've never seen'. US & Canada",
+        "vi": "## Trump: Mỹ tấn công Cuba để ngăn chặn 'mối đe dọa trực tiếp đến quê hương chúng ta' Trump cảnh báo Cuba không nên trả đũa, tuyên bố rằng 'họ sẽ gặp một lực lượng như họ chưa từng thấy'. Mỹ và Canada"
+      },
+      {
+        "en": "## 'Freedom': People in Miami's Little Havana celebrate US strike on Cuba Crowds gathered overnight in Miami's Little Havana neighbourhood. US & Canada",
+        "vi": "## 'Tự do': Người dân ở Little Havana của Miami ăn mừng cuộc tấn công của Mỹ vào Cuba Đám đông tụ tập qua đêm tại khu phố Little Havana của Miami. Mỹ và Canada"
+      },
+      {
+        "en": "## Rare pygmy hippo born at Virginia zoo days before Christmas Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December. US & Canada",
+        "vi": "## Hà mã lùn quý hiếm được sinh ra tại vườn thú Virginia vài ngày trước Giáng sinh Những con hà mã lùn có nguy cơ tuyệt chủng Iris và Corwin đã chào đón một chú bê con tại Vườn thú Metro Richmond vào ngày 21 tháng 12. Mỹ và Canada"
+      },
+      {
+        "en": "## Where's Santa? Trump answers kids' calls to Norad tracker The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa. US & Canada",
+        "vi": "## Ông già Noel ở đâu? Trump trả lời các cuộc gọi của trẻ em đến thiết bị theo dõi Norad Truyền thống của Norad bắt đầu từ 71 năm trước khi một đứa trẻ vô tình gọi đến đường dây nóng quân sự sau khi nhìn thấy quảng cáo in sai về ông già Noel của một cửa hàng bách hóa. Mỹ và Canada"
+      },
+      {
+        "en": "## Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair The spacewalk meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says. US & Canada",
+        "vi": "## Phi hành đoàn đi bộ ngoài không gian đêm Giáng sinh gặp phải 'sự cố lặp đi lặp lại' trong quá trình sửa chữa khẩn cấp. Chuyến đi bộ ngoài không gian nhằm thay thế một máy bơm bị lỗi trên Trạm vũ trụ quốc tế (ISS) đã bị trật bánh do một đầu nối \"kỹ xảo\", Nasa cho biết. Mỹ và Canada"
+      },
+      {
+        "en": "## Why talk of US military action against Cuba is growing BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying. US & Canada",
+        "vi": "## Tại sao ngày càng nhiều người nói về hành động quân sự của Hoa Kỳ chống lại Cuba Ione Wells của BBC giải thích ba lý do tại sao những đồn đoán về khả năng hành động quân sự của Hoa Kỳ chống lại Cuba đang ngày càng gia tăng. Mỹ và Canada"
+      },
+      {
+        "en": "## The complicated politics of Clint Eastwood The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics. US & Canada",
+        "vi": "## Chính trị phức tạp của Clint Eastwood Nada Tawfik của BBC xem xét di sản chính trị của nam diễn viên và sự chia rẽ giữa tính cách trên màn ảnh và chính trị cá nhân của anh ta. Mỹ và Canada"
+      },
+      {
+        "en": "## Inside Trump's $25m deal to buy American Red Cross building The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving. US & Canada",
+        "vi": "## Bên trong thỏa thuận trị giá 25 triệu USD của Trump để mua tòa nhà Hội Chữ thập đỏ Hoa Kỳ Chính quyền Trump đã đồng ý bán trụ sở Hội Chữ thập đỏ Hoa Kỳ lịch sử ở Washington cho quỹ thư viện tổng thống Trump. Phóng viên BBC Daniel Bush giải thích điều này có nghĩa là gì và sự phản kháng mà Trump đang nhận được. Mỹ và Canada"
+      },
+      {
+        "en": "## SpaceX makes historic double catch of Starship rocket The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered. US & Canada",
+        "vi": "## SpaceX thực hiện cú bắt kép lịch sử của tên lửa Starship Việc bắt được tầng trên của Chuyến bay Starship 16 đánh dấu lần đầu tiên cả hai giai đoạn của tên lửa quỹ đạo được thu hồi. Mỹ và Canada"
+      },
+      {
+        "en": "## Severe storm to cause major holiday disruption in the US Heavy rain, snowfall and flash flooding are all likely as the storm pushes east across the United States states during the Christmas travel period. US & Canada",
+        "vi": "## Bão nghiêm trọng gây gián đoạn kỳ nghỉ lớn ở Mỹ Mưa lớn, tuyết rơi và lũ quét đều có thể xảy ra khi bão di chuyển về phía đông trên khắp các bang của Mỹ trong thời gian du lịch Giáng sinh. Mỹ và Canada"
+      },
+      {
+        "en": "## SpaceX successfully catches booster after Starship rocket launch The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad. US & Canada",
+        "vi": "## SpaceX bắt thành công tên lửa đẩy sau vụ phóng tên lửa Starship. Vụ phóng diễn ra một ngày sau khi nó bị hoãn vào Chủ nhật do rò rỉ chất đẩy ở bệ phóng. Mỹ và Canada"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2027-01-01",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
+    "titleEn": "Thousands take part in Dutch new year dive into sea",
+    "titleVi": "Hàng nghìn người Hà Lan tham gia lễ hội lặn biển mừng năm mới",
+    "summaryVi": "Hơn 10.000 người đã chào đón năm mới bằng cách lặn xuống Biển Bắc như một phần của truyền thống hàng năm....",
+    "paragraphs": [
+      {
+        "en": "More than 10,000 people have welcomed the new year by diving into the North Sea as part of an annual tradition.",
+        "vi": "Hơn 10.000 người đã chào đón năm mới bằng cách lặn xuống Biển Bắc như một phần của truyền thống hàng năm."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2027-01-01",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
+    "titleEn": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+    "titleVi": "Thủ tướng Ethiopia cáo buộc 'các bên bên ngoài' giấu tên lợi dụng chiến tranh Sudan",
+    "summaryVi": "Khartoum đã cáo buộc Ethiopia tấn công Sudan thông qua RSF bán quân sự - một lời buộc tội mà Addis Ababa bác bỏ....",
+    "paragraphs": [
+      {
+        "en": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
+        "vi": "Khartoum đã cáo buộc Ethiopia tấn công Sudan thông qua RSF bán quân sự - một lời buộc tội mà Addis Ababa bác bỏ."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-terscalifornia",
     "source": "NPR News",
     "sourceKey": "npr",
