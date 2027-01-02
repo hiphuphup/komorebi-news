@@ -1,5 +1,53 @@
 [
   {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2027-01-02",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran?traffic_source=rss",
+    "titleEn": "Photos: Aftermath of US-Israeli strikes on Iran",
+    "titleVi": "Chùm ảnh: Hậu quả cuộc tấn công của Mỹ-Israel vào Iran",
+    "summaryVi": "Các vụ nổ ở Tehran, Mashhad và Isfahan gây ra lo ngại leo thang khi Iran thề sẽ trả đũa các cuộc tấn công mới....",
+    "paragraphs": [
+      {
+        "en": "Explosions in Tehran, Mashhad and Isfahan provoke fears of escalation as Iran vows retaliation for new attacks.",
+        "vi": "Các vụ nổ ở Tehran, Mashhad và Isfahan gây ra lo ngại leo thang khi Iran thề sẽ trả đũa các cuộc tấn công mới."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2027-01-02",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/national-emergency-alert-interrupts-al-jazeera-broadcast-in-qatar?traffic_source=rss",
+    "titleEn": "National emergency alert interrupts Al Jazeera broadcast in Qatar",
+    "titleVi": "Cảnh báo khẩn cấp quốc gia làm gián đoạn chương trình phát sóng Al Jazeera ở Qatar",
+    "summaryVi": "Cảnh báo khẩn cấp quốc gia vang lên từ điện thoại bên trong phòng tin tức Al Jazeera ở Doha....",
+    "paragraphs": [
+      {
+        "en": "A National emergency alert blared from phones inside the Al Jazeera newsroom in Doha.",
+        "vi": "Cảnh báo khẩn cấp quốc gia vang lên từ điện thoại bên trong phòng tin tức Al Jazeera ở Doha."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-usefdashortage",
     "source": "NPR News",
     "sourceKey": "npr",
