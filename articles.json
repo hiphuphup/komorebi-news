@@ -1,5 +1,402 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "society"
+    ],
+    "date": "2027-01-02",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+    "titleEn": "What we know about US and Israel's latest strikes on Iran",
+    "titleVi": "What we know about US and Israel's latest strikes on Iran",
+    "summaryVi": "Israel's Iron Dome air defense system intercepts ballistic missiles fired from Iran over northern Israel...",
+    "paragraphs": [
+      {
+        "en": "Israel's Iron Dome air defense system intercepts ballistic missiles fired from Iran over northern Israel",
+        "vi": "Israel's Iron Dome air defense system intercepts ballistic missiles fired from Iran over northern Israel"
+      },
+      {
+        "en": "The US and Israel have launched a series of strikes on Iran, reigniting a costly war that has had a huge impact on the global economy in the past year.",
+        "vi": "The US and Israel have launched a series of strikes on Iran, reigniting a costly war that has had a huge impact on the global economy in the past year."
+      },
+      {
+        "en": "Explosions were heard in capital Tehran and across the country as US President Donald Trump confirmed a \"missile, aerial, and drone attack\" on Iran, while the Israel Defense Forces (IDF) said targets had included \"military commanders, missile launch sites, and aerial defense systems in central and western Iran\".",
+        "vi": "Explosions were heard in capital Tehran and across the country as US President Donald Trump confirmed a \"missile, aerial, and drone attack\" on Iran, while the Israel Defense Forces (IDF) said targets had included \"military commanders, missile launch sites, and aerial defense systems in central and western Iran\"."
+      },
+      {
+        "en": "Iranian leaders have vowed a \"crushing\" response. Air raid sirens have been heard across Israel, and explosions and missile threats have been reported elsewhere in the Middle East, including Jordan and Dubai.",
+        "vi": "Iranian leaders have vowed a \"crushing\" response. Air raid sirens have been heard across Israel, and explosions and missile threats have been reported elsewhere in the Middle East, including Jordan and Dubai."
+      },
+      {
+        "en": "These strikes mark the resumption of significant hostilities between the two sides after months of pressure and diplomacy failed to make headway.",
+        "vi": "These strikes mark the resumption of significant hostilities between the two sides after months of pressure and diplomacy failed to make headway."
+      },
+      {
+        "en": "The war began nearly a year ago, when the US and Israel launched a joint attack on Iran in February that killed Supreme Leader Ayatollah Ali Khamenei.",
+        "vi": "The war began nearly a year ago, when the US and Israel launched a joint attack on Iran in February that killed Supreme Leader Ayatollah Ali Khamenei."
+      },
+      {
+        "en": "A series of explosions began to be reported across Iranian cities by state media at about 22:15 GMT on Friday. Tehran, Mashhad and Isfahan were among the cities targeted.",
+        "vi": "A series of explosions began to be reported across Iranian cities by state media at about 22:15 GMT on Friday. Tehran, Mashhad and Isfahan were among the cities targeted."
+      },
+      {
+        "en": "US Central Command (Centcom) confirmed has said that it dropped a weapon known as the Mother of All Bombs on Iran: also known as a GBU-43 Massive Ordnance Air Blast, it was dropped on an Iranian island during the first hour of the attack, Centcom said. It is widely reported to be the most powerful non-nuclear munition in the US arsenal.",
+        "vi": "US Central Command (Centcom) confirmed has said that it dropped a weapon known as the Mother of All Bombs on Iran: also known as a GBU-43 Massive Ordnance Air Blast, it was dropped on an Iranian island during the first hour of the attack, Centcom said. It is widely reported to be the most powerful non-nuclear munition in the US arsenal."
+      },
+      {
+        "en": "Details on the ground are difficult to verify so the extent of the damage is still unclear.",
+        "vi": "Details on the ground are difficult to verify so the extent of the damage is still unclear."
+      },
+      {
+        "en": "BBC Verify has verified social media video clips which show a large cloud of smoke rising in Mashhad and a damaged building and fire at an apartment complex in Tehran.",
+        "vi": "BBC Verify has verified social media video clips which show a large cloud of smoke rising in Mashhad and a damaged building and fire at an apartment complex in Tehran."
+      },
+      {
+        "en": "Trump confirmed the US was behind the attacks in a post on his Truth Social platform.",
+        "vi": "Trump confirmed the US was behind the attacks in a post on his Truth Social platform."
+      },
+      {
+        "en": "The IDF also confirmed its involvement, saying: \"We have resumed strikes to degrade the nuclear program and disrupt efforts to rebuild it\".",
+        "vi": "The IDF also confirmed its involvement, saying: \"We have resumed strikes to degrade the nuclear program and disrupt efforts to rebuild it\"."
+      },
+      {
+        "en": "A senior US military official and intelligence official has told the BBC's US partner CBS News that the Iranian Supreme Leader Mojtaba Khamenei was targeted in the strikes.",
+        "vi": "A senior US military official and intelligence official has told the BBC's US partner CBS News that the Iranian Supreme Leader Mojtaba Khamenei was targeted in the strikes."
+      },
+      {
+        "en": "The source said the status of Khamenei is not known and the BBC has not been able to independently verify if he was targeted.",
+        "vi": "The source said the status of Khamenei is not known and the BBC has not been able to independently verify if he was targeted."
+      },
+      {
+        "en": "President Trump has given an interview to the New York Times which is quoting him as saying there is a \"50-50, maybe 70-30\" chance that Iranian Supreme Leader Mojtaba Khamenei and the head of the Islamic Revolutionary Guard Corps (IRGC) have been killed in a strike.",
+        "vi": "President Trump has given an interview to the New York Times which is quoting him as saying there is a \"50-50, maybe 70-30\" chance that Iranian Supreme Leader Mojtaba Khamenei and the head of the Islamic Revolutionary Guard Corps (IRGC) have been killed in a strike."
+      },
+      {
+        "en": "Iranian state media is reporting Saeed Jalili, a senior adviser to Iran's supreme leader and former nuclear negotiator, and his family have been killed in an attack.",
+        "vi": "Iranian state media is reporting Saeed Jalili, a senior adviser to Iran's supreme leader and former nuclear negotiator, and his family have been killed in an attack."
+      },
+      {
+        "en": "Two major bridges in north-western Iran near the city of Tabriz were damaged in the strikes, according to state media. And officials in the area also reported that several people had been killed and wounded.",
+        "vi": "Two major bridges in north-western Iran near the city of Tabriz were damaged in the strikes, according to state media. And officials in the area also reported that several people had been killed and wounded."
+      },
+      {
+        "en": "Official casualty reports since the strikes began in February estimate thousands have been killed in Iran and other parts of the Middle East as the conflict spread, but experts believe this is still an undercount.",
+        "vi": "Official casualty reports since the strikes began in February estimate thousands have been killed in Iran and other parts of the Middle East as the conflict spread, but experts believe this is still an undercount."
+      },
+      {
+        "en": "On Saturday, Iran's top joint military command said its armed forces had started a \"crushing and decisive response\" to US and Israeli attacks.",
+        "vi": "On Saturday, Iran's top joint military command said its armed forces had started a \"crushing and decisive response\" to US and Israeli attacks."
+      },
+      {
+        "en": "A series of missile strikes have been reported in Israel, explosions were heard in Dubai and countries including Jordan, Saudi Arabia and Kuwait are saying they are responding to missile threats.",
+        "vi": "A series of missile strikes have been reported in Israel, explosions were heard in Dubai and countries including Jordan, Saudi Arabia and Kuwait are saying they are responding to missile threats."
+      },
+      {
+        "en": "At 00:46 GMT US Central Command (Centcom), the part of the US military which oversees operations in the Middle East, issued a statement saying it had \"initiated major combat operations against Iran's Islamic Revolutionary Guard Corps\" and operations were ongoing.",
+        "vi": "At 00:46 GMT US Central Command (Centcom), the part of the US military which oversees operations in the Middle East, issued a statement saying it had \"initiated major combat operations against Iran's Islamic Revolutionary Guard Corps\" and operations were ongoing."
+      },
+      {
+        "en": "BBC News has been told that British bases in the region were not used in US strikes on Iran. The UK government has previously said that British bases could only be used by the US for what they described as \"specific defensive operations\".",
+        "vi": "BBC News has been told that British bases in the region were not used in US strikes on Iran. The UK government has previously said that British bases could only be used by the US for what they described as \"specific defensive operations\"."
+      },
+      {
+        "en": "Saeed Jalili was a hardline conservative politician who unsuccessfully ran for president three times",
+        "vi": "Saeed Jalili was a hardline conservative politician who unsuccessfully ran for president three times"
+      },
+      {
+        "en": "Israel's military has said that planning for the attacks had been underway for months.",
+        "vi": "Israel's military has said that planning for the attacks had been underway for months."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "politics"
+    ],
+    "date": "2027-01-02",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+    "titleVi": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+    "summaryVi": "In the aftermath of November's bruising midterm elections, it appeared that President Donald Trump had backed away from the prospect of launching a renewed mili...",
+    "paragraphs": [
+      {
+        "en": "In the aftermath of November's bruising midterm elections, it appeared that President Donald Trump had backed away from the prospect of launching a renewed military campaign against Iran.",
+        "vi": "In the aftermath of November's bruising midterm elections, it appeared that President Donald Trump had backed away from the prospect of launching a renewed military campaign against Iran."
+      },
+      {
+        "en": "American voters had given his Republican Party a sweeping rebuke, and polls indicated that the economic costs of the Iran War - namely rising fuel prices - were a major reason why.",
+        "vi": "American voters had given his Republican Party a sweeping rebuke, and polls indicated that the economic costs of the Iran War - namely rising fuel prices - were a major reason why."
+      },
+      {
+        "en": "When asked just days after those elections whether he planned to escalate that conflict, he told CBS: \"Well, I'm not looking to. I don't think there's any reason to.\"",
+        "vi": "When asked just days after those elections whether he planned to escalate that conflict, he told CBS: \"Well, I'm not looking to. I don't think there's any reason to.\""
+      },
+      {
+        "en": "As always with a Trump presidency, much can change in a short amount of time.",
+        "vi": "As always with a Trump presidency, much can change in a short amount of time."
+      },
+      {
+        "en": "At some point recently, he appears to have reversed course - culminating in a series of meetings with top military advisers and these major New Year's Day missile and drone strikes.",
+        "vi": "At some point recently, he appears to have reversed course - culminating in a series of meetings with top military advisers and these major New Year's Day missile and drone strikes."
+      },
+      {
+        "en": "In announcing the latest attacks on his Truth Social website, Trump offered a familiar list of justifications. This time, however, he added that he was declassifying new evidence of Iranian malfeasance – including what he said were ongoing efforts to develop nuclear and chemical weapons and plots against US political leaders and civilian populations.",
+        "vi": "In announcing the latest attacks on his Truth Social website, Trump offered a familiar list of justifications. This time, however, he added that he was declassifying new evidence of Iranian malfeasance – including what he said were ongoing efforts to develop nuclear and chemical weapons and plots against US political leaders and civilian populations."
+      },
+      {
+        "en": "Trump also warned Iran that if they responded to the attacks by targeting regional energy facilities, he would order the \"obliteration\" of its economy and infrastructure. Already, however, there are reports of Iran firing missiles at US allies in the region, including the United Arab Emirates and Saudi Arabia.",
+        "vi": "Trump also warned Iran that if they responded to the attacks by targeting regional energy facilities, he would order the \"obliteration\" of its economy and infrastructure. Already, however, there are reports of Iran firing missiles at US allies in the region, including the United Arab Emirates and Saudi Arabia."
+      },
+      {
+        "en": "It remains to be seen how substantive Trump's declassified evidence may be, and he is likely to make the case for this major military action at a news conference at Mar-a-Lago on Saturday morning where he will be flanked by his top officials.",
+        "vi": "It remains to be seen how substantive Trump's declassified evidence may be, and he is likely to make the case for this major military action at a news conference at Mar-a-Lago on Saturday morning where he will be flanked by his top officials."
+      },
+      {
+        "en": "It is also unclear just how far the American president is willing to go to use the US military to break a conflict that had been mired in an uneasy deadlock for months. It appears, however, that his appetite for diplomacy had waned.",
+        "vi": "It is also unclear just how far the American president is willing to go to use the US military to break a conflict that had been mired in an uneasy deadlock for months. It appears, however, that his appetite for diplomacy had waned."
+      },
+      {
+        "en": "\"I've negotiated with them,\" he told the New York Times on Friday night. \"I've given them every chance. I'm not really looking for negotiations. We're not looking for a deal.\"",
+        "vi": "\"I've negotiated with them,\" he told the New York Times on Friday night. \"I've given them every chance. I'm not really looking for negotiations. We're not looking for a deal.\""
+      },
+      {
+        "en": "Trump's decision to renew major hostilities, however, comes just two days before Democrats take control of Congress after they won majorities in both the House and Senate in November. That timing may not be a coincidence.",
+        "vi": "Trump's decision to renew major hostilities, however, comes just two days before Democrats take control of Congress after they won majorities in both the House and Senate in November. That timing may not be a coincidence."
+      },
+      {
+        "en": "Just days ago, Trump also ordered a bombing strike on military warehouses in Havana, Cuba. These dramatic moves abroad might be harder for the president to make in the days and months ahead.",
+        "vi": "Just days ago, Trump also ordered a bombing strike on military warehouses in Havana, Cuba. These dramatic moves abroad might be harder for the president to make in the days and months ahead."
+      },
+      {
+        "en": "Democrats are already promising to use Congress's power to aggressively investigate Trump's military actions, and they say they will vote to cut off funding for offensive US military operations against both nations.",
+        "vi": "Democrats are already promising to use Congress's power to aggressively investigate Trump's military actions, and they say they will vote to cut off funding for offensive US military operations against both nations."
+      },
+      {
+        "en": "\"Trump has spent ten months digging America deeper into this disastrous war,\" incoming Senate Majority Leader Chuck Schumer said in a statement. \"The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in.\"",
+        "vi": "\"Trump has spent ten months digging America deeper into this disastrous war,\" incoming Senate Majority Leader Chuck Schumer said in a statement. \"The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in.\""
+      },
+      {
+        "en": "\"House Democrats will advance binding legislation to end the reckless and costly war of choice in Iran,\" Hakeem Jeffries, the incoming House Speaker, said after the strikes were launched on Friday.",
+        "vi": "\"House Democrats will advance binding legislation to end the reckless and costly war of choice in Iran,\" Hakeem Jeffries, the incoming House Speaker, said after the strikes were launched on Friday."
+      },
+      {
+        "en": "Trump is sure to veto any such measures, setting up a high-stakes showdown just days into the new year.",
+        "vi": "Trump is sure to veto any such measures, setting up a high-stakes showdown just days into the new year."
+      },
+      {
+        "en": "That could be just the start of his battle with Congress, potentially shaping the final chapter of his presidency. California Congressman Ro Khanna for example, said he intends to bring impeachment proceedings against Trump for what he says is the illegal use of US military force.",
+        "vi": "That could be just the start of his battle with Congress, potentially shaping the final chapter of his presidency. California Congressman Ro Khanna for example, said he intends to bring impeachment proceedings against Trump for what he says is the illegal use of US military force."
+      },
+      {
+        "en": "Trump may welcome such a political fight, which could help rally conservatives back to his side as past impeachment efforts did. One of his top aides is already lobbing rhetorical barbs at the opposition party.",
+        "vi": "Trump may welcome such a political fight, which could help rally conservatives back to his side as past impeachment efforts did. One of his top aides is already lobbing rhetorical barbs at the opposition party."
+      },
+      {
+        "en": "\"The president just declassified intelligence showing Iran has launched a vast effort to assassinate US public officials,\" White House Chief of Staff Stephen Miller wrote on X. \"The first official response from the Democrat Party is to force a US surrender to the Islamists planning these attacks.\"",
+        "vi": "\"The president just declassified intelligence showing Iran has launched a vast effort to assassinate US public officials,\" White House Chief of Staff Stephen Miller wrote on X. \"The first official response from the Democrat Party is to force a US surrender to the Islamists planning these attacks.\""
+      },
+      {
+        "en": "It is an early sign that the White House is ready and willing to take an aggressive approach with Congress as Democrats try to rein in its actions in Iran.",
+        "vi": "It is an early sign that the White House is ready and willing to take an aggressive approach with Congress as Democrats try to rein in its actions in Iran."
+      },
+      {
+        "en": "Ten months ago, Trump believed he could reshape the Middle East and topple Iran's government with American bombs and missiles directed at the nation's leaders and military facilities.",
+        "vi": "Ten months ago, Trump believed he could reshape the Middle East and topple Iran's government with American bombs and missiles directed at the nation's leaders and military facilities."
+      },
+      {
+        "en": "Now he is counting on more bombs and missiles - directed at new leaders and facilities - to do what the first round of warfare was unable to accomplish.",
+        "vi": "Now he is counting on more bombs and missiles - directed at new leaders and facilities - to do what the first round of warfare was unable to accomplish."
+      },
+      {
+        "en": "Trump has two years until his presidency comes to an end. He will never again stand before voters, so any further electoral risks will be borne by his fellow Republicans. It is his legacy – and history's judgement on his decision to go to war with Iran – that is clearly on his mind with Friday's actions.",
+        "vi": "Trump has two years until his presidency comes to an end. He will never again stand before voters, so any further electoral risks will be borne by his fellow Republicans. It is his legacy – and history's judgement on his decision to go to war with Iran – that is clearly on his mind with Friday's actions."
+      },
+      {
+        "en": "Democrats, who have roundly condemned the Iran War and Trump's latest moves, already have made up theirs.",
+        "vi": "Democrats, who have roundly condemned the Iran War and Trump's latest moves, already have made up theirs."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2027-01-02",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
+    "titleEn": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+    "titleVi": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+    "summaryVi": "Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding....",
+    "paragraphs": [
+      {
+        "en": "Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding.",
+        "vi": "Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2027-01-02",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss",
+    "titleEn": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
+    "titleVi": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
+    "summaryVi": "Sales made his last appearance for Sundowns in their 2-0 defeat by PSG last month at the Intercontinental Cup in Qatar....",
+    "paragraphs": [
+      {
+        "en": "Sales made his last appearance for Sundowns in their 2-0 defeat by PSG last month at the Intercontinental Cup in Qatar.",
+        "vi": "Sales made his last appearance for Sundowns in their 2-0 defeat by PSG last month at the Intercontinental Cup in Qatar."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-kesendgamehtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "economy",
+      "politics"
+    ],
+    "date": "2027-01-02",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html",
+    "titleEn": "Massive Strikes in Iran and Trump’s Unclear End Game",
+    "titleVi": "Massive Strikes in Iran and Trump’s Unclear End Game",
+    "summaryVi": "* U.S. * Politics * New York * California * Education * Health * Obituaries * Science * Climate * Weather * Sports * Business * Tech * The Upshot * The Magazine...",
+    "paragraphs": [
+      {
+        "en": "* U.S. * Politics * New York * California * Education * Health * Obituaries * Science * Climate * Weather * Sports * Business * Tech * The Upshot * The Magazine",
+        "vi": "* U.S. * Politics * New York * California * Education * Health * Obituaries * Science * Climate * Weather * Sports * Business * Tech * The Upshot * The Magazine"
+      },
+      {
+        "en": "* Donald Trump * Supreme Court * Congress * Immigration * Abortion * Latest Polls",
+        "vi": "* Donald Trump * Supreme Court * Congress * Immigration * Abortion * Latest Polls"
+      },
+      {
+        "en": "* The Morning Make sense of the day’s news and ideas. * The Evening Catch up on big news, and wind down to end your day.",
+        "vi": "* The Morning Make sense of the day’s news and ideas. * The Evening Catch up on big news, and wind down to end your day."
+      },
+      {
+        "en": "* World * Africa * Americas * Asia * Australia * Canada * Europe * Middle East * Science * Climate * Weather * Health * Obituaries",
+        "vi": "* World * Africa * Americas * Asia * Australia * Canada * Europe * Middle East * Science * Climate * Weather * Health * Obituaries"
+      },
+      {
+        "en": "* Middle East Crisis * Russia-Ukraine War * China International Relations * The Global Profile * Leer en Español",
+        "vi": "* Middle East Crisis * Russia-Ukraine War * China International Relations * The Global Profile * Leer en Español"
+      },
+      {
+        "en": "* The World A guide to understanding the news, made for readers around the globe.",
+        "vi": "* The World A guide to understanding the news, made for readers around the globe."
+      },
+      {
+        "en": "* Your Places: Global Update The latest news for any part of the world you select. * Canada Letter Backstories and analysis from our Canadian correspondents.",
+        "vi": "* Your Places: Global Update The latest news for any part of the world you select. * Canada Letter Backstories and analysis from our Canadian correspondents."
+      },
+      {
+        "en": "* Business * Tech * Economy * Media * Finance and Markets * DealBook * Personal Tech * Energy Transition * Your Money",
+        "vi": "* Business * Tech * Economy * Media * Finance and Markets * DealBook * Personal Tech * Energy Transition * Your Money"
+      },
+      {
+        "en": "* DealBook The most crucial business and policy news you need to know. * On Tech Our best tech reporting from the week.",
+        "vi": "* DealBook The most crucial business and policy news you need to know. * On Tech Our best tech reporting from the week."
+      },
+      {
+        "en": "* Hard Fork Our tech journalists help you make sense of the rapidly changing tech world.",
+        "vi": "* Hard Fork Our tech journalists help you make sense of the rapidly changing tech world."
+      },
+      {
+        "en": "* Today's Arts * Book Review * Best Sellers * Dance * Movies * Music * Television * Theater * Pop Culture * T Magazine * Visual Arts",
+        "vi": "* Today's Arts * Book Review * Best Sellers * Dance * Movies * Music * Television * Theater * Pop Culture * T Magazine * Visual Arts"
+      },
+      {
+        "en": "* 100 Best Movies of the 21st Century * Critic’s Picks * What to Read * What to Watch * What to Listen To * 5 Minutes to Make You Love Music",
+        "vi": "* 100 Best Movies of the 21st Century * Critic’s Picks * What to Read * What to Watch * What to Listen To * 5 Minutes to Make You Love Music"
+      },
+      {
+        "en": "* Books Reviews, news and features to help you find your next read. * Watching Streaming TV and movie recommendations.",
+        "vi": "* Books Reviews, news and features to help you find your next read. * Watching Streaming TV and movie recommendations."
+      },
+      {
+        "en": "* Book Review The podcast that takes you inside the literary world. * Popcast Pop music news, new songs and albums, and artists of note.",
+        "vi": "* Book Review The podcast that takes you inside the literary world. * Popcast Pop music news, new songs and albums, and artists of note."
+      },
+      {
+        "en": "* All Lifestyle * Well * Travel * Style * Real Estate * Food * Love * Your Money * Personal Tech * T Magazine",
+        "vi": "* All Lifestyle * Well * Travel * Style * Real Estate * Food * Love * Your Money * Personal Tech * T Magazine"
+      },
+      {
+        "en": "* 36 Hours * Ask Well * The Hunt * Modern Love * Where to Eat * Vows * Social Q’s * The Ethicist * Ask the Therapist",
+        "vi": "* 36 Hours * Ask Well * The Hunt * Modern Love * Where to Eat * Vows * Social Q’s * The Ethicist * Ask the Therapist"
+      },
+      {
+        "en": "* The Weekender Unwind with stories about culture and the way we live. * Well Essential news and guidance to live your healthiest life.",
+        "vi": "* The Weekender Unwind with stories about culture and the way we live. * Well Essential news and guidance to live your healthiest life."
+      },
+      {
+        "en": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens",
+        "vi": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens"
+      },
+      {
+        "en": "* Interesting Times Mapping the new world order through interviews and conversations. * The Opinions You've heard the news, here's what to make of it. * The Ezra Klein Show Discussions of ideas that matter, plus book recommendations.",
+        "vi": "* Interesting Times Mapping the new world order through interviews and conversations. * The Opinions You've heard the news, here's what to make of it. * The Ezra Klein Show Discussions of ideas that matter, plus book recommendations."
+      },
+      {
+        "en": "* Today's Videos * U.S. * Politics * Immigration * NY Region * Science * Business * Culture * Books * Wellness * World * Africa * Americas * Asia * South Asia * Donald Trump * Middle East Crisis * Russia-Ukraine Crisis * Visual Investigations * Opinion Video",
+        "vi": "* Today's Videos * U.S. * Politics * Immigration * NY Region * Science * Business * Culture * Books * Wellness * World * Africa * Americas * Asia * South Asia * Donald Trump * Middle East Crisis * Russia-Ukraine Crisis * Visual Investigations * Opinion Video"
+      },
+      {
+        "en": "* The Headlines * The Daily * Hard Fork * The Ezra Klein Show * The Opinions * Serial Productions * The Book Review Podcast * Modern Love * Popcast * Cannonball * The Interview * The Wirecutter Show * Pablo Torre Finds Out",
+        "vi": "* The Headlines * The Daily * Hard Fork * The Ezra Klein Show * The Opinions * Serial Productions * The Book Review Podcast * Modern Love * Popcast * Cannonball * The Interview * The Wirecutter Show * Pablo Torre Finds Out"
+      },
+      {
+        "en": "* The Interview Conversations with the world’s most fascinating people. * The Headlines Your morning listen. Top stories, in 10 minutes. * The Last 12 Weeks A five-part series … on a deadline.",
+        "vi": "* The Interview Conversations with the world’s most fascinating people. * The Headlines Your morning listen. Top stories, in 10 minutes. * The Last 12 Weeks A five-part series … on a deadline."
+      },
+      {
+        "en": "* Shows Your guide to the best New York Times shows this week. * Serial Be the first to know about our new shows.",
+        "vi": "* Shows Your guide to the best New York Times shows this week. * Serial Be the first to know about our new shows."
+      },
+      {
+        "en": "Word games, logic puzzles and crosswords, including an extensive archive. Go to Games",
+        "vi": "Word games, logic puzzles and crosswords, including an extensive archive. Go to Games"
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-sstrikeshavana",
     "source": "NPR News",
     "sourceKey": "npr",
