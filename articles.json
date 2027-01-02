@@ -1,5 +1,261 @@
 [
   {
+    "id": "bot-npr-usefdashortage",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2027-01-02",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage",
+    "titleEn": "The FDA says estrogen patches are available. Women hunting for them beg to differ",
+    "titleVi": "FDA cho biết có sẵn các miếng dán estrogen. Phụ nữ săn lùng họ cầu xin sự khác biệt",
+    "summaryVi": "Một người phụ nữ giữ nguồn cung cấp miếng dán estrogen. Trong nhiều tháng, phụ nữ đã gặp khó khăn trong việc kê đơn thuốc điều trị bằng liệu pháp hormone cho cá...",
+    "paragraphs": [
+      {
+        "en": "A woman holds her supply of estrogen patches. For months, women have been having trouble filling their prescriptions for the hormone therapy treatment for symptoms of menopause. Suzanne Kreiter/Boston Globe via Getty Imageshide caption",
+        "vi": "Một người phụ nữ giữ nguồn cung cấp miếng dán estrogen. Trong nhiều tháng, phụ nữ đã gặp khó khăn trong việc kê đơn thuốc điều trị bằng liệu pháp hormone cho các triệu chứng mãn kinh. Suzanne Kreiter/Boston Globe qua Getty Imageshide chú thích"
+      },
+      {
+        "en": "Alexis de la Rosa, 54, a counselor in Bethesda, Md., who helps women through midlife transitions, experiences night sweats, trouble sleeping, joint pain, brain fog, and mood swings. She blames menopause.",
+        "vi": "Alexis de la Rosa, 54 tuổi, cố vấn ở Bethesda, Md., người giúp phụ nữ vượt qua giai đoạn chuyển tiếp ở tuổi trung niên, trải qua tình trạng đổ mồ hôi ban đêm, khó ngủ, đau khớp, sương mù não và thay đổi tâm trạng. Cô đổ lỗi cho thời kỳ mãn kinh."
+      },
+      {
+        "en": "Earlier this year, de la Rosa struggled to find the estrogen patches her nurse practitioner prescribes to treat her symptoms.",
+        "vi": "Đầu năm nay, de la Rosa đã phải vật lộn để tìm ra miếng dán estrogen mà y tá của cô kê đơn để điều trị các triệu chứng của cô."
+      },
+      {
+        "en": "\"Sometimes you'll call a pharmacy, and they'll say, 'Oh, we have a few,' but by the time you get through to your provider to write the prescription and send it to another place, and you call the pharmacy, they're like, 'Oh no, we're out,'\" said de la Rosa, who is a member of the Menopause Society, a nonprofit for healthcare professionals who treat women during this stage of life.",
+        "vi": "De la Rosa, thành viên của Hiệp hội Mãn kinh, một tổ chức phi lợi nhuận dành cho các chuyên gia chăm sóc sức khỏe điều trị cho phụ nữ trong giai đoạn này của cuộc đời, cho biết: \"Đôi khi bạn gọi đến hiệu thuốc và họ sẽ nói: 'Ồ, chúng tôi có một ít'."
+      },
+      {
+        "en": "Switching from her usual pharmacy to her insurance-based, mail-order pharmacy has helped, but she says she still sometimes gets \"bounced around\" customer service while attempting to confirm that her prescription can actually be filled. \"It takes a lot of energy and time,\" she said.",
+        "vi": "Việc chuyển từ hiệu thuốc thông thường sang hiệu thuốc đặt hàng qua đường bưu điện dựa trên bảo hiểm đã giúp ích, nhưng cô ấy nói rằng đôi khi cô ấy vẫn gặp phải dịch vụ khách hàng \"bị trả lại\" trong khi cố gắng xác nhận rằng đơn thuốc của cô ấy thực sự có thể được mua. Cô nói: “Việc này tốn rất nhiều năng lượng và thời gian."
+      },
+      {
+        "en": "So far, de la Rosa has not resorted to rationing patches. She does, however, on occasion receive messages from desperate friends asking, \"Do you have any extras?\"",
+        "vi": "Cho đến nay, de la Rosa vẫn chưa sử dụng đến các miếng vá khẩu phần. Tuy nhiên, đôi khi cô ấy nhận được tin nhắn từ những người bạn đang tuyệt vọng hỏi: \"Bạn có bất kỳ tính năng bổ sung nào không?\""
+      },
+      {
+        "en": "Rachelle Kuramoto, an entrepreneur and co-founder of a menopause education startup, Selfority, is in her 50s. She's used estrogen patches and progesterone pills to treat menopause-related insomnia and brain fog for a few years. When her hormones go haywire, she stops sleeping, gets grouchy and can't think clearly, she said.",
+        "vi": "Rachelle Kuramoto, một doanh nhân và đồng sáng lập của công ty khởi nghiệp về giáo dục mãn kinh, Selfority, đang ở độ tuổi 50. Cô ấy đã sử dụng miếng dán estrogen và thuốc progesterone để điều trị chứng mất ngủ và sương mù não liên quan đến mãn kinh trong vài năm. Cô cho biết, khi hormone của cô bị rối loạn, cô sẽ ngừng ngủ, cáu kỉnh và không thể suy nghĩ rõ ràng."
+      },
+      {
+        "en": "She and her husband jokingly call her patch \"the magic sticker.\" \"Because when I have it, all is working pretty well, and when I don't, it's not.\"",
+        "vi": "Vợ chồng cô gọi đùa miếng dán của cô là \"nhãn dán ma thuật\". \"Bởi vì khi tôi có nó, tất cả đều hoạt động khá tốt, còn khi tôi không có thì không.\""
+      },
+      {
+        "en": "A few months ago, after moving from Atlanta to New York City, Kuramoto found neither her old Atlanta pharmacy nor her new one in New York could fill her prescription. From hundreds of miles away, she phoned pharmacies in Atlanta in search of patches for hours, after deciding Manhattan was a lost cause. She finally found one pharmacy with one estrogen patch at a different dose than her normal prescription. \"I took what I could get,\" she said.",
+        "vi": "Vài tháng trước, sau khi chuyển từ Atlanta đến Thành phố New York, Kuramoto nhận thấy cả hiệu thuốc cũ ở Atlanta lẫn hiệu thuốc mới ở New York đều không thể mua thuốc theo toa của cô. Từ cách xa hàng trăm dặm, cô gọi điện đến các hiệu thuốc ở Atlanta trong nhiều giờ để tìm kiếm các miếng vá sau khi quyết định rằng Manhattan đã thất bại. Cuối cùng, cô đã tìm được một hiệu thuốc có miếng dán estrogen với liều lượng khác với liều lượng kê đơn thông thường của cô. “Tôi đã lấy những gì tôi có thể lấy,” cô nói."
+      },
+      {
+        "en": "Kuramoto asked her son, who lives in Atlanta, to pick up the prescription and hold it for her until her next visit. (She returns frequently.)",
+        "vi": "Kuramoto đã nhờ con trai cô, sống ở Atlanta, lấy đơn thuốc và giữ nó cho cô cho đến lần khám tiếp theo. (Cô ấy trở lại thường xuyên.)"
+      },
+      {
+        "en": "The Food and Drug Administration's website has a form patients can complete to report prescription shortages, de la Rosa said. \"I did that, and the next day, or a few days later, I got this response saying, 'No, there's no shortage,'\" she said. It linked to a fact sheetacknowledging the difficulties some patients are having getting the patches, but also reporting that the patches are still available.",
+        "vi": "De la Rosa cho biết trang web của Cục Quản lý Thực phẩm và Dược phẩm có một biểu mẫu mà bệnh nhân có thể điền vào để báo cáo tình trạng thiếu thuốc theo toa. Cô nói: “Tôi đã làm điều đó và ngày hôm sau hoặc vài ngày sau, tôi nhận được phản hồi rằng ‘Không, không thiếu. Nó liên kết với một tờ thông tin thừa nhận những khó khăn mà một số bệnh nhân đang gặp phải khi nhận được các bản vá, nhưng cũng báo cáo rằng các bản vá vẫn có sẵn."
+      },
+      {
+        "en": "\"I was like, 'What?'\" de la Rosa said. \"It almost feels like a little bit of gaslighting.\"",
+        "vi": "“Tôi đã nói, 'Cái gì?'\" de la Rosa nói. \"Nó gần giống như một chút ánh sáng gas.\""
+      },
+      {
+        "en": "\"What women are experiencing is real,\" said Liza Claus, PharmD, an associate professor at the University of Colorado and a clinical pharmacy specialist.",
+        "vi": "Liza Claus, PharmD, phó giáo sư tại Đại học Colorado và là chuyên gia dược lâm sàng cho biết: “Những gì phụ nữ đang trải qua là có thật”."
+      },
+      {
+        "en": "Claus monitors the available stock of patch supplies at affiliated health systems each week.",
+        "vi": "Claus giám sát nguồn cung cấp miếng vá sẵn có tại các hệ thống y tế liên kết mỗi tuần."
+      },
+      {
+        "en": "They're \"very intermittent,\" she said. Things have improved. At the beginning of 2026, she saw zero boxes everywhere. She now sees a handful, Claus said, but these boxes are often already claimed.",
+        "vi": "Họ \"rất không liên tục\", cô nói. Mọi thứ đã được cải thiện. Vào đầu năm 2026, cô thấy không có chiếc hộp nào ở khắp mọi nơi. Claus nói, bây giờ cô ấy nhìn thấy một số ít, nhưng những hộp này thường đã có người nhận."
+      },
+      {
+        "en": "The volume of patches dispensed monthly quadrupled from 2023 to 2026, according to a recent study published in JAMA.",
+        "vi": "Theo một nghiên cứu gần đây được công bố trên JAMA, số lượng miếng vá được phân phối hàng tháng đã tăng gấp bốn lần từ năm 2023 đến năm 2026."
+      },
+      {
+        "en": "While the FDA has not officially declared a shortage, the American Society of Health-System Pharmacists first reported estradiol shortages on Jan. 30. ASHSP is a professional organization representing 65,000 pharmacy professionals in the U.S. Its website lists 24 different estrogen patches on a \"drug shortage bulletin.\" Access issues more recently have spilled over into vaginal creams and estrogen injections, as people who are having trouble getting patches switch to other forms of estrogen.",
+        "vi": "Trong khi FDA chưa chính thức tuyên bố tình trạng thiếu hụt, Hiệp hội Dược sĩ Hệ thống Y tế Hoa Kỳ lần đầu tiên báo cáo tình trạng thiếu estradiol vào ngày 30 tháng 1. ASHSP là một tổ chức chuyên nghiệp đại diện cho 65.000 chuyên gia dược phẩm ở Hoa Kỳ. Trang web của tổ chức này liệt kê 24 miếng dán estrogen khác nhau trên một \"bản tin thiếu thuốc\". Các vấn đề về tiếp cận gần đây đã lan sang các loại kem bôi âm đạo và thuốc tiêm estrogen, khi những người gặp khó khăn trong việc dùng miếng dán sẽ chuyển sang các dạng estrogen khác."
+      },
+      {
+        "en": "Estradiol products are currently the most frequently reported drug shortages to ASHP, which receives about a dozen reports each day from clinicians, patients and caregivers, said Michael Ganio, PharmD, M.S., senior director of pharmacy practice and quality for ASHP.",
+        "vi": "Michael Ganio, PharmD, M.S., giám đốc cấp cao về thực hành và chất lượng dược phẩm của ASHP, cho biết các sản phẩm Estradiol hiện là loại thuốc bị thiếu hụt thường xuyên nhất đối với ASHP, nơi nhận được khoảng chục báo cáo mỗi ngày từ các bác sĩ lâm sàng, bệnh nhân và người chăm sóc."
+      },
+      {
+        "en": "Asked about the clash between ASHP and FDA's definition of a shortage, Erin R. Fox, PharmD, MHA, BCPS, associate chief pharmacy officer for the University of Utah Health, in Salt Lake City, explained that the university (which maintains ASHP's shortage lists) contacts suppliers to see if they have products available to order. When a company has no product to ship, or orders are limited, ASHP qualifies that as a shortage, Fox said.",
+        "vi": "Khi được hỏi về sự xung đột giữa ASHP và định nghĩa về tình trạng thiếu hụt của FDA, Erin R. Fox, PharmD, MHA, BCPS, phó giám đốc dược của Đại học Y tế Utah, ở Thành phố Salt Lake, giải thích rằng trường đại học (nơi duy trì danh sách thiếu hụt của ASHP) liên hệ với các nhà cung cấp để xem liệu họ có sẵn sản phẩm để đặt hàng hay không. Fox cho biết, khi một công ty không có sản phẩm để vận chuyển hoặc số lượng đơn đặt hàng bị hạn chế, ASHP coi đó là sự thiếu hụt."
+      },
+      {
+        "en": "Meanwhile, the FDA, as Ganio explained, bases its shortages on mandated reports of supply disruptions from manufacturers. However, demand-driven shortages rarely involve disruptions in production, Ganio explained.",
+        "vi": "Trong khi đó, FDA, như Ganio giải thích, dựa trên các báo cáo bắt buộc về sự gián đoạn nguồn cung từ các nhà sản xuất. Tuy nhiên, sự thiếu hụt do nhu cầu hiếm khi liên quan đến sự gián đoạn trong sản xuất, Ganio giải thích."
+      },
+      {
+        "en": "As Fox pointed out, when companies have strong sales, \"from their perspective it's not a shortage.\"",
+        "vi": "Như Fox đã chỉ ra, khi các công ty có doanh số bán hàng mạnh, “theo quan điểm của họ thì đó không phải là thiếu hụt”."
+      },
+      {
+        "en": "In November 2025, the FDA lifted the \"black box warning\" on hormone therapy, which flagged that estrogen could increase women's risk of endometrial cancer, cardiovascular problems, dementia and breast cancer, Ganio said.",
+        "vi": "Ganio cho biết vào tháng 11 năm 2025, FDA đã dỡ bỏ \"cảnh báo hộp đen\" về liệu pháp hormone, trong đó cảnh báo rằng estrogen có thể làm tăng nguy cơ ung thư nội mạc tử cung, các vấn đề về tim mạch, chứng mất trí nhớ và ung thư vú ở phụ nữ."
+      },
+      {
+        "en": "The warning was based on the results of the Women's Health Initiative study — trials that were completed in the early 1990s and 2000s, explained Dr. Leslie Cho, director of the Women's Cardiovascular Center at the Cleveland Clinic.",
+        "vi": "Tiến sĩ Leslie Cho, giám đốc Trung tâm Tim mạch Phụ nữ tại Phòng khám Cleveland, giải thích: Cảnh báo này dựa trên kết quả của nghiên cứu Sáng kiến ​​Sức khỏe Phụ nữ - các thử nghiệm đã được hoàn thành vào đầu những năm 1990 và 2000."
+      },
+      {
+        "en": "That study showed postmenopausal women in their mid-60s on oral estrogen and progesterone had more heart attacks and strokes. After that, hormone therapy quickly fell out of favor.",
+        "vi": "Nghiên cứu đó cho thấy phụ nữ sau mãn kinh ở độ tuổi giữa 60 dùng estrogen và progesterone đường uống bị đau tim và đột quỵ nhiều hơn. Sau đó, liệu pháp hormone nhanh chóng không còn được ưa chuộng."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-tchshortagefaq",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2027-01-02",
+    "readTime": "9 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq",
+    "titleEn": "What to do if you're having trouble getting your estrogen patch",
+    "titleVi": "Phải làm gì nếu bạn gặp khó khăn khi nhận miếng dán estrogen",
+    "summaryVi": "Phụ nữ đã nhờ bạn bè chia sẻ nguồn cung cấp miếng dán estrogen theo toa của họ. Các loại thuốc gốc đang có nhu cầu cao để điều trị các triệu chứng mãn kinh. Suz...",
+    "paragraphs": [
+      {
+        "en": "Women have been asking friends to share their supplies of prescription estrogen patches. The generic drugs are in high demand to treat menopause symptoms. Suzanne Kreiter/Boston Globe via Getty Imageshide caption",
+        "vi": "Phụ nữ đã nhờ bạn bè chia sẻ nguồn cung cấp miếng dán estrogen theo toa của họ. Các loại thuốc gốc đang có nhu cầu cao để điều trị các triệu chứng mãn kinh. Suzanne Kreiter/Boston Globe qua Getty Imageshide chú thích"
+      },
+      {
+        "en": "Though the Food and Drug Administration has not declared an official shortage of estrogen patches, pharmacists and women around the country report trouble filling prescriptions.",
+        "vi": "Mặc dù Cục Quản lý Thực phẩm và Dược phẩm chưa tuyên bố chính thức về tình trạng thiếu miếng dán estrogen nhưng các dược sĩ và phụ nữ trên khắp đất nước cho biết họ gặp khó khăn khi kê đơn thuốc."
+      },
+      {
+        "en": "Here are answers to three questions you may have if you need the treatment.",
+        "vi": "Dưới đây là câu trả lời cho ba câu hỏi bạn có thể có nếu cần điều trị."
+      },
+      {
+        "en": "Pharmacist Liza Claus at the University of Colorado recommends that women call their pharmacy to see what products are available. Switching from a weekly to a twice-a-week patch, or vice versa, may make sense. Also, you can discuss a short-term switch to an oral tablet with your doctor.",
+        "vi": "Dược sĩ Liza Claus tại Đại học Colorado khuyến cáo phụ nữ nên gọi đến hiệu thuốc để xem có những sản phẩm nào. Việc chuyển từ bản vá hàng tuần sang bản vá hai lần một tuần hoặc ngược lại có thể hợp lý. Ngoài ra, bạn có thể thảo luận về việc chuyển đổi ngắn hạn sang dùng thuốc uống với bác sĩ."
+      },
+      {
+        "en": "Dr. Monica Christmas, an OB-GYN with The Menopause Society, says that _most_ women can safely take an oral pill temporarily, however, there are populations for whom transdermal patches will be safer. (Pills can increase a woman's risk of blood clots in comparison to patches.)",
+        "vi": "Tiến sĩ Monica Christmas, bác sĩ sản phụ khoa của Hiệp hội mãn kinh, nói rằng hầu hết phụ nữ có thể tạm thời uống thuốc uống một cách an toàn, tuy nhiên, có một số nhóm người sử dụng miếng dán xuyên da sẽ an toàn hơn. (Thuốc có thể làm tăng nguy cơ đông máu ở phụ nữ so với miếng dán.)"
+      },
+      {
+        "en": "Creams and gels are also a \"reasonable substitution,\" Claus said, while women wait for shortages to correct.",
+        "vi": "Claus cho biết, kem và gel cũng là một “sự thay thế hợp lý”, trong khi phụ nữ chờ đợi tình trạng thiếu hụt để khắc phục."
+      },
+      {
+        "en": "Pharmacist Erin Fox cautioned patients against cutting patches in half as they are designed to release a specific amount of hormone into the skin over a specific time period. Cutting could disrupt that process and women may not get the same results as they had previously.",
+        "vi": "Dược sĩ Erin Fox cảnh báo bệnh nhân không nên cắt đôi miếng dán vì chúng được thiết kế để giải phóng một lượng hormone cụ thể vào da trong một khoảng thời gian cụ thể. Việc cắt bỏ có thể làm gián đoạn quá trình đó và phụ nữ có thể không đạt được kết quả như trước đây."
+      },
+      {
+        "en": "NPR reached out to all six estrogen patch manufacturers about efforts to address shortages. Only three responded.",
+        "vi": "NPR đã liên hệ với tất cả sáu nhà sản xuất miếng dán estrogen về nỗ lực giải quyết tình trạng thiếu hụt. Chỉ có ba người trả lời."
+      },
+      {
+        "en": "Generic drugmaker Sandozplans to provide estrogen patches for 300,000 additional women in the U.S. in 2027, according to a spokesperson.",
+        "vi": "Theo một phát ngôn viên, nhà sản xuất thuốc generic Sandoz có kế hoạch cung cấp miếng dán estrogen cho thêm 300.000 phụ nữ ở Mỹ vào năm 2027."
+      },
+      {
+        "en": "Viatris, another pharmaceutical company, added another manufacturing shift at a Vermont site, achieving \"24/7\" production, according to its spokesperson.",
+        "vi": "Theo người phát ngôn của công ty, Viatris, một công ty dược phẩm khác, đã bổ sung thêm một ca sản xuất khác tại một địa điểm ở Vermont, đạt được sản lượng \"24/7\"."
+      },
+      {
+        "en": "A spokesperson for drugmaker Bayersaid the company \"does not have any reported supply shortages\" but is ramping up production to help support growing demand. Bayer also said that the American Society of Health-System Pharmacists' website referenced \"earlier statements\" regarding periodic supply disruptions.",
+        "vi": "Người phát ngôn của nhà sản xuất thuốc Bayers cho biết công ty \"không có bất kỳ báo cáo nào về tình trạng thiếu nguồn cung\" nhưng đang tăng cường sản xuất để hỗ trợ nhu cầu ngày càng tăng. Bayer cũng cho biết trang web của Hiệp hội Dược sĩ Hệ thống Y tế Hoa Kỳ đã tham chiếu đến “các tuyên bố trước đó” về sự gián đoạn nguồn cung định kỳ."
+      },
+      {
+        "en": "In October, the FDA approved a generic version of a combination patch that Bayer sells under the brand-name Climara Pro. Drugmaker Zydus will manufacture the new generic patch.",
+        "vi": "Vào tháng 10, FDA đã phê duyệt phiên bản chung của miếng dán kết hợp mà Bayer bán dưới tên thương hiệu Climara Pro. Nhà sản xuất dược phẩm Zydus sẽ sản xuất miếng dán chung mới."
+      },
+      {
+        "en": "Zydus did not respond to a request for comment, regarding how soon its new patches will be available in pharmacies.",
+        "vi": "Zydus đã không trả lời yêu cầu bình luận về thời gian các bản vá mới của nó sẽ có mặt tại các hiệu thuốc."
+      },
+      {
+        "en": "None of the drugmakers responded to questions regarding a timeline for shortages ending.",
+        "vi": "Không ai trong số các nhà sản xuất thuốc trả lời các câu hỏi liên quan đến mốc thời gian chấm dứt tình trạng thiếu hụt."
+      },
+      {
+        "en": "Most professional organizations' guidelines recommend that clinicians reassess patients' risk factors \"at least annually\" to determine whether it's appropriate to continue treatment, Christmas noted.",
+        "vi": "Hầu hết các hướng dẫn của các tổ chức chuyên môn đều khuyến nghị các bác sĩ lâm sàng đánh giá lại các yếu tố nguy cơ của bệnh nhân \"ít nhất là hàng năm\" để xác định xem liệu việc tiếp tục điều trị có phù hợp hay không, Christmas lưu ý."
+      },
+      {
+        "en": "There's no \"hard, fast rule\" that women must cut off treatment at five years. However, the risk of cardiac problems and cognitive decline increases for individuals using systemic hormone therapy over age 60, or more than 10 years from the onset of menopause.",
+        "vi": "Không có \"quy tắc cứng rắn\" nào bắt buộc phụ nữ phải ngừng điều trị sau 5 năm. Tuy nhiên, nguy cơ mắc các vấn đề về tim và suy giảm nhận thức sẽ tăng lên đối với những người sử dụng liệu pháp hormone toàn thân trên 60 tuổi hoặc hơn 10 năm kể từ khi bắt đầu mãn kinh."
+      },
+      {
+        "en": "\"If you're 60 in two years but you didn't go through menopause until 58, no one's going to stop \\[therapy\\] at 60,\" she clarified.",
+        "vi": "Cô nói rõ: \"Nếu bạn 60 tuổi trong hai năm nhưng bạn không trải qua thời kỳ mãn kinh cho đến năm 58, thì không ai sẽ ngừng \\[trị liệu\\] ở tuổi 60\"."
+      },
+      {
+        "en": "Vaginal estrogen treatments, which do not enter the bloodstream beyond trace amounts, can be used indefinitely, though women should discuss their regimen and symptoms regularly with their doctors.",
+        "vi": "Các phương pháp điều trị bằng estrogen qua âm đạo, không đi vào máu vượt quá lượng vết, có thể được sử dụng vô thời hạn, tuy nhiên phụ nữ nên thường xuyên thảo luận về chế độ điều trị và các triệu chứng của mình với bác sĩ."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2027-01-02",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
+    "titleEn": "As US, Israel resume strikes on Iran, what happens next?",
+    "titleVi": "Khi Mỹ, Israel tiếp tục tấn công Iran, điều gì sẽ xảy ra tiếp theo?",
+    "summaryVi": "Trump nói rằng các cuộc tấn công 'sẽ không kết thúc trong thời gian dài', trong khi Tehran cảnh báo Washington, Israel phải đối mặt với các cuộc tấn công chưa t...",
+    "paragraphs": [
+      {
+        "en": "Trump says attacks are 'not over by a long shot', while Tehran warns Washington, Israel to face unprecedented strikes.",
+        "vi": "Trump nói rằng các cuộc tấn công 'sẽ không kết thúc trong thời gian dài', trong khi Tehran cảnh báo Washington, Israel phải đối mặt với các cuộc tấn công chưa từng có."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2027-01-02",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
+    "titleEn": "Colombia’s president says strike on drug trafficking group kills 31",
+    "titleVi": "Tổng thống Colombia cho biết cuộc tấn công vào nhóm buôn bán ma túy giết chết 31 người",
+    "summaryVi": "Tổng thống Abelardo De la Espriella cho biết một nhóm buôn bán ma túy ở khu vực phía bắc La Guajira đã bị nhắm mục tiêu....",
+    "paragraphs": [
+      {
+        "en": "President Abelardo De la Espriella says a drug trafficking group in the northern La Guajira department was targeted.",
+        "vi": "Tổng thống Abelardo De la Espriella cho biết một nhóm buôn bán ma túy ở khu vực phía bắc La Guajira đã bị nhắm mục tiêu."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-aljazeera-afficsourcerss",
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
