@@ -1,5 +1,346 @@
 [
   {
+    "id": "bot-npr-sstrikeshavana",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2027-01-02",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+    "titleEn": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+    "titleVi": "Cuba cho thấy thiệt hại do cuộc tấn công khi tình báo Mỹ đưa ra đánh giá thận trọng",
+    "summaryVi": "Một biểu ngữ có nội dung \"Cấm truy cập tội phạm\" treo bên ngoài một tòa nhà quân sự Cuba bị hư hại trong các cuộc đình công của Hoa Kỳ hôm thứ Hai, được đưa cho...",
+    "paragraphs": [
+      {
+        "en": "A banner reading \"Criminal access prohibited\" hangs outside a Cuban military building damaged in Monday's U.S. strikes, shown to journalists Friday. Eliana Aponte Tobar for NPRhide caption",
+        "vi": "Một biểu ngữ có nội dung \"Cấm truy cập tội phạm\" treo bên ngoài một tòa nhà quân sự Cuba bị hư hại trong các cuộc đình công của Hoa Kỳ hôm thứ Hai, được đưa cho các nhà báo hôm thứ Sáu. Eliana Aponte Tobar cho NPRhide chú thích"
+      },
+      {
+        "en": "Cuban authorities led journalists through military installations in Havana on Friday, showing damage from U.S. attacks on Monday.",
+        "vi": "Chính quyền Cuba đã dẫn các nhà báo đi qua các cơ sở quân sự ở Havana hôm thứ Sáu, cho thấy thiệt hại do các cuộc tấn công của Mỹ hôm thứ Hai."
+      },
+      {
+        "en": "Although the structure remains largely standing, the Granma military industrial enterprise facility is surrounded by shattered windows and pockmarked walls. Tangled metal, rubble, appliances, boxes and other materials are strewn around.",
+        "vi": "Mặc dù cấu trúc phần lớn vẫn đứng vững nhưng cơ sở xí nghiệp công nghiệp quân sự Granma được bao quanh bởi những cửa sổ vỡ vụn và những bức tường đầy vết rỗ. Kim loại rối, gạch vụn, thiết bị, hộp và các vật liệu khác nằm rải rác xung quanh."
+      },
+      {
+        "en": "A member of the Cuban military shows military installations hit by Monday's U.S. strikes in Havana, during a tour for journalists on Friday. Eliana Aponte Tobar for NPRhide caption",
+        "vi": "Một thành viên của quân đội Cuba cho thấy các cơ sở quân sự bị tấn công bởi cuộc tấn công của Mỹ hôm thứ Hai ở Havana, trong chuyến tham quan dành cho các nhà báo hôm thứ Sáu. Eliana Aponte Tobar cho NPRhide chú thích"
+      },
+      {
+        "en": "A drone is on display for journalists on Friday during a Cuban military tour for media of infrastructure that was attacked by the United States on Monday. Eliana Aponte Tobar for NPRhide caption",
+        "vi": "Một máy bay không người lái được trưng bày cho các nhà báo vào thứ Sáu trong chuyến công du quân sự của Cuba dành cho giới truyền thông về cơ sở hạ tầng đã bị Hoa Kỳ tấn công hôm thứ Hai. Eliana Aponte Tobar cho NPRhide chú thích"
+      },
+      {
+        "en": "The head of the complex, Lazaro Hernández Gómez, led the tour. He said the facility produces kitchen utensils and metal doors, but also manufactures drones.",
+        "vi": "Người đứng đầu khu phức hợp, Lazaro Hernández Gómez, dẫn đầu chuyến tham quan. Ông cho biết cơ sở này sản xuất đồ dùng nhà bếp và cửa kim loại, đồng thời sản xuất máy bay không người lái."
+      },
+      {
+        "en": "So far, the facility has produced about 20 to 30 aerial drones and about 50 naval drones, according to Gómez, who described them as small and intended for defensive purposes only.",
+        "vi": "Cho đến nay, cơ sở này đã sản xuất khoảng 20 đến 30 máy bay không người lái và khoảng 50 máy bay không người lái hải quân, theo Gómez, người mô tả chúng là loại nhỏ và chỉ nhằm mục đích phòng thủ."
+      },
+      {
+        "en": "\"As you can see, there is nothing secret here. There is no underground construction. Everything has been done out in the open, with the windows open,\" he said.",
+        "vi": "Ông nói: “Như bạn có thể thấy, không có gì bí mật ở đây cả. Không có công trình ngầm nào cả. Mọi thứ đều được thực hiện một cách công khai, với các cửa sổ đều mở”."
+      },
+      {
+        "en": "Members of the media on Friday visit Cuban military installations hit by U.S. strikes in Havana. Eliana Aponte Tobar for NPRhide caption",
+        "vi": "Các thành viên của giới truyền thông hôm thứ Sáu đến thăm các cơ sở quân sự của Cuba bị Mỹ tấn công ở Havana. Eliana Aponte Tobar cho NPRhide chú thích"
+      },
+      {
+        "en": "The Cuban government's account comes as U.S. intelligence officials have offered their own assessment of the country's drone capabilities.",
+        "vi": "Lời tường thuật của chính phủ Cuba được đưa ra khi các quan chức tình báo Mỹ đưa ra đánh giá riêng của họ về khả năng máy bay không người lái của nước này."
+      },
+      {
+        "en": "In a letter dated Thursdayand made public Friday, Director of National Intelligence Jay Clayton, CIA Director John Ratcliffe, NSA Director Gen. Joshua Rudd and Defense Intelligence Agency Director Lt. Gen. James Adams III outlined what they know about Cuba's drone program.",
+        "vi": "Trong một bức thư đề ngày thứ Năm và công khai hôm thứ Sáu, Giám đốc Tình báo Quốc gia Jay Clayton, Giám đốc CIA John Ratcliffe, Giám đốc NSA, Tướng Joshua Rudd và Giám đốc Cơ quan Tình báo Quốc phòng, Trung tướng James Adams III, đã phác thảo những gì họ biết về chương trình máy bay không người lái của Cuba."
+      },
+      {
+        "en": "A view during a media tour Friday of military installations hit by U.S. strikes in Havana. Eliana Aponte Tobar for NPRhide caption",
+        "vi": "Quang cảnh trong chuyến tham quan truyền thông hôm thứ Sáu về các cơ sở quân sự bị Mỹ tấn công ở Havana. Eliana Aponte Tobar cho NPRhide chú thích"
+      },
+      {
+        "en": "The intelligence chiefs said Cuba has been developing drones since at least 2023 and began \"improving its defenses\" at the start of 2026.",
+        "vi": "Các giám đốc tình báo cho biết Cuba đã phát triển máy bay không người lái ít nhất từ ​​năm 2023 và bắt đầu \"cải thiện khả năng phòng thủ\" vào đầu năm 2026."
+      },
+      {
+        "en": "The wall of a Cuban military building is full of holes that authorities said were from a U.S. attack in Havana. Eliana Aponte Tobar for NPRhide caption",
+        "vi": "Bức tường của một tòa nhà quân sự Cuba đầy những lỗ thủng mà chính quyền cho rằng là do một cuộc tấn công của Mỹ ở Havana. Eliana Aponte Tobar cho NPRhide chú thích"
+      },
+      {
+        "en": "The assessment offers a measured account of Cuba's drone capabilities. It does not describe the country as an imminent threat or identify any active plot to attack the U.S. Instead, it says that if Cuba's government feels threatened, it could rapidly expand its drone program and potentially pose a threat to the United States.",
+        "vi": "Đánh giá này đưa ra một đánh giá đo lường về khả năng máy bay không người lái của Cuba. Nó không mô tả đất nước này là một mối đe dọa sắp xảy ra hoặc xác định bất kỳ âm mưu tấn công Hoa Kỳ nào. Thay vào đó, nó nói rằng nếu chính phủ Cuba cảm thấy bị đe dọa, họ có thể nhanh chóng mở rộng chương trình máy bay không người lái và có khả năng gây ra mối đe dọa cho Hoa Kỳ."
+      },
+      {
+        "en": "The intelligence chiefs do not specify how far the drones could travel. They also assess that while Cuba has its own domestic drone program, it relies heavily on China and possibly Russia for technology and parts.",
+        "vi": "Các quan chức tình báo không nói rõ máy bay không người lái có thể di chuyển bao xa. Họ cũng đánh giá rằng mặc dù Cuba có chương trình máy bay không người lái nội địa nhưng nước này lại phụ thuộc rất nhiều vào Trung Quốc và có thể cả Nga về công nghệ và linh kiện."
+      },
+      {
+        "en": "The letter includes an important caveat: Although intelligence officials believe Cuba began exploring unmanned technology as early as 2019, they acknowledge that \"Cuba is not capable of producing many advanced components\" and that their \"ability to assess the status of Cuba's unmanned systems remains limited.\"",
+        "vi": "Bức thư bao gồm một cảnh báo quan trọng: Mặc dù các quan chức tình báo tin rằng Cuba đã bắt đầu khám phá công nghệ không người lái từ đầu năm 2019, nhưng họ thừa nhận rằng “Cuba không có khả năng sản xuất nhiều linh kiện tiên tiến” và “khả năng đánh giá tình trạng các hệ thống không người lái của Cuba vẫn còn hạn chế”."
+      },
+      {
+        "en": "The differing assessments come as President Trump has defended the U.S. strikes, saying they hit Cuban targets that were building and storing offensive drones that posed a \"direct threat\" to the United States. Cuban officials, however, have insisted that the country's weapons are for defensive use only.",
+        "vi": "Các đánh giá khác nhau được đưa ra khi Tổng thống Trump bảo vệ các cuộc tấn công của Mỹ, nói rằng chúng tấn công các mục tiêu ở Cuba đang chế tạo và cất giữ máy bay không người lái tấn công gây ra \"mối đe dọa trực tiếp\" cho Hoa Kỳ. Tuy nhiên, các quan chức Cuba khẳng định vũ khí của nước này chỉ nhằm mục đích phòng thủ."
+      },
+      {
+        "en": "Cuba severed diplomatic relations with the U.S. and ordered its diplomats to leave after the bombing. But Havana says there is still a possibility for dialogue with Washington.",
+        "vi": "Cuba cắt đứt quan hệ ngoại giao với Mỹ và ra lệnh cho các nhà ngoại giao của nước này rời đi sau vụ đánh bom. Nhưng Havana cho biết vẫn có khả năng đối thoại với Washington."
+      },
+      {
+        "en": "That, too, has become a point of contention between the two countries. President Trump began saying almost immediately after the attack that Cuban leaders were ready to talk. Cuba has flatly denied this.",
+        "vi": "Điều đó cũng trở thành điểm gây tranh cãi giữa hai nước. Tổng thống Trump gần như bắt đầu nói ngay sau vụ tấn công rằng các nhà lãnh đạo Cuba sẵn sàng đàm phán. Cuba đã thẳng thừng phủ nhận điều này."
+      },
+      {
+        "en": "Members of the media record images through broken windows of a Cuban military installation in Havana on Friday, following a U.S. attack. Eliana Aponte Tobar for NPRhide caption",
+        "vi": "Các phương tiện truyền thông ghi lại hình ảnh qua cửa sổ vỡ của cơ sở quân sự Cuba ở Havana hôm thứ Sáu, sau một cuộc tấn công của Mỹ. Eliana Aponte Tobar cho NPRhide chú thích"
+      },
+      {
+        "en": "On Friday, Cuba's Deputy Foreign Minister Carlos Fernández de Cossío told The Associated Press that Havana believes dialogue is the way to resolve problems between the two countries.",
+        "vi": "Hôm thứ Sáu, Thứ trưởng Ngoại giao Cuba Carlos Fernández de Cossío nói với hãng tin AP rằng Havana tin rằng đối thoại là cách giải quyết vấn đề giữa hai nước."
+      },
+      {
+        "en": "\"Of course, there is the possibility of a face-to-face meeting, there's a possibility of a structured, serious and responsible dialogue. But there has to be willingness. There has to be the will of the United States to respect Cuba,\" he said.",
+        "vi": "Ông nói: “Tất nhiên, có khả năng xảy ra một cuộc gặp mặt trực tiếp, có khả năng xảy ra một cuộc đối thoại có tổ chức, nghiêm túc và có trách nhiệm. Nhưng cần phải có sự sẵn lòng. Phải có ý chí của Hoa Kỳ để tôn trọng Cuba”."
+      },
+      {
+        "en": "While the remarks suggest an openness to talks, Cuban officials have long maintained that they are willing to negotiate on a range of issues but will not discuss the country's one-party political system or its leadership — changes the U.S. has sought.",
+        "vi": "Trong khi những nhận xét này cho thấy sự cởi mở trong các cuộc đàm phán, các quan chức Cuba từ lâu vẫn khẳng định rằng họ sẵn sàng đàm phán về một loạt vấn đề nhưng sẽ không thảo luận về hệ thống chính trị độc đảng hoặc sự lãnh đạo của đất nước - những thay đổi mà Mỹ đang tìm kiếm."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2027-01-02",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+    "titleEn": "US and Israel attack Iran again: What we know so far",
+    "titleVi": "Mỹ và Israel lại tấn công Iran: Những gì chúng ta biết cho đến nay",
+    "summaryVi": "Israel được cho là đã cố gắng sát hại nhà lãnh đạo tối cao của Iran khi Tehran phóng tên lửa và các quốc gia vùng Vịnh chuẩn bị tấn công....",
+    "paragraphs": [
+      {
+        "en": "Israel reportedly tried to kill Iran's supreme leader as Tehran fires missiles and Gulf states brace for attacks.",
+        "vi": "Israel được cho là đã cố gắng sát hại nhà lãnh đạo tối cao của Iran khi Tehran phóng tên lửa và các quốc gia vùng Vịnh chuẩn bị tấn công."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2027-01-02",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss",
+    "titleEn": "Eyewitness captures moment US-Israel strike hits Iran",
+    "titleVi": "Nhân chứng ghi lại khoảnh khắc Mỹ-Israel tấn công Iran",
+    "summaryVi": "Đoạn phim nhân chứng từ thành phố Mashhad phía đông bắc Iran ghi lại khoảnh khắc cuộc tấn công của Mỹ-Israel tấn công Iran....",
+    "paragraphs": [
+      {
+        "en": "Eyewitness footage from Iran’s northeastern city of Mashhad captures the moment US-Israeli strike hits Iran.",
+        "vi": "Đoạn phim nhân chứng từ thành phố Mashhad phía đông bắc Iran ghi lại khoảnh khắc cuộc tấn công của Mỹ-Israel tấn công Iran."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-anwarpowerhtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "economy",
+      "politics"
+    ],
+    "date": "2027-01-02",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-war-power.html",
+    "titleEn": "Facing a New Political Order, Trump Shows That He Can Still Set the Agenda",
+    "titleVi": "Đối mặt với trật tự chính trị mới, Trump cho thấy ông vẫn có thể đặt ra chương trình nghị sự",
+    "summaryVi": "* Hoa Kỳ * Chính trị * New York * California * Giáo dục * Y tế * Cáo phó * Khoa học * Khí hậu * Thời tiết * Thể thao * Kinh doanh * Công nghệ * Kết quả cuối cùn...",
+    "paragraphs": [
+      {
+        "en": "* U.S. * Politics * New York * California * Education * Health * Obituaries * Science * Climate * Weather * Sports * Business * Tech * The Upshot * The Magazine",
+        "vi": "* Hoa Kỳ * Chính trị * New York * California * Giáo dục * Y tế * Cáo phó * Khoa học * Khí hậu * Thời tiết * Thể thao * Kinh doanh * Công nghệ * Kết quả cuối cùng * Tạp chí"
+      },
+      {
+        "en": "* Donald Trump * Supreme Court * Congress * Immigration * Abortion * Latest Polls",
+        "vi": "* Donald Trump * Tòa án tối cao * Quốc hội * Nhập cư * Phá thai * Cuộc thăm dò mới nhất"
+      },
+      {
+        "en": "* The Morning Make sense of the day’s news and ideas. * The Evening Catch up on big news, and wind down to end your day.",
+        "vi": "* Buổi sáng Tìm hiểu tin tức và ý tưởng trong ngày. * Buổi tối Cập nhật những tin tức quan trọng và thư giãn để kết thúc một ngày của bạn."
+      },
+      {
+        "en": "* World * Africa * Americas * Asia * Australia * Canada * Europe * Middle East * Science * Climate * Weather * Health * Obituaries",
+        "vi": "* Thế giới * Châu Phi * Châu Mỹ * Châu Á * Úc * Canada * Châu Âu * Trung Đông * Khoa học * Khí hậu * Thời tiết * Sức khỏe * Cáo phó"
+      },
+      {
+        "en": "* Middle East Crisis * Russia-Ukraine War * China International Relations * The Global Profile * Leer en Español",
+        "vi": "* Khủng hoảng Trung Đông * Chiến tranh Nga-Ukraine * Quan hệ quốc tế Trung Quốc * Hồ sơ toàn cầu * Leer en Español"
+      },
+      {
+        "en": "* The World A guide to understanding the news, made for readers around the globe.",
+        "vi": "* Thế giới Hướng dẫn hiểu tin tức, dành cho độc giả trên toàn cầu."
+      },
+      {
+        "en": "* Your Places: Global Update The latest news for any part of the world you select. * Canada Letter Backstories and analysis from our Canadian correspondents.",
+        "vi": "* Địa điểm của bạn: Cập nhật toàn cầu Tin tức mới nhất về bất kỳ nơi nào trên thế giới mà bạn chọn. * Câu chuyện và phân tích về Thư Canada từ các phóng viên Canada của chúng tôi."
+      },
+      {
+        "en": "* Business * Tech * Economy * Media * Finance and Markets * DealBook * Personal Tech * Energy Transition * Your Money",
+        "vi": "* Kinh doanh * Công nghệ * Kinh tế * Truyền thông * Tài chính và Thị trường * Sổ giao dịch * Công nghệ cá nhân * Chuyển đổi năng lượng * Tiền của bạn"
+      },
+      {
+        "en": "* DealBook The most crucial business and policy news you need to know. * On Tech Our best tech reporting from the week.",
+        "vi": "* DealBook Những tin tức chính sách và kinh doanh quan trọng nhất mà bạn cần biết. * Về công nghệ Báo cáo công nghệ tốt nhất của chúng tôi trong tuần."
+      },
+      {
+        "en": "* Hard Fork Our tech journalists help you make sense of the rapidly changing tech world.",
+        "vi": "* Hard Fork Các nhà báo công nghệ của chúng tôi giúp bạn hiểu được thế giới công nghệ đang thay đổi nhanh chóng."
+      },
+      {
+        "en": "* Today's Arts * Book Review * Best Sellers * Dance * Movies * Music * Television * Theater * Pop Culture * T Magazine * Visual Arts",
+        "vi": "* Nghệ thuật ngày nay * Đánh giá sách * Sách bán chạy nhất * Khiêu vũ * Phim * Âm nhạc * Truyền hình * Sân khấu * Văn hóa đại chúng * Tạp chí T * Nghệ thuật tạo hình"
+      },
+      {
+        "en": "* 100 Best Movies of the 21st Century * Critic’s Picks * What to Read * What to Watch * What to Listen To * 5 Minutes to Make You Love Music",
+        "vi": "* 100 Phim Hay Nhất Thế Kỷ 21 * Lựa Chọn Của Nhà Phê Bình * Đọc Gì * Xem Gì * Nghe Gì * 5 Phút Khiến Bạn Yêu Âm Nhạc"
+      },
+      {
+        "en": "* Books Reviews, news and features to help you find your next read. * Watching Streaming TV and movie recommendations.",
+        "vi": "* Đánh giá sách, tin tức và tính năng để giúp bạn tìm lần đọc tiếp theo. * Xem khuyến nghị truyền hình trực tuyến và phim."
+      },
+      {
+        "en": "* Book Review The podcast that takes you inside the literary world. * Popcast Pop music news, new songs and albums, and artists of note.",
+        "vi": "* Đánh giá sách Podcast đưa bạn vào thế giới văn học. * Tin tức nhạc Popcast Popcast, các bài hát và album mới cũng như các nghệ sĩ nổi tiếng."
+      },
+      {
+        "en": "* All Lifestyle * Well * Travel * Style * Real Estate * Food * Love * Your Money * Personal Tech * T Magazine",
+        "vi": "* Tất cả phong cách sống * Vâng * Du lịch * Phong cách * Bất động sản * Thức ăn * Tình yêu * Tiền của bạn * Công nghệ cá nhân * Tạp chí T"
+      },
+      {
+        "en": "* 36 Hours * Ask Well * The Hunt * Modern Love * Where to Eat * Vows * Social Q’s * The Ethicist * Ask the Therapist",
+        "vi": "* 36 giờ * Hỏi kỹ * Cuộc đi săn * Tình yêu hiện đại * Ăn ở đâu * Lời thề * Câu hỏi xã hội * Nhà đạo đức * Hỏi nhà trị liệu"
+      },
+      {
+        "en": "* The Weekender Unwind with stories about culture and the way we live. * Well Essential news and guidance to live your healthiest life.",
+        "vi": "* The Weekender Thư giãn với những câu chuyện về văn hóa và cách sống của chúng ta. * Tin tức và hướng dẫn cần thiết để bạn có cuộc sống khỏe mạnh nhất."
+      },
+      {
+        "en": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens",
+        "vi": "* Jamelle Bouie * Maureen Dowd * David French * Thomas L. Friedman * M. Gessen * Michelle Goldberg * Ezra Klein * Nicholas Kristof * Carlos Lozada * Tressie McMillan Cottom * Lydia Polgreen * Bret Stephens"
+      },
+      {
+        "en": "* Interesting Times Mapping the new world order through interviews and conversations. * The Opinions You've heard the news, here's what to make of it. * The Ezra Klein Show Discussions of ideas that matter, plus book recommendations.",
+        "vi": "* Thời điểm thú vị Lập bản đồ trật tự thế giới mới thông qua các cuộc phỏng vấn và trò chuyện. * Ý kiến ​​Bạn đã nghe tin tức, đây là những gì bạn có thể hiểu. * The Ezra Klein Show Thảo luận về những ý tưởng quan trọng, cùng với các đề xuất về sách."
+      },
+      {
+        "en": "* Today's Videos * U.S. * Politics * Immigration * NY Region * Science * Business * Culture * Books * Wellness * World * Africa * Americas * Asia * South Asia * Donald Trump * Middle East Crisis * Russia-Ukraine Crisis * Visual Investigations * Opinion Video",
+        "vi": "* Video hôm nay * Hoa Kỳ * Chính trị * Nhập cư * Vùng NY * Khoa học * Kinh doanh * Văn hóa * Sách * Sức khỏe * Thế giới * Châu Phi * Châu Mỹ * Châu Á * Nam Á * Donald Trump * Khủng hoảng Trung Đông * Khủng hoảng Nga-Ukraine * Điều tra trực quan * Video ý kiến"
+      },
+      {
+        "en": "* The Headlines * The Daily * Hard Fork * The Ezra Klein Show * The Opinions * Serial Productions * The Book Review Podcast * Modern Love * Popcast * Cannonball * The Interview * The Wirecutter Show * Pablo Torre Finds Out",
+        "vi": "* Tiêu đề * Hàng ngày * Hard Fork * Buổi biểu diễn của Ezra Klein * Ý kiến ​​* Sản xuất nối tiếp * Podcast đánh giá sách * Tình yêu hiện đại * Popcast * Cannonball * Cuộc phỏng vấn * The Wirecutter Show * Pablo Torre phát hiện ra"
+      },
+      {
+        "en": "* The Interview Conversations with the world’s most fascinating people. * The Headlines Your morning listen. Top stories, in 10 minutes. * The Last 12 Weeks A five-part series … on a deadline.",
+        "vi": "* Cuộc trò chuyện phỏng vấn với những người hấp dẫn nhất thế giới. * Các Tiêu Đề Buổi sáng của bạn hãy lắng nghe. Những câu chuyện hàng đầu, trong 10 phút. * 12 Tuần Qua Một loạt bài gồm năm phần… có thời hạn."
+      },
+      {
+        "en": "* Shows Your guide to the best New York Times shows this week. * Serial Be the first to know about our new shows.",
+        "vi": "* Hiển thị hướng dẫn của bạn về các chương trình hay nhất của New York Times trong tuần này. * Serial Hãy là người đầu tiên biết về các chương trình mới của chúng tôi."
+      },
+      {
+        "en": "Word games, logic puzzles and crosswords, including an extensive archive. Go to Games",
+        "vi": "Trò chơi chữ, câu đố logic và trò chơi ô chữ, bao gồm một kho lưu trữ phong phú. Đi tới Trò chơi"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-telligencehtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "society"
+    ],
+    "date": "2027-01-02",
+    "readTime": "5 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html",
+    "titleEn": "Trump Declassifies Sensitive Intelligence on Iran",
+    "titleVi": "Trump giải mật thông tin tình báo nhạy cảm về Iran",
+    "summaryVi": "Bạn có thể xem trước bài viết này trong khi chúng tôi đang kiểm tra quyền truy cập của bạn. Khi chúng tôi đã xác nhận quyền truy cập, toàn bộ nội dung bài viết ...",
+    "paragraphs": [
+      {
+        "en": "You have a preview view of this article while we are checking your access. When we have confirmed access, the full article content will load.",
+        "vi": "Bạn có thể xem trước bài viết này trong khi chúng tôi đang kiểm tra quyền truy cập của bạn. Khi chúng tôi đã xác nhận quyền truy cập, toàn bộ nội dung bài viết sẽ được tải."
+      },
+      {
+        "en": "The White House plans to detail some of the material on Saturday as the president seeks to justify renewing the war.",
+        "vi": "Nhà Trắng có kế hoạch trình bày chi tiết một số tài liệu vào thứ Bảy khi tổng thống tìm cách biện minh cho việc gia hạn chiến tranh."
+      },
+      {
+        "en": "A portrait of Iran’s supreme leader, Ayatollah Mojtaba Khamenei, in Tehran on Friday.Credit...Vahid Salemi/Associated Press",
+        "vi": "Một bức chân dung của nhà lãnh đạo tối cao Iran, Ayatollah Mojtaba Khamenei, tại Tehran vào thứ Sáu.Credit...Vahid Salemi/Associated Press"
+      },
+      {
+        "en": "President Trump said on Friday that he had declassified highly sensitive intelligence about Iran’s attack plans, as he sought to justify renewing military strikes on the country.",
+        "vi": "Tổng thống Trump hôm thứ Sáu cho biết ông đã giải mật thông tin tình báo rất nhạy cảm về kế hoạch tấn công của Iran, khi ông tìm cách biện minh cho việc gia hạn các cuộc tấn công quân sự vào nước này."
+      },
+      {
+        "en": "In a Truth Social post on Friday, Mr. Trump said Iran had engaged in a “vast lethal plotting and assassination campaign targeting the President, his Cabinet, U.S. Lawmakers, their families, and our Military personnel.”",
+        "vi": "Trong một bài đăng trên Truth Social hôm thứ Sáu, ông Trump cho biết Iran đã tham gia vào một “chiến dịch ám sát và âm mưu gây chết người trên quy mô lớn nhắm vào Tổng thống, Nội các của ông, các Nghị sĩ Hoa Kỳ, gia đình của họ và các quân nhân của chúng ta”."
+      },
+      {
+        "en": "The president also said Iran was involved in the “rapid development of chemical weapons, including plans to disperse aerosolized fentanyl over large population centers.”",
+        "vi": "Tổng thống cũng cho biết Iran có liên quan đến “sự phát triển nhanh chóng của vũ khí hóa học, bao gồm cả kế hoạch phân tán fentanyl dạng khí dung tới các trung tâm dân cư lớn”."
+      },
+      {
+        "en": "U.S. officials said that intelligence, which was previously some of the most sensitive material the United States had collected, showed the options Iran was considering in the event the U.S. military resumed its attacks on Tehran.",
+        "vi": "Các quan chức Mỹ cho biết thông tin tình báo, trước đây là một trong những tài liệu nhạy cảm nhất mà Mỹ thu thập được, đã cho thấy các lựa chọn mà Iran đang cân nhắc trong trường hợp quân đội Mỹ nối lại các cuộc tấn công vào Tehran."
+      },
+      {
+        "en": "The White House plans to detail some of the declassified intelligence on Saturday, according to officials. Mr. Trump will hold a news conference on Saturday morning with Jay Clayton, the director of national intelligence, and John Ratcliffe, the C.I.A. director.",
+        "vi": "Theo các quan chức, Nhà Trắng có kế hoạch trình bày chi tiết một số thông tin tình báo được giải mật vào thứ Bảy. Ông Trump sẽ tổ chức một cuộc họp báo vào sáng thứ Bảy với Jay Clayton, giám đốc tình báo quốc gia và John Ratcliffe, C.I.A. giám đốc."
+      },
+      {
+        "en": "Much of the intelligence has been shared with senior members of Congress over the past 10 months, including in October when Mr. Clayton warned that Iran was in the advanced stages of planning attacks on Americans, U.S. officials said.",
+        "vi": "Các quan chức Mỹ cho biết phần lớn thông tin tình báo đã được chia sẻ với các thành viên cấp cao của Quốc hội trong 10 tháng qua, kể cả vào tháng 10 khi ông Clayton cảnh báo rằng Iran đang trong giai đoạn lên kế hoạch tấn công người Mỹ."
+      },
+      {
+        "en": "Thank you for your patience while we verify access. If you are in Reader mode please exit andlog intoyour Times account, orsubscribefor all of The Times.",
+        "vi": "Cảm ơn sự kiên nhẫn của bạn trong khi chúng tôi xác minh quyền truy cập. Nếu bạn đang ở chế độ Reader, vui lòng thoát ra và đăng nhập vào tài khoản Times của bạn hoặc đăng ký tất cả The Times."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-tormcalifornia",
     "source": "NPR News",
     "sourceKey": "npr",
