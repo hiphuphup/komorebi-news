@@ -1,5 +1,53 @@
 [
   {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2027-01-02",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss",
+    "titleEn": "US-Israeli strikes hit cities across Iran as casualties mount",
+    "titleVi": "US-Israeli strikes hit cities across Iran as casualties mount",
+    "summaryVi": "US-Israeli strikes hit Iranian cities, including residential areas, triggering explosions and air defence activity....",
+    "paragraphs": [
+      {
+        "en": "US-Israeli strikes hit Iranian cities, including residential areas, triggering explosions and air defence activity.",
+        "vi": "US-Israeli strikes hit Iranian cities, including residential areas, triggering explosions and air defence activity."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2027-01-02",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/sports/2027/1/2/january-transfer-window-football-player-target-signing-dates?traffic_source=rss",
+    "titleEn": "January transfer window 2027: Targets, clubs, dates and more",
+    "titleVi": "January transfer window 2027: Targets, clubs, dates and more",
+    "summaryVi": "Al Jazeera Sport breaks down the key details of the winter transfer window in the 2026–27 football season....",
+    "paragraphs": [
+      {
+        "en": "Al Jazeera Sport breaks down the key details of the winter transfer window in the 2026–27 football season.",
+        "vi": "Al Jazeera Sport breaks down the key details of the winter transfer window in the 2026–27 football season."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-bbc-Satcampaignrss",
     "source": "BBC News",
     "sourceKey": "bbc",
