@@ -1,5 +1,373 @@
 [
   {
+    "id": "bot-bbc-Satcampaignrss",
+    "source": "BBC News",
+    "sourceKey": "bbc",
+    "topics": [
+      "politics"
+    ],
+    "date": "2027-01-02",
+    "readTime": "12 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+    "titleEn": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+    "titleVi": "Jeremy Bowen: Các cuộc chiến thành công đều có mục tiêu chiến lược rõ ràng - cuộc chiến này thì không",
+    "summaryVi": "Người Iran xuống đường biểu tình ở Tehran sau các cuộc đình công trên khắp đất nước...",
+    "paragraphs": [
+      {
+        "en": "Iranians took to the streets in protest in Tehran following strikes across the country",
+        "vi": "Người Iran xuống đường biểu tình ở Tehran sau các cuộc đình công trên khắp đất nước"
+      },
+      {
+        "en": "The United States and Israel have started the new year by conjuring up the ghosts of the old one, with a new assault on Iran starting with an attempt to kill the Supreme Leader of the Islamic Republic.",
+        "vi": "Hoa Kỳ và Israel đã bắt đầu năm mới bằng cách gợi lên những bóng ma của năm cũ, với một cuộc tấn công mới vào Iran bắt đầu bằng nỗ lực giết chết Lãnh đạo tối cao của Cộng hòa Hồi giáo."
+      },
+      {
+        "en": "The US and Israel proved when they started the war on 28 February last year that they could cause great damage - and secure tactical victories.",
+        "vi": "Mỹ và Israel đã chứng minh khi bắt đầu cuộc chiến vào ngày 28 tháng 2 năm ngoái rằng họ có thể gây ra thiệt hại lớn - và giành được những thắng lợi về mặt chiến thuật."
+      },
+      {
+        "en": "Last year they killed Ayatollah Ali Khamenei and most of his closest associates. This year Iran has said the raid killed Saeed Jalili, a leading ultra hardliner, his wife and son.",
+        "vi": "Năm ngoái họ đã giết Ayatollah Ali Khamenei và hầu hết các cộng sự thân cận nhất của ông. Năm nay Iran cho biết cuộc đột kích đã giết chết Saeed Jalili, một người theo đường lối cực đoan hàng đầu, cùng vợ và con trai ông ta."
+      },
+      {
+        "en": "On the first morning of the resumed war, the fate of their main target, Mojtaba Khamenei who followed his father as Supreme Leader is unknown.",
+        "vi": "Vào buổi sáng đầu tiên khi cuộc chiến tiếp tục, số phận của mục tiêu chính của họ, Mojtaba Khamenei, người kế nhiệm cha mình với tư cách là Lãnh đạo tối cao, vẫn chưa rõ số phận."
+      },
+      {
+        "en": "Assassinations are substantial tactical victories. But what about the strategic objective - dealing with the causes of the war? Nothing that has happened since Trump gave his orders to strike Iran gets the US, Israel or anyone else closer to that.",
+        "vi": "Các vụ ám sát là những chiến thắng mang tính chiến thuật đáng kể. Nhưng còn mục tiêu chiến lược - giải quyết nguyên nhân chiến tranh thì sao? Không có gì xảy ra kể từ khi Trump ra lệnh tấn công Iran khiến Mỹ, Israel hoặc bất kỳ ai khác tiến gần hơn đến điều đó."
+      },
+      {
+        "en": "After the killings of the Supreme Leader and his lieutenants last year, control of the regime passed to others who were just as hardline but much less cautious - unlike the older men who were killed - and fully convinced they were involved in an existential struggle.",
+        "vi": "Sau vụ sát hại Lãnh tụ Tối cao và các cấp dưới của ông vào năm ngoái, quyền kiểm soát chế độ được chuyển giao cho những người khác cũng có đường lối cứng rắn tương tự nhưng ít thận trọng hơn nhiều - không giống như những người đàn ông lớn tuổi đã bị giết - và hoàn toàn tin rằng họ tham gia vào một cuộc đấu tranh sinh tồn."
+      },
+      {
+        "en": "Analysts are sceptical of the claims published so far by the White House to justify the urgency of the attacks. Some of the claims made in White House statements - like the idea that Iran was planning to unleash a miasma of Fentanyl - sound fanciful.",
+        "vi": "Các nhà phân tích tỏ ra nghi ngờ về những tuyên bố được Nhà Trắng công bố cho đến nay nhằm biện minh cho tính cấp bách của các cuộc tấn công. Một số tuyên bố được đưa ra trong các tuyên bố của Nhà Trắng - chẳng hạn như ý tưởng rằng Iran đang lên kế hoạch giải phóng chướng khí Fentanyl - nghe có vẻ huyền ảo."
+      },
+      {
+        "en": "Donald Trump told the New York Times that he wants victory not negotiation. He didn't define victory. Last February Trump and Israel's then prime minister Benjamin Netanyahu defined victory as collapse of the regime.",
+        "vi": "Donald Trump nói với New York Times rằng ông muốn chiến thắng chứ không phải đàm phán. Anh ấy không định nghĩa chiến thắng. Tháng 2 năm ngoái, Trump và Thủ tướng Israel khi đó là Benjamin Netanyahu đã xác định chiến thắng là sự sụp đổ của chế độ."
+      },
+      {
+        "en": "When that didn't happen, Trump pivoted quickly to eliminating Iran's nuclear facilities (that he'd already claimed were obliterated after the bombing offensive in the summer of 2025) and then to reopening the Strait of Hormuz – that was open until Iran was attacked.",
+        "vi": "Khi điều đó không xảy ra, Trump nhanh chóng chuyển hướng sang loại bỏ các cơ sở hạt nhân của Iran (mà ông đã tuyên bố đã bị xóa sổ sau cuộc tấn công ném bom vào mùa hè năm 2025) và sau đó mở lại eo biển Hormuz - vốn được mở cho đến khi Iran bị tấn công."
+      },
+      {
+        "en": "Successful wars have clear strategic objectives. This one hasn't. Instead it has all the ingredients of another 'forever war', after Iraq and Afghanistan, that Trump swore he would end when he ran for president.",
+        "vi": "Những cuộc chiến thành công đều có mục tiêu chiến lược rõ ràng. Cái này thì không. Thay vào đó, nó có tất cả các yếu tố của một 'cuộc chiến mãi mãi' khác, sau Iraq và Afghanistan, mà Trump đã thề rằng ông sẽ kết thúc khi tranh cử tổng thống."
+      },
+      {
+        "en": "No evidence has been produced to show that going back to war is going to produce a different result to the campaign that started last year.",
+        "vi": "Không có bằng chứng nào được đưa ra cho thấy việc quay trở lại chiến tranh sẽ tạo ra kết quả khác với chiến dịch đã bắt đầu vào năm ngoái."
+      },
+      {
+        "en": "If the objective is getting to a place where threats Iran poses to Israel and others – and indeed the threats that the US and Israel present to Iran – are resolved and dealt with, then it seems this morning to be no closer.",
+        "vi": "Nếu mục tiêu là đến được nơi mà các mối đe dọa mà Iran đặt ra cho Israel và những nước khác - và thực sự là những mối đe dọa mà Mỹ và Israel gây ra cho Iran - được giải quyết và xử lý, thì có vẻ như sáng nay không còn gần hơn nữa."
+      },
+      {
+        "en": "Instead the evidence since last year is that killing leaders of the Iranian regime does not cause it to collapse. As well as Iranian leaders and military personnel, the US and Israel have also killed many civilians, including dozens of children at least.",
+        "vi": "Thay vào đó, bằng chứng từ năm ngoái là việc giết chết các nhà lãnh đạo của chế độ Iran không khiến chế độ này sụp đổ. Ngoài các nhà lãnh đạo và quân nhân Iran, Mỹ và Israel cũng đã sát hại nhiều thường dân, trong đó có ít nhất hàng chục trẻ em."
+      },
+      {
+        "en": "Images released by the Iranian Red Crescent show widespread damage in the city of Mashhad",
+        "vi": "Những hình ảnh do Tổ chức Trăng lưỡi liềm đỏ Iran công bố cho thấy thiệt hại lan rộng ở thành phố Mashhad"
+      },
+      {
+        "en": "The White House claim that Iran wants to assassinate US leaders including Trump himself is not in itself surprising. Iranian leaders would celebrate if they were able to give the Americans, or the Israelis, a taste of their own medicine in return for the assassination operation to decapitate their regime.",
+        "vi": "Việc Nhà Trắng tuyên bố rằng Iran muốn ám sát các nhà lãnh đạo Mỹ, trong đó có chính Trump, bản thân điều này không có gì đáng ngạc nhiên. Các nhà lãnh đạo Iran sẽ ăn mừng nếu họ có thể cho người Mỹ hoặc người Israel nếm thử loại thuốc của chính họ để đổi lấy chiến dịch ám sát nhằm tiêu diệt chế độ của họ."
+      },
+      {
+        "en": "It cannot be a surprise after the US and Israel broke the taboo of killing Iranian leaders in great numbers.",
+        "vi": "Không có gì ngạc nhiên sau khi Mỹ và Israel phá bỏ điều cấm kỵ giết hại lãnh đạo Iran với số lượng lớn."
+      },
+      {
+        "en": "It would also not be surprising if Iran was trying to revive its nuclear programme. But the idea that it is to be a clear and present danger requiring urgent military action requires convincing evidence that has not, as yet, been produced.",
+        "vi": "Cũng sẽ không có gì đáng ngạc nhiên nếu Iran đang cố gắng khôi phục chương trình hạt nhân của mình. Nhưng ý tưởng cho rằng đây là một mối nguy hiểm rõ ràng và hiện hữu đòi hỏi phải có hành động quân sự khẩn cấp đòi hỏi phải có bằng chứng thuyết phục mà cho đến nay vẫn chưa được đưa ra."
+      },
+      {
+        "en": "Instead the evidence is that the resumption of war is more about Trump's frustration and anger after election defeat in the midterms and his desire not to be the loser in the war he started with Iran.",
+        "vi": "Thay vào đó, bằng chứng cho thấy việc nối lại chiến tranh chủ yếu là do sự thất vọng và tức giận của Trump sau thất bại trong cuộc bầu cử giữa kỳ và mong muốn của ông không trở thành kẻ thua cuộc trong cuộc chiến mà ông đã bắt đầu với Iran."
+      },
+      {
+        "en": "And he is sending a message to the new Democratic-controlled US Congress that he is the boss and the agenda is his and his alone.",
+        "vi": "Và anh ấy đang gửi một thông điệp tới Quốc hội Hoa Kỳ mới do Đảng Dân chủ kiểm soát rằng anh ấy là ông chủ và chương trình nghị sự là của riêng anh ấy."
+      },
+      {
+        "en": "What about Iran's Arab neighbours in the Gulf who are also US allies? One well placed diplomat told me this is going to be another tumultuous year.",
+        "vi": "Còn các nước láng giềng Ả Rập của Iran ở vùng Vịnh cũng là đồng minh của Mỹ thì sao? Một nhà ngoại giao có uy tín đã nói với tôi rằng đây sẽ là một năm đầy biến động nữa."
+      },
+      {
+        "en": "One source very close to mediation efforts suggested that Trump is angered that Gulf countries have quietly done deals with Iran, paying the regime to allow tankers through the Strait. Trump, the source said, wants them to stop. The source said we don't have a choice. Our economies are suffering.",
+        "vi": "Một nguồn tin rất thân cận với các nỗ lực hòa giải cho rằng Trump tức giận vì các nước vùng Vịnh đã âm thầm thực hiện các thỏa thuận với Iran, trả tiền cho chế độ này để cho phép tàu chở dầu đi qua eo biển. Nguồn tin cho biết Trump muốn họ dừng lại. Nguồn tin cho biết chúng tôi không có lựa chọn. Nền kinh tế của chúng ta đang gặp khó khăn."
+      },
+      {
+        "en": "The worry in the Gulf now is that Iran will not just hit military targets and oil and gas infrastructure but also civilian necessities like desalination plants.",
+        "vi": "Điều đáng lo ngại ở vùng Vịnh hiện nay là Iran sẽ không chỉ tấn công các mục tiêu quân sự, cơ sở hạ tầng dầu khí mà còn tấn công các nhu cầu dân sự như nhà máy khử muối."
+      },
+      {
+        "en": "The two leaders met in late December after Eisenkot became Israel's prime minister",
+        "vi": "Hai nhà lãnh đạo gặp nhau vào cuối tháng 12 sau khi Eisenkot trở thành thủ tướng Israel"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-npr-newsconference",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "society"
+    ],
+    "date": "2027-01-02",
+    "readTime": "5 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
+    "titleEn": "Trump holds news conference on renewed attacks on Iran",
+    "titleVi": "Trump tổ chức họp báo về các cuộc tấn công mới vào Iran",
+    "summaryVi": "Quả cầu lửa bùng lên bầu trời sau vụ nổ ở Tehran hôm thứ Bảy. Truyền thông nhà nước đưa tin các vụ nổ đã xảy ra ở Tehran và các thành phố lớn khác của Iran. Att...",
+    "paragraphs": [
+      {
+        "en": "A fireball erupts into the sky following an explosion in Tehran on Saturday. Explosions rang out in Tehran and other major Iranian cities, state media reported. Atta Kenare/AFP via Getty Imageshide caption",
+        "vi": "Quả cầu lửa bùng lên bầu trời sau vụ nổ ở Tehran hôm thứ Bảy. Truyền thông nhà nước đưa tin các vụ nổ đã xảy ra ở Tehran và các thành phố lớn khác của Iran. Atta Kenare/AFP qua Getty Imageshide chú thích"
+      },
+      {
+        "en": "President Trump is holding a news conference Saturday morning following escalated attacks against Iran in coordination with Israel. The strikes have put the region on high alert and drawn sharp criticism from Democratic lawmakers who are set to take control of Congress on Sunday.",
+        "vi": "Tổng thống Trump sẽ tổ chức một cuộc họp báo vào sáng thứ Bảy sau các cuộc tấn công leo thang chống lại Iran với sự phối hợp của Israel. Các cuộc đình công đã đặt khu vực vào tình trạng cảnh giác cao độ và thu hút sự chỉ trích gay gắt từ các nhà lập pháp Đảng Dân chủ, những người sẽ nắm quyền kiểm soát Quốc hội vào Chủ nhật."
+      },
+      {
+        "en": "The remarks are scheduled for 9 a.m. ET from Mar-a-Lago in Florida, where the president is staying for the holidays.",
+        "vi": "Bài phát biểu dự kiến ​​diễn ra vào lúc 9 giờ sáng theo giờ ET từ Mar-a-Lago ở Florida, nơi tổng thống sẽ nghỉ lễ."
+      },
+      {
+        "en": "Trump cited Iran's \"increasingly brazen conduct in recent months\" for the reignition of the war, including \"a vast lethal plotting and assassination campaign targeting the President, his Cabinet, U.S. Lawmakers, their families, and our Military personnel.\" He added that he had \"an absolute duty to act.\"",
+        "vi": "Trump trích dẫn \"hành vi ngày càng trắng trợn của Iran trong những tháng gần đây\" là nguyên nhân châm ngòi cho cuộc chiến, bao gồm \"một chiến dịch ám sát và âm mưu gây chết người trên quy mô lớn nhắm vào Tổng thống, Nội các của ông, các Nghị sĩ Hoa Kỳ, gia đình của họ và quân nhân của chúng ta.\" Ông nói thêm rằng ông có \"nghĩa vụ tuyệt đối phải hành động.\""
+      },
+      {
+        "en": "Incoming Senate Majority Leader Chuck Schumer, D-N.Y., denounced the strikes. \"The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in,\" he wrote on X. The new Congress convenes on Sunday at noon ET.",
+        "vi": "Lãnh đạo đa số Thượng viện sắp tới Chuck Schumer, D-N.Y., đã tố cáo các cuộc đình công. Ông viết trên X. “Đa số đảng Dân chủ mới ở Thượng viện sẽ sử dụng mọi công cụ hiến pháp mà chúng tôi có để kiềm chế ông ta,” ông viết trên X. Quốc hội mới sẽ triệu tập vào trưa Chủ nhật theo giờ ET."
+      },
+      {
+        "en": "Widespread public opposition to the war with Iran and its hit on the economy helped fuel the power shift in Congress.",
+        "vi": "Sự phản đối rộng rãi của công chúng đối với cuộc chiến với Iran và tác động của nó đối với nền kinh tế đã giúp thúc đẩy sự thay đổi quyền lực trong Quốc hội."
+      },
+      {
+        "en": "The U.S. and Israel first attacked Iran on Feb. 28, 2026, killing Supreme Leader Ali Khamenei and other senior figures. Iran then seized control of the Strait of Hormuz, choking a critical path for global oil supply. The U.S. Navy in turn has been blockading oil heading toward Iran.",
+        "vi": "Mỹ và Israel lần đầu tiên tấn công Iran vào ngày 28 tháng 2 năm 2026, giết chết Lãnh đạo tối cao Ali Khamenei và các nhân vật cấp cao khác. Iran sau đó đã giành quyền kiểm soát eo biển Hormuz, bóp nghẹt con đường quan trọng đối với nguồn cung dầu toàn cầu. Ngược lại, Hải quân Hoa Kỳ đã phong tỏa dầu hướng tới Iran."
+      },
+      {
+        "en": "The latest strikes included the deployment of what's known as the \"Mother Of All Bombs\" on an Iranian island, according to U.S. Central Command in a post on X.",
+        "vi": "Theo Bộ Tư lệnh Trung tâm Hoa Kỳ trong một bài đăng trên X."
+      },
+      {
+        "en": "\"U.S. forces dropped a GBU-43 Massive Ordnance Air Blast munition on an Iranian island used by the Islamic Revolutionary Guard Corps (IRGC) to threaten regional neighbors and commercial shipping transiting the Strait of Hormuz,\" the post stated. \"The strike targeted the IRGC's presence on the island.\"",
+        "vi": "“Các lực lượng Hoa Kỳ đã thả một quả bom nổ không khí khổng lồ GBU-43 xuống một hòn đảo của Iran được Quân đoàn Vệ binh Cách mạng Hồi giáo (IRGC) sử dụng để đe dọa các nước láng giềng trong khu vực và tàu thương mại đi qua eo biển Hormuz,” bài viết nêu rõ. “Cuộc tấn công nhắm vào sự hiện diện của IRGC trên đảo.”"
+      },
+      {
+        "en": "The extent of the damage from the attacks was unclear Friday evening. Trump said Saturday's press conference will include Chairman of the Joint Chiefs of Staff Gen. Dan Caine, Defense Secretary Pete Hegseth, CIA Director John Ratcliffe and Director of National Intelligence Jay Clayton.",
+        "vi": "Mức độ thiệt hại từ các cuộc tấn công vẫn chưa rõ ràng vào tối thứ Sáu. Trump cho biết cuộc họp báo hôm thứ Bảy sẽ có Chủ tịch Hội đồng Tham mưu trưởng Liên quân, Tướng Dan Caine, Bộ trưởng Quốc phòng Pete Hegseth, Giám đốc CIA John Ratcliffe và Giám đốc Tình báo Quốc gia Jay Clayton."
+      },
+      {
+        "en": "The military operation in Iran comes less than a week since the U.S. hit military targets in Cuba.",
+        "vi": "Hoạt động quân sự ở Iran diễn ra chưa đầy một tuần kể từ khi Mỹ tấn công các mục tiêu quân sự ở Cuba."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2027-01-02",
+    "readTime": "7 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks?traffic_source=rss",
+    "titleEn": "US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks",
+    "titleVi": "Đại sứ quán Mỹ tại Ả Rập Saudi, Qatar, Iraq trở thành mục tiêu của các cuộc tấn công của Iran",
+    "summaryVi": "_Không có trường hợp tử vong hoặc thương tích nào được báo cáo tại bất kỳ tòa nhà đại sứ quán Hoa Kỳ nào khi Tehran trả đũa các cuộc tấn công chết người của Mỹ-...",
+    "paragraphs": [
+      {
+        "en": "_No deaths or injuries reported at any of the US embassy buildings as Tehran retaliates against deadly US-Israeli strikes._",
+        "vi": "_Không có trường hợp tử vong hoặc thương tích nào được báo cáo tại bất kỳ tòa nhà đại sứ quán Hoa Kỳ nào khi Tehran trả đũa các cuộc tấn công chết người của Mỹ-Israel._"
+      },
+      {
+        "en": "The United States embassies in Saudi Arabia, Qatar and Iraq have been targeted, as Iran attacks US installations in the region in response to renewed strikes from Washington and Tel Aviv.",
+        "vi": "Các đại sứ quán Hoa Kỳ tại Ả Rập Saudi, Qatar và Iraq đã trở thành mục tiêu khi Iran tấn công các cơ sở của Hoa Kỳ trong khu vực để đáp trả các cuộc tấn công mới từ Washington và Tel Aviv."
+      },
+      {
+        "en": "Saudi Arabia’s Ministry of Defence said the US embassy building in Riyadh was attacked on Saturday morning by two drones launched from Iran.",
+        "vi": "Bộ Quốc phòng Ả Rập Saudi cho biết tòa nhà đại sứ quán Mỹ ở Riyadh đã bị tấn công vào sáng thứ Bảy bởi hai máy bay không người lái được phóng từ Iran."
+      },
+      {
+        "en": "list of 3 items * list 1 of 3Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes * list 2 of 3Iran pledges military response after new US-Israel attacks on key officials * list 3 of 3As US, Israel resume strikes on Iran, what happens next?",
+        "vi": "danh sách 3 mục * danh sách 1 trong số 3 Cảnh báo được đưa ra khi Iran tấn công các quốc gia vùng Vịnh để đáp trả các cuộc tấn công của Mỹ-Israel * danh sách 2 trong số 3 cảnh báo Iran cam kết đáp trả quân sự sau các cuộc tấn công mới của Mỹ-Israel nhằm vào các quan chức chủ chốt * danh sách 3 trong số 3 Khi Mỹ, Israel tiếp tục tấn công Iran, điều gì sẽ xảy ra tiếp theo?"
+      },
+      {
+        "en": "end of list The attack caused a limited fire and minor damage, with no deaths or injuries reported, ministry spokesperson Major-General Turki al-Maliki said in a statement on social media.",
+        "vi": "Người phát ngôn Bộ, Thiếu tướng Turki al-Maliki cho biết trong một tuyên bố trên mạng xã hội rằng vụ tấn công đã gây ra hỏa hoạn hạn chế và thiệt hại nhẹ, không có trường hợp tử vong hoặc bị thương nào được báo cáo."
+      },
+      {
+        "en": "Al-Maliki said evidence and other indications had established Iran’s involvement in the attack.",
+        "vi": "Al-Maliki cho biết bằng chứng và các dấu hiệu khác đã chứng minh Iran có liên quan đến vụ tấn công."
+      },
+      {
+        "en": "Saudi Civil Defence said earlier on Saturday that debris from the interception of two Iranian ballistic missiles launched towards Riyadh had killed at least 12 people and wounded 13 others.",
+        "vi": "Bộ phòng vệ dân sự Saudi Arabia trước đó cho biết hôm thứ Bảy rằng các mảnh vỡ từ vụ đánh chặn hai tên lửa đạn đạo của Iran phóng về phía Riyadh đã khiến ít nhất 12 người thiệt mạng và 13 người khác bị thương."
+      },
+      {
+        "en": "Qatar’s Ministry of Interior also said its US embassy building in Doha was attacked by a drone, causing material damage but with no injuries reported.",
+        "vi": "Bộ Nội vụ Qatar cũng cho biết tòa nhà đại sứ quán Mỹ tại Doha đã bị máy bay không người lái tấn công, gây thiệt hại vật chất nhưng không có báo cáo thương tích."
+      },
+      {
+        "en": "In a statement, it said security authorities and civil defence teams responded to the incident, adding that the necessary measures were taken in accordance with response plans. No other information was immediately available.",
+        "vi": "Trong một tuyên bố, họ cho biết các cơ quan an ninh và đội dân phòng đã phản ứng với vụ việc, đồng thời nói thêm rằng các biện pháp cần thiết đã được thực hiện theo kế hoạch ứng phó. Không có thông tin nào khác có sẵn ngay lập tức."
+      },
+      {
+        "en": "The ministry said in a separate statement that a drone hit a building in Qatar’s Education City, causing damage but no injuries. Security and civil defence teams responded to the incident and took the necessary measures to secure the site and ensure the safety of those present.",
+        "vi": "Bộ này cho biết trong một tuyên bố riêng rằng một máy bay không người lái đã tấn công một tòa nhà ở Thành phố Giáo dục của Qatar, gây thiệt hại nhưng không có thương tích. Các đội an ninh và dân phòng đã ứng phó với vụ việc và thực hiện các biện pháp cần thiết để bảo vệ hiện trường và đảm bảo an toàn cho những người có mặt."
+      },
+      {
+        "en": "Qatar’s prime minister and foreign minister, Sheikh Mohammed bin Abdulrahman bin Jassim Al Thani, called for immediate de-escalation and a return to diplomacy in a phone call with his French counterpart, Jean-Noel Barrot.",
+        "vi": "Thủ tướng và bộ trưởng ngoại giao của Qatar, Sheikh Mohammed bin Abdulrahman bin Jassim Al Thani, đã kêu gọi giảm căng thẳng ngay lập tức và quay trở lại hoạt động ngoại giao trong cuộc điện đàm với người đồng cấp Pháp, Jean-Noel Barrot."
+      },
+      {
+        "en": "Sheikh Mohammed told Barrot that dialogue remained the most effective way to resolve disputes, and said Qatar rejected any use of force that would worsen people’s suffering.",
+        "vi": "Sheikh Mohammed nói với Barrot rằng đối thoại vẫn là cách hiệu quả nhất để giải quyết tranh chấp, đồng thời cho biết Qatar phản đối mọi hành vi sử dụng vũ lực có thể làm trầm trọng thêm nỗi đau của người dân."
+      },
+      {
+        "en": "The US embassy building in Baghdad’s Green Zone was also hit by two drones, said the security media office of the commander-in-chief of Iraq’s armed forces. The office said the embassy had also been targeted in five drone attacks on Saturday morning.",
+        "vi": "Văn phòng truyền thông an ninh của tổng tư lệnh các lực lượng vũ trang Iraq cho biết, tòa nhà đại sứ quán Mỹ ở Vùng Xanh của Baghdad cũng bị hai máy bay không người lái tấn công. Văn phòng cho biết đại sứ quán cũng là mục tiêu trong 5 cuộc tấn công bằng máy bay không người lái vào sáng thứ Bảy."
+      },
+      {
+        "en": "Iraqi authorities said that strikes across the country since dawn had killed 42 people and wounded 165 others.",
+        "vi": "Chính quyền Iraq cho biết các cuộc tấn công trên khắp đất nước kể từ rạng sáng đã khiến 42 người thiệt mạng và 165 người khác bị thương."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "politics"
+    ],
+    "date": "2027-01-02",
+    "readTime": "11 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2027/1/2/an-old-enemy-and-new-war-israel-returns-to-its-decades-old-fight-with-iran?traffic_source=rss",
+    "titleEn": "An old enemy and new war: Israel returns to its decades old fight with Iran",
+    "titleVi": "Kẻ thù cũ và cuộc chiến mới: Israel quay lại cuộc chiến hàng thập kỷ với Iran",
+    "summaryVi": "Còi báo động không kích vang lên ở Tel Aviv vào sáng sớm thứ Bảy, sau khi Iran trả đũa làn sóng tấn công mới của Israel và Mỹ....",
+    "paragraphs": [
+      {
+        "en": "Air raid sirens blared in Tel Aviv early Saturday morning, after Iran retaliated against a new wave of Israeli and US attacks.",
+        "vi": "Còi báo động không kích vang lên ở Tel Aviv vào sáng sớm thứ Bảy, sau khi Iran trả đũa làn sóng tấn công mới của Israel và Mỹ."
+      },
+      {
+        "en": "From 1am local time (23:00 GMT on Friday), the city’s sirens sounded 21 times as Iranian projectiles were intercepted, with residents across the country responding to phone alerts to seek shelter.",
+        "vi": "Từ 1 giờ sáng giờ địa phương (23:00 GMT ngày thứ Sáu), còi báo động của thành phố vang lên 21 lần khi đạn của Iran bị chặn, người dân trên khắp đất nước phản ứng với cảnh báo qua điện thoại để tìm nơi trú ẩn."
+      },
+      {
+        "en": "list of 4 items * list 1 of 4World reacts to renewed US-Israeli attacks on Iran * list 2 of 4Iran’s top security official vows retaliation * list 3 of 4Photos: Aftermath of US-Israeli strikes on Iran * list 4 of 4Trump says ‘easier to defeat Iran than do a deal’ – but what would it take?",
+        "vi": "danh sách 4 mục * danh sách 1 trên 4World phản ứng với các cuộc tấn công mới của Mỹ-Israel vào Iran * danh sách 2 trong số 4 quan chức an ninh hàng đầu của Iran thề sẽ trả đũa * danh sách 3 trên 4 Ảnh: Hậu quả của các cuộc tấn công của Mỹ-Israel vào Iran * danh sách 4 trên 4Trump nói 'dễ đánh bại Iran hơn là thực hiện một thỏa thuận' - nhưng sẽ cần những gì?"
+      },
+      {
+        "en": "end of list Israel’s new Prime Minister Gadi Eisenkot told Israelis that the decision to attack Iran again followed weeks of discussions with “Israel’s greatest friend, President Trump”.",
+        "vi": "Cuối danh sách Thủ tướng mới của Israel Gadi Eisenkot nói với người Israel rằng quyết định tấn công Iran một lần nữa sau nhiều tuần thảo luận với “người bạn lớn nhất của Israel, Tổng thống Trump”."
+      },
+      {
+        "en": "Eisenkot, who leads a minority government reliant on support from across the Knesset, said Israel and the US had agreed to launch “a joint, intensive and targeted operation aimed at inflicting significant, long-term damage on the Iranian regime’s nuclear and military capabilities” – a reference to the nuclear facilities that Trump and Eisenkot’s predecessor repeatedly boasted of having destroyed.",
+        "vi": "Eisenkot, người lãnh đạo một chính phủ thiểu số phụ thuộc vào sự hỗ trợ từ khắp Knesset, cho biết Israel và Mỹ đã đồng ý tiến hành “một chiến dịch chung, chuyên sâu và có mục tiêu nhằm gây thiệt hại đáng kể, lâu dài cho khả năng hạt nhân và quân sự của chế độ Iran” – ám chỉ các cơ sở hạt nhân mà Trump và người tiền nhiệm Eisenkot nhiều lần khoe khoang là đã phá hủy."
+      },
+      {
+        "en": "Israel said it had targeted Iran’s Supreme Leader Mojtaba Khamenei in the surprise strikes, along with other leading figures.",
+        "vi": "Israel cho biết họ đã nhắm vào Lãnh đạo tối cao Iran Mojtaba Khamenei trong các cuộc tấn công bất ngờ, cùng với các nhân vật hàng đầu khác."
+      },
+      {
+        "en": "Israel’s opposition to Iran has been a pillar of its political and security doctrines for decades, transcending successive governments and ideological divisions.",
+        "vi": "Sự phản đối của Israel đối với Iran đã là trụ cột trong các học thuyết chính trị và an ninh của nước này trong nhiều thập kỷ, vượt qua các chính phủ và sự chia rẽ về hệ tư tưởng kế tiếp nhau."
+      },
+      {
+        "en": "While much of the international community breathed a sigh of relief when a ceasefire was reached in June, briefly ending the US and Israeli offensive against Iran launched on February 28, 2026, Israeli politicians from across the political spectrum continued to agitate for renewed strikes on their old enemy.",
+        "vi": "Trong khi phần lớn cộng đồng quốc tế thở phào nhẹ nhõm khi đạt được lệnh ngừng bắn vào tháng 6, chấm dứt một thời gian ngắn cuộc tấn công của Mỹ và Israel chống lại Iran phát động vào ngày 28 tháng 2 năm 2026, thì các chính trị gia Israel thuộc mọi phe phái chính trị vẫn tiếp tục kích động các cuộc tấn công mới nhằm vào kẻ thù cũ của họ."
+      },
+      {
+        "en": "“The Israeli military’s aim in this latest madness is to weaken Iran by striking military facilities, especially nuclear and chemical facilities,” Ahron Bregman, an Israeli military analyst at King’s College, London, said: “\\[But\\] the idea that bombs will twist the Iranian arm and force them to be more flexible is an illusion. With the Iranians, sticks don’t work, just carrots.”",
+        "vi": "Ahron Bregman, nhà phân tích quân sự Israel tại King's College, London, cho biết: \"Mục đích của quân đội Israel trong cơn điên rồ mới nhất này là làm suy yếu Iran bằng cách tấn công các cơ sở quân sự, đặc biệt là các cơ sở hóa học và hạt nhân\"."
+      },
+      {
+        "en": "Israel’s Prime Minister Gadi Eisenkot, centre, chairs the weekly cabinet meeting at his office in Jerusalem \\[Ohad Zwigenberg/Pool/AFP\\]",
+        "vi": "Thủ tướng Israel Gadi Eisenkot, ở giữa, chủ trì cuộc họp nội các hàng tuần tại văn phòng của ông ở Jerusalem \\[Ohad Zwigenberg/Pool/AFP\\]"
+      },
+      {
+        "en": "Eisenkot, a former chief of staff, leaned heavily upon his military credentials in the build-up to October’s general election. But his fundamental opposition to the Iranian government, as with most of Israel’s population, is regarded as an item of faith by many.",
+        "vi": "Eisenkot, cựu chánh văn phòng, đã dựa rất nhiều vào thành tích quân sự của mình trong quá trình chuẩn bị cho cuộc tổng tuyển cử vào tháng 10. Nhưng sự phản đối cơ bản của ông đối với chính phủ Iran, cũng như với hầu hết người dân Israel, được nhiều người coi là một đức tin."
+      },
+      {
+        "en": "Nevertheless, since assuming power in Israel, he and his minority government have come under sustained attack from former Prime Minister Benjamin Netanyahu, who has exploited the new government’s potential to rely upon Arab support in the Knesset to portray it as weak on security and launch a series of violent – and often racist – protests as part of what many assume to be a wider campaign to force defections from the new government, weakening it still further.",
+        "vi": "Tuy nhiên, kể từ khi nắm quyền ở Israel, ông và chính phủ thiểu số của mình đã phải hứng chịu sự tấn công liên tục từ cựu Thủ tướng Benjamin Netanyahu, người đã lợi dụng tiềm năng của chính phủ mới trong việc dựa vào sự hỗ trợ của người Ả Rập tại Knesset để miêu tả chính phủ này là yếu kém về an ninh và phát động một loạt các cuộc biểu tình bạo lực – và thường là phân biệt chủng tộc – như một phần trong chiến dịch mà nhiều người cho là một chiến dịch rộng lớn hơn nhằm buộc những người đào tẩu khỏi chính phủ mới, khiến chính phủ này vẫn còn suy yếu hơn nữa."
+      },
+      {
+        "en": "Nevertheless, by virtue of his role as the leader of the opposition, Eisenkot would have been obliged to inform Netanyahu before the strikes, Roi Zur, an Israeli academic from the University of Essex, said.",
+        "vi": "Tuy nhiên, với vai trò là người lãnh đạo phe đối lập, Eisenkot có nghĩa vụ phải thông báo cho Netanyahu trước các cuộc tấn công, Roi Zur, một học giả Israel từ Đại học Essex, cho biết."
+      },
+      {
+        "en": "“Netanyahu will have to react tonight,” he said, adding that the former prime minister would be reluctant to be seen commenting during Shabbat. “He will probably try to take credit in some way and thank Trump, without congratulating Eisenkot.”",
+        "vi": "“Netanyahu sẽ phải phản ứng vào tối nay,” ông nói và nói thêm rằng cựu thủ tướng sẽ miễn cưỡng khi bị nhìn thấy bình luận trong ngày Shabbat. “Ông ấy có thể sẽ cố gắng ghi nhận công lao theo cách nào đó và cảm ơn Trump mà không chúc mừng Eisenkot.”"
+      },
+      {
+        "en": "Eisenkot’s difficulties are with the timing, if not the goals, of the recent strikes, Zur said, which analysts have suggested may have been determined not by the new prime minister, but by a divisive US president eager to renew what US polls show to be a historically unpopular war before the swearing-in of a hostile Congress on Sunday.",
+        "vi": "Zur nói, những khó khăn của Eisenkot là về thời gian, nếu không phải là mục tiêu, của các cuộc đình công gần đây, mà các nhà phân tích cho rằng có thể đã được xác định không phải bởi thủ tướng mới, mà bởi một tổng thống Mỹ gây chia rẽ mong muốn đổi mới điều mà các cuộc thăm dò ở Mỹ cho thấy là một cuộc chiến không được ưa chuộng trong lịch sử trước lễ tuyên thệ của một Quốc hội thù địch vào Chủ nhật."
+      },
+      {
+        "en": "Hakeem Jeffries, who is expected to become US House speaker, has promised binding legislation to end the war early next week. Incoming US Senate majority leader Chuck Schumer has promised to use “every constitutional tool” to rein in Trump before he escalates his war with Iran further.",
+        "vi": "Hakeem Jeffries, người dự kiến ​​​​sẽ trở thành chủ tịch Hạ viện Hoa Kỳ, đã hứa sẽ có luật ràng buộc để chấm dứt chiến tranh vào đầu tuần tới. Lãnh đạo phe đa số sắp nhậm chức tại Thượng viện Hoa Kỳ Chuck Schumer đã hứa sẽ sử dụng “mọi công cụ hiến pháp” để kiềm chế Trump trước khi ông leo thang cuộc chiến với Iran hơn nữa."
+      },
+      {
+        "en": "A woman holds a caricature of US President Donald Trump and an Iranian flag bearing portraits of Iranian Supreme Leader Ayatollah Mojtaba Khamenei, right, and his late father, Ayatollah Ali Khamenei, during a gathering following US and Israeli strikes in Tehran, Iran \\[Vahid Salemi/AP\\]",
+        "vi": "Một người phụ nữ cầm bức tranh biếm họa về Tổng thống Mỹ Donald Trump và lá cờ Iran có chân dung của Lãnh đạo tối cao Iran Ayatollah Mojtaba Khamenei, phải, và người cha quá cố của ông, Ayatollah Ali Khamenei, trong một cuộc họp mặt sau các cuộc tấn công của Mỹ và Israel ở Tehran, Iran \\[Vahid Salemi/AP\\]"
+      },
+      {
+        "en": "“If Trump wouldn’t pressure him to attack now, he would have preferred not to,” Nadav Tamir, a former Israeli diplomat and executive director of the Washington, DC-based nonprofit J Street, said. “He recognises a danger, but I don’t think that he believes that attacking now would achieve much.”",
+        "vi": "Nadav Tamir, cựu nhà ngoại giao Israel và giám đốc điều hành của tổ chức phi lợi nhuận J Street có trụ sở tại Washington, DC, cho biết: “Nếu Trump không gây áp lực buộc ông ấy phải tấn công ngay bây giờ, ông ấy sẽ không muốn làm vậy”. “Anh ấy nhận ra mối nguy hiểm, nhưng tôi không nghĩ rằng anh ấy tin rằng tấn công bây giờ sẽ đạt được nhiều kết quả.”"
+      },
+      {
+        "en": "Also high among Eisenkot’s concerns is steering a path between a hostile Congress and becoming associated with Trump, an increasingly unpopular president, whose actions appear to be more and more erratic.",
+        "vi": "Mối lo ngại lớn nhất của Eisenkot là tạo ra một con đường giữa một Quốc hội thù địch và trở nên thân thiết với Trump, một tổng thống ngày càng không được lòng dân, người có những hành động ngày càng thất thường."
+      },
+      {
+        "en": "“He is also concerned about making the Democrats in the US angry that he collaborated with Trump before the new Congress is in,” Tamir continued. “He felt that he had no choice because he needs Trump for the next two years.”",
+        "vi": "“Ông ấy cũng lo ngại về việc làm cho đảng Dân chủ ở Mỹ tức giận vì ông ấy đã cộng tác với Trump trước khi Quốc hội mới diễn ra,” Tamir tiếp tục. “Anh ấy cảm thấy mình không có lựa chọn nào khác vì anh ấy cần Trump trong hai năm tới.”"
+      },
+      {
+        "en": "That potential reliance upon a mercurial and isolated US president carried more tangible risks to Israel itself, Bregman suggested. On numerous occasions, Trump has declared absolute victory over a shattered Iranian government, with claims of military success often deployed as a pretext to halt military operations.",
+        "vi": "Bregman cho rằng việc phụ thuộc tiềm tàng vào một tổng thống Mỹ hay thay đổi và cô lập mang lại nhiều rủi ro hữu hình hơn cho chính Israel. Trong nhiều trường hợp, Trump đã tuyên bố chiến thắng tuyệt đối trước một chính phủ Iran đang tan vỡ, với những tuyên bố về thành công quân sự thường được dùng làm cái cớ để tạm dừng các hoạt động quân sự."
+      },
+      {
+        "en": "Should that pattern repeat, Bregman cautioned, Israel risked standing alone against a still powerful regional opponent.",
+        "vi": "Bregman cảnh báo, nếu mô hình đó lặp lại, Israel có nguy cơ phải đứng một mình trước một đối thủ vẫn còn hùng mạnh trong khu vực."
+      },
+      {
+        "en": "“This adventure could end badly for Israel if Trump, at some point, declares ‘victory’ and pulls out, leaving Israel on its own to deal with a weakened but vengeful Iran,” he said.",
+        "vi": "Ông nói: “Cuộc phiêu lưu này có thể kết thúc tồi tệ đối với Israel nếu tại một thời điểm nào đó, Trump tuyên bố ‘chiến thắng’ và rút lui, để Israel một mình đối phó với một Iran suy yếu nhưng đầy thù hận”."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-aljazeera-afficsourcerss",
     "source": "Al Jazeera",
     "sourceKey": "aljazeera",
