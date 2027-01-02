@@ -1,5 +1,209 @@
 [
   {
+    "id": "bot-npr-tormcalifornia",
+    "source": "NPR News",
+    "sourceKey": "npr",
+    "topics": [
+      "environment"
+    ],
+    "date": "2027-01-02",
+    "readTime": "8 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
+    "titleEn": "Rose Bowl Game postponed as severe weather pummels Southern California",
+    "titleVi": "Trận đấu Rose Bowl bị hoãn do thời tiết khắc nghiệt ở Nam California",
+    "summaryVi": "Dòng chảy từ một cơn bão mạnh do El Niño gây ra chảy qua Rose Bowl, nơi trận đấu Rose Bowl giữa Texas và Wake Forest đã bị hoãn lại vào ngày 1 tháng 1 năm 2027 ...",
+    "paragraphs": [
+      {
+        "en": "Runoff from a powerful El Niño powered storm flows past the Rose Bowl, where the Rose Bowl game between Texas and Wake Forest has been postponed on January 1, 2027 in Pasadena, Calif. Mario Tama/Getty Imageshide caption",
+        "vi": "Dòng chảy từ một cơn bão mạnh do El Niño gây ra chảy qua Rose Bowl, nơi trận đấu Rose Bowl giữa Texas và Wake Forest đã bị hoãn lại vào ngày 1 tháng 1 năm 2027 tại Pasadena, California. Mario Tama/Getty Imageshide chú thích"
+      },
+      {
+        "en": "For the first time in its history, the Rose Bowl has been postponed due to safety concerns from the severe weather in Southern California.",
+        "vi": "Lần đầu tiên trong lịch sử, Rose Bowl bị hoãn lại do lo ngại về an toàn do thời tiết khắc nghiệt ở Nam California."
+      },
+      {
+        "en": "The College Football Playoff game between Wake Forest and Texas will now kick off at 1 p.m. PT on Saturday in Pasadena.",
+        "vi": "Trận đấu College Football Playoff giữa Wake Forest và Texas sẽ bắt đầu lúc 1 giờ chiều. PT vào thứ bảy ở Pasadena."
+      },
+      {
+        "en": "Game organizers said the postponement was necessary as a storm was expected to move through the area just a few hours before the game was scheduled to start. They said there was a responsibility to prioritize the safety and well-being of the teams but also the fans, first responders and broader Pasadena and Los Angeles communities.",
+        "vi": "Các nhà tổ chức trận đấu cho biết việc hoãn lại là cần thiết vì dự kiến ​​một cơn bão sẽ di chuyển qua khu vực chỉ vài giờ trước khi trận đấu dự kiến ​​bắt đầu. Họ cho biết có trách nhiệm ưu tiên sự an toàn và sức khỏe của các đội cũng như của người hâm mộ, những người phản ứng đầu tiên và cộng đồng Pasadena và Los Angeles rộng lớn hơn."
+      },
+      {
+        "en": "\"The storm's impact extends well beyond the stadium, affecting travel and access, stadium operations and demands on local public safety resources,\" organizers said in a statement.",
+        "vi": "Các nhà tổ chức cho biết trong một tuyên bố: “Tác động của cơn bão còn vượt xa sân vận động, ảnh hưởng đến việc đi lại và tiếp cận, hoạt động của sân vận động cũng như nhu cầu về nguồn lực an toàn công cộng địa phương”."
+      },
+      {
+        "en": "The National Weather Service (NWS) said the atmospheric river — a narrow band of water vapor pushed by wind that can dump rain or snow — hitting Southern California reached peak intensity on Friday. There's a high concern about flooding elsewhere in Los Angeles County and Ventura County, too, particularly through 6 p.m. PT Friday, according to the NWS. Up to eight inches of rain in metro areas and 12 inches in valleys is possible through Friday.",
+        "vi": "Cơ quan Thời tiết Quốc gia (NWS) cho biết dòng sông trong khí quyển – một dải hơi nước hẹp bị gió đẩy đi có thể tạo ra mưa hoặc tuyết – tràn vào Nam California đạt cường độ cao nhất vào thứ Sáu. Người ta cũng rất lo ngại về lũ lụt ở những nơi khác trong Quận Los Angeles và Quận Ventura, đặc biệt là đến 6 giờ chiều. PT Thứ Sáu, theo NWS. Lượng mưa có thể lên tới 8 inch ở các khu vực đô thị và 12 inch ở các thung lũng cho đến thứ Sáu."
+      },
+      {
+        "en": "Evacuation orders were issued for about 200 homes in areas recently burned in wildfires, which are particularly vulnerable to mudslides, and are in effect until Saturday morning.",
+        "vi": "Lệnh sơ tán đã được ban hành cho khoảng 200 ngôi nhà ở những khu vực gần đây bị cháy rừng, đặc biệt dễ bị lở đất và có hiệu lực cho đến sáng thứ Bảy."
+      },
+      {
+        "en": "During a Friday briefing, Los Angeles Mayor Nithya Raman urged residents to stay off the roads.",
+        "vi": "Trong cuộc họp giao ban hôm thứ Sáu, Thị trưởng Los Angeles Nithya Raman kêu gọi người dân tránh xa đường."
+      },
+      {
+        "en": "\"What makes this storm particularly dangerous is that we are expecting rainfall rates of 1 to 2 inches per hour on ground that is already saturated,\" Raman said. \"These conditions can trigger dangerous mud and debris flow in hillside areas, particularly in areas which have seen recent wildfire burn.\"",
+        "vi": "Raman nói: “Điều khiến cơn bão này trở nên đặc biệt nguy hiểm là chúng tôi dự đoán lượng mưa sẽ đạt từ 1 đến 2 inch mỗi giờ trên mặt đất đã bão hòa”. \"Những điều kiện này có thể gây ra dòng chảy bùn và mảnh vụn nguy hiểm ở các khu vực sườn đồi, đặc biệt là ở những khu vực vừa xảy ra cháy rừng gần đây.\""
+      },
+      {
+        "en": "The annual Rose Parade was also postponed by weather for the first time in its history — now taking place at 8 a.m. PT on Saturday.",
+        "vi": "Cuộc diễu hành Hoa hồng hàng năm cũng bị hoãn lại do thời tiết lần đầu tiên trong lịch sử - hiện đang diễn ra lúc 8 giờ sáng theo giờ Thái Bình Dương vào thứ Bảy."
+      },
+      {
+        "en": "Pasadena's Tournament of Roses CEO David Eads told NPR's Morning Edition that all of the marching bands that traveled to participate in the parade were able to stay an extra day.",
+        "vi": "David Eads, Giám đốc điều hành Giải đấu Hoa hồng của Pasadena, nói với NPR's Morning Edition rằng tất cả các ban nhạc diễu hành đến tham gia cuộc diễu hành đều có thể ở lại thêm một ngày."
+      },
+      {
+        "en": "\"We were very excited to announce every single unit in the parade, all floats, all marching bands, all equestrian units are all confirmed to march in the parade on January 2nd,\" Eads said.",
+        "vi": "Eads cho biết: “Chúng tôi rất vui mừng được thông báo rằng mọi đơn vị trong cuộc diễu hành, tất cả xe hoa, tất cả các ban nhạc diễu hành, tất cả các đơn vị cưỡi ngựa đều được xác nhận sẽ diễu hành trong cuộc diễu hành vào ngày 2 tháng 1”."
+      },
+      {
+        "en": "Meanwhile, in Northern California, a winter storm warning is in effect for the Sierra Nevada region until 4 a.m. PT Saturday. An atmospheric river is forecast to drench the region early next week.",
+        "vi": "Trong khi đó, ở Bắc California, cảnh báo bão mùa đông có hiệu lực đối với khu vực Sierra Nevada cho đến 4 giờ sáng Thứ Bảy theo giờ Thái Bình Dương. Một dòng sông trong khí quyển được dự báo sẽ tràn ngập khu vực vào đầu tuần tới."
+      },
+      {
+        "en": "In San Francisco, up to eight inches of rain is expected between Tuesday and Thursday, while up to 10 inches is possible in higher terrain.",
+        "vi": "Tại San Francisco, dự kiến ​​lượng mưa lên tới 8 inch từ Thứ Ba đến Thứ Năm, trong khi lượng mưa có thể lên tới 10 inch ở địa hình cao hơn."
+      },
+      {
+        "en": "Scientists say this Super El Niño is one of the most powerful in history. The weather phenomenon occurs when water in the eastern Pacific Ocean warms up around the equator. It has resulted in changing weather patterns in past months, as the northern United States and Canada are dryer and warmer than usual, and the southeastern U.S. and Gulf Coast are wetter..",
+        "vi": "Các nhà khoa học cho rằng siêu El Niño này là một trong những hiện tượng mạnh nhất trong lịch sử. Hiện tượng thời tiết xảy ra khi nước ở phía đông Thái Bình Dương ấm lên xung quanh đường xích đạo. Nó đã dẫn đến sự thay đổi mô hình thời tiết trong những tháng qua, vì miền bắc Hoa Kỳ và Canada khô hơn và ấm hơn bình thường, còn miền đông nam Hoa Kỳ và Bờ Vịnh thì ẩm ướt hơn."
+      },
+      {
+        "en": "El Niño-driven storms have battered California's coast since September along with Thanksgiving and Christmas king tides — one to two feet higher than normal high tides.",
+        "vi": "Những cơn bão do El Niño gây ra đã tàn phá bờ biển California kể từ tháng 9 cùng với thủy triều lớn trong Lễ Tạ ơn và Giáng sinh - cao hơn từ 1 đến 2 feet so với thủy triều cao thông thường."
+      },
+      {
+        "en": "Climate change has made El Niño more severe, scientists say. A warmer atmosphere can hold more water vapor, leading to heavier downpours, flooding and severe drought.",
+        "vi": "Các nhà khoa học cho biết biến đổi khí hậu đã khiến El Niño trở nên nghiêm trọng hơn. Bầu không khí ấm hơn có thể chứa nhiều hơi nước hơn, dẫn đến những trận mưa như trút nước, lũ lụt và hạn hán nghiêm trọng."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2027-01-02",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+    "titleEn": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+    "titleVi": "Pháp quay cuồng vì cơn bão Eric 'chưa từng có' khiến 550.000 người mất điện",
+    "summaryVi": "Ba người bị thương, trong đó có hai người bị thương nặng do gió mạnh, mưa lớn và tuyết tàn phá cả nước....",
+    "paragraphs": [
+      {
+        "en": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country.",
+        "vi": "Ba người bị thương, trong đó có hai người bị thương nặng do gió mạnh, mưa lớn và tuyết tàn phá cả nước."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-aljazeera-afficsourcerss",
+    "source": "Al Jazeera",
+    "sourceKey": "aljazeera",
+    "topics": [
+      "society"
+    ],
+    "date": "2027-01-02",
+    "readTime": "2 phút đọc",
+    "featured": false,
+    "isFullText": false,
+    "translationType": "auto",
+    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+    "titleEn": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+    "titleVi": "Truyền thông Mỹ đưa tin Israel âm mưu ám sát Lãnh đạo tối cao Iran",
+    "summaryVi": "Fox News và Axios đang đưa tin về các cuộc tấn công mới nhất của Israel nhằm vào Iran nhằm ám sát Lãnh tụ tối cao của Iran....",
+    "paragraphs": [
+      {
+        "en": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
+        "vi": "Fox News và Axios đang đưa tin về các cuộc tấn công mới nhất của Israel nhằm vào Iran nhằm ám sát Lãnh tụ tối cao của Iran."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": "bot-nyt-kotwarninghtml",
+    "source": "The New York Times",
+    "sourceKey": "nyt",
+    "topics": [
+      "politics"
+    ],
+    "date": "2027-01-02",
+    "readTime": "6 phút đọc · Toàn văn",
+    "featured": false,
+    "isFullText": true,
+    "translationType": "auto",
+    "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html",
+    "titleEn": "Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran",
+    "titleVi": "Eisenkot nhắn nhủ người Israel: Chuẩn bị cho ‘Những ngày thử thách’ của cuộc chiến với Iran",
+    "summaryVi": "Thủ tướng mới cho biết cuộc tấn công nhằm mục đích \"gây ra thiệt hại lâu dài và đáng kể\". Ông cũng gợi ý rằng chiến dịch này có thể là một “nỗ lực kéo dài”....",
+    "paragraphs": [
+      {
+        "en": "The new prime minister said the attack aimed at “inflicting significant, long-term damage.” He also suggested that the campaign could be a “prolonged effort.”",
+        "vi": "Thủ tướng mới cho biết cuộc tấn công nhằm mục đích \"gây ra thiệt hại lâu dài và đáng kể\". Ông cũng gợi ý rằng chiến dịch này có thể là một “nỗ lực kéo dài”."
+      },
+      {
+        "en": "Prime Minister Gadi Eisenkot of Israel said in a video on Saturday that Israel and the U.S. attacked Iran after its regime accelerated efforts to develop nuclear capabilities.Credit Credit...Prime Minister of Israel, via YouTube",
+        "vi": "Thủ tướng Gadi Eisenkot của Israel cho biết trong một video hôm thứ Bảy rằng Israel và Mỹ đã tấn công Iran sau khi chế độ của nước này tăng tốc nỗ lực phát triển năng lực hạt nhân.Credit Credit...Thủ tướng Israel, qua YouTube"
+      },
+      {
+        "en": "Prime Minister Gadi Eisenkot of Israel addressed Israelis on Saturday night as many huddled in fortified bomb shelters, warning of “challenging days to come” but arguing that Israel had been forced to act against Iran’s nuclear program.",
+        "vi": "Thủ tướng Gadi Eisenkot của Israel đã phát biểu trước người dân Israel vào tối thứ Bảy khi nhiều người tụ tập trong các hầm tránh bom kiên cố, cảnh báo về “những ngày đầy thử thách sắp tới” nhưng cho rằng Israel đã buộc phải hành động chống lại chương trình hạt nhân của Iran."
+      },
+      {
+        "en": "Mr. Eisenkot said he had spoken several times with President Trump ahead of the campaign; the two leaders met for the first time in late December in Florida. U.S. officials had decided that attempts to reach a diplomatic solution with Tehran were “at this stage, been fully exhausted,” he said.",
+        "vi": "Ông Eisenkot cho biết ông đã nói chuyện nhiều lần với Tổng thống Trump trước chiến dịch tranh cử; hai nhà lãnh đạo gặp nhau lần đầu tiên vào cuối tháng 12 tại Florida. Ông nói, các quan chức Mỹ đã quyết định rằng những nỗ lực đạt được giải pháp ngoại giao với Tehran “ở giai đoạn này đã hoàn toàn cạn kiệt”."
+      },
+      {
+        "en": "The joint U.S.-Israeli operation aimed at “inflicting significant, long-term damage on the Iranian regime’s nuclear and military capabilities,” Mr. Eisenkot said.",
+        "vi": "Ông Eisenkot cho biết, hoạt động chung giữa Mỹ và Israel nhằm mục đích “gây thiệt hại lâu dài, đáng kể cho khả năng hạt nhân và quân sự của chế độ Iran”."
+      },
+      {
+        "en": "It is the first war overseen by Mr. Eisenkot as prime minister, less than a month into his tenure. A center-right former military chief of staff, he replaced Benjamin Netanyahu, who presided over two wars with Iran over the past year and a half, in late December.",
+        "vi": "Đây là cuộc chiến đầu tiên do ông Eisenkot giám sát trên cương vị thủ tướng, sau chưa đầy một tháng trong nhiệm kỳ của ông. Là cựu tham mưu trưởng quân đội trung hữu, ông đã thay thế Benjamin Netanyahu, người đã chủ trì hai cuộc chiến với Iran trong một năm rưỡi qua, vào cuối tháng 12."
+      },
+      {
+        "en": "But Mr. Eisenkot notably did not mention a closely held objective of Mr. Netanyahu — regime change. Mr. Netanyahu had repeatedly vowed to topple Iran’s Islamic republic, a goal Mr. Eisenkot had long derided as unrealistic.",
+        "vi": "Nhưng đáng chú ý là ông Eisenkot đã không đề cập đến mục tiêu được ông Netanyahu đề cao – thay đổi chế độ. Ông Netanyahu đã nhiều lần thề sẽ lật đổ nước cộng hòa Hồi giáo Iran, một mục tiêu mà ông Eisenkot từ lâu đã coi là viển vông."
+      },
+      {
+        "en": "Instead, Mr. Eisenkot focused on what he said was Iran’s attempt to rebuild its nuclear weapons program, which he argued Iran had “recently accelerated once again.” Israel and the United States bombed Iranian nuclear sites in 2025 during a 12-day war, severely degrading the nuclear program.",
+        "vi": "Thay vào đó, ông Eisenkot tập trung vào điều mà ông nói là nỗ lực của Iran nhằm xây dựng lại chương trình vũ khí hạt nhân của mình, điều mà ông cho rằng Iran “gần đây đã tăng tốc một lần nữa”. Israel và Mỹ đã ném bom các địa điểm hạt nhân của Iran vào năm 2025 trong cuộc chiến kéo dài 12 ngày, làm suy thoái nghiêm trọng chương trình hạt nhân."
+      },
+      {
+        "en": "“Our goal is to remove a grave threat and open the door to a positive strategic shift. This may prove to be a prolonged effort, but we are determined,” said Mr. Eisenkot.",
+        "vi": "Ông Eisenkot cho biết: \"Mục tiêu của chúng tôi là loại bỏ mối đe dọa nghiêm trọng và mở ra cánh cửa cho một sự thay đổi chiến lược tích cực. Đây có thể là một nỗ lực lâu dài nhưng chúng tôi quyết tâm\"."
+      },
+      {
+        "en": "Separately, an Israeli military official told reporters in a news briefing that the U.S.-Israeli campaign would unfold in phases. The official, who spoke on condition of anonymity in accordance with military protocol, said that the military prepared for a prolonged operation if necessary.",
+        "vi": "Riêng biệt, một quan chức quân sự Israel nói với các phóng viên trong một cuộc họp báo rằng chiến dịch Mỹ-Israel sẽ diễn ra theo từng giai đoạn. Quan chức giấu tên nói trên theo nghi thức quân sự rằng quân đội đã chuẩn bị cho một chiến dịch kéo dài nếu cần thiết."
+      },
+      {
+        "en": "Each planned stage would target additional Iranian sites, including those belonging to its “economic engine” and defense industry, the official said.",
+        "vi": "Quan chức này cho biết, mỗi giai đoạn được lên kế hoạch sẽ nhắm mục tiêu vào các địa điểm bổ sung của Iran, bao gồm cả những địa điểm thuộc “động cơ kinh tế” và ngành công nghiệp quốc phòng của nước này."
+      },
+      {
+        "en": "Aaron Boxerman is a Times reporter covering Israel and Gaza. He is based in Jerusalem.",
+        "vi": "Aaron Boxerman là phóng viên của Times đưa tin về Israel và Gaza. Anh ấy có trụ sở tại Jerusalem."
+      }
+    ],
+    "vocab": []
+  },
+  {
     "id": "bot-npr-raelstrikeiran",
     "source": "NPR News",
     "sourceKey": "npr",
